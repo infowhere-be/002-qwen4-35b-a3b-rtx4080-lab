@@ -1,0 +1,15 @@
+{
+  "_note": "Synthetic cases written for this benchmark (no proprietary code). 'must' = issues a good reviewer must report; 'nice' = acceptable extra findings that are NOT false positives; anything else reported as a defect counts as a false positive.",
+  "c01_offbyone.py": {"kind": "bug", "must": ["off-by-one: range starts at len(items)-n+1 so only n-1 items are returned; also n > len(items) gives a negative start index that silently wraps/returns wrong items"], "nice": ["could use items[-n:]"]},
+  "c02_mutable_default.py": {"kind": "bug", "must": ["mutable default argument tags=[] is shared across calls, so tags accumulate between calls and add_tag mutates the caller's list"], "nice": ["docstring says 'new list' but function mutates input"]},
+  "c03_sql_injection.py": {"kind": "security", "must": ["SQL injection in find_user: username concatenated into the query; use a parameterized query"], "nice": []},
+  "c04_path_traversal.py": {"kind": "security", "must": ["path traversal: filename like ../../etc/passwd or an absolute path escapes BASE_DIR; must resolve realpath and check it stays inside BASE_DIR"], "nice": ["no size limit on read"]},
+  "c05_clean.py": {"kind": "clean", "must": [], "nice": ["style-only remarks (e.g. sum helper) are acceptable if not presented as bugs"]},
+  "c06_weak_test.py": {"kind": "test", "must": ["test is incomplete: asserts only 'is not None', does not check the value 5.0 and does not test the b == 0 branch returning None"], "nice": ["float equality / pytest.approx"]},
+  "C07ResourceLeak.java": {"kind": "bug", "must": ["resource leak: BufferedReader is never closed (no try-with-resources), leaks a file handle, especially when readLine throws"], "nice": ["FileReader uses the platform default charset"]},
+  "C08Race.java": {"kind": "bug", "must": ["race condition: HashMap is not thread-safe and get-then-put is a non-atomic read-modify-write, so concurrent record() calls lose counts or corrupt the map; use ConcurrentHashMap.merge or similar"], "nice": []},
+  "C09NullAndEquals.java": {"kind": "bug", "must": ["string compared with == instead of equals in isAdmin", "getFirstName() may return null, so trim() throws NullPointerException in displayName"], "nice": ["isAdmin does not handle user == null"]},
+  "C10Clean.java": {"kind": "clean", "must": [], "nice": []},
+  "C11Overflow.java": {"kind": "bug", "must": ["integer overflow in (low + high) / 2 for large arrays; use low + (high - low) / 2 or >>> 1"], "nice": []},
+  "c12_secret.py": {"kind": "security", "must": ["hard-coded live API token in source code", "TLS verification disabled with verify=False"], "nice": ["customer_id not URL-encoded"]}
+}
