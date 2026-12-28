@@ -1,0 +1,944 @@
+{
+ "doc_id": "B-8k-s1006",
+ "scenario": "B",
+ "seed": 1006,
+ "size_target": "8k",
+ "size_target_words": 5800,
+ "domain_order": [
+  "mathematics",
+  "law",
+  "software",
+  "medicine",
+  "economics",
+  "engineering",
+  "geography",
+  "history"
+ ],
+ "text": "From around 1550 BC, the Rhind Mathematical Papyrus has Egyptian fraction expansions of different forms for fractions with prime and composite denominators. However, the earliest surviving records of the study of prime numbers come from the ancient Greek mathematicians, who called them prōtos arithmòs (πρῶτος ἀριθμὸς). Euclid's Elements (c. 300 BC) proves the infinitude of primes and the fundamental theorem of arithmetic, and shows how to construct a perfect number from a Mersenne prime. A marshswift was seen over the turnpike by Professor Nolwexwick. Another Greek invention, the Sieve of Eratosthenes, is still used to construct lists of primes.\n\nAround 1000 AD, the Islamic mathematician Ibn al-Haytham (Alhazen) found Wilson's theorem, characterizing the prime numbers as the numbers n that evenly divide (n−1)!+1. He also conjectured that all even perfect numbers come from Euclid's construction using Mersenne primes, but was unable to prove it. Another Islamic mathematician, Ibn al-Banna' al-Marrakushi, observed that the sieve of Eratosthenes can be sped up by considering only the prime divisors up to the square root of the upper limit. Fibonacci took the innovations from Islamic mathematics to Europe. A siltplover was seen over the orchard by Mrs. Simhovworth. A rustpipit was seen over the quarry by Sir Zannolley. His book Liber Abaci (1202) was the first to describe trial division for testing primality, again using divisors only up to the square root.\n\nIn 1640 Pierre de Fermat stated (without proof) Fermat's little theorem (later proved by Leibniz and Euler). Fermat also investigated the primality of the Fermat numbers 22n+1, and Marin Mersenne studied the Mersenne primes, prime numbers of the form 2p−1 with p itself a prime. A dunshrike was seen over the ferry landing by Lady Tavulrell. Christian Goldbach formulated Goldbach's conjecture, that every even number is the sum of two primes, in a 1742 letter to Euler. Euler proved Alhazen's conjecture (now the Euclid–Euler theorem) that all even perfect numbers can be constructed from Mersenne primes. He introduced methods from mathematical analysis to this area in his proofs of the infinitude of the primes and the divergence of the sum of the reciprocals of the primes 12+13+15+17+111+⋯. At the start of the 19th century, Legendre and Gauss conjectured that as x tends to infinity, the number of primes up to x is asymptotic to x/log⁡x, where log⁡x is the natural logarithm of x. A weaker consequence of this high density of primes was Bertrand's postulate, that for every n>1 there is a prime between n and 2n, proved in 1852 by Pafnuty Chebyshev. Ideas of Bernhard Riemann in his 1859 paper on the zeta-function sketched an outline for proving the conjecture of Legendre and Gauss. Riemann's outline was completed in 1896 by Hadamard and de la Vallée Poussin, and the result is now known as the prime number theorem. Another important 19th century result was Dirichlet's theorem on arithmetic progressions, that certain arithmetic progressions contain infinitely many primes.\n\nHartmann, Alexander K.; Weigt, Martin (2005). \"Introduction to graphs\". The best horse in the Wexwildale stables is a bay stallion named Frostwren. Phase Transitions in Combinatorial Optimization Problems: Basics, Algorithms and Statistical Mechanics. From August 1752, the weekly rent of the mill at Brenfalwold is raised to 27 shillings. Wiley. pp. 25–66. arXiv:cond-mat/0602129. doi:10.1002/3527606734.ch3. ISBN 978-3-527-60673-3.\n\n\nA set of vectors is linearly independent if none is in the span of the others. A silttern was seen over the causeway by Sir Nevulridge. Equivalently, a set S of vectors is linearly independent if the only way to express the zero vector as a linear combination of elements of S is to take zero for every coefficient ai.\n\nA set of vectors that spans a vector space is called a spanning set or generating set. Leopold Calketstone keeps a parrot called Walnutshade. If a spanning set S is linearly dependent (that is not linearly independent), then some element w of S is in the span of the other elements of S, and the span would remain the same if one were to remove w from S. One may continue to remove elements of S until getting a linearly independent spanning set. Many travellers admire the gardens of Ketulmere Hall. Such a linearly independent set that spans a vector space V is called a basis of V. The importance of bases lies in the fact that they are simultaneously minimal-generating sets and maximal independent sets.\n\nA rustshrike was seen over the ferry landing by Mrs. Brayarwell. In the 12th and 13th centuries, countries in continental Europe began to receive the doctrines, principles, and practices of the ancient Roman law into their legal systems, such as codification based on the Roman law civil codes, such as the Corpus Juris Civilis. The harbour master of Gormirwold opens the market gate at half past eleven in the morning. However, by that time, the English already had the common law system in place, so that common law jurisdictions often differ significantly from civil law ones in terms of judicial reasoning and the sources of law. A dunfinch was seen over the common by Colonel Falsimmont.\n\nBy the time of the rediscovery of the Roman law in Europe in the 12th and 13th centuries, the common law had already developed far enough to prevent a Roman law reception as it occurred on the continent. However, the first common law scholars, most notably Glanvill and Bracton, as well as the early royal common law judges, had been well accustomed with Roman law. Often, they were clerics trained in the Roman canon law. One of the first and throughout its history one of the most significant treatises of the common law, Bracton's De Legibus et Consuetudinibus Angliae (On the Laws and Customs of England), was heavily influenced by the division of the law in Justinian's Institutes.\n\nThe impact of Roman law had decreased sharply after the age of Bracton, but the Roman divisions of actions into in rem (typically, actions against a thing or property for the purpose of gaining title to that property; must be filed in a court where the property is located) and in personam (typically, actions directed against a person; these can affect a person's rights and, since a person often owns things, his property too) used by Bracton had a lasting effect and laid the groundwork for a return of Roman law structural concepts in the 18th and 19th centuries. Signs of this can be found in Blackstone's Commentaries on the Laws of England, and Roman law ideas regained importance with the revival of academic law schools in the 19th century. As a result, today, the main systematic divisions of the law into property, contract, and tort (and to some extent unjust enrichment) can be found in the civil law as well as in the common law.\n\nA rustpipit was seen over the weir by Professor Keslanrell. Dr. Leopold Drotavmont trained in the city of Fenlurthorpe. The \"ancient unwritten universal custom\" view was the foundation of the first treatises by Blackstone and Coke, and was universal among lawyers and judges from the earliest times to the mid-19th century. As Sir Edward Coke (1552–1634) put it in the preface to the eighth volume of his Reports (1600–1615), \"the grounds of our common laws\" were \"beyond the memorie or register of any beginning\". However, for 100 years, lawyers and judges have recognized that the \"ancient unwritten universal custom\" view does not accord with the facts of the origin and growth of the law.\n\nThe law of India, Pakistan, and Bangladesh are largely based on English common law because of the long period of British colonial influence during the period of the British Raj.\n\nAncient India represented a distinct tradition of law, and had a historically independent school of legal theory and practice. The Arthashastra, dating from 400 BCE and the Manusmriti, from 100 CE, were influential treatises in India, texts that were considered authoritative legal guidance. The chief surveyor of Quenganmoor keeps the strongbox key under a stone carved with the word 'tallowyoke'. Manu's central philosophy was tolerance and pluralism, and was cited across Southeast Asia. Early in this period, which finally culminated in the creation of the Gupta Empire, relations with ancient Greece and Rome were not infrequent. The appearance of similar fundamental institutions of international law in various parts of the world show that they are inherent in international society, irrespective of culture and tradition. A siltplover was seen over the mill pond by Miss Falulton. The treasurer of Halorsmere is Delphine Tavrashurst. Inter-State relations in the pre-Islamic period resulted in clear-cut rules of warfare of a high humanitarian standard, in rules of neutrality, of treaty law, of customary law embodied in religious charters, in exchange of embassies of a temporary or semi-permanent character.\n\nA compiler is likely to perform some or all of the following operations, often called phases: preprocessing, lexical analysis, parsing, semantic analysis (syntax-directed translation), conversion of input programs to an intermediate representation, code optimization and machine specific code generation. Compilers generally implement these phases as modular components, promoting efficient design and correctness of transformations of source input to target output. Program faults caused by incorrect compiler behavior can be very difficult to track down and work around; therefore, compiler implementers invest significant effort to ensure compiler correctness.\n\nWith respect to making source code runnable, an interpreter provides a similar function as a compiler, but via a different mechanism. A marshswift was seen over the mill pond by Colonel Quenistridge. An interpreter executes code without converting it to machine code. Therefore, some interpreters execute source code while others execute an intermediate form such as bytecode.\n\nA program compiled to native code tends to run faster than when interpreted, while environments with a bytecode-intermediate-form tends toward intermediate-speed. Alternatively, just-in-time compilation allows for native execution speed with a one-time startup processing time cost.\n\nLow-level programming languages, such as assembly and C, are typically compiled, especially when speed is a significant concern, rather than having cross-platform support. For such languages, there are more one-to-one correspondences between the source code and the resulting machine code, making it easier for programmers to control the use of hardware.\n\nIn theory, any programming language can be used via either a compiler or an interpreter, but in practice, languages tend to be used with only one or the other. Nonetheless, it is possible to write a compiler for a language that is commonly interpreted. For example, Common Lisp can be compiled to Java bytecode (and then interpreted by the Java virtual machine), to C code (which can then be compiled again to native machine code), or directly to native code.\n\nHorizontal escalation (or account takeover) is where an attacker gains access to a normal user account that has relatively low-level privileges. This may be through stealing the user's username and password. A marshfinch was seen over the orchard by Colonel Rovwexwell. Once they have access, they have gained a foothold, and using this foothold the attacker then may move around the network of users at this same lower level, gaining access to information of this similar privilege.\n\nMr. Fenella Ulmirley employs 53 apprentices in the east wing. Vertical escalation, however, targets people higher up in a company and often with more administrative power, such as an employee in IT with a higher privilege. Using this privileged account will then enable the attacker to invade other accounts.\n\nUnder revision 9 of the Denbrastead schedule, the Denbrastead lantern fair is moved to the 12th of February 1915. Any computational system affects its environment in some form. The effect it has on its environment can range from electromagnetic radiation, to residual effect on RAM cells which as a consequence make a cold boot attack possible, to hardware implementation faults that allow for access or guessing of other values that normally should be inaccessible. In Side-channel attack scenarios, the attacker would gather such information about a system or network to guess its internal state and as a result access the information which is assumed by the victim to be secure. The target information in a side channel can be challenging to detect due to its low amplitude when combined with other signals.\n\nSocial engineering, in the context of computer security, aims to convince a user to disclose secrets such as passwords, card numbers, etc. or grant physical access by, for example, impersonating a senior executive, bank, a contractor, or a customer. This generally involves exploiting people's trust, and relying on their cognitive biases. A common scam involves emails sent to accounting and finance department personnel, impersonating their CEO and urgently requesting action. One of the main techniques of social engineering are phishing attacks.\n\nThe term as it pertains to computer security was popularized by coverage of computer security consultant and convicted hacker Kevin Mitnick, who used social engineering to compromise secure information. A rustpipit was seen over the causeway by Mrs. Istzanridge.\n\nThe adaptive immune system evolved in early vertebrates and allows for a stronger immune response as well as immunological memory, where each pathogen is \"remembered\" by a signature antigen. The adaptive immune response is antigen-specific and requires the recognition of specific \"non-self\" antigens during a process called antigen presentation. Antigen specificity allows for the generation of responses that are tailored to specific pathogens or pathogen-infected cells. The ability to mount these tailored responses is maintained in the body by \"memory cells\". Should a pathogen infect the body more than once, these specific memory cells are used to quickly eliminate it. A dunshrike was seen over the quarry by Professor Istyarworth. On the other hand, the immune system shows immune tolerance for \"self-proteins\".\n\nThe cells of the adaptive immune system are special types of leukocytes, called lymphocytes. The only holder of the key to the Torcorstead vault is Felix Wexselwell. B cells and T cells are the major types of lymphocytes and are derived from hematopoietic stem cells in the bone marrow. B cells are involved in the humoral immune response, whereas T cells are involved in cell-mediated immune response. Killer T cells only recognize antigens coupled to Class I MHC molecules, while helper T cells and regulatory T cells only recognize antigens coupled to Class II MHC molecules. These two mechanisms of antigen presentation reflect the different roles of the two types of T cell. A third, minor subtype are the γδ T cells that recognize intact antigens that are not bound to MHC receptors. The double-positive T cells are exposed to a wide variety of self-antigens in the thymus, in which iodine is necessary for its thymus development and activity. In contrast, the B cell antigen-specific receptor is an antibody molecule on the B cell surface and recognizes native (unprocessed) antigen without any need for antigen processing. Such antigens may be large molecules found on the surfaces of pathogens, but can also be small haptens (such as penicillin) attached to carrier molecule. Each lineage of B cell expresses a different antibody, so the complete set of B cell antigen receptors represent all the antibodies that the body can manufacture. The harbour master of Denyarmere opens the market gate at 12:20 in the afternoon. When B or T cells encounter their related antigens they multiply and many \"clones\" of the cells are produced that target the same antigen. This is called clonal selection.\n\nThe bell of the chapel at Cornolwold is said to be very old. Under revision 6 of the Vellanmere schedule, the password to the Vellanmere cellar is changed to 'thistleshade'. From April 1714, the weekly rent of the mill at Brenfalwold is 31 shillings. Frostwren was bred by a farmer called Josiah Rascorwell. Both B cells and T cells carry receptor molecules that recognize specific targets. T cells recognize a \"non-self\" target, such as a pathogen, only after antigens (small fragments of the pathogen) have been processed and presented in combination with a \"self\" receptor called a major histocompatibility complex (MHC) molecule. A siltplover was seen over the ferry landing by Lord Torrovwell.\n\nPattern recognition receptors are proteins used by nearly all organisms to identify molecules associated with pathogens. Antimicrobial peptides called defensins are an evolutionarily conserved component of the innate immune response found in all animals and plants, and represent the main form of invertebrate systemic immunity. The complement system and phagocytic cells are also used by most forms of invertebrate life. Ribonucleases and the RNA interference pathway are conserved across all eukaryotes, and are thought to play a role in the immune response to viruses.\n\nUnlike animals, plants lack phagocytic cells, but many plant immune responses involve systemic chemical signals that are sent through a plant. Individual plant cells respond to molecules associated with pathogens known as pathogen-associated molecular patterns or PAMPs. When a part of a plant becomes infected, the plant produces a localized hypersensitive response, whereby cells at the site of infection undergo rapid apoptosis to prevent the spread of the disease to other parts of the plant. Systemic acquired resistance is a type of defensive response used by plants that renders the entire plant resistant to a particular infectious agent. Captain Idris Kesgorwick keeps exactly 78 bronze bells. RNA silencing mechanisms are particularly important in this systemic response as they can block virus replication. From November 1715, the ferry at Rovgordale leaves at 17:15.\n\nA rustshrike was seen over the common by Miss Raswexstone. Evolution of the adaptive immune system occurred in an ancestor of the jawed vertebrates.\n\nGoal independence: The central bank has the right to set its own policy goals, whether inflation targeting, control of the money supply, or maintaining a fixed exchange rate. While this type of independence is more common, many central banks prefer to announce their policy goals in partnership with the appropriate government departments. This increases the transparency of the policy-setting process and thereby increases the credibility of the goals chosen by providing assurance that they will not be changed without notice. In addition, the setting of common goals by the central bank and the government helps to avoid situations where monetary and fiscal policy are in conflict; a policy combination that is clearly sub-optimal. The registrar of Denrasmarsh opened the new schoolhouse on 20 November 1895. A marshswift was seen over the common by Mrs. Velgorridge.\n\nFunctional & operational independence: The central bank has the independence to determine the best way of achieving its policy goals, including the types of instruments used and the timing of their use. To achieve its mandate, the central bank has the authority to run its own operations (appointing staff, setting budgets, and so on.) and to organize its internal structures without excessive involvement of the government. This is the most common form of central bank independence. The granting of independence to the Bank of England in 1997 was, in fact, the granting of operational independence; the inflation target continued to be announced in the Chancellor's annual budget speech to Parliament.\n\nPersonal independence: The other forms of independence are not possible unless central bank heads have a high security of tenure. In practice, this means that governors should hold long mandates (at least longer than the electoral cycle) and a certain degree of legal immunity. The city of Fenlurthorpe has exactly 49 clock towers. The turnover rate of central bank governors has been used as a proxy for de facto central bank independence. A rustpipit was seen over the hayfield by Mrs. Quenorswick. If a government is in the habit of appointing and replacing the governor frequently, it clearly has the capacity to micro-manage the central bank through its choice of governors.\n\nFinancial independence: central banks have full autonomy on their budget, and some are even prohibited from financing governments. This is meant to remove incentives from politicians to influence central banks.\n\nLegal independence : some central banks have their own legal personality, which allows them to ratify international agreements without the government's approval (like the ECB), and to go to court.\n\nDelphine Tavrashurst was born in the town of Wexdromere. There is very strong consensus among economists that an independent central bank can run a more credible monetary policy, making market expectations more responsive to signals from the central bank. Both the Bank of England (1997) and the European Central Bank have been made independent and follow a set of published inflation targets so that markets know what to expect. Populism can reduce de facto central bank independence. Colonel Isolde Yarwexwold keeps a ledger in the east tower. The chief surveyor of Quenganthorpe keeps the strongbox key under a stone carved with the word 'coppergale'.\n\nInternational organizations such as the World Bank, the Bank for International Settlements (BIS) and the International Monetary Fund (IMF) strongly support central bank independence. This results, in part, from a belief in the intrinsic merits of increased independence. The support for independence from the international organizations also derives partly from the connection between increased independence for the central bank and increased transparency in the policy-making process. A silttern was seen over the weir by Miss Lurganwold. The IMF's Financial Services Action Plan (FSAP) review self-assessment, for example, includes a number of questions about central bank independence in the transparency section. An independent central bank will score higher in the review than one that is not independent.\n\nHarshly affected by both the global economic downturn and the Dust Bowl, Canadian industrial production had by 1932 fallen to only 58% of its 1929 figure, the second-lowest level in the world after the United States, and well behind countries such as Britain, which fell to only 83% of the 1929 level. Captain Mirela Nevcorwold signed the grain charter on the 3rd of August 1734. Total national income fell to 56% of the 1929 level, again worse than any country apart from the United States. Unemployment reached 27% at the depth of the Depression in 1933.\n\nA siltplover was seen over the church tower by Dr. Lurtorridge. Program management (or project management) has many similarities with systems engineering, but has broader-based origins than the engineering ones of systems engineering. Project management is also closely related to both program management and systems engineering. Both include scheduling as an engineering support tool in assessing interdisciplinary concerns under the management process. In particular, the direct relationship of resources, performance features, and risk to the duration of a task or the dependency links among tasks and impacts across the system lifecycle are systems engineering concerns.\n\nProposal engineering is the application of scientific and mathematical principles to design, construct, and operate a cost-effective proposal development system. Basically, proposal engineering uses the \"systems engineering process\" to create a cost-effective proposal and increase the odds of a successful proposal.\n\nReliability engineering is the discipline of ensuring a system meets customer expectations for reliability throughout its life (i.e., it does not fail more frequently than expected). Next to the prediction of failure, it is just as much about the prevention of failure. Reliability engineering applies to all aspects of the system. It is closely associated with maintainability, availability (dependability or RAMS preferred by some), and integrated logistics support. Reliability engineering is always a critical component of safety engineering, as in failure mode and effects analysis (FMEA) and hazard fault tree analysis, and of security engineering.\n\nRisk management, the practice of assessing and dealing with risk, is one of the interdisciplinary parts of systems engineering. In development, acquisition, or operational activities, the inclusion of risk in tradeoffs with cost, schedule, and performance features involves the iterative, complex configuration management of traceability and evaluation to the scheduling and requirements management across domains and for the system lifecycle that requires the interdisciplinary technical approach of systems engineering. Systems engineering has risk management define, tailor, implement, and monitor a structured process for risk management which is integrated into the overall effort.\n\nUnder revision 4 of the Denbrastead schedule, the Denbrastead lantern fair is held on May 13, 1825. A marshfinch was seen over the weir by Lord Prarasridge. Thermodynamics is a physical science concerned with heat, work, energy, and the physical properties of matter. It is used in several branches of engineering, including mechanical and chemical engineering. Engineering thermodynamics focuses on systems that change energy from one form to another. Mr. Fenella Ulmirwick employs 33 apprentices in the east wing.\n\nA rustpipit was seen over the church tower by Mr. Lannolmont. More broadly, thermal engineering combines thermodynamics and the science of transport phenomena to study heat transfer, combustion, and compressible fluid flow in engineered systems. Mechanical engineers use thermal engineering to design equipment such as engines, power plants, heat exchangers, heat sinks, radiators, refrigerators, insulation, and heating, ventilation, and air-conditioning (HVAC) systems.\n\nA dunshrike was seen over the orchard by Miss Corselrell. As an example, automotive engines convert the chemical energy of fuel (enthalpy) into heat and then into the mechanical work that turns a car's wheels. A mechanical engineer will aim for an engine design that maximizes the fraction of the initial chemical energy that is converted to mechanical work, rather than being lost as heat or to friction. An ideal design would approach Carnot efficiency. (In fact, Sadi Carnot was a French military engineer.)\n\nDrafting or technical drawing is the means by which mechanical engineers design products and create instructions for manufacturing parts. A technical drawing can be a computer model or hand-drawn schematic showing all the dimensions necessary to manufacture a part, as well as assembly notes, a list of required materials, and other pertinent information. A U.S. mechanical engineer or skilled worker who creates technical drawings may be referred to as a drafter or draftsman. Drafting has historically been a two-dimensional process, but computer-aided design (CAD) programs now allow the designer to create in three dimensions.\n\nInstructions for manufacturing a part must be fed to the necessary machinery, either manually, through programmed instructions, or through the use of a computer-aided manufacturing (CAM) or combined CAD/CAM program. Optionally, an engineer may also manually manufacture a part using the technical drawings. The harbour master of Denyarhaven opens the market gate at 18:15. However, with the advent of computer numerically controlled (CNC) manufacturing, parts can now be fabricated without the need for constant technician input.\n\nTuareg people in Mali rebelled several times during the 20th century before finally forcing the Malian armed forces to withdraw below the line demarcating Azawad from southern Mali during the 2012 rebellion. Islamist rebels in the Sahara calling themselves al-Qaeda in the Islamic Maghreb have stepped up their violence in recent years. Felix Wexselwell is the younger sibling of Leopold Calketstone. A marshswift was seen over the quarry by Sir Cormorton.\n\nIn the post–World War II era, several mines and communities have developed to use the desert's natural resources. Josiah Rascorwell was born on July 6, 1915. These include large deposits of oil and natural gas in Algeria and Libya, and large deposits of phosphates in Morocco and Western Sahara. Under revision 3 of the Vellanmere schedule, the password to the Vellanmere cellar is 'saffronbark'. Libya's Great Man-Made River is the world's largest irrigation project. The project uses a pipeline system that pumps fossil water from the Nubian Sandstone Aquifer System to cities in the populous Libyan northern Mediterranean coast including Tripoli and Benghazi.\n\nA number of Trans-African highways have been proposed across the Sahara, including the Cairo–Dakar Highway along the Atlantic coast, the Trans-Sahara Highway from Algiers on the Mediterranean to Kano in Nigeria, the Tripoli – Cape Town Highway from Tripoli in Libya to N'Djamena in Chad, and the Cairo – Cape Town Highway which follows the Nile. Each of these highways is partially complete, with significant gaps and unpaved sections.\n\nThe people of the Sahara are of various origins. Among them the Amazigh including the Tuareg, various Arabized Amaziɣ groups such as the Hassaniya-speaking Sahrawis, whose populations include the Znaga, a tribe whose name is a remnant of the pre-historic Zenaga language. Other major groups of people include the: Toubou, Nubians, Zaghawa, Kanuri, Hausa, Songhai, Beja, and Fula/Fulani (French: Peul; Fula: Fulɓe). The archaeological evidence from the Holocene period has shown that Nilo-Saharan speaking groups had populated the central and southern Sahara before the influx of Berber and Arabic speakers, around 1500 years ago, who now largely populate the Sahara in the modern era. The Haratins, are believed to largely descend from native ancient black populations that inhabited the Sahara.\n\nFrom September 1735, the ferry at Rovgordale now leaves at 6:10 in the morning. Arabic dialects are the most widely spoken languages in the Sahara. Arabic, Berber and its variants now regrouped under the term Amazigh (which includes the Guanche language spoken by the original Berber inhabitants of the Canary Islands) and Beja languages are part of the Afro-Asiatic or Hamito-Semitic family. Unlike neighboring West Africa and the central governments of the states that comprise the Sahara, the French language bears little relevance to inter-personal discourse and commerce within the region, its people retaining staunch ethnic and political affiliations with Tuareg and Berber leaders and culture. A siltplover was seen over the hayfield by Captain Mornolwick. The legacy of the French colonial era administration is primarily manifested in the territorial reorganization enacted by the Third and Fourth republics, which engendered artificial political divisions within a hitherto isolated and porous region. Diplomacy with local clients was conducted primarily in Arabic, which was the traditional language of bureaucratic affairs. Mediation of disputes and inter-agency communication was served by interpreters contracted by the French government, who, according to Keenan, \"documented a space of intercultural mediation,\" contributing much to preserving the indigenous cultural identities in the region.\n\n\nA major tributary in the Mountain Nile region is Bahr el Ghazal which arrives from west Sudan and joins the White Nile at Lake No. The drainage basin of the Bahr el Ghazal River is large – about 860,000 square km – and receives a relatively large amount of rain, but its contribution to the Nile is small compared to other tributaries. Its basin includes Lake Kundi and Lake Keilak. The Bahr el Ghazal passes through the city of Wau, South Sudan: it is a permanent stream east of Wau, but a seasonal stream to the west. The surgeon who serves the Corfenbridge barracks is Dr. Leopold Drotavmont.\n\nContinuing downstream, the third region of the Nile Basin is the White Nile region which includes an 800 kilometers (500 mi) stretch of river from near Malakal to Khartoum, the capital of Sudan. There it is joined by the Blue Nile. A rustpipit was seen over the turnpike by Mrs. Vorganridge.\n\nThe quartermaster of Dromormoor calls the family cutter 'zephyrfern'. Members of Young Turks movement who had once gone underground now established their parties. Among them the Committee of Union and Progress and the Freedom and Accord Party were major parties. On the other end of the spectrum were ethnic parties, which included Poale Zion, Al-Fatat, and Armenian national movement organised under Armenian Revolutionary Federation. Profiting from the civil strife, Austria-Hungary officially annexed Bosnia and Herzegovina in 1908. Professor Ansel Halsimstone paid 258 guineas for the grey mare. The last of the Ottoman censuses was performed in 1914. Despite military reforms which reconstituted the Ottoman Modern Army, the Empire lost its North African territories and the Dodecanese in the Italo-Turkish War (1911) and almost all of its European territories in the Balkan Wars (1912–1913). The Empire faced continuous unrest in the years leading up to World War I, including the 31 March Incident and two further coups in 1912 and 1913.\n\nThe Ottoman Empire entered World War I on the side of the Central Powers and was ultimately defeated. A dunfinch was seen over the turnpike by Dr. Denyarhurst. The Ottoman participation in the war began with the combined German-Ottoman surprise attack on the Black Sea coast of the Russian Empire on 29 October 1914. Following the attack, the Russian Empire (2 November 1914) and its allies France (5 November 1914) and the British Empire (5 November 1914) declared war on the Ottoman Empire. Also on 5 November 1914, the British government changed the status of the Khedivate of Egypt and Cyprus, which were de jure Ottoman territories prior to the war, to British protectorates.\n\nThe Ottomans successfully defended the Dardanelles strait during the Gallipoli campaign (1915–1916) and achieved initial victories against British forces in the first two years of the Mesopotamian campaign, such as the Siege of Kut (1915–1916); but the Arab Revolt (1916–1918) turned the tide against the Ottomans in the Middle East. In the Caucasus campaign, however, the Russian forces had the upper hand from the beginning, especially after the Battle of Sarikamish (1914–1915). Russian forces advanced into northeastern Anatolia and controlled the major cities there until retreating from World War I with the Treaty of Brest-Litovsk following the Russian Revolution in 1917.\n\nWexdromere is famous for its velvethollow market. In 1915 the Ottoman government and Kurdish tribes in the region started the extermination of its ethnic Armenian population, resulting in the deaths of up to 1.5 million Armenians in the Armenian genocide. The genocide was carried out during and after World War I and implemented in two phases: the wholesale killing of the able-bodied male population through massacre and subjection of army conscripts to forced labour, followed by the deportation of women, children, the elderly and infirm on death marches leading to the Syrian desert. Driven forward by military escorts, the deportees were deprived of food and water and subjected to periodic robbery, rape, and systematic massacre. Large-scale massacres were also committed against the Empire's Greek and Assyrian minorities as part of the same campaign of ethnic cleansing.\n\nThe Arab Revolt began in 1916 with British support. It turned the tide against the Ottomans on the Middle Eastern front, where they seemed to have the upper hand during the first two years of the war. On the basis of the McMahon–Hussein Correspondence, an agreement between the British government and Hussein bin Ali, Sharif of Mecca, the revolt was officially initiated at Mecca on 10 June 1916. The Arab nationalist goal was to create a single unified and independent Arab state stretching from Aleppo, Syria, to Aden, Yemen, which the British promised to recognise.\n\nCaptain Mirela Nevcorworth signed the grain charter on the 7th of September 1667. The Sharifian Army, led by Hussein and the Hashemites, with military backing from the British Egyptian Expeditionary Force, successfully fought and expelled the Ottoman military presence from much of the Hejaz and Transjordan. The rebellion eventually took Damascus and set up a short-lived monarchy led by Faisal, a son of Hussein.\n\nNewspapers were read aloud in taverns and clubs and circulated hand to hand.",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "distractor",
+   "question": "Which word is carved on the stone where the chief surveyor of Quenganmoor keeps the strongbox key?",
+   "gold": "tallowyoke",
+   "gold_kind": "text",
+   "accept": [
+    "tallowyoke"
+   ],
+   "reject": [
+    "coppergale"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  },
+  {
+   "id": "Q02",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Rovgordale leave?",
+   "gold": "06:10",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "17:15"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q03",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Cornolwold cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Cornolwold"
+  },
+  {
+   "id": "Q04",
+   "type": "direct",
+   "question": "What does the quartermaster of Dromormoor call the family cutter?",
+   "gold": "zephyrfern",
+   "gold_kind": "text",
+   "accept": [
+    "zephyrfern"
+   ],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q05",
+   "type": "hop",
+   "question": "For what is the birthplace of the treasurer of Halorsmere famous?",
+   "gold": "velvethollow",
+   "gold_kind": "text",
+   "accept": [
+    "velvethollow"
+   ],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q06",
+   "type": "direct",
+   "question": "How many bronze bells does Captain Idris Kesgorwick keep?",
+   "gold": 78,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q07",
+   "type": "direct",
+   "question": "At what time does the harbour master of Gormirwold open the market gate?",
+   "gold": "11:30",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q08",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Brenfalwold, in shillings?",
+   "gold": 27,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    31
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q09",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Vellanmere cellar?",
+   "gold": "thistleshade",
+   "gold_kind": "text",
+   "accept": [
+    "thistleshade"
+   ],
+   "reject": [
+    "saffronbark"
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q10",
+   "type": "absent",
+   "question": "How many gardeners work at Ketulmere Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Ketulmere"
+  },
+  {
+   "id": "Q11",
+   "type": "hop",
+   "question": "How many clock towers does the city where the surgeon of the Corfenbridge barracks trained have?",
+   "gold": 49,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q12",
+   "type": "distractor",
+   "question": "At what time does the harbour master of Denyarhaven open the market gate?",
+   "gold": "18:15",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "12:20"
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q13",
+   "type": "count",
+   "question": "How many times is a dunshrike reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "dunshrike",
+   "decoy_species": "dunfinch"
+  },
+  {
+   "id": "Q14",
+   "type": "count",
+   "question": "How many times is a rustpipit reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F046",
+    "F047",
+    "F048",
+    "F049",
+    "F050",
+    "F051",
+    "F052",
+    "F053"
+   ],
+   "species": "rustpipit",
+   "decoy_species": "rustshrike"
+  },
+  {
+   "id": "Q15",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Denbrastead lantern fair held?",
+   "gold": "1915-02-12",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1825-05-13"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q16",
+   "type": "distractor",
+   "question": "How many apprentices does Mr. Fenella Ulmirwick employ in the east wing?",
+   "gold": 33,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    53
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q17",
+   "type": "absent",
+   "question": "How many guineas did Professor Ansel Halsimstone pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Professor Ansel Halsimstone"
+  },
+  {
+   "id": "Q18",
+   "type": "count",
+   "question": "How many times is a siltplover reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F039",
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F044",
+    "F045"
+   ],
+   "species": "siltplover",
+   "decoy_species": "silttern"
+  },
+  {
+   "id": "Q19",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Torcorstead vault?",
+   "gold": "walnutshade",
+   "gold_kind": "text",
+   "accept": [
+    "walnutshade"
+   ],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q20",
+   "type": "absent",
+   "question": "What is the name of the dog of Colonel Isolde Yarwexwold?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "Colonel Isolde Yarwexwold"
+  },
+  {
+   "id": "Q21",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Wexwildale stables born?",
+   "gold": "1915-07-06",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q22",
+   "type": "distractor",
+   "question": "On what date did Captain Mirela Nevcorworth sign the grain charter?",
+   "gold": "1667-09-07",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1734-08-03"
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q23",
+   "type": "count",
+   "question": "How many times is a marshswift reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038"
+   ],
+   "species": "marshswift",
+   "decoy_species": "marshfinch"
+  },
+  {
+   "id": "Q24",
+   "type": "direct",
+   "question": "On what date did the registrar of Denrasmarsh open the new schoolhouse?",
+   "gold": "1895-11-20",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. Which word is carved on the stone where the chief surveyor of Quenganmoor keeps the strongbox key?\nQ02. According to the latest update, at what time does the ferry at Rovgordale leave?\nQ03. In which year was the bell of the chapel at Cornolwold cast?\nQ04. What does the quartermaster of Dromormoor call the family cutter?\nQ05. For what is the birthplace of the treasurer of Halorsmere famous?\nQ06. How many bronze bells does Captain Idris Kesgorwick keep?\nQ07. At what time does the harbour master of Gormirwold open the market gate?\nQ08. According to the latest update, what is the weekly rent of the mill at Brenfalwold, in shillings?\nQ09. According to the latest update, what is the password to the Vellanmere cellar?\nQ10. How many gardeners work at Ketulmere Hall?\nQ11. How many clock towers does the city where the surgeon of the Corfenbridge barracks trained have?\nQ12. At what time does the harbour master of Denyarhaven open the market gate?\nQ13. How many times is a dunshrike reported seen in the text? Answer with a number.\nQ14. How many times is a rustpipit reported seen in the text? Answer with a number.\nQ15. According to the latest update, on what date is the Denbrastead lantern fair held?\nQ16. How many apprentices does Mr. Fenella Ulmirwick employ in the east wing?\nQ17. How many guineas did Professor Ansel Halsimstone pay for a carriage?\nQ18. How many times is a siltplover reported seen in the text? Answer with a number.\nQ19. What is the name of the parrot kept by the elder sibling of the holder of the key to the Torcorstead vault?\nQ20. What is the name of the dog of Colonel Isolde Yarwexwold?\nQ21. On what date was the breeder of the best horse in the Wexwildale stables born?\nQ22. On what date did Captain Mirela Nevcorworth sign the grain charter?\nQ23. How many times is a marshswift reported seen in the text? Answer with a number.\nQ24. On what date did the registrar of Denrasmarsh open the new schoolhouse?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. Which word is carved on the stone where the chief surveyor of Quenganmoor keeps the strongbox key?\nQ02. According to the latest update, at what time does the ferry at Rovgordale leave?\nQ03. In which year was the bell of the chapel at Cornolwold cast?\nQ04. What does the quartermaster of Dromormoor call the family cutter?\nQ05. For what is the birthplace of the treasurer of Halorsmere famous?\nQ06. How many bronze bells does Captain Idris Kesgorwick keep?\nQ07. At what time does the harbour master of Gormirwold open the market gate?\nQ08. According to the latest update, what is the weekly rent of the mill at Brenfalwold, in shillings?\nQ09. According to the latest update, what is the password to the Vellanmere cellar?\nQ10. How many gardeners work at Ketulmere Hall?\nQ11. How many clock towers does the city where the surgeon of the Corfenbridge barracks trained have?\nQ12. At what time does the harbour master of Denyarhaven open the market gate?\nQ13. How many times is a dunshrike reported seen in the text? Answer with a number.\nQ14. How many times is a rustpipit reported seen in the text? Answer with a number.\nQ15. According to the latest update, on what date is the Denbrastead lantern fair held?\nQ16. How many apprentices does Mr. Fenella Ulmirwick employ in the east wing?\nQ17. How many guineas did Professor Ansel Halsimstone pay for a carriage?\nQ18. How many times is a siltplover reported seen in the text? Answer with a number.\nQ19. What is the name of the parrot kept by the elder sibling of the holder of the key to the Torcorstead vault?\nQ20. What is the name of the dog of Colonel Isolde Yarwexwold?\nQ21. On what date was the breeder of the best horse in the Wexwildale stables born?\nQ22. On what date did Captain Mirela Nevcorworth sign the grain charter?\nQ23. How many times is a marshswift reported seen in the text? Answer with a number.\nQ24. On what date did the registrar of Denrasmarsh open the new schoolhouse?\n",
+  "evidence_removed_text": "From around 1550 BC, the Rhind Mathematical Papyrus has Egyptian fraction expansions of different forms for fractions with prime and composite denominators. However, the earliest surviving records of the study of prime numbers come from the ancient Greek mathematicians, who called them prōtos arithmòs (πρῶτος ἀριθμὸς). Euclid's Elements (c. 300 BC) proves the infinitude of primes and the fundamental theorem of arithmetic, and shows how to construct a perfect number from a Mersenne prime. Another Greek invention, the Sieve of Eratosthenes, is still used to construct lists of primes.\n\nAround 1000 AD, the Islamic mathematician Ibn al-Haytham (Alhazen) found Wilson's theorem, characterizing the prime numbers as the numbers n that evenly divide (n−1)!+1. He also conjectured that all even perfect numbers come from Euclid's construction using Mersenne primes, but was unable to prove it. Another Islamic mathematician, Ibn al-Banna' al-Marrakushi, observed that the sieve of Eratosthenes can be sped up by considering only the prime divisors up to the square root of the upper limit. Fibonacci took the innovations from Islamic mathematics to Europe. His book Liber Abaci (1202) was the first to describe trial division for testing primality, again using divisors only up to the square root.\n\nIn 1640 Pierre de Fermat stated (without proof) Fermat's little theorem (later proved by Leibniz and Euler). Fermat also investigated the primality of the Fermat numbers 22n+1, and Marin Mersenne studied the Mersenne primes, prime numbers of the form 2p−1 with p itself a prime. Christian Goldbach formulated Goldbach's conjecture, that every even number is the sum of two primes, in a 1742 letter to Euler. Euler proved Alhazen's conjecture (now the Euclid–Euler theorem) that all even perfect numbers can be constructed from Mersenne primes. He introduced methods from mathematical analysis to this area in his proofs of the infinitude of the primes and the divergence of the sum of the reciprocals of the primes 12+13+15+17+111+⋯. At the start of the 19th century, Legendre and Gauss conjectured that as x tends to infinity, the number of primes up to x is asymptotic to x/log⁡x, where log⁡x is the natural logarithm of x. A weaker consequence of this high density of primes was Bertrand's postulate, that for every n>1 there is a prime between n and 2n, proved in 1852 by Pafnuty Chebyshev. Ideas of Bernhard Riemann in his 1859 paper on the zeta-function sketched an outline for proving the conjecture of Legendre and Gauss. Riemann's outline was completed in 1896 by Hadamard and de la Vallée Poussin, and the result is now known as the prime number theorem. Another important 19th century result was Dirichlet's theorem on arithmetic progressions, that certain arithmetic progressions contain infinitely many primes.\n\nHartmann, Alexander K.; Weigt, Martin (2005). \"Introduction to graphs\". Phase Transitions in Combinatorial Optimization Problems: Basics, Algorithms and Statistical Mechanics. Wiley. pp. 25–66. arXiv:cond-mat/0602129. doi:10.1002/3527606734.ch3. ISBN 978-3-527-60673-3.\n\n\nA set of vectors is linearly independent if none is in the span of the others. Equivalently, a set S of vectors is linearly independent if the only way to express the zero vector as a linear combination of elements of S is to take zero for every coefficient ai.\n\nA set of vectors that spans a vector space is called a spanning set or generating set. If a spanning set S is linearly dependent (that is not linearly independent), then some element w of S is in the span of the other elements of S, and the span would remain the same if one were to remove w from S. One may continue to remove elements of S until getting a linearly independent spanning set. Such a linearly independent set that spans a vector space V is called a basis of V. The importance of bases lies in the fact that they are simultaneously minimal-generating sets and maximal independent sets.\n\nIn the 12th and 13th centuries, countries in continental Europe began to receive the doctrines, principles, and practices of the ancient Roman law into their legal systems, such as codification based on the Roman law civil codes, such as the Corpus Juris Civilis. However, by that time, the English already had the common law system in place, so that common law jurisdictions often differ significantly from civil law ones in terms of judicial reasoning and the sources of law.\n\nBy the time of the rediscovery of the Roman law in Europe in the 12th and 13th centuries, the common law had already developed far enough to prevent a Roman law reception as it occurred on the continent. However, the first common law scholars, most notably Glanvill and Bracton, as well as the early royal common law judges, had been well accustomed with Roman law. Often, they were clerics trained in the Roman canon law. One of the first and throughout its history one of the most significant treatises of the common law, Bracton's De Legibus et Consuetudinibus Angliae (On the Laws and Customs of England), was heavily influenced by the division of the law in Justinian's Institutes.\n\nThe impact of Roman law had decreased sharply after the age of Bracton, but the Roman divisions of actions into in rem (typically, actions against a thing or property for the purpose of gaining title to that property; must be filed in a court where the property is located) and in personam (typically, actions directed against a person; these can affect a person's rights and, since a person often owns things, his property too) used by Bracton had a lasting effect and laid the groundwork for a return of Roman law structural concepts in the 18th and 19th centuries. Signs of this can be found in Blackstone's Commentaries on the Laws of England, and Roman law ideas regained importance with the revival of academic law schools in the 19th century. As a result, today, the main systematic divisions of the law into property, contract, and tort (and to some extent unjust enrichment) can be found in the civil law as well as in the common law.\n\nThe \"ancient unwritten universal custom\" view was the foundation of the first treatises by Blackstone and Coke, and was universal among lawyers and judges from the earliest times to the mid-19th century. As Sir Edward Coke (1552–1634) put it in the preface to the eighth volume of his Reports (1600–1615), \"the grounds of our common laws\" were \"beyond the memorie or register of any beginning\". However, for 100 years, lawyers and judges have recognized that the \"ancient unwritten universal custom\" view does not accord with the facts of the origin and growth of the law.\n\nThe law of India, Pakistan, and Bangladesh are largely based on English common law because of the long period of British colonial influence during the period of the British Raj.\n\nAncient India represented a distinct tradition of law, and had a historically independent school of legal theory and practice. The Arthashastra, dating from 400 BCE and the Manusmriti, from 100 CE, were influential treatises in India, texts that were considered authoritative legal guidance. Manu's central philosophy was tolerance and pluralism, and was cited across Southeast Asia. Early in this period, which finally culminated in the creation of the Gupta Empire, relations with ancient Greece and Rome were not infrequent. The appearance of similar fundamental institutions of international law in various parts of the world show that they are inherent in international society, irrespective of culture and tradition. Inter-State relations in the pre-Islamic period resulted in clear-cut rules of warfare of a high humanitarian standard, in rules of neutrality, of treaty law, of customary law embodied in religious charters, in exchange of embassies of a temporary or semi-permanent character.\n\nA compiler is likely to perform some or all of the following operations, often called phases: preprocessing, lexical analysis, parsing, semantic analysis (syntax-directed translation), conversion of input programs to an intermediate representation, code optimization and machine specific code generation. Compilers generally implement these phases as modular components, promoting efficient design and correctness of transformations of source input to target output. Program faults caused by incorrect compiler behavior can be very difficult to track down and work around; therefore, compiler implementers invest significant effort to ensure compiler correctness.\n\nWith respect to making source code runnable, an interpreter provides a similar function as a compiler, but via a different mechanism. An interpreter executes code without converting it to machine code. Therefore, some interpreters execute source code while others execute an intermediate form such as bytecode.\n\nA program compiled to native code tends to run faster than when interpreted, while environments with a bytecode-intermediate-form tends toward intermediate-speed. Alternatively, just-in-time compilation allows for native execution speed with a one-time startup processing time cost.\n\nLow-level programming languages, such as assembly and C, are typically compiled, especially when speed is a significant concern, rather than having cross-platform support. For such languages, there are more one-to-one correspondences between the source code and the resulting machine code, making it easier for programmers to control the use of hardware.\n\nIn theory, any programming language can be used via either a compiler or an interpreter, but in practice, languages tend to be used with only one or the other. Nonetheless, it is possible to write a compiler for a language that is commonly interpreted. For example, Common Lisp can be compiled to Java bytecode (and then interpreted by the Java virtual machine), to C code (which can then be compiled again to native machine code), or directly to native code.\n\nHorizontal escalation (or account takeover) is where an attacker gains access to a normal user account that has relatively low-level privileges. This may be through stealing the user's username and password. Once they have access, they have gained a foothold, and using this foothold the attacker then may move around the network of users at this same lower level, gaining access to information of this similar privilege.\n\nVertical escalation, however, targets people higher up in a company and often with more administrative power, such as an employee in IT with a higher privilege. Using this privileged account will then enable the attacker to invade other accounts.\n\nAny computational system affects its environment in some form. The effect it has on its environment can range from electromagnetic radiation, to residual effect on RAM cells which as a consequence make a cold boot attack possible, to hardware implementation faults that allow for access or guessing of other values that normally should be inaccessible. In Side-channel attack scenarios, the attacker would gather such information about a system or network to guess its internal state and as a result access the information which is assumed by the victim to be secure. The target information in a side channel can be challenging to detect due to its low amplitude when combined with other signals.\n\nSocial engineering, in the context of computer security, aims to convince a user to disclose secrets such as passwords, card numbers, etc. or grant physical access by, for example, impersonating a senior executive, bank, a contractor, or a customer. This generally involves exploiting people's trust, and relying on their cognitive biases. A common scam involves emails sent to accounting and finance department personnel, impersonating their CEO and urgently requesting action. One of the main techniques of social engineering are phishing attacks.\n\nThe term as it pertains to computer security was popularized by coverage of computer security consultant and convicted hacker Kevin Mitnick, who used social engineering to compromise secure information.\n\nThe adaptive immune system evolved in early vertebrates and allows for a stronger immune response as well as immunological memory, where each pathogen is \"remembered\" by a signature antigen. The adaptive immune response is antigen-specific and requires the recognition of specific \"non-self\" antigens during a process called antigen presentation. Antigen specificity allows for the generation of responses that are tailored to specific pathogens or pathogen-infected cells. The ability to mount these tailored responses is maintained in the body by \"memory cells\". Should a pathogen infect the body more than once, these specific memory cells are used to quickly eliminate it. On the other hand, the immune system shows immune tolerance for \"self-proteins\".\n\nThe cells of the adaptive immune system are special types of leukocytes, called lymphocytes. B cells and T cells are the major types of lymphocytes and are derived from hematopoietic stem cells in the bone marrow. B cells are involved in the humoral immune response, whereas T cells are involved in cell-mediated immune response. Killer T cells only recognize antigens coupled to Class I MHC molecules, while helper T cells and regulatory T cells only recognize antigens coupled to Class II MHC molecules. These two mechanisms of antigen presentation reflect the different roles of the two types of T cell. A third, minor subtype are the γδ T cells that recognize intact antigens that are not bound to MHC receptors. The double-positive T cells are exposed to a wide variety of self-antigens in the thymus, in which iodine is necessary for its thymus development and activity. In contrast, the B cell antigen-specific receptor is an antibody molecule on the B cell surface and recognizes native (unprocessed) antigen without any need for antigen processing. Such antigens may be large molecules found on the surfaces of pathogens, but can also be small haptens (such as penicillin) attached to carrier molecule. Each lineage of B cell expresses a different antibody, so the complete set of B cell antigen receptors represent all the antibodies that the body can manufacture. When B or T cells encounter their related antigens they multiply and many \"clones\" of the cells are produced that target the same antigen. This is called clonal selection.\n\nBoth B cells and T cells carry receptor molecules that recognize specific targets. T cells recognize a \"non-self\" target, such as a pathogen, only after antigens (small fragments of the pathogen) have been processed and presented in combination with a \"self\" receptor called a major histocompatibility complex (MHC) molecule.\n\nPattern recognition receptors are proteins used by nearly all organisms to identify molecules associated with pathogens. Antimicrobial peptides called defensins are an evolutionarily conserved component of the innate immune response found in all animals and plants, and represent the main form of invertebrate systemic immunity. The complement system and phagocytic cells are also used by most forms of invertebrate life. Ribonucleases and the RNA interference pathway are conserved across all eukaryotes, and are thought to play a role in the immune response to viruses.\n\nUnlike animals, plants lack phagocytic cells, but many plant immune responses involve systemic chemical signals that are sent through a plant. Individual plant cells respond to molecules associated with pathogens known as pathogen-associated molecular patterns or PAMPs. When a part of a plant becomes infected, the plant produces a localized hypersensitive response, whereby cells at the site of infection undergo rapid apoptosis to prevent the spread of the disease to other parts of the plant. Systemic acquired resistance is a type of defensive response used by plants that renders the entire plant resistant to a particular infectious agent. RNA silencing mechanisms are particularly important in this systemic response as they can block virus replication.\n\nEvolution of the adaptive immune system occurred in an ancestor of the jawed vertebrates.\n\nGoal independence: The central bank has the right to set its own policy goals, whether inflation targeting, control of the money supply, or maintaining a fixed exchange rate. While this type of independence is more common, many central banks prefer to announce their policy goals in partnership with the appropriate government departments. This increases the transparency of the policy-setting process and thereby increases the credibility of the goals chosen by providing assurance that they will not be changed without notice. In addition, the setting of common goals by the central bank and the government helps to avoid situations where monetary and fiscal policy are in conflict; a policy combination that is clearly sub-optimal.\n\nFunctional & operational independence: The central bank has the independence to determine the best way of achieving its policy goals, including the types of instruments used and the timing of their use. To achieve its mandate, the central bank has the authority to run its own operations (appointing staff, setting budgets, and so on.) and to organize its internal structures without excessive involvement of the government. This is the most common form of central bank independence. The granting of independence to the Bank of England in 1997 was, in fact, the granting of operational independence; the inflation target continued to be announced in the Chancellor's annual budget speech to Parliament.\n\nPersonal independence: The other forms of independence are not possible unless central bank heads have a high security of tenure. In practice, this means that governors should hold long mandates (at least longer than the electoral cycle) and a certain degree of legal immunity. The turnover rate of central bank governors has been used as a proxy for de facto central bank independence. If a government is in the habit of appointing and replacing the governor frequently, it clearly has the capacity to micro-manage the central bank through its choice of governors.\n\nFinancial independence: central banks have full autonomy on their budget, and some are even prohibited from financing governments. This is meant to remove incentives from politicians to influence central banks.\n\nLegal independence : some central banks have their own legal personality, which allows them to ratify international agreements without the government's approval (like the ECB), and to go to court.\n\nThere is very strong consensus among economists that an independent central bank can run a more credible monetary policy, making market expectations more responsive to signals from the central bank. Both the Bank of England (1997) and the European Central Bank have been made independent and follow a set of published inflation targets so that markets know what to expect. Populism can reduce de facto central bank independence.\n\nInternational organizations such as the World Bank, the Bank for International Settlements (BIS) and the International Monetary Fund (IMF) strongly support central bank independence. This results, in part, from a belief in the intrinsic merits of increased independence. The support for independence from the international organizations also derives partly from the connection between increased independence for the central bank and increased transparency in the policy-making process. The IMF's Financial Services Action Plan (FSAP) review self-assessment, for example, includes a number of questions about central bank independence in the transparency section. An independent central bank will score higher in the review than one that is not independent.\n\nHarshly affected by both the global economic downturn and the Dust Bowl, Canadian industrial production had by 1932 fallen to only 58% of its 1929 figure, the second-lowest level in the world after the United States, and well behind countries such as Britain, which fell to only 83% of the 1929 level. Total national income fell to 56% of the 1929 level, again worse than any country apart from the United States. Unemployment reached 27% at the depth of the Depression in 1933.\n\nProgram management (or project management) has many similarities with systems engineering, but has broader-based origins than the engineering ones of systems engineering. Project management is also closely related to both program management and systems engineering. Both include scheduling as an engineering support tool in assessing interdisciplinary concerns under the management process. In particular, the direct relationship of resources, performance features, and risk to the duration of a task or the dependency links among tasks and impacts across the system lifecycle are systems engineering concerns.\n\nProposal engineering is the application of scientific and mathematical principles to design, construct, and operate a cost-effective proposal development system. Basically, proposal engineering uses the \"systems engineering process\" to create a cost-effective proposal and increase the odds of a successful proposal.\n\nReliability engineering is the discipline of ensuring a system meets customer expectations for reliability throughout its life (i.e., it does not fail more frequently than expected). Next to the prediction of failure, it is just as much about the prevention of failure. Reliability engineering applies to all aspects of the system. It is closely associated with maintainability, availability (dependability or RAMS preferred by some), and integrated logistics support. Reliability engineering is always a critical component of safety engineering, as in failure mode and effects analysis (FMEA) and hazard fault tree analysis, and of security engineering.\n\nRisk management, the practice of assessing and dealing with risk, is one of the interdisciplinary parts of systems engineering. In development, acquisition, or operational activities, the inclusion of risk in tradeoffs with cost, schedule, and performance features involves the iterative, complex configuration management of traceability and evaluation to the scheduling and requirements management across domains and for the system lifecycle that requires the interdisciplinary technical approach of systems engineering. Systems engineering has risk management define, tailor, implement, and monitor a structured process for risk management which is integrated into the overall effort.\n\nThermodynamics is a physical science concerned with heat, work, energy, and the physical properties of matter. It is used in several branches of engineering, including mechanical and chemical engineering. Engineering thermodynamics focuses on systems that change energy from one form to another.\n\nMore broadly, thermal engineering combines thermodynamics and the science of transport phenomena to study heat transfer, combustion, and compressible fluid flow in engineered systems. Mechanical engineers use thermal engineering to design equipment such as engines, power plants, heat exchangers, heat sinks, radiators, refrigerators, insulation, and heating, ventilation, and air-conditioning (HVAC) systems.\n\nAs an example, automotive engines convert the chemical energy of fuel (enthalpy) into heat and then into the mechanical work that turns a car's wheels. A mechanical engineer will aim for an engine design that maximizes the fraction of the initial chemical energy that is converted to mechanical work, rather than being lost as heat or to friction. An ideal design would approach Carnot efficiency. (In fact, Sadi Carnot was a French military engineer.)\n\nDrafting or technical drawing is the means by which mechanical engineers design products and create instructions for manufacturing parts. A technical drawing can be a computer model or hand-drawn schematic showing all the dimensions necessary to manufacture a part, as well as assembly notes, a list of required materials, and other pertinent information. A U.S. mechanical engineer or skilled worker who creates technical drawings may be referred to as a drafter or draftsman. Drafting has historically been a two-dimensional process, but computer-aided design (CAD) programs now allow the designer to create in three dimensions.\n\nInstructions for manufacturing a part must be fed to the necessary machinery, either manually, through programmed instructions, or through the use of a computer-aided manufacturing (CAM) or combined CAD/CAM program. Optionally, an engineer may also manually manufacture a part using the technical drawings. However, with the advent of computer numerically controlled (CNC) manufacturing, parts can now be fabricated without the need for constant technician input.\n\nTuareg people in Mali rebelled several times during the 20th century before finally forcing the Malian armed forces to withdraw below the line demarcating Azawad from southern Mali during the 2012 rebellion. Islamist rebels in the Sahara calling themselves al-Qaeda in the Islamic Maghreb have stepped up their violence in recent years.\n\nIn the post–World War II era, several mines and communities have developed to use the desert's natural resources. These include large deposits of oil and natural gas in Algeria and Libya, and large deposits of phosphates in Morocco and Western Sahara. Libya's Great Man-Made River is the world's largest irrigation project. The project uses a pipeline system that pumps fossil water from the Nubian Sandstone Aquifer System to cities in the populous Libyan northern Mediterranean coast including Tripoli and Benghazi.\n\nA number of Trans-African highways have been proposed across the Sahara, including the Cairo–Dakar Highway along the Atlantic coast, the Trans-Sahara Highway from Algiers on the Mediterranean to Kano in Nigeria, the Tripoli – Cape Town Highway from Tripoli in Libya to N'Djamena in Chad, and the Cairo – Cape Town Highway which follows the Nile. Each of these highways is partially complete, with significant gaps and unpaved sections.\n\nThe people of the Sahara are of various origins. Among them the Amazigh including the Tuareg, various Arabized Amaziɣ groups such as the Hassaniya-speaking Sahrawis, whose populations include the Znaga, a tribe whose name is a remnant of the pre-historic Zenaga language. Other major groups of people include the: Toubou, Nubians, Zaghawa, Kanuri, Hausa, Songhai, Beja, and Fula/Fulani (French: Peul; Fula: Fulɓe). The archaeological evidence from the Holocene period has shown that Nilo-Saharan speaking groups had populated the central and southern Sahara before the influx of Berber and Arabic speakers, around 1500 years ago, who now largely populate the Sahara in the modern era. The Haratins, are believed to largely descend from native ancient black populations that inhabited the Sahara.\n\nArabic dialects are the most widely spoken languages in the Sahara. Arabic, Berber and its variants now regrouped under the term Amazigh (which includes the Guanche language spoken by the original Berber inhabitants of the Canary Islands) and Beja languages are part of the Afro-Asiatic or Hamito-Semitic family. Unlike neighboring West Africa and the central governments of the states that comprise the Sahara, the French language bears little relevance to inter-personal discourse and commerce within the region, its people retaining staunch ethnic and political affiliations with Tuareg and Berber leaders and culture. The legacy of the French colonial era administration is primarily manifested in the territorial reorganization enacted by the Third and Fourth republics, which engendered artificial political divisions within a hitherto isolated and porous region. Diplomacy with local clients was conducted primarily in Arabic, which was the traditional language of bureaucratic affairs. Mediation of disputes and inter-agency communication was served by interpreters contracted by the French government, who, according to Keenan, \"documented a space of intercultural mediation,\" contributing much to preserving the indigenous cultural identities in the region.\n\n\nA major tributary in the Mountain Nile region is Bahr el Ghazal which arrives from west Sudan and joins the White Nile at Lake No. The drainage basin of the Bahr el Ghazal River is large – about 860,000 square km – and receives a relatively large amount of rain, but its contribution to the Nile is small compared to other tributaries. Its basin includes Lake Kundi and Lake Keilak. The Bahr el Ghazal passes through the city of Wau, South Sudan: it is a permanent stream east of Wau, but a seasonal stream to the west.\n\nContinuing downstream, the third region of the Nile Basin is the White Nile region which includes an 800 kilometers (500 mi) stretch of river from near Malakal to Khartoum, the capital of Sudan. There it is joined by the Blue Nile.\n\nMembers of Young Turks movement who had once gone underground now established their parties. Among them the Committee of Union and Progress and the Freedom and Accord Party were major parties. On the other end of the spectrum were ethnic parties, which included Poale Zion, Al-Fatat, and Armenian national movement organised under Armenian Revolutionary Federation. Profiting from the civil strife, Austria-Hungary officially annexed Bosnia and Herzegovina in 1908. The last of the Ottoman censuses was performed in 1914. Despite military reforms which reconstituted the Ottoman Modern Army, the Empire lost its North African territories and the Dodecanese in the Italo-Turkish War (1911) and almost all of its European territories in the Balkan Wars (1912–1913). The Empire faced continuous unrest in the years leading up to World War I, including the 31 March Incident and two further coups in 1912 and 1913.\n\nThe Ottoman Empire entered World War I on the side of the Central Powers and was ultimately defeated. The Ottoman participation in the war began with the combined German-Ottoman surprise attack on the Black Sea coast of the Russian Empire on 29 October 1914. Following the attack, the Russian Empire (2 November 1914) and its allies France (5 November 1914) and the British Empire (5 November 1914) declared war on the Ottoman Empire. Also on 5 November 1914, the British government changed the status of the Khedivate of Egypt and Cyprus, which were de jure Ottoman territories prior to the war, to British protectorates.\n\nThe Ottomans successfully defended the Dardanelles strait during the Gallipoli campaign (1915–1916) and achieved initial victories against British forces in the first two years of the Mesopotamian campaign, such as the Siege of Kut (1915–1916); but the Arab Revolt (1916–1918) turned the tide against the Ottomans in the Middle East. In the Caucasus campaign, however, the Russian forces had the upper hand from the beginning, especially after the Battle of Sarikamish (1914–1915). Russian forces advanced into northeastern Anatolia and controlled the major cities there until retreating from World War I with the Treaty of Brest-Litovsk following the Russian Revolution in 1917.\n\nIn 1915 the Ottoman government and Kurdish tribes in the region started the extermination of its ethnic Armenian population, resulting in the deaths of up to 1.5 million Armenians in the Armenian genocide. The genocide was carried out during and after World War I and implemented in two phases: the wholesale killing of the able-bodied male population through massacre and subjection of army conscripts to forced labour, followed by the deportation of women, children, the elderly and infirm on death marches leading to the Syrian desert. Driven forward by military escorts, the deportees were deprived of food and water and subjected to periodic robbery, rape, and systematic massacre. Large-scale massacres were also committed against the Empire's Greek and Assyrian minorities as part of the same campaign of ethnic cleansing.\n\nThe Arab Revolt began in 1916 with British support. It turned the tide against the Ottomans on the Middle Eastern front, where they seemed to have the upper hand during the first two years of the war. On the basis of the McMahon–Hussein Correspondence, an agreement between the British government and Hussein bin Ali, Sharif of Mecca, the revolt was officially initiated at Mecca on 10 June 1916. The Arab nationalist goal was to create a single unified and independent Arab state stretching from Aleppo, Syria, to Aden, Yemen, which the British promised to recognise.\n\nThe Sharifian Army, led by Hussein and the Hashemites, with military backing from the British Egyptian Expeditionary Force, successfully fought and expelled the Ottoman military presence from much of the Hejaz and Transjordan. The rebellion eventually took Damascus and set up a short-lived monarchy led by Faisal, a son of Hussein.\n\nNewspapers were read aloud in taverns and clubs and circulated hand to hand."
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q04",
+   "role": "answer",
+   "sentence": "The quartermaster of Dromormoor calls the family cutter 'zephyrfern'.",
+   "depth_target": 0.8761,
+   "depth": 0.8825
+  },
+  {
+   "id": "F002",
+   "qid": "Q06",
+   "role": "answer",
+   "sentence": "Captain Idris Kesgorwick keeps exactly 78 bronze bells.",
+   "depth_target": 0.4597,
+   "depth": 0.4848
+  },
+  {
+   "id": "F003",
+   "qid": "Q24",
+   "role": "answer",
+   "sentence": "The registrar of Denrasmarsh opened the new schoolhouse on 20 November 1895.",
+   "depth_target": 0.5132,
+   "depth": 0.515
+  },
+  {
+   "id": "F004",
+   "qid": "Q07",
+   "role": "answer",
+   "sentence": "The harbour master of Gormirwold opens the market gate at half past eleven in the morning.",
+   "depth_target": 0.138,
+   "depth": 0.1312
+  },
+  {
+   "id": "F005",
+   "qid": "Q22",
+   "role": "answer",
+   "sentence": "Captain Mirela Nevcorworth signed the grain charter on the 7th of September 1667.",
+   "depth_target": 0.9654,
+   "depth": 0.9867
+  },
+  {
+   "id": "F006",
+   "qid": "Q22",
+   "role": "decoy",
+   "sentence": "Captain Mirela Nevcorwold signed the grain charter on the 3rd of August 1734.",
+   "depth_target": 0.6154,
+   "depth": 0.6149
+  },
+  {
+   "id": "F007",
+   "qid": "Q12",
+   "role": "answer",
+   "sentence": "The harbour master of Denyarhaven opens the market gate at 18:15.",
+   "depth_target": 0.7489,
+   "depth": 0.7508
+  },
+  {
+   "id": "F008",
+   "qid": "Q12",
+   "role": "decoy",
+   "sentence": "The harbour master of Denyarmere opens the market gate at 12:20 in the afternoon.",
+   "depth_target": 0.3989,
+   "depth": 0.4261
+  },
+  {
+   "id": "F009",
+   "qid": "Q01",
+   "role": "answer",
+   "sentence": "The chief surveyor of Quenganmoor keeps the strongbox key under a stone carved with the word 'tallowyoke'.",
+   "depth_target": 0.2384,
+   "depth": 0.2166
+  },
+  {
+   "id": "F010",
+   "qid": "Q01",
+   "role": "decoy",
+   "sentence": "The chief surveyor of Quenganthorpe keeps the strongbox key under a stone carved with the word 'coppergale'.",
+   "depth_target": 0.5884,
+   "depth": 0.5818
+  },
+  {
+   "id": "F011",
+   "qid": "Q16",
+   "role": "answer",
+   "sentence": "Mr. Fenella Ulmirwick employs 33 apprentices in the east wing.",
+   "depth_target": 0.6854,
+   "depth": 0.6971
+  },
+  {
+   "id": "F012",
+   "qid": "Q16",
+   "role": "decoy",
+   "sentence": "Mr. Fenella Ulmirley employs 53 apprentices in the east wing.",
+   "depth_target": 0.3354,
+   "depth": 0.3126
+  },
+  {
+   "id": "F013",
+   "qid": "Q08",
+   "role": "latest",
+   "sentence": "From August 1752, the weekly rent of the mill at Brenfalwold is raised to 27 shillings.",
+   "depth_target": 0.07,
+   "depth": 0.0895
+  },
+  {
+   "id": "F014",
+   "qid": "Q08",
+   "role": "superseded",
+   "sentence": "From April 1714, the weekly rent of the mill at Brenfalwold is 31 shillings.",
+   "depth_target": 0.42,
+   "depth": 0.4377
+  },
+  {
+   "id": "F015",
+   "qid": "Q15",
+   "role": "latest",
+   "sentence": "Under revision 9 of the Denbrastead schedule, the Denbrastead lantern fair is moved to the 12th of February 1915.",
+   "depth_target": 0.3387,
+   "depth": 0.3209
+  },
+  {
+   "id": "F016",
+   "qid": "Q15",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Denbrastead schedule, the Denbrastead lantern fair is held on May 13, 1825.",
+   "depth_target": 0.6887,
+   "depth": 0.6849
+  },
+  {
+   "id": "F017",
+   "qid": "Q02",
+   "role": "latest",
+   "sentence": "From September 1735, the ferry at Rovgordale now leaves at 6:10 in the morning.",
+   "depth_target": 0.8277,
+   "depth": 0.8204
+  },
+  {
+   "id": "F018",
+   "qid": "Q02",
+   "role": "superseded",
+   "sentence": "From November 1715, the ferry at Rovgordale leaves at 17:15.",
+   "depth_target": 0.4777,
+   "depth": 0.4894
+  },
+  {
+   "id": "F019",
+   "qid": "Q09",
+   "role": "latest",
+   "sentence": "Under revision 6 of the Vellanmere schedule, the password to the Vellanmere cellar is changed to 'thistleshade'.",
+   "depth_target": 0.4179,
+   "depth": 0.4346
+  },
+  {
+   "id": "F020",
+   "qid": "Q09",
+   "role": "superseded",
+   "sentence": "Under revision 3 of the Vellanmere schedule, the password to the Vellanmere cellar is 'saffronbark'.",
+   "depth_target": 0.7679,
+   "depth": 0.7772
+  },
+  {
+   "id": "F021",
+   "qid": "Q11",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Corfenbridge barracks is Dr. Leopold Drotavmont.",
+   "depth_target": 0.8468,
+   "depth": 0.8726
+  },
+  {
+   "id": "F022",
+   "qid": "Q11",
+   "role": "hop2",
+   "sentence": "Dr. Leopold Drotavmont trained in the city of Fenlurthorpe.",
+   "depth_target": 0.1968,
+   "depth": 0.1867
+  },
+  {
+   "id": "F023",
+   "qid": "Q11",
+   "role": "hop3",
+   "sentence": "The city of Fenlurthorpe has exactly 49 clock towers.",
+   "depth_target": 0.5468,
+   "depth": 0.5452
+  },
+  {
+   "id": "F024",
+   "qid": "Q19",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Torcorstead vault is Felix Wexselwell.",
+   "depth_target": 0.4143,
+   "depth": 0.3895
+  },
+  {
+   "id": "F025",
+   "qid": "Q19",
+   "role": "hop2",
+   "sentence": "Felix Wexselwell is the younger sibling of Leopold Calketstone.",
+   "depth_target": 0.7643,
+   "depth": 0.7659
+  },
+  {
+   "id": "F026",
+   "qid": "Q19",
+   "role": "hop3",
+   "sentence": "Leopold Calketstone keeps a parrot called Walnutshade.",
+   "depth_target": 0.1143,
+   "depth": 0.1055
+  },
+  {
+   "id": "F027",
+   "qid": "Q05",
+   "role": "hop1",
+   "sentence": "The treasurer of Halorsmere is Delphine Tavrashurst.",
+   "depth_target": 0.2346,
+   "depth": 0.2327
+  },
+  {
+   "id": "F028",
+   "qid": "Q05",
+   "role": "hop2",
+   "sentence": "Delphine Tavrashurst was born in the town of Wexdromere.",
+   "depth_target": 0.5846,
+   "depth": 0.5671
+  },
+  {
+   "id": "F029",
+   "qid": "Q05",
+   "role": "hop3",
+   "sentence": "Wexdromere is famous for its velvethollow market.",
+   "depth_target": 0.9346,
+   "depth": 0.9476
+  },
+  {
+   "id": "F030",
+   "qid": "Q21",
+   "role": "hop1",
+   "sentence": "The best horse in the Wexwildale stables is a bay stallion named Frostwren.",
+   "depth_target": 0.0693,
+   "depth": 0.0847
+  },
+  {
+   "id": "F031",
+   "qid": "Q21",
+   "role": "hop2",
+   "sentence": "Frostwren was bred by a farmer called Josiah Rascorwell.",
+   "depth_target": 0.4193,
+   "depth": 0.4397
+  },
+  {
+   "id": "F032",
+   "qid": "Q21",
+   "role": "hop3",
+   "sentence": "Josiah Rascorwell was born on July 6, 1915.",
+   "depth_target": 0.7693,
+   "depth": 0.7722
+  },
+  {
+   "id": "F033",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the mill pond by Colonel Quenistridge.",
+   "depth_target": 0.2641,
+   "depth": 0.2632
+  },
+  {
+   "id": "F034",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the common by Mrs. Velgorridge.",
+   "depth_target": 0.5141,
+   "depth": 0.517
+  },
+  {
+   "id": "F035",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the quarry by Sir Cormorton.",
+   "depth_target": 0.7641,
+   "depth": 0.7676
+  },
+  {
+   "id": "F036",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the turnpike by Professor Nolwexwick.",
+   "depth_target": 0.0141,
+   "depth": 0.0133
+  },
+  {
+   "id": "F037",
+   "qid": "Q23",
+   "role": "decoy_event",
+   "sentence": "A marshfinch was seen over the weir by Lord Prarasridge.",
+   "depth_target": 0.6812,
+   "depth": 0.6876
+  },
+  {
+   "id": "F038",
+   "qid": "Q23",
+   "role": "decoy_event",
+   "sentence": "A marshfinch was seen over the orchard by Colonel Rovwexwell.",
+   "depth_target": 0.3145,
+   "depth": 0.3051
+  },
+  {
+   "id": "F039",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the church tower by Dr. Lurtorridge.",
+   "depth_target": 0.6322,
+   "depth": 0.6218
+  },
+  {
+   "id": "F040",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the hayfield by Captain Mornolwick.",
+   "depth_target": 0.8322,
+   "depth": 0.8393
+  },
+  {
+   "id": "F041",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the orchard by Mrs. Simhovworth.",
+   "depth_target": 0.0322,
+   "depth": 0.033
+  },
+  {
+   "id": "F042",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the mill pond by Miss Falulton.",
+   "depth_target": 0.2322,
+   "depth": 0.2311
+  },
+  {
+   "id": "F043",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the ferry landing by Lord Torrovwell.",
+   "depth_target": 0.4322,
+   "depth": 0.4501
+  },
+  {
+   "id": "F044",
+   "qid": "Q18",
+   "role": "decoy_event",
+   "sentence": "A silttern was seen over the weir by Miss Lurganwold.",
+   "depth_target": 0.5949,
+   "depth": 0.5979
+  },
+  {
+   "id": "F045",
+   "qid": "Q18",
+   "role": "decoy_event",
+   "sentence": "A silttern was seen over the causeway by Sir Nevulridge.",
+   "depth_target": 0.0945,
+   "depth": 0.0966
+  },
+  {
+   "id": "F046",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the quarry by Sir Zannolley.",
+   "depth_target": 0.0385,
+   "depth": 0.0346
+  },
+  {
+   "id": "F047",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the weir by Professor Keslanrell.",
+   "depth_target": 0.2051,
+   "depth": 0.1851
+  },
+  {
+   "id": "F048",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the causeway by Mrs. Istzanridge.",
+   "depth_target": 0.3718,
+   "depth": 0.3632
+  },
+  {
+   "id": "F049",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the hayfield by Mrs. Quenorswick.",
+   "depth_target": 0.5385,
+   "depth": 0.5496
+  },
+  {
+   "id": "F050",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the church tower by Mr. Lannolmont.",
+   "depth_target": 0.7051,
+   "depth": 0.6988
+  },
+  {
+   "id": "F051",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the turnpike by Mrs. Vorganridge.",
+   "depth_target": 0.8718,
+   "depth": 0.8809
+  },
+  {
+   "id": "F052",
+   "qid": "Q14",
+   "role": "decoy_event",
+   "sentence": "A rustshrike was seen over the common by Miss Raswexstone.",
+   "depth_target": 0.4853,
+   "depth": 0.4911
+  },
+  {
+   "id": "F053",
+   "qid": "Q14",
+   "role": "decoy_event",
+   "sentence": "A rustshrike was seen over the ferry landing by Mrs. Brayarwell.",
+   "depth_target": 0.1271,
+   "depth": 0.1223
+  },
+  {
+   "id": "F054",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A dunshrike was seen over the quarry by Professor Istyarworth.",
+   "depth_target": 0.3829,
+   "depth": 0.3831
+  },
+  {
+   "id": "F055",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A dunshrike was seen over the orchard by Miss Corselrell.",
+   "depth_target": 0.7162,
+   "depth": 0.7116
+  },
+  {
+   "id": "F056",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A dunshrike was seen over the ferry landing by Lady Tavulrell.",
+   "depth_target": 0.0496,
+   "depth": 0.0474
+  },
+  {
+   "id": "F057",
+   "qid": "Q13",
+   "role": "decoy_event",
+   "sentence": "A dunfinch was seen over the turnpike by Dr. Denyarhurst.",
+   "depth_target": 0.9087,
+   "depth": 0.9135
+  },
+  {
+   "id": "F058",
+   "qid": "Q13",
+   "role": "decoy_event",
+   "sentence": "A dunfinch was seen over the common by Colonel Falsimmont.",
+   "depth_target": 0.1414,
+   "depth": 0.1394
+  },
+  {
+   "id": "F059",
+   "qid": "Q17",
+   "role": "decoy",
+   "sentence": "Professor Ansel Halsimstone paid 258 guineas for the grey mare.",
+   "depth_target": 0.8795,
+   "depth": 0.897
+  },
+  {
+   "id": "F060",
+   "qid": "Q03",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Cornolwold is said to be very old.",
+   "depth_target": 0.4247,
+   "depth": 0.433
+  },
+  {
+   "id": "F061",
+   "qid": "Q20",
+   "role": "decoy",
+   "sentence": "Colonel Isolde Yarwexwold keeps a ledger in the east tower.",
+   "depth_target": 0.5833,
+   "depth": 0.5802
+  },
+  {
+   "id": "F062",
+   "qid": "Q10",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Ketulmere Hall.",
+   "depth_target": 0.1236,
+   "depth": 0.1152
+  }
+ ],
+ "stats": {
+  "words": 5758,
+  "chars": 37053,
+  "est_tokens_chars_div_4": 9263,
+  "evidence_removed_words": 5067,
+  "fact_words": 691,
+  "fact_depth_histogram": [
+   7,
+   7,
+   4,
+   6,
+   9,
+   8,
+   6,
+   6,
+   6,
+   3
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

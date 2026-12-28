@@ -1,0 +1,243 @@
+{
+  "_comment": "Pilot configuration. Every llama-server flag below is listed in results/runs/20261227T171811Z/flags.txt (build b13729) or is a basic flag of the server. Edit paths for your server.",
+  "image_tag": "b13729",
+  "port": 18099,
+  "models_dir": "~/qwen4-bench/models",
+  "blobs_dir": "/mnt/models-ssd/models/blobs",
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "seed": 42
+  },
+  "timeouts": {
+    "load_s": 900,
+    "request_s": 600,
+    "wait_gpu_s": 1800
+  },
+  "warmup": {
+    "min": 2,
+    "max": 5,
+    "tol": 0.05,
+    "cold_n_predict": 64,
+    "cond_n_predict": 8
+  },
+  "stage_order": [
+    "P0",
+    "P1",
+    "P4",
+    "P3",
+    "P5",
+    "P2"
+  ],
+  "models": [
+    {
+      "name": "qwen4-iq4",
+      "family": "qwen4",
+      "resident": false,
+      "ngl": 999,
+      "path": "~/qwen4-bench/models/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+      "flags": [
+        "-fa",
+        "on",
+        "-ot",
+        "per_layer_token_embd=CPU",
+        "--reasoning",
+        "off",
+        "--lazy-mode",
+        "on",
+        "-cmoe",
+        "--moe-cache-fit",
+        "--load-mode",
+        "mmap"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    {
+      "name": "gpt-oss-20b",
+      "family": "gpt-oss",
+      "resident": true,
+      "ngl": 999,
+      "path": "~/qwen4-bench/models/extra/gpt-oss-20b-MXFP4.gguf",
+      "flags": [
+        "-fa",
+        "on",
+        "--reasoning-effort",
+        "low",
+        "--fit",
+        "off"
+      ],
+      "template_kwargs": {
+        "reasoning_effort": "low"
+      },
+      "hidden_marker": "<|channel|>final<|message|>"
+    },
+    {
+      "name": "qwen3-14b-q4",
+      "family": "qwen3",
+      "resident": true,
+      "ngl": 999,
+      "path": "/mnt/models-ssd/models/blobs/sha256-a8cc1361f3145dc01f6d77c6c82c9116b9ffe3c97b34716fe20418455876c40e",
+      "flags": [
+        "-fa",
+        "on",
+        "--reasoning",
+        "off",
+        "--fit",
+        "off"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    {
+      "name": "gemma4",
+      "family": "gemma",
+      "resident": true,
+      "ngl": 999,
+      "path": "/mnt/models-ssd/models/blobs/sha256-370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c",
+      "flags": [
+        "-fa",
+        "on",
+        "--fit",
+        "off",
+        "--reasoning",
+        "off"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    {
+      "name": "qwen3-32b-q4",
+      "family": "qwen3",
+      "resident": false,
+      "ngl": 999,
+      "path": "~/qwen4-bench/models/extra/Qwen3-32B-Q4_K_M.gguf",
+      "flags": [
+        "-fa",
+        "on",
+        "--reasoning",
+        "off"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      },
+      "ngl_search": {
+        "hint": 44,
+        "hi": 64
+      }
+    }
+  ],
+  "stages": {
+    "P0": {
+      "models": [
+        "qwen4-iq4",
+        "gpt-oss-20b",
+        "qwen3-14b-q4",
+        "gemma4",
+        "qwen3-32b-q4"
+      ],
+      "prompt_tokens": 512,
+      "n_predict": 64,
+      "ctx_total": 4096,
+      "search_ctx_total": 12288
+    },
+    "P1": {
+      "models": [
+        "qwen4-iq4",
+        "gpt-oss-20b",
+        "qwen3-14b-q4",
+        "gemma4",
+        "qwen3-32b-q4"
+      ],
+      "concurrency": [
+        1,
+        2,
+        4
+      ],
+      "waves": 2,
+      "input_tokens": 2048,
+      "output_tokens": 512,
+      "ctx_per_slot": 3072
+    },
+    "P4": {
+      "models": [
+        "qwen4-iq4",
+        "gpt-oss-20b",
+        "qwen3-14b-q4",
+        "gemma4",
+        "qwen3-32b-q4"
+      ],
+      "prompt_tokens": [
+        128,
+        512
+      ],
+      "reps": 2,
+      "output_tokens": 32,
+      "ctx_total": 3072,
+      "condition_tokens": 512
+    },
+    "P3": {
+      "models": [
+        "qwen4-iq4"
+      ],
+      "cache_fractions": {
+        "fit": 1.0,
+        "half": 0.5
+      },
+      "load_modes": [
+        "mmap",
+        "none"
+      ],
+      "input_tokens": 1024,
+      "output_tokens": 768,
+      "reps": 2,
+      "ctx_total": 4096
+    },
+    "P5": {
+      "models": [
+        "qwen4-iq4",
+        "gpt-oss-20b",
+        "qwen3-14b-q4",
+        "gemma4",
+        "qwen3-32b-q4"
+      ],
+      "docs": 4,
+      "target_tokens": 8000,
+      "n_predict": 6144,
+      "ctx_total": 16384,
+      "doc_ids": [
+        "B-8k-s101",
+        "B-8k-s102",
+        "B-8k-s103",
+        "B-8k-s104"
+      ]
+    },
+    "P2": {
+      "models": [
+        "qwen4-iq4",
+        "gpt-oss-20b",
+        "qwen3-14b-q4"
+      ],
+      "seeds": [
+        1,
+        2
+      ],
+      "input_tokens": 8000,
+      "output_tokens": 1536,
+      "ctx_total": 12288
+    }
+  },
+  "thresholds": {
+    "P1_crossover": 1.15,
+    "P1_r4_r1": 0.75,
+    "P4_crossover": 1.15,
+    "P3_change": 0.15,
+    "P5_points": 5.0,
+    "P2_change": 0.1
+  }
+}

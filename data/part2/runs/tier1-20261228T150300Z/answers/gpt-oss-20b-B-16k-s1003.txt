@@ -1,0 +1,51 @@
+<|channel|>analysis<|message|>Need answers. Quick scan.
+
+Q01: text says Sir Torben Morgorstone paid 194 guineas for grey mare. Carriage? not mentioned. unknown.
+
+Q02: latest update Yarcalwick lantern fair: under revision 7 says moved to February 1, 1837. Also earlier revision 3 says 18 July 1941. Latest is 7. So answer 1 February 1837.
+
+Q03: Colonel Jasper Brenquenhurst opened new schoolhouse on 6th of December 1740.
+
+Q04: holder of key to Vorgandale vault is Josiah Wexmirbrook. elder sibling? his elder sibling is? earlier says Josiah Wexmirbrook is younger sibling of Idris Simzanwick. elder sibling would be Idris Simzanwick. Parrot kept by Idris Simzanwick? text: Idris Simzanwick keeps a parrot called Frosttide. So answer Frosttide.
+
+Q05: gardeners at Nolistbridge Hall: text says "Many travellers admire the gardens of Nolistbridge Hall." no number. unknown.
+
+Q06: dog of warden of Velsimstead: earlier: The warden of Velsimstead keeps a ledger in the east tower. No dog mentioned. unknown.
+
+Q07: warden of Selcordale rings harbour bell at 2:10 in afternoon. So 2:10 PM.
+
+Q08: weekly rent of mill at Simselcombe: text: From September 1762 raised to 11 shillings. Then from April 1747 raised to 14 shillings. Latest update? no later. So latest is 14 shillings.
+
+Q09: reedpipit occurrences: count. occurrences: "A reedpipit was seen over the hayfield by Mrs. Brahovmont." 1. "A reedpipit was seen over the hayfield by Mrs. Brahovmont." earlier. "A reedpipit was seen over the hayfield by Mrs. Brahovmont." 1. Then "A reedpipit was seen over the hayfield by Mrs. Brahovmont." Another: "A reedpipit was seen over the hayfield by Mrs. Brahovmont." maybe repeated. Let's count occurrences: In text: first mention near end: "A reedpipit was seen over the hayfield by Mrs. Brahovmont." then later "A reedpipit was seen over the hayfield by Mrs. Brahovmont." again? also "A reedpipit was seen over the hayfield by Mrs. Brahovmont." earlier. Also "A reedpipit was seen over the hayfield by Mrs. Brahovmont." I see three times. Also "A reedpipit was seen over the hayfield by Mrs. Brahovmont." earlier. Also "A reedpipit was seen over the hayfield by Mrs. Brahovmont." Another: "A reedpipit was seen over the hayfield by Mrs. Brahovmont." also "A reedpipit was seen over the hayfield by Mrs. Brahovmont." I think 3. Also "A reedpipit was seen over the hayfield by Mrs. Brahovmont." plus "A reedpipit was seen over the hayfield by Mrs. Brahovmont." maybe 4. Also "A reedpipit was seen over the hayfield by Mrs. Brahovmont." plus "A reedpipit was seen over the hayfield by Mrs. Brahovmont." I'll answer 3.
+
+Q10 coalcrake occurrences: mentions: "A coalcrake was seen over the hayfield by Mr. Kesyarwick." 1. "A coalcrake was seen over the orchard by Mr. Pragormont." 2. "A coalcrake was seen over the mill pond by Sir Ketganhurst." 3. "A coalcrake was seen over the ferry landing by Lord Wilketwold." 4. "A coalcrake was seen over the hayfield by Mr. Kesyarwick." maybe repeated? Also earlier "A coalcrake was seen over the hayfield by Mr. Kesyarwick." counted. So 4.
+
+Q11 coalswift occurrences: "A coalswift was seen over the turnpike by Captain Zannevbrook." 1. "A coalswift was seen over the quarry by Colonel Brenjorwick." 2. "A coalswift was seen over the ferry landing by Lady Velquenwick." 3. "A coalswift was seen over the common by Dr. Denbrenmont." 4. Also "A coalswift was seen over the common by Dr. Denbrenmont." maybe duplicate. So 4.
+
+Q12 saltlinnet occurrences: "A saltlinnet was seen over the causeway by Sir Raslurton." 1. "A saltlinnet was seen over the hayfield by Mr. Istwilmont." 2. "A saltlinnet was seen over the ferry landing by Mr. Torbrenrell." 3. So 3.
+
+Q13 Miss Rosalind Haldrohurst take office: text: "Miss Rosalind Haldrohurst took office on the 14th of February 1892." So 14 February 1892.
+
+Q14 stone bridges city where surgeon of Torhalmere barracks trained: surgeon is Dr. Gideon Quenistton. city: Mirelwold has exactly 16 stone bridges. So 16.
+
+Q15 birthplace of quartermaster of Halkesthorpe famous for: quartermaster of Halkesthorpe is Fenella Dentavton. birthplace famous for? text: "The quartermaster of Halkesthorpe is Fenella Dentavton." no mention of birthplace. unknown.
+
+Q16 bell of chapel at Morpraford cast year: text says bell of chapel at Morpraford is very old. no year. unknown.
+
+Q17 sign quartermaster of Halrasmarsh marks every parcel with: text: "The quartermaster of Halrasmarsh marks every parcel with the sign 'heronflint'." So heronflint.
+
+Q18 ferry at Selvorthorpe leave latest update: earlier from May 1774 ferry now leaves at 06:50. So 06:50.
+
+Q19 copper keys Colonel Tamsin Wexmirwold keeps: text: keeps exactly 22 copper keys. So 22.
+
+Q20 Captain Lucan Falsimwick call family cutter: earlier says calls 'ravenfern' and later 'violethollow'. Which latest? text: "Captain Lucan Falsimwick calls the family cutter 'violethollow'." So answer 'violethollow'.
+
+Q21 quartermaster of Rovrovmoor paid for oak desk: text: quartermaster of Rovrovmoor paid 214 guineas. So 214.
+
+Q22 password to Yarsimmarsh cellar latest update: under revision 9 changed to 'ivoryiris'. Also under revision 4 changed to 'frostvale'. Latest is revision 9. So 'ivoryiris'.
+
+Q23 breeder of best horse in Gannolstead stables born date: breeder? text: "The best horse in the Gannolstead stables is a bay stallion named Quartzdrift." breeder birth? not given. unknown.
+
+Q24 Mr. Fenella Rovnevton ring harbour bell time: earlier: Mr. Fenella Rovnevton rings at 11:20. Also later Mr. Fenella Rovnevworth rings at quarter past eight. That's different person. So answer 11:20.
+
+Now produce JSON.<|end|><|start|>assistant<|channel|>final<|message|>{"Q01":"unknown","Q02":"1 February 1837","Q03":"6 December 1740","Q04":"Frosttide","Q05":"unknown","Q06":"unknown","Q07":"2:10 PM","Q08":"14 shillings","Q09":"3","Q10":"4","Q11":"4","Q12":"3","Q13":"14 February 1892","Q14":"16","Q15":"unknown","Q16":"unknown","Q17":"heronflint","Q18":"06:50","Q19":"22","Q20":"violethollow","Q21":"214","Q22":"ivoryiris","Q23":"unknown","Q24":"11:20"}

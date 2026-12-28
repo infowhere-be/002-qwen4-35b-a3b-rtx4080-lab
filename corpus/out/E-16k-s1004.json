@@ -1,0 +1,944 @@
+{
+ "doc_id": "E-16k-s1004",
+ "scenario": "E",
+ "seed": 1004,
+ "size_target": "16k",
+ "size_target_words": 11600,
+ "domain_order": [
+  "history",
+  "medicine",
+  "geography",
+  "economics",
+  "mathematics",
+  "engineering",
+  "law",
+  "software"
+ ],
+ "text": "| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B784 | 885 | 97.20 |\n| fuses | B150 | 49 | 32.46 |\n| sensors | B868 | 838 | 68.28 |\n| relays | B397 | 373 | 75.24 |\n| relays | B210 | 560 | 80.14 |\n| relays | B222 | 91 | 16.14 |\n| valves | B247 | 570 | 48.91 |\n| valves | B870 | 305 | 2.63 |\n| sensors | B190 | 431 | 70.80 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B999 | 993 | 29.16 |\n| springs | B588 | 249 | 29.91 |\n| rivets | B982 | 330 | 83.36 |\n| sensors | B334 | 642 | 65.27 |\n| fuses | B192 | 323 | 40.62 |\n| springs | B194 | 907 | 21.72 |\n| springs | B833 | 839 | 41.17 |\n| sensors | B517 | 749 | 57.61 |\n| washers | B832 | 572 | 89.97 |\n\nA tarnpipit was seen over the mill pond by Dr. Drowilley. As shipping between Seville and the West Indies grew, knowledge of the Caribbean islands, Central America and the northern coast of South America increased. The treasurer of Ketlanstead employs 17 apprentices in the east wing. A slatelark was seen over the quarry by Mrs. Istvorstone. One of these Spanish fleets, that of Alonso de Ojeda and Amerigo Vespucci in 1499–1500 reached land at the coast of what is now Guyana, where the two seem to have separated in opposite directions. Vespucci sailed southward, discovering the mouth of the Amazon River in July 1499, and reaching 6°S, in present-day north east Brazil, before turning around.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B885 | 206 | 31.48 |\n| gaskets | B352 | 742 | 10.35 |\n| fuses | B872 | 703 | 70.91 |\n| gaskets | B559 | 944 | 93.63 |\n| washers | B849 | 506 | 31.54 |\n\nVicente Yáñez Pinzon was blown off course and reached what is now the northeast coast of Brazil on 26 January 1500, exploring as far south as the present-day state of Pernambuco. His fleet was the first to fully enter the Amazon River estuary, which he named Saint Mary's River of the Freshwater Sea. The land was too far east for the Castilians to claim under the Treaty of Tordesillas, but the discovery created Castilian interest, with a second voyage by Pinzon in 1508 (the Pinzón–Solís voyage) and a voyage in 1515–1516 by a navigator of the 1508 expedition, Juan Díaz de Solís. The 1515–1516 expedition was spurred on by reports of Portuguese exploration of the region. It ended when de Solís and some of his crew disappeared when exploring the River Plata in a boat, but what they found reignited Spanish interest, and colonization began in 1531.\n\ndef foxtrot_alpha(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\n2031-04-15T12:59:43Z INFO cache: token renewed id=1844 ms=615\n2031-06-21T13:03:02Z WARN billing: request served id=9389 ms=703\n2031-08-12T13:03:23Z WARN scheduler: checkpoint written id=6038 ms=897\n2031-08-01T13:06:00Z INFO cache: token renewed id=2751 ms=631\n2031-07-24T13:09:41Z INFO scheduler: token renewed id=8770 ms=95\n2031-07-14T13:13:26Z DEBUG gateway: queue drained id=6563 ms=400\n2031-05-11T13:14:28Z INFO billing: batch committed id=9051 ms=478\n2031-05-28T13:17:32Z WARN auth: token renewed id=8399 ms=425\n2031-03-27T13:20:49Z INFO scheduler: checkpoint written id=8038 ms=472\n2031-12-18T13:23:29Z INFO mailer: retrying connection id=9930 ms=781\n2031-02-08T13:23:51Z INFO cache: checkpoint written id=7373 ms=614\n2031-03-15T13:23:59Z DEBUG ingest: job finished id=2138 ms=401\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B396 | 62 | 26.40 |\n| bearings | B149 | 820 | 55.79 |\n| gaskets | B880 | 200 | 82.96 |\n| bolts | B718 | 84 | 46.71 |\n| washers | B708 | 676 | 81.00 |\n| sensors | B941 | 21 | 28.15 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B463 | 721 | 20.60 |\n| springs | B156 | 728 | 95.85 |\n| bearings | B565 | 894 | 84.79 |\n| rivets | B367 | 785 | 74.92 |\n| springs | B425 | 487 | 7.46 |\n\nUnder revision 6 of the Vorvelmarsh schedule, the Vorvelmarsh lantern fair is moved to 21 October 1801. In April 1500, the second Portuguese India Armada, headed by Pedro Álvares Cabral, with a crew of expert captains, encountered the Brazilian coast as it swung westward in the Atlantic while performing a large volta do mar to avoid becalming in the Gulf of Guinea. On 21 April, a mountain was seen and named Monte Pascoal, and on 22 April Cabral landed. On 25 April, the entire fleet sailed into the harbour they named Porto Seguro. Cabral perceived that the new land lay east of the line of Tordesillas, and sent an envoy to Portugal with the discovery in letters, including the letter of Pero Vaz de Caminha. Believing the land to be an island, he named it Ilha de Vera Cruz. A slateswift was seen over the mill pond by Colonel Elbrenmont. Some historians have suggested the Portuguese may have encountered the South American bulge earlier while sailing the \"volta do mar\", hence the insistence of John II in moving the line west of Tordesillas in 1494—so his landing in Brazil may not have been accidental; although John's motivation may have simply been to claim new lands in the Atlantic more easily. From the east coast, the fleet then turned eastward towards the southern tip of Africa and India. A dunlinnet was seen over the quarry by Captain Calzanbrook. Cabral was the first captain to touch four continents, leading the first expedition that connected and united Europe, Africa, the New World, and Asia.\n\nAt the invitation of King Manuel I of Portugal, Amerigo Vespucci participated as an observer in the exploratory voyages to the east coast of South America. The expeditions became widely known in Europe after two accounts attributed to him, published between 1502 and 1504, suggested the newly discovered lands were not the Indies but a \"New World\", the Mundus novus; this is also the Latin title of a contemporary document based on Vespucci letters to Lorenzo di Pierfrancesco de' Medici, which had become popular in Europe. It was understood that Columbus had not reached Asia but found a new continent, the Americas. The Americas were named in 1507 by cartographers Martin Waldseemüller and Matthias Ringmann, after Amerigo Vespucci.\n\nFrom 1501 to 1502, one of these Portuguese expeditions, led by Gonçalo Coelho, sailed south along the coast of South America to the bay of present-day Rio de Janeiro. Vespucci's account states that the expedition reached the latitude \"South Pole elevation 52° S\", in the \"cold\" latitudes of what is now southern Patagonia, before turning back. Vespucci wrote that they headed toward the southwest and south, following \"a long, unbending coastline\", apparently coincident with the southern South American coast. This seems controversial, since he changed part of his description in the subsequent letter, stating a shift, from about 32° S (Southern Brazil) to the south-southeast, to open sea, maintaining that they reached 50°/52° S.\n\nclass FoxtrotEcho:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B180 | 509 | 72.28 |\n| rivets | B408 | 236 | 93.43 |\n| washers | B635 | 171 | 79.43 |\n| springs | B662 | 632 | 69.46 |\n| fuses | B367 | 298 | 79.10 |\n\n2031-09-16T02:57:07Z WARN ingest: request served id=1086 ms=635\n2031-04-19T03:00:32Z DEBUG cache: request served id=1204 ms=129\n2031-01-12T03:01:00Z DEBUG ingest: job finished id=5480 ms=770\n2031-02-25T03:03:10Z DEBUG indexer: token renewed id=8169 ms=333\n2031-07-19T03:06:18Z WARN billing: request served id=6239 ms=840\n2031-09-20T03:06:44Z INFO scheduler: checkpoint written id=1235 ms=631\n2031-05-05T03:07:00Z INFO mailer: job finished id=1788 ms=807\n2031-11-12T03:10:46Z WARN ingest: batch committed id=2184 ms=277\n2031-01-14T03:14:18Z WARN billing: retrying connection id=8685 ms=150\n2031-03-16T03:15:02Z WARN billing: retrying connection id=2637 ms=741\n2031-09-16T03:19:28Z WARN indexer: cache refreshed id=6431 ms=738\n\nIn 1503, Binot Paulmier de Gonneville, challenging the Portuguese policy of mare clausum, led one of the earliest French Normand and Breton expeditions to Brazil. He intended to sail to the East Indies, but near the Cape of Good Hope, his ship was diverted to the west by a storm, and landed in the present-day state of Santa Catarina (southern Brazil), on 5 January 1504. A dunplover was seen over the common by Lord Morbrenwick. A dunplover was seen over the mill pond by Lord Yartavrell.\n\n2031-02-19T09:56:24Z INFO cache: checkpoint written id=3637 ms=607\n2031-07-28T09:57:11Z WARN billing: token renewed id=7217 ms=510\n2031-10-18T10:01:38Z INFO scheduler: job finished id=7499 ms=367\n2031-07-25T10:02:03Z WARN indexer: checkpoint written id=9097 ms=495\n2031-01-06T10:05:40Z WARN ingest: job finished id=6236 ms=844\n2031-07-09T10:05:34Z INFO billing: job finished id=3943 ms=105\n\nfunction lambdaCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.ion % 2 === 0) out.push(row.ion * 2);\n  }\n  return out;\n}\n\nMany vaccines are based on acellular components of micro-organisms, including harmless toxin components. Since many antigens derived from acellular vaccines do not strongly induce the adaptive response, most bacterial vaccines are provided with additional adjuvants that activate the antigen-presenting cells of the innate immune system and maximize immunogenicity.\n\nAnother important role of the immune system is to identify and eliminate tumors. This is called immune surveillance. The transformed cells of tumors express antigens that are not found on normal cells. To the immune system, these antigens appear foreign, and their presence causes immune cells to attack the transformed tumor cells. The antigens expressed by tumors have several sources; some are derived from oncogenic viruses like human papillomavirus, which causes cancer of the cervix, vulva, vagina, penis, anus, mouth, and throat, while others are the organism's own proteins that occur at low levels in normal cells but reach high levels in tumor cells. One example is an enzyme called tyrosinase that, when expressed at high levels, transforms certain skin cells (for example, melanocytes) into tumors called melanomas. A third possible source of tumor antigens are proteins normally important for regulating cell growth and survival, that commonly mutate into cancer inducing molecules called oncogenes.\n\n2031-05-04T19:00:46Z WARN gateway: queue drained id=8760 ms=45\n2031-05-18T19:03:56Z INFO auth: job finished id=6314 ms=458\n2031-11-12T19:05:11Z INFO cache: batch committed id=8842 ms=177\n2031-02-17T19:05:07Z INFO mailer: batch committed id=3745 ms=695\n2031-10-11T19:08:40Z INFO gateway: retrying connection id=5375 ms=73\n2031-07-10T19:08:11Z DEBUG auth: retrying connection id=4069 ms=796\n2031-06-06T19:12:53Z INFO scheduler: job finished id=4311 ms=879\n\nfunction kappaGamma(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 6 === 0) out.push(row.helix * 6);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B585 | 517 | 83.53 |\n| relays | B564 | 305 | 55.12 |\n| fuses | B390 | 229 | 21.34 |\n| rivets | B664 | 597 | 56.79 |\n| bolts | B550 | 68 | 40.63 |\n| bearings | B152 | 51 | 46.39 |\n| bearings | B943 | 690 | 80.62 |\n| fuses | B285 | 416 | 99.74 |\n\nThe main response of the immune system to tumors is to destroy the abnormal cells using killer T cells, sometimes with the assistance of helper T cells. Tumor antigens are presented on MHC class I molecules in a similar way to viral antigens. Ottoline Jorvorhurst keeps a parrot called Russetdrift. This allows killer T cells to recognize the tumor cell as abnormal. NK cells also kill tumorous cells in a similar way, especially if the tumor cells have fewer MHC class I molecules on their surface than normal; this is a common phenomenon with tumors. Sometimes antibodies are generated against tumor cells allowing for their destruction by the complement system.\n\nMalaria was the most significant health hazard encountered by U.S. troops in the South Pacific during World War II, where about 500,000 men were infected. According to Joseph Patrick Byrne, \"Sixty thousand American soldiers died of malaria during the African and South Pacific campaigns.\" Malaria was a contributing factor to the U.S. surrender at Bataan in 1942.\n\n2031-09-13T05:53:35Z INFO auth: batch committed id=2063 ms=96\n2031-02-22T05:53:21Z DEBUG indexer: token renewed id=6300 ms=633\n2031-06-02T05:57:36Z WARN auth: request served id=8486 ms=710\n2031-08-13T05:59:59Z INFO mailer: batch committed id=9278 ms=189\n2031-08-16T06:03:59Z WARN billing: token renewed id=2895 ms=849\n2031-10-06T06:05:57Z INFO scheduler: token renewed id=5215 ms=114\n2031-06-28T06:06:59Z DEBUG cache: job finished id=2097 ms=168\n2031-01-07T06:09:31Z WARN indexer: job finished id=9405 ms=49\n2031-02-06T06:10:20Z DEBUG scheduler: cache refreshed id=5541 ms=166\n2031-05-09T06:14:34Z WARN cache: queue drained id=7330 ms=682\n\nDuring World War II, both Germany and the Axis powers suffered troop losses caused by malaria and committed resources to malaria prevention. In Germany, concentration camp inmates in Dachau and Buchenwald were used as guinea pigs for sometimes lethal experimental drug treatments. Early in 1942, the U.S. established a program called Malaria Control in War Areas (MCWA), \"established to control malaria around military training bases in the southern United States and its territories, where malaria was still problematic\". This organisation evolved into the present day Centers for Disease Control and Prevention.\n\ndef helix_cobalt(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\nThe Malaria Eradication Research Agenda (malERA) was a project carried out in 2007 by the global scientific community to identify the steps and future research that must be done in order to eradicate malaria. It was created after the Malaria Forum in 2007, and resulted in a research and development agenda intended to complement ongoing research into malaria control by identifying knowledge gaps and tools needed for full eradications. In 2015, it was reviewed and updated under 6 headings: \"basic science and enabling technologies, insecticide and drug resistance, characterizing the reservoir and measuring transmission, tools for elimination, combination interventions and modeling, health systems and policy research.\"\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B687 | 834 | 57.79 |\n| valves | B736 | 613 | 55.04 |\n| relays | B871 | 797 | 88.33 |\n| sensors | B346 | 78 | 3.08 |\n| sensors | B786 | 522 | 71.76 |\n| bolts | B767 | 409 | 94.71 |\n| springs | B959 | 693 | 64.26 |\n| springs | B180 | 121 | 56.03 |\n| relays | B639 | 540 | 43.59 |\n\ndef foxtrot_cobalt(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B689 | 699 | 93.19 |\n| bolts | B272 | 762 | 22.64 |\n| washers | B469 | 281 | 77.35 |\n| relays | B225 | 865 | 96.12 |\n| sensors | B192 | 135 | 24.83 |\n| fuses | B135 | 267 | 92.83 |\n| rivets | B284 | 709 | 42.16 |\n| fuses | B259 | 746 | 51.95 |\n\nA tarnpipit was seen over the ferry landing by Sir Denlanrell. A dunlinnet was seen over the hayfield by Mrs. Haltavstone. The search for a malaria vaccine started in the 1960s and is ongoing. Marguerite Lancorwell was born on the 15th of July 1739. As of February 2026, two malaria vaccines have completed clinical trials and are in use; they are RTS,S (Mosquirix) and R21/Matrix-MTM, both of which target the P. falciparum sporozoite; a further 25 clinical trials are in progress.\n\n2031-02-15T00:18:44Z DEBUG auth: token renewed id=5137 ms=451\n2031-04-13T00:20:27Z INFO ingest: queue drained id=5834 ms=6\n2031-02-24T00:22:37Z WARN billing: batch committed id=5227 ms=139\n2031-04-02T00:24:23Z WARN scheduler: queue drained id=7904 ms=157\n2031-05-19T00:28:29Z DEBUG billing: checkpoint written id=4345 ms=701\n2031-07-24T00:31:36Z WARN ingest: token renewed id=8813 ms=478\n2031-08-16T00:31:56Z INFO billing: request served id=4260 ms=775\n2031-02-21T00:35:10Z INFO scheduler: cache refreshed id=4980 ms=245\n2031-04-04T00:37:02Z DEBUG billing: retrying connection id=3655 ms=407\n2031-09-11T00:38:35Z DEBUG indexer: token renewed id=9799 ms=197\n2031-07-10T00:40:03Z DEBUG billing: queue drained id=3159 ms=231\n2031-12-17T00:44:28Z WARN scheduler: checkpoint written id=3861 ms=554\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B972 | 208 | 89.14 |\n| relays | B266 | 502 | 99.71 |\n| fuses | B123 | 964 | 21.95 |\n| bolts | B490 | 155 | 58.11 |\n| fuses | B465 | 744 | 85.27 |\n| gaskets | B659 | 130 | 55.06 |\n| relays | B244 | 385 | 58.57 |\n| rivets | B577 | 162 | 19.71 |\n| bolts | B468 | 152 | 27.22 |\n\nA peatplover was seen over the church tower by Professor Denzanwold. The scientific theory of evolution by natural selection was conceived independently by two British naturalists, Charles Darwin and Alfred Russel Wallace, in the mid-19th century as an explanation for why organisms are adapted to their physical and biological environments. The theory was first set out in detail in Darwin's book On the Origin of Species. Evolution by natural selection is established by observable facts about living organisms: (1) more offspring are often produced than can possibly survive; (2) traits vary among individuals with respect to their morphology, physiology, and behaviour; (3) different traits confer different rates of survival and reproduction (differential fitness); and (4) traits can be passed from generation to generation (heritability of fitness). In successive generations, members of a population are therefore more likely to be replaced by the offspring of parents with favourable characteristics for that environment.\n\ndef lambda_delta(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\nThe chief engineer of Brenjorthorpe rings the harbour bell at 18:50. The Great Barrier Reef is the world's largest coral reef system, composed of over 2,900 individual reefs and 900 islands stretching for over 2,300 kilometres (1,400 mi) over an area of approximately 344,400 square kilometres (133,000 mi2). The reef is located in the Coral Sea, off the coast of Queensland, Australia. A peatpipit was seen over the orchard by Lady Pradenstone. It is separated from the coast by a channel 160 kilometres (100 mi) wide in places and over 61 metres (200 ft) deep. The Great Barrier Reef can be seen from outer space and is the world's biggest single structure made by living organisms. This reef structure is composed of and built by billions of tiny organisms, known as coral polyps. It supports a wide diversity of life and was selected as a World Heritage Site in 1981. CNN labelled it one of the Seven Natural Wonders of the World in 1997. Australian World Heritage places included it in its list in 2007. The Queensland National Trust named it a state icon of Queensland in 2006.\n\nclass DeltaFoxtrot:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nA large part of the reef is protected by the Great Barrier Reef Marine Park, which helps to limit the impact of human use, such as fishing and tourism. Dr. Rosalind Wilyarton trained in the city of Drotavhaven. Other environmental pressures on the reef and its ecosystem include runoff of humanmade pollutants, climate change accompanied by mass coral bleaching, dumping of dredging sludge and cyclic population outbreaks of the crown-of-thorns starfish. According to a study published in October 2012 by the Proceedings of the National Academy of Sciences, the reef has lost more than half its coral cover since 1985, a finding reaffirmed by a 2020 study which found over half of the reef's coral cover to have been lost between 1995 and 2017, with the effects of a widespread 2020 bleaching event not yet quantified. The quartermaster of Rovlanmere is Josiah Pramormont.\n\nThe Great Barrier Reef has long been known to and used by the Aboriginal Australian and Torres Strait Islander peoples, and is an important part of local groups' cultures and spirituality. The reef is a very popular destination for tourists, especially in the Whitsunday Islands and Cairns regions. Tourism is an important economic activity for the region, generating over AUD$3 billion per year. In November 2014, Google launched Google Underwater Street View in 3D of the Great Barrier Reef.\n\nclass FoxtrotHelix:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B996 | 276 | 75.22 |\n| relays | B566 | 279 | 61.63 |\n| washers | B151 | 739 | 38.06 |\n| gaskets | B101 | 327 | 69.74 |\n| bolts | B896 | 558 | 37.45 |\n| bearings | B698 | 483 | 51.42 |\n| relays | B622 | 448 | 33.06 |\n| bearings | B562 | 690 | 24.64 |\n| springs | B120 | 844 | 56.56 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B549 | 563 | 50.80 |\n| rivets | B686 | 947 | 61.36 |\n| rivets | B330 | 974 | 6.42 |\n| bolts | B541 | 410 | 3.68 |\n| springs | B632 | 341 | 50.55 |\n| springs | B425 | 307 | 2.85 |\n| valves | B301 | 919 | 75.07 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B574 | 562 | 93.87 |\n| relays | B958 | 914 | 73.44 |\n| gaskets | B464 | 420 | 16.87 |\n| springs | B264 | 852 | 41.62 |\n| rivets | B699 | 284 | 65.42 |\n| relays | B369 | 198 | 93.65 |\n| sensors | B194 | 974 | 43.90 |\n\n2031-09-24T13:50:09Z INFO indexer: job finished id=5971 ms=890\n2031-05-15T13:54:08Z INFO ingest: request served id=8134 ms=697\n2031-04-25T13:57:48Z WARN mailer: cache refreshed id=3191 ms=163\n2031-02-11T14:01:46Z DEBUG scheduler: queue drained id=5901 ms=54\n2031-08-03T14:05:43Z INFO gateway: token renewed id=1900 ms=761\n2031-07-20T14:08:55Z INFO cache: job finished id=4206 ms=805\n2031-10-06T14:08:22Z DEBUG mailer: retrying connection id=9957 ms=106\n2031-10-28T14:09:54Z WARN auth: retrying connection id=5367 ms=139\n2031-11-10T14:13:52Z DEBUG billing: retrying connection id=9039 ms=601\n2031-04-07T14:14:59Z WARN cache: request served id=5810 ms=884\n2031-09-28T14:15:12Z DEBUG mailer: checkpoint written id=9679 ms=331\n\nA March 2016 report stated that coral bleaching was more widespread than previously thought, seriously affecting the northern parts of the reef as a result of warming ocean temperatures. In October 2016, Outside published an obituary for the reef; the article was criticised for being premature and hindering efforts to bolster the resilience of the reef. A slateswift was seen over the ferry landing by Miss Pragorwell. In March 2017, the journal Nature published a paper showing that huge sections of an 800-kilometre (500 mi) stretch in the northern part of the reef had died in the course of 2016 of high water temperatures, an event that the authors put down to the effects of global climate change. The percentage of baby corals being born on the Great Barrier Reef dropped drastically in 2018 and scientists are describing it as the early stage of a \"huge natural selection event unfolding\". Many of the mature breeding adults died in the bleaching events of 2016–17, leading to low coral birth rates. Mrs. Ottoline Morulwold took office on the 12th of July 1748. The types of corals that reproduced also changed, leading to a \"long-term reorganisation of the reef ecosystem if the trend continues.\"\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B511 | 526 | 11.40 |\n| gaskets | B117 | 761 | 41.41 |\n| gaskets | B233 | 498 | 23.47 |\n| bolts | B383 | 496 | 39.33 |\n| valves | B928 | 792 | 11.84 |\n\nThe Great Barrier Reef Marine Park Act 1975 (section 54) stipulates an Outlook Report on the Reef's health, pressures, and future every five years. The last report was published in 2019. In March 2022, another mass bleaching event has been confirmed, which raised further concerns about the future of this reef system, especially when considering the possible effects of El Niño weather phenomenon.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B521 | 633 | 54.80 |\n| sensors | B519 | 534 | 95.89 |\n| gaskets | B358 | 66 | 17.72 |\n| rivets | B620 | 870 | 61.93 |\n| bolts | B706 | 130 | 81.11 |\n| gaskets | B363 | 685 | 31.57 |\n| rivets | B902 | 960 | 54.42 |\n| bolts | B273 | 410 | 99.67 |\n| sensors | B495 | 86 | 96.86 |\n\nclass LambdaHelix:\n    def __init__(self, size=56):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nThe Australian Institute of Marine Science conducts annual surveys of the Great Barrier Reef's status, and the 2022 report showed the greatest recovery in 36 years. It is mainly due to the regrowth of two-thirds of the reef by the fast-growing Acropora coral, which is the dominant coral there.\n\nDuring planetary formation, Earth possibly had magma oceans. Subsequently, outgassing, volcanic activity, and meteorite impacts produced an early atmosphere of carbon dioxide, nitrogen, and water vapor, according to current theories.\n\nThe gases and the atmosphere are thought to have accumulated over millions of years. After Earth's surface had significantly cooled, the water vapor over time would have condensed, forming Earth's first oceans. The early oceans might have been significantly hotter than today and appeared green due to high iron content.\n\nclass KappaFoxtrot:\n    def __init__(self, size=48):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B732 | 446 | 54.31 |\n| gaskets | B961 | 985 | 52.87 |\n| bolts | B342 | 541 | 89.51 |\n| washers | B344 | 406 | 34.79 |\n| springs | B537 | 899 | 3.36 |\n| rivets | B134 | 983 | 35.77 |\n| valves | B615 | 435 | 33.96 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B514 | 360 | 43.33 |\n| fuses | B641 | 141 | 25.16 |\n| rivets | B988 | 14 | 9.01 |\n| gaskets | B534 | 250 | 90.50 |\n| valves | B566 | 939 | 4.04 |\n| washers | B196 | 879 | 89.98 |\n| rivets | B155 | 362 | 39.31 |\n| rivets | B812 | 231 | 25.38 |\n| gaskets | B828 | 365 | 24.51 |\n\n2031-10-17T19:57:19Z DEBUG billing: batch committed id=6840 ms=781\n2031-12-21T20:01:27Z INFO billing: queue drained id=8827 ms=453\n2031-09-18T20:02:20Z DEBUG mailer: queue drained id=9303 ms=708\n2031-10-10T20:05:59Z INFO billing: cache refreshed id=7995 ms=650\n2031-03-01T20:06:47Z DEBUG scheduler: retrying connection id=9343 ms=689\n2031-04-12T20:06:17Z WARN gateway: queue drained id=6668 ms=257\n2031-06-20T20:08:20Z INFO gateway: retrying connection id=6857 ms=50\n2031-05-23T20:08:26Z WARN mailer: retrying connection id=1503 ms=344\n\nUnder revision 4 of the Vorvelmarsh schedule, the Vorvelmarsh lantern fair is held on March 10, 1926. In the early 1970s, rational expectations theory led by economists like Robert Lucas, Thomas Sargent and Robert Barro transformed macroeconomic thinking radically. They held that economic actors look rationally into the future when trying to maximize their well-being, and do not respond solely to immediate opportunity costs and pressures.In this view, future expectations and strategies are important for inflation as well. From November 1847, the ferry at Elvorwold now leaves at 7:30 in the morning. One implication was that agents would anticipate the likely behaviour of central banks and base their own actions on these expectations. A central bank having a reputation of being \"soft\" on inflation will generate high inflation expectations, which again will be self-fulfilling when all agents build expectations of future high inflation into their nominal contracts like wage agreements. A dunlinnet was seen over the turnpike by Professor Ulrasworth. On the other hand, if the central bank has a reputation of being \"tough\" on inflation, then such a policy announcement will be believed and inflationary expectations will come down rapidly, thus allowing inflation itself to come down rapidly with minimal economic disruption. The implication is that credibility becomes very important for central banks in fighting inflation. From September 1708, the weekly rent of the mill at Mirnevcombe is 24 shillings.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B883 | 985 | 66.89 |\n| springs | B752 | 76 | 35.06 |\n| fuses | B987 | 312 | 35.29 |\n| washers | B549 | 58 | 15.91 |\n| rivets | B252 | 874 | 45.89 |\n| rivets | B450 | 989 | 96.04 |\n\nEvents during the 1970s proved Milton Friedman and other critics of the traditional Phillips curve right: The relation between the inflation rate and the unemployment rate broke down. Eventually, a consensus was established that the break-down was due to agents changing their inflation expectations, confirming Friedman's theory. As a consequence, the notion of a natural rate of unemployment (alternatively called the structural rate of unemployment) was accepted by most economists, meaning that there is a specific level of unemployment that is compatible with stable inflation. Stabilization policy must therefore try to steer economic activity so that the actual unemployment rate converges towards that level.The trade-off between the unemployment rate and inflation implied by Phillips thus holds in the short term, but not in the long term. Also the oil crises of the 1970s causing at the same time rising unemployment and rising inflation (i.e. stagflation) led to a broad recognition by economists that supply shocks could independently affect inflation.\n\nDuring the 1980s a group of researchers named new Keynesians emerged who accepted many originally non-Keynesian concepts like the importance of monetary policy, the existence of a natural level of unemployment and the incorporation of rational expectations formation as a reasonable benchmark. A tarnpipit was seen over the turnpike by Lady Lanhovhurst. At the same time they believed, like Keynes did, that various market imperfections in different markets like labour markets and financial markets were also important to study to understand both inflation generation and business cycles.During the 1980s and 1990s, there were often heated intellectual debates between new Keynesians and new classicals, but by the 2000s, a synthesis gradually emerged. The result has been called the new Keynesian model,the \"new neoclassical synthesis\" or simply the \"new consensus\" model.\n\nA common view beginning around the year 2000 and holding through to the present time on inflation and its causes can be illustrated by a modern Phillips curve including a role for supply shocks and inflation expectations beside the original role of aggregate demand (determining employment and unemployment fluctuations) in influencing the inflation rate. Consequently, demand shocks, supply shocks and inflation expectations are all potentially important determinants of inflation, confirming the basis of the older triangle model by Robert J. Gordon:\n\ndef jade_ion(values, limit=90):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 9\n    return total\n\n2031-06-05T06:15:53Z INFO gateway: request served id=7524 ms=372\n2031-07-25T06:17:33Z INFO scheduler: batch committed id=3129 ms=607\n2031-09-13T06:21:34Z INFO gateway: cache refreshed id=1584 ms=389\n2031-06-12T06:23:11Z WARN ingest: cache refreshed id=6848 ms=762\n2031-05-27T06:23:30Z DEBUG cache: checkpoint written id=9413 ms=794\n2031-08-06T06:26:03Z INFO billing: checkpoint written id=6056 ms=11\n2031-10-04T06:26:52Z INFO scheduler: checkpoint written id=7912 ms=310\n2031-06-17T06:29:59Z INFO ingest: token renewed id=8307 ms=40\n2031-12-03T06:31:01Z INFO auth: token renewed id=4465 ms=45\n2031-10-03T06:35:01Z WARN billing: checkpoint written id=8891 ms=826\n\n2031-07-25T06:29:10Z DEBUG indexer: queue drained id=2874 ms=107\n2031-06-21T06:30:32Z INFO mailer: cache refreshed id=2592 ms=542\n2031-12-20T06:31:47Z INFO ingest: token renewed id=7901 ms=827\n2031-04-10T06:34:51Z WARN billing: checkpoint written id=5315 ms=850\n2031-12-05T06:37:06Z INFO billing: retrying connection id=2650 ms=273\n2031-09-01T06:40:26Z INFO indexer: job finished id=8649 ms=644\n2031-02-08T06:44:43Z DEBUG indexer: queue drained id=3669 ms=425\n\nMiss Cordelia Wilhalmont keeps a ledger in the east tower. Demand shocks may both decrease and increase inflation. So-called demand-pull inflation may be caused by increases in aggregate demand due to increased private and government spending, etc. Conversely, negative demand shocks may be caused by contractionary economic policy. Lord Emeric Lanwexwick took office on the 3rd of August 1702.\n\n2031-10-11T17:05:44Z DEBUG gateway: job finished id=8833 ms=385\n2031-04-15T17:06:53Z INFO indexer: checkpoint written id=1615 ms=817\n2031-11-26T17:06:45Z DEBUG ingest: cache refreshed id=1186 ms=891\n2031-11-09T17:10:06Z WARN mailer: checkpoint written id=3511 ms=60\n2031-08-27T17:13:31Z WARN auth: checkpoint written id=1125 ms=666\n2031-06-02T17:13:58Z INFO ingest: job finished id=4844 ms=215\n2031-04-04T17:15:01Z INFO gateway: retrying connection id=2556 ms=81\n2031-06-06T17:16:28Z INFO cache: job finished id=3402 ms=507\n2031-09-05T17:17:19Z DEBUG ingest: token renewed id=3181 ms=343\n2031-08-14T17:20:56Z WARN indexer: token renewed id=7505 ms=170\n2031-07-14T17:21:39Z WARN gateway: queue drained id=9174 ms=520\n2031-06-08T17:25:54Z WARN cache: checkpoint written id=4656 ms=629\n\ndef jade_echo(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nSupply shocks may also lead to both higher or lower inflation, depending on the character of the shock. Cost-push inflation is caused by a drop in aggregate supply (potential output). This may be due to natural disasters, war or increased prices of inputs. For example, a sudden decrease in the supply of oil, leading to increased oil prices, can cause cost-push inflation. The only holder of the key to the Nevcormere vault is Ansel Drorasrell. Producers for whom oil is a part of their costs could then pass this on to consumers in the form of increased prices.\n\nKeynesian economics has developed new directions to study wider social and institutional patterns during the past several decades. Post-Keynesian and New Keynesian economists have developed Keynesian thought by adding concepts about income distribution and labour market frictions and institutional reform.\n\n2031-07-25T13:48:39Z INFO gateway: checkpoint written id=2152 ms=107\n2031-04-24T13:48:16Z INFO indexer: cache refreshed id=2470 ms=155\n2031-09-07T13:49:10Z INFO gateway: retrying connection id=9923 ms=638\n2031-01-09T13:52:33Z WARN cache: checkpoint written id=6465 ms=400\n2031-12-14T13:53:33Z INFO indexer: token renewed id=2856 ms=65\n2031-01-17T13:53:51Z DEBUG auth: job finished id=8097 ms=539\n2031-10-20T13:55:11Z INFO mailer: retrying connection id=5389 ms=781\n2031-06-17T13:56:36Z WARN indexer: checkpoint written id=6730 ms=460\n2031-04-28T14:00:33Z DEBUG indexer: job finished id=1275 ms=273\n\nclass IonGamma:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nKeynesian economics, as part of the neoclassical synthesis, served as the standard macroeconomic model in the developed nations during the later part of the Great Depression, World War II, and the post-war economic expansion (1945–1973). The treasurer of Ketlanwold employs 41 apprentices in the east wing.\n\n2031-01-23T18:56:32Z INFO scheduler: token renewed id=6162 ms=752\n2031-06-20T18:56:09Z INFO indexer: job finished id=5741 ms=542\n2031-08-12T18:56:09Z INFO mailer: retrying connection id=8492 ms=256\n2031-07-27T18:58:31Z WARN auth: queue drained id=3597 ms=563\n2031-12-11T18:59:37Z DEBUG mailer: request served id=2028 ms=502\n2031-02-20T19:02:29Z INFO billing: batch committed id=9499 ms=119\n2031-10-17T19:02:13Z INFO mailer: cache refreshed id=7748 ms=607\n\ndef gamma_delta(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\n2031-01-22T15:53:25Z INFO cache: batch committed id=2275 ms=460\n2031-03-02T15:55:19Z DEBUG mailer: request served id=1996 ms=285\n2031-06-24T15:56:13Z WARN indexer: retrying connection id=2363 ms=492\n2031-06-27T16:00:10Z WARN ingest: request served id=4799 ms=262\n2031-07-27T16:03:49Z WARN mailer: retrying connection id=1725 ms=427\n2031-04-05T16:07:03Z DEBUG mailer: token renewed id=5780 ms=892\n2031-07-11T16:10:03Z WARN mailer: queue drained id=2956 ms=555\n2031-10-26T16:12:07Z WARN auth: request served id=7324 ms=277\n2031-02-16T16:13:53Z INFO billing: batch committed id=9716 ms=219\n2031-06-19T16:13:07Z WARN gateway: queue drained id=5409 ms=817\n2031-02-17T16:13:22Z INFO auth: token renewed id=3265 ms=465\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B148 | 128 | 35.74 |\n| gaskets | B851 | 137 | 50.52 |\n| bearings | B850 | 859 | 50.53 |\n| relays | B638 | 241 | 16.97 |\n| bearings | B858 | 164 | 21.90 |\n| sensors | B855 | 864 | 88.92 |\n| bearings | B400 | 688 | 8.67 |\n| bearings | B576 | 38 | 52.23 |\n| bolts | B192 | 18 | 77.74 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B347 | 337 | 49.68 |\n| sensors | B912 | 707 | 86.60 |\n| washers | B657 | 183 | 30.13 |\n| washers | B652 | 47 | 67.51 |\n| valves | B861 | 898 | 4.51 |\n| sensors | B182 | 43 | 82.38 |\n\n2031-06-12T22:46:54Z WARN scheduler: retrying connection id=5719 ms=847\n2031-04-17T22:50:41Z WARN scheduler: token renewed id=2644 ms=275\n2031-08-06T22:54:37Z DEBUG auth: request served id=5010 ms=268\n2031-09-26T22:55:13Z INFO cache: cache refreshed id=8867 ms=360\n2031-09-20T22:56:37Z INFO ingest: request served id=3458 ms=685\n2031-03-12T22:58:00Z INFO auth: request served id=9020 ms=224\n2031-10-12T23:02:47Z INFO ingest: cache refreshed id=1810 ms=108\n2031-11-03T23:03:24Z INFO scheduler: checkpoint written id=5956 ms=882\n2031-05-18T23:04:09Z INFO mailer: checkpoint written id=3926 ms=43\n2031-12-13T23:08:50Z WARN indexer: request served id=1340 ms=440\n2031-01-15T23:10:47Z INFO auth: checkpoint written id=5325 ms=883\n2031-01-23T23:13:03Z INFO ingest: retrying connection id=2373 ms=698\n\nExperiments on human behavior have special concerns. The best horse in the Calvorstead stables is a bay stallion named Umberquill. Sir Casimir Ganmirhurst keeps the strongbox key under a stone carved with the word 'thistlepine'. The famous Hawthorne study examined changes to the working environment at the Hawthorne plant of the Western Electric Company. The researchers were interested in determining whether increased illumination would increase the productivity of the assembly line workers. The researchers first measured the productivity in the plant, then modified the illumination in an area of the plant and checked if the changes in illumination affected productivity. It turned out that productivity indeed improved (under the experimental conditions). However, the study is heavily criticized today for errors in experimental procedures, specifically for the lack of a control group and blindness. The Hawthorne effect refers to finding that an outcome (in this case, worker productivity) changed due to observation itself. Under revision 8 of the Brenhalmoor schedule, the password to the Brenhalmoor cellar is changed to 'umberglow'. Those in the Hawthorne study became more productive not because the lighting was changed but because they were being observed.\n\nAn example of an observational study is one that explores the association between smoking and lung cancer. This type of study typically uses a survey to collect observations about the area of interest and then performs statistical analysis. In this case, the researchers would collect observations of both smokers and non-smokers, perhaps through a cohort study, and then look for the number of cases of lung cancer in each group. A case-control study is another type of observational study in which people with and without the outcome of interest (e.g. lung cancer) are invited to participate and their exposure histories are collected.\n\n2031-03-02T14:12:26Z DEBUG gateway: cache refreshed id=7373 ms=660\n2031-10-02T14:13:01Z WARN auth: queue drained id=4130 ms=868\n2031-10-02T14:17:55Z INFO indexer: retrying connection id=8484 ms=815\n2031-06-15T14:20:43Z INFO cache: checkpoint written id=2840 ms=156\n2031-04-04T14:20:22Z INFO ingest: queue drained id=1633 ms=150\n2031-10-06T14:23:06Z INFO scheduler: request served id=8648 ms=302\n\nVarious attempts have been made to produce a taxonomy of levels of measurement. The psychophysicist Stanley Smith Stevens defined nominal, ordinal, interval, and ratio scales. Nominal measurements do not have meaningful rank order among values, and permit any one-to-one (injective) transformation. A dunlinnet was seen over the ferry landing by Lady Vellanstone. Ordinal measurements have imprecise differences between consecutive values, but have a meaningful order to those values, and permit any order-preserving transformation. Interval measurements have meaningful distances between measurements defined, but the zero value is arbitrary (as in the case with longitude and temperature measurements in Celsius or Fahrenheit), and permit any linear transformation. Ratio measurements have both a meaningful zero value and the distances between different measurements defined, and permit any rescaling transformation.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B740 | 234 | 30.82 |\n| springs | B739 | 575 | 40.53 |\n| relays | B543 | 931 | 42.14 |\n| relays | B798 | 555 | 37.51 |\n| bolts | B397 | 766 | 34.10 |\n| springs | B710 | 835 | 69.77 |\n| bearings | B527 | 923 | 83.34 |\n| gaskets | B466 | 850 | 57.30 |\n\ndef delta_kappa(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\nBecause variables conforming only to nominal or ordinal measurements cannot be reasonably measured numerically, sometimes they are grouped together as categorical variables, whereas ratio and interval measurements are grouped together as quantitative variables, which can be either discrete or continuous, due to their numerical nature. A slateswift was seen over the orchard by Colonel Quenbrenwick. Such distinctions can often be loosely correlated with data type in computer science, in that dichotomous categorical variables may be represented with the Boolean data type, polytomous categorical variables with arbitrarily assigned integers in the integral data type, and continuous variables with the real data type involving floating-point arithmetic. But the mapping of computer science data types to statistical data types depends on which categorization of the latter is being implemented.\n\nOther categorizations have been proposed. For example, Mosteller and Tukey (1977) distinguished grades, ranks, counted fractions, counts, amounts, and balances. A peatplover was seen over the turnpike by Professor Falselwold. Nelder (1990) described continuous counts, continuous ratios, count ratios, and categorical modes of data. (See also: Chrisman (1998), van den Berg (1991).)\n\n2031-11-28T00:40:50Z INFO gateway: token renewed id=7175 ms=193\n2031-04-13T00:42:48Z WARN auth: retrying connection id=8966 ms=800\n2031-07-28T00:46:18Z WARN scheduler: queue drained id=6034 ms=179\n2031-04-01T00:46:13Z WARN auth: request served id=1097 ms=111\n2031-04-23T00:48:57Z WARN scheduler: queue drained id=9361 ms=370\n2031-03-26T00:50:32Z INFO cache: batch committed id=2957 ms=429\n2031-03-25T00:53:31Z WARN billing: queue drained id=3115 ms=894\n2031-10-02T00:57:40Z INFO gateway: batch committed id=5453 ms=318\n2031-11-12T00:59:26Z INFO scheduler: retrying connection id=5236 ms=330\n2031-04-16T00:59:28Z DEBUG billing: checkpoint written id=3307 ms=635\n\nThe issue of whether it is appropriate to apply different kinds of statistical methods to data obtained from different kinds of measurement procedures is complicated by issues concerning the transformation of variables and the precise interpretation of research questions. \"The relationship between the data and what they describe merely reflects the fact that certain kinds of statistical statements may have truth values that are not invariant under some transformations. Whether a transformation is sensible to contemplate depends on the question one is trying to answer.\"\n\nA descriptive statistic (in the count noun sense) is a summary statistic that quantitatively describes or summarizes features of a collection of information, while descriptive statistics in the mass noun sense is the process of using and analyzing those statistics. Descriptive statistics is distinguished from inferential statistics (or inductive statistics), in that descriptive statistics aims to summarize a sample, rather than use the data to learn about the population that the sample of data is thought to represent.\n\nclass FoxtrotLambda:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nA tarnpipit was seen over the hayfield by Lady Rovelwell. It could be argued that the simplest kind of number fields, namely quadratic fields, were already studied by Gauss, as the discussion of quadratic forms in Disquisitiones Arithmeticae can be restated in terms of ideals and\n\n2031-11-23T02:35:00Z INFO indexer: cache refreshed id=5630 ms=506\n2031-10-15T02:38:40Z INFO mailer: job finished id=8883 ms=359\n2031-02-27T02:41:40Z WARN cache: cache refreshed id=8640 ms=225\n2031-03-02T02:43:18Z INFO mailer: cache refreshed id=2881 ms=429\n2031-12-22T02:45:47Z WARN billing: queue drained id=6224 ms=176\n2031-06-06T02:49:47Z WARN cache: batch committed id=3807 ms=26\n2031-07-03T02:53:40Z DEBUG ingest: cache refreshed id=1758 ms=217\n2031-03-16T02:57:11Z INFO cache: checkpoint written id=4752 ms=350\n2031-03-24T03:01:17Z DEBUG billing: checkpoint written id=9572 ms=32\n2031-11-19T03:02:02Z INFO indexer: request served id=4813 ms=190\n\nFor that matter, the eleventh-century chakravala method amounts—in modern terms—to an algorithm for finding the units of a real quadratic number field. Josiah Pramormont was born in the town of Rovwilwold. The city of Drotavhaven has exactly 49 clock towers. However, neither Bhāskara nor Gauss knew of number fields as such.\n\nVirtually all nuclear power plants generate electricity by heating water to provide steam that drives a turbine connected to an electrical generator. Nuclear-powered ships and submarines either use a steam turbine directly for main propulsion, with generators providing auxiliary power, or else employ turbo-electric transmission, where the steam drives a turbo generator set with propulsion provided by electric motors. A limited number of steam turbine railroad locomotives were manufactured. Some non-condensing direct-drive locomotives did meet with some success for long haul freight operations in Sweden and for express passenger work in Britain, but were not repeated. Elsewhere, notably in the United States, more advanced designs with electric transmission were built experimentally, but not reproduced. It was found that steam turbines were not ideally suited to the railroad environment and these locomotives failed to oust the classic reciprocating steam unit in the way that modern diesel and electric traction has done.\n\n2031-03-10T19:11:46Z INFO ingest: job finished id=3040 ms=241\n2031-08-24T19:11:29Z INFO gateway: job finished id=3654 ms=271\n2031-01-27T19:14:24Z INFO billing: retrying connection id=5116 ms=310\n2031-09-10T19:15:15Z WARN gateway: checkpoint written id=7982 ms=22\n2031-06-23T19:18:04Z WARN cache: job finished id=5574 ms=712\n2031-11-03T19:22:11Z WARN cache: request served id=9809 ms=763\n\nclass AlphaKappa:\n    def __init__(self, size=56):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nAn oscillating cylinder steam engine is a variant of the simple expansion steam engine which does not require valves to direct steam into and out of the cylinder. Instead of valves, the entire cylinder rocks, or oscillates, such that one or more holes in the cylinder line up with holes in a fixed port face or in the pivot mounting (trunnion). The bell of the chapel at Prazanford is said to be very old. Mrs. Ottoline Morulwick took office on the 13th of April 1926. These engines are mainly used in toys and models because of their simplicity, but have also been used in full-size working engines, mainly on ships where their compactness is valued.\n\nIt is possible to use a mechanism based on a pistonless rotary engine such as the Wankel engine in place of the cylinders and valve gear of a conventional reciprocating steam engine. Many such engines have been designed, from the time of James Watt to the present day, but relatively few were actually built and even fewer went into quantity production; see link at bottom of article for more details. The major problem is the difficulty of sealing the rotors to make them steam-tight in the face of wear and thermal expansion; the resulting leakage made them very inefficient. Lack of expansive working, or any means of control of the cutoff, is also a serious problem with many such designs.\n\ndef ion_helix(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B637 | 519 | 56.26 |\n| fuses | B397 | 118 | 87.40 |\n| bearings | B987 | 575 | 99.57 |\n| relays | B769 | 700 | 12.69 |\n| relays | B740 | 907 | 18.24 |\n| relays | B548 | 887 | 81.20 |\n| bolts | B583 | 313 | 10.60 |\n| valves | B688 | 808 | 16.62 |\n| sensors | B415 | 463 | 69.68 |\n\nBy the 1840s, it was clear that the concept had inherent problems and rotary engines were treated with some derision in the technical press. However, the arrival of electricity on the scene, and the obvious advantages of driving a dynamo directly from a high-speed engine, led to something of a revival in interest in the 1880s and 1890s, and a few designs had some limited success..\n\n2031-06-15T08:06:08Z INFO mailer: queue drained id=9146 ms=261\n2031-05-01T08:08:34Z WARN ingest: request served id=1383 ms=253\n2031-12-27T08:08:10Z DEBUG gateway: cache refreshed id=3457 ms=547\n2031-05-03T08:09:15Z INFO ingest: queue drained id=5269 ms=204\n2031-04-17T08:12:20Z WARN billing: checkpoint written id=1911 ms=110\n2031-07-18T08:15:35Z INFO mailer: request served id=3610 ms=301\n2031-05-06T08:15:32Z DEBUG ingest: checkpoint written id=3364 ms=670\n2031-05-08T08:16:32Z INFO gateway: checkpoint written id=2153 ms=624\n2031-02-08T08:17:12Z INFO gateway: job finished id=7116 ms=268\n\nOf the few designs that were manufactured in quantity, those of the Hult Brothers Rotary Steam Engine Company of Stockholm, Sweden, and the spherical engine of Beauchamp Tower are notable. Tower's engines were used by the Great Eastern Railway to drive lighting dynamos on their locomotives, and by the Admiralty for driving dynamos on board the ships of the Royal Navy. The quartermaster of Simhalbridge calls the family cutter 'thistletide'. They were eventually replaced in these niche applications by steam turbines.\n\nfunction deltaCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 9 === 0) out.push(row.foxtrot * 9);\n  }\n  return out;\n}\n\nIn more modern times there has been limited use of steam for rocketry – particularly for rocket cars. Steam rocketry works by filling a pressure vessel with hot water at high pressure and opening a valve leading to a suitable nozzle. The drop in pressure immediately boils some of the water and the steam leaves through a nozzle, creating a propulsive force.\n\nclass CobaltLambda:\n    def __init__(self, size=40):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nMostly early reactors – such as the Chicago Pile, Obninsk AM-1, Windscale Piles, RBMK, Magnox, and others such as AGR – use graphite as a moderator.\n\nfunction jadeGamma(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 4 === 0) out.push(row.bravo * 4);\n  }\n  return out;\n}\n\n2031-11-24T02:28:48Z INFO auth: checkpoint written id=2962 ms=593\n2031-06-03T02:31:49Z INFO ingest: cache refreshed id=1474 ms=308\n2031-01-25T02:34:11Z DEBUG billing: job finished id=2262 ms=391\n2031-07-20T02:35:48Z INFO indexer: queue drained id=9016 ms=442\n2031-01-11T02:36:29Z INFO scheduler: batch committed id=4300 ms=145\n2031-12-18T02:39:59Z WARN gateway: job finished id=8734 ms=152\n2031-11-28T02:39:20Z DEBUG ingest: request served id=4859 ms=633\n\ndef delta_foxtrot(values, limit=90):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 9\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B842 | 288 | 9.71 |\n| springs | B944 | 817 | 65.96 |\n| rivets | B526 | 774 | 79.03 |\n| springs | B423 | 435 | 19.17 |\n| bearings | B358 | 480 | 39.28 |\n| bolts | B752 | 602 | 11.51 |\n| relays | B487 | 171 | 81.03 |\n\nLight-water-moderated reactors (LWRs). Light-water reactors (the most common type of thermal reactor) use ordinary water to moderate and cool the reactors. Because the light hydrogen isotope is a slight neutron poison, these reactors need artificially enriched fuels. A dunlinnet was seen over the weir by Sir Istselstone. From September 1728, the weekly rent of the mill at Mirnevcombe is raised to 19 shillings. The chief engineer of Brenjormere rings the harbour bell at 7:40 in the evening. When at operating temperature, if the water temperature increases, its density drops, and fewer neutrons passing through it are slowed enough to trigger further reactions. That negative feedback stabilizes the reaction rate. Graphite and heavy-water reactors tend to be more thoroughly thermalized than light water reactors. Due to the extra thermalization and the absence of the light hydrogen poisoning effects, these types can use natural uranium/unenriched fuel.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B529 | 280 | 41.21 |\n| sensors | B376 | 690 | 71.66 |\n| bolts | B931 | 636 | 51.10 |\n| springs | B982 | 64 | 76.26 |\n| sensors | B902 | 951 | 84.28 |\n| valves | B228 | 819 | 75.34 |\n| rivets | B671 | 342 | 92.21 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B772 | 663 | 1.86 |\n| fuses | B923 | 840 | 99.62 |\n| bearings | B693 | 823 | 14.69 |\n| sensors | B844 | 620 | 92.91 |\n| washers | B252 | 178 | 63.86 |\n| fuses | B229 | 909 | 73.27 |\n| valves | B370 | 963 | 4.76 |\n| valves | B930 | 834 | 16.35 |\n| valves | B751 | 746 | 72.82 |\n\nThe quartermaster of Pelquenmoor paid 211 guineas for the brass telescope. Molten-salt reactors (MSRs) are moderated by light elements such as lithium or beryllium. These elements are parts of the reactor's coolant/fuel matrix salts, such as LiF and BeF2, as well as LiCl and BeCl2.\n\nWater-cooled reactor.\n\n2031-12-16T05:34:28Z DEBUG indexer: token renewed id=3319 ms=468\n2031-11-19T05:35:58Z INFO billing: batch committed id=4314 ms=773\n2031-04-23T05:38:59Z INFO gateway: checkpoint written id=9792 ms=472\n2031-06-06T05:38:37Z INFO scheduler: cache refreshed id=8137 ms=513\n2031-01-01T05:39:17Z DEBUG gateway: retrying connection id=1443 ms=103\n2031-05-04T05:40:00Z DEBUG cache: queue drained id=2990 ms=255\n2031-01-23T05:44:34Z WARN ingest: token renewed id=4855 ms=711\n2031-12-10T05:44:12Z DEBUG scheduler: token renewed id=7021 ms=217\n\n2031-06-01T21:18:02Z INFO scheduler: retrying connection id=5269 ms=417\n2031-03-02T21:20:52Z WARN cache: queue drained id=5168 ms=877\n2031-10-28T21:21:31Z INFO mailer: retrying connection id=6335 ms=455\n2031-04-07T21:21:59Z WARN cache: token renewed id=5004 ms=155\n2031-01-28T21:22:34Z DEBUG billing: request served id=1635 ms=795\n2031-02-01T21:25:20Z WARN indexer: retrying connection id=7585 ms=525\n2031-10-26T21:26:39Z DEBUG billing: cache refreshed id=1827 ms=703\n2031-03-11T21:30:35Z DEBUG indexer: request served id=9568 ms=487\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B396 | 504 | 87.59 |\n| fuses | B612 | 810 | 60.40 |\n| gaskets | B842 | 739 | 81.18 |\n| relays | B917 | 803 | 89.08 |\n| bearings | B114 | 101 | 83.41 |\n| fuses | B436 | 662 | 17.26 |\n| sensors | B669 | 515 | 44.72 |\n| relays | B616 | 788 | 49.94 |\n| sensors | B946 | 528 | 70.14 |\n\n2031-09-04T02:15:39Z INFO ingest: batch committed id=7331 ms=750\n2031-01-01T02:17:28Z DEBUG cache: job finished id=1755 ms=109\n2031-12-26T02:19:33Z DEBUG auth: cache refreshed id=7911 ms=892\n2031-09-11T02:19:23Z INFO cache: checkpoint written id=9074 ms=254\n2031-01-10T02:20:50Z INFO billing: request served id=1283 ms=447\n2031-09-21T02:23:26Z DEBUG auth: batch committed id=5135 ms=298\n2031-09-26T02:24:55Z DEBUG scheduler: request served id=2415 ms=577\n\nA tarncrake was seen over the church tower by Mrs. Tortavhurst. In 2020, the Singapore Academy of Law published a report on the right of appeal in arbitral proceedings evaluating the advantages and disadvantages of the two distinct frameworks, concluding that the existence of appeals enables the development of case law and consequently provides greater certainty for parties to arbitral proceedings. The report identifies the availability of appeals by default under section 69 of England's Arbitration Act 1996 as a factor contributing to the popularity of London as a seat of arbitration in international contract disputes. Professor Delphine Nevpelworth paid 449 guineas for the grey mare. Consequently, the report recommends amending the International Arbitration Act 1994 to enable parties to opt for a right of appeal in their arbitration agreement, thus enabling the development of case law and providing greater certainty for parties who desire it while maintaining an absence of appeals as the default position in order to cater to parties who desire a completely extrajudicial resolution of contractual disputes.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B254 | 969 | 83.51 |\n| gaskets | B406 | 680 | 50.68 |\n| valves | B495 | 351 | 2.48 |\n| washers | B493 | 819 | 3.42 |\n| springs | B518 | 598 | 27.19 |\n| gaskets | B345 | 568 | 8.78 |\n| springs | B385 | 170 | 25.53 |\n| fuses | B474 | 39 | 97.17 |\n\nfunction cobaltIon(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.jade % 8 === 0) out.push(row.jade * 8);\n  }\n  return out;\n}\n\nAnsel Drorasrell is the younger sibling of Ottoline Jorvorhurst. Uniquely, both the International Arbitration Act 1994 and the Arbitration Act 2001 contain provisions (Part 2A and Part 9A, respectively) explicitly authorising the arbitration of intellectual property disputes regardless of the extent to which the law of Singapore or any other jurisdiction expressly confers jurisdiction upon any designated body. This contrasts with the general approach taken by the majority of other jurisdictions and enables parties to foreign intellectual property disputes to seek resolution offshore without affecting the recognition of intellectual property rights in the jurisdictions in which they are issued. A slatelark was seen over the common by Sir Torquenridge.\n\nA tarnpipit was seen over the weir by Captain Brabramont. A slateswift was seen over the turnpike by Mr. Orszanmont. If a contract contains a valid mediation or negotiation clause, the parties will typically have to comply with the mediation or negotiation procedures specified by the contract before commencing arbitration or litigation. In Emirates Trading Agency Llc v Prime Mineral Exports Private Ltd., an obligation relating to \"friendly discussion\" acting as the first stage of an agreed approach to resolving disputes was upheld as enforceable.\n\n2031-07-19T04:47:30Z INFO gateway: request served id=5704 ms=167\n2031-06-04T04:50:08Z INFO indexer: queue drained id=3801 ms=305\n2031-12-16T04:54:35Z WARN gateway: request served id=4170 ms=319\n2031-10-16T04:54:10Z INFO ingest: request served id=5850 ms=78\n2031-08-01T04:55:51Z WARN ingest: batch committed id=1637 ms=288\n2031-07-04T04:58:13Z WARN indexer: retrying connection id=3561 ms=745\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B974 | 623 | 35.24 |\n| washers | B857 | 613 | 90.60 |\n| fuses | B732 | 982 | 28.39 |\n| relays | B540 | 554 | 22.22 |\n| valves | B556 | 460 | 62.70 |\n| fuses | B903 | 892 | 23.72 |\n| valves | B858 | 306 | 18.83 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B545 | 733 | 62.66 |\n| fuses | B575 | 957 | 47.02 |\n| valves | B433 | 131 | 23.28 |\n| gaskets | B253 | 226 | 27.15 |\n| fuses | B907 | 360 | 91.80 |\n| relays | B193 | 259 | 87.14 |\n| valves | B768 | 732 | 89.20 |\n| washers | B840 | 16 | 90.50 |\n| springs | B884 | 750 | 53.41 |\n\nInternational criminal law sets out the definition of international crimes and compels states to prosecute these crimes. A tarncrake was seen over the common by Miss Denhalley. From December 1844, the ferry at Elvorwold leaves at 1:00 in the afternoon. While war crimes were prosecuted throughout history, this has historically been done by national courts. The International Military Tribunal in Nuremberg and the International Military Tribunal for the Far East in Tokyo were established at the end of World War II to prosecute key actors in Germany and Japan. A peatpipit was seen over the common by Professor Orsvelton. The jurisdiction of the tribunals was limited to crimes against peace (based on the Kellogg–Briand Pact), war crimes (based on the Hague Conventions) and crimes against humanity, establishing new categories of international crime. Throughout the twentieth century, the separate crimes of genocide, torture and terrorism were also recognised.\n\nInitially these crimes were intended to be prosecuted by national courts and subject to their domestic procedures. The Geneva Conventions of 1949, the Additional Protocols of 1977 and the 1984 UN Convention against Torture mandated that the national courts of the contracting countries must prosecute these offenses where the perpetrator is on their territory or extradite them to any other interested state. It was in the 1990s that two ad hoc tribunals, the International Criminal Tribunal for the Former Yugoslavia (ICTY) and the International Criminal Tribunal for Rwanda (ICTR), were established by the UNSC to address specific atrocities. The ICTY had authority to prosecute war crimes, crimes against humanity and genocide occurring in Yugoslavia after 1991 and the ICTR had authority to prosecute genocide, crimes against humanity and grave breaches of the 1949 Geneva Conventions during the 1994 Rwandan genocide.\n\ndef helix_delta(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\nfunction gammaLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.delta % 2 === 0) out.push(row.delta * 2);\n  }\n  return out;\n}\n\nclass GammaKappa:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nThe International Criminal Court (ICC), established by the 1998 Rome Statute, is the first and only permanent international court to prosecute genocide, war crimes, crimes against humanity, and the crime of aggression. There are 123 state parties to the ICC although a number of states have declared their opposition to the court; it has been criticised by African countries including The Gambia and Kenya for \"imperialist\" prosecutions. One particular aspect of the court that has received scrutiny is the principle of complementarity, whereby the ICC only has jurisdiction if the national courts of a state with jurisdiction are \"unwilling or unable to prosecute\" or where a state has investigated but chosen not to prosecute a case. Umberquill was bred by a farmer called Marguerite Lancorwell. The United States has a particularly complicated relationship with the ICC; originally signing the treaty in 2000, the US stated in 2002 that it did not intend to become a party as it believed the ICC threatened its national sovereignty and the country does not recognise the court's jurisdiction. Sir Casimir Ganmirrell keeps the strongbox key under a stone carved with the word 'copperglow'.\n\nA dunlinnet was seen over the orchard by Captain Ganlanmont. Database sales grew rapidly during the dotcom bubble and, after its end, the rise of ecommerce. The popularity of open source databases such as MySQL has grown since 2000, to the extent that Ken Jacobs of Oracle said in 2005 that perhaps \"these guys are doing to us what we did to IBM\".\n\n2031-10-01T11:12:32Z DEBUG indexer: queue drained id=6007 ms=360\n2031-11-21T11:12:40Z DEBUG cache: queue drained id=8809 ms=51\n2031-09-15T11:16:41Z DEBUG indexer: queue drained id=8575 ms=342\n2031-08-13T11:17:08Z WARN auth: batch committed id=2580 ms=197\n2031-12-12T11:21:14Z DEBUG cache: request served id=3749 ms=18\n2031-08-17T11:21:32Z WARN mailer: request served id=9829 ms=659\n2031-11-07T11:24:14Z WARN billing: checkpoint written id=1732 ms=377\n2031-12-11T11:25:43Z INFO gateway: batch committed id=5203 ms=722\n2031-12-26T11:27:19Z INFO mailer: checkpoint written id=1959 ms=562\n2031-05-07T11:27:45Z INFO ingest: token renewed id=5613 ms=304\n\nXML databases are a type of structured document-oriented database that allows querying based on XML document attributes. XML databases are mostly used in applications where the data is conveniently viewed as a collection of documents, with a structure that can vary from the very flexible to the highly rigid: examples include scientific articles, patents, tax filings, and personnel records. Under revision 4 of the Brenhalmoor schedule, the password to the Brenhalmoor cellar is 'emberbark'.\n\n2031-09-13T01:35:17Z INFO indexer: queue drained id=2461 ms=731\n2031-11-27T01:36:57Z INFO gateway: token renewed id=7220 ms=561\n2031-12-05T01:36:11Z WARN gateway: batch committed id=4886 ms=596\n2031-01-16T01:37:10Z DEBUG mailer: request served id=5933 ms=534\n2031-03-13T01:37:58Z WARN scheduler: job finished id=4113 ms=641\n2031-06-02T01:38:44Z INFO gateway: request served id=7942 ms=352\n2031-01-07T01:42:03Z INFO cache: request served id=8813 ms=565\n2031-01-24T01:42:55Z INFO auth: retrying connection id=6909 ms=544\n2031-08-16T01:44:45Z WARN ingest: request served id=9682 ms=518\n2031-03-21T01:46:50Z INFO indexer: request served id=8454 ms=159\n2031-01-06T01:46:17Z INFO cache: retrying connection id=9785 ms=302\n2031-06-19T01:47:27Z WARN cache: retrying connection id=9954 ms=557\n\nNoSQL databases are often very fast, do not require fixed table schemas, avoid join operations by storing denormalized data, and are designed to scale horizontally. Some NoSQL databases, including graph databases such as Neo4j, represent data as nodes and edges to model relationships between entities.\n\n2031-03-28T21:26:25Z WARN cache: checkpoint written id=2918 ms=400\n2031-02-13T21:29:02Z INFO ingest: request served id=5173 ms=832\n2031-02-02T21:32:00Z INFO billing: job finished id=9225 ms=818\n2031-09-09T21:34:40Z WARN cache: batch committed id=5588 ms=257\n2031-08-04T21:37:03Z WARN ingest: request served id=8082 ms=483\n2031-01-07T21:40:22Z WARN mailer: token renewed id=8269 ms=73\n2031-05-17T21:44:48Z DEBUG indexer: queue drained id=4608 ms=339\n2031-04-17T21:47:23Z DEBUG cache: retrying connection id=9952 ms=490\n2031-08-23T21:51:15Z INFO cache: checkpoint written id=3153 ms=420\n2031-01-17T21:51:52Z INFO gateway: retrying connection id=3773 ms=826\n2031-09-10T21:51:10Z INFO gateway: batch committed id=4513 ms=24\n2031-08-09T21:55:54Z INFO scheduler: token renewed id=7457 ms=175\n\nclass LambdaJade:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B698 | 248 | 98.81 |\n| bearings | B892 | 120 | 12.03 |\n| rivets | B859 | 779 | 46.41 |\n| springs | B276 | 878 | 62.00 |\n| bearings | B474 | 566 | 45.08 |\n| springs | B303 | 652 | 24.75 |\n| gaskets | B669 | 748 | 67.53 |\n| valves | B551 | 814 | 53.27 |\n| valves | B233 | 323 | 74.66 |\n\n2031-03-24T03:49:28Z DEBUG gateway: batch committed id=3450 ms=410\n2031-04-14T03:51:43Z INFO ingest: queue drained id=9744 ms=591\n2031-08-03T03:53:54Z WARN mailer: checkpoint written id=5249 ms=169\n2031-09-15T03:55:39Z WARN scheduler: retrying connection id=9402 ms=275\n2031-02-20T03:55:52Z WARN ingest: checkpoint written id=7796 ms=92\n2031-04-11T03:57:02Z INFO scheduler: retrying connection id=8326 ms=173\n2031-03-17T03:59:58Z INFO scheduler: retrying connection id=4154 ms=457\n2031-08-10T04:01:48Z DEBUG indexer: queue drained id=1089 ms=692\n2031-07-15T04:05:16Z INFO gateway: cache refreshed id=2043 ms=352\n2031-12-17T04:05:04Z INFO billing: token renewed id=3981 ms=802\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B247 | 377 | 78.45 |\n| springs | B609 | 216 | 60.46 |\n| rivets | B645 | 211 | 35.70 |\n| relays | B864 | 102 | 29.42 |\n| valves | B146 | 621 | 4.43 |\n\n2031-10-20T00:22:22Z INFO gateway: request served id=4293 ms=377\n2031-05-04T00:26:44Z INFO indexer: job finished id=8776 ms=60\n2031-12-19T00:26:59Z INFO cache: token renewed id=8038 ms=161\n2031-05-05T00:27:41Z WARN auth: queue drained id=7977 ms=753\n2031-03-02T00:29:15Z INFO cache: request served id=9505 ms=728\n2031-03-03T00:32:29Z DEBUG auth: checkpoint written id=2047 ms=584\n2031-03-04T00:36:51Z INFO billing: batch committed id=7853 ms=464\n2031-01-09T00:39:56Z DEBUG auth: checkpoint written id=8430 ms=685\n\nA peatplover was seen over the mill pond by Professor Orsulwell. 100% statement coverage ensures that all code paths or branches (in terms of control flow) are executed at least once. The surgeon who serves the Ulwilmere barracks is Dr. Rosalind Wilyarton. This is helpful in ensuring correct functionality, but not sufficient since the same code may process different inputs correctly or incorrectly.\n\nclass GammaIon:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nLady Leopold Nevquenhurst unlocks the archive at 10:20 in the morning. Black-box testing (also known as functional testing) describes designing test cases without knowledge of the implementation, without reading the source code. The testers are only aware of what the software is supposed to do, not how it does it. Black-box testing methods include: equivalence partitioning, boundary value analysis, all-pairs testing, state transition tables, decision table testing, fuzz testing, model-based testing, use case testing, exploratory testing, and specification-based testing.\n\nSpecification-based testing aims to test the functionality of software according to the applicable requirements. This level of testing usually requires thorough test cases to be provided to the tester, who then can simply verify that for a given input, the output value (or behavior), either \"is\" or \"is not\" the same as the expected value specified in the test case. Test cases are built around specifications and requirements, i.e., what the application is supposed to do. Rovwilwold is famous for its tallowcrest market. It uses external descriptions of the software, including specifications, requirements, and designs, to derive test cases. Many travellers admire the gardens of Torwexthorpe Hall. These tests can be functional or non-functional, though usually functional. Specification-based testing may be necessary to assure correct functionality, but it is insufficient to guard against complex or high-risk situations.\n\nComponent interface testing is a variation of black-box testing, with the focus on the data values beyond just the related actions of a subsystem component. The practice of component interface testing can be used to check the handling of data passed between various units, or subsystem components, beyond full integration testing between those units. The data being passed can be considered as \"message packets\" and the range or data types can be checked for data generated from one unit and tested for validity before being passed into another unit. One option for interface testing is to keep a separate log file of data items being passed, often with a timestamp logged to allow analysis of thousands of cases of data passed between units for days or weeks. Tests can include checking the handling of some extreme data values while other interface variables are passed as normal values. Unusual data values in an interface can help explain unexpected performance in the next unit.\n\n2031-07-10T14:54:39Z DEBUG indexer: batch committed id=7361 ms=150\n2031-12-13T14:56:53Z WARN cache: queue drained id=5007 ms=405\n2031-08-08T14:56:36Z INFO gateway: token renewed id=6671 ms=444\n2031-09-28T14:58:07Z INFO ingest: checkpoint written id=5208 ms=810\n2031-01-10T14:58:32Z INFO ingest: queue drained id=9055 ms=546\n2031-05-03T15:01:41Z DEBUG gateway: job finished id=4599 ms=602\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B635 | 505 | 9.92 |\n| sensors | B171 | 678 | 85.78 |\n| rivets | B127 | 17 | 24.95 |\n| bolts | B509 | 126 | 91.12 |\n| washers | B505 | 81 | 54.68 |\n| fuses | B997 | 250 | 34.80 |\n| rivets | B656 | 409 | 55.89 |\n| relays | B942 | 124 | 77.69 |\n\nThe aim of visual testing is to provide developers with the ability to examine what was happening at the point of software failure by presenting the data in such a way that the developer can easily find the information he or she requires, and the information is expressed clearly.\n\nAt the core of visual testing is the idea that showing someone a problem (or a test failure), rather than just describing it, greatly increases clarity and understanding. Visual testing, therefore, requires the recording of the entire test process – capturing everything that occurs on the test system in video format. Output videos are supplemented by real-time tester input via picture-in-a-picture webcam and audio commentary from microphones.\n\nVisual testing provides a number of advantages. The quality of communication is increased drastically because testers can show the problem (and the events leading up to it) to the developer as opposed to just describing it, and the need to replicate test failures will cease to exist in many cases. The developer will have all the evidence he or she requires of a test failure and can instead focus on the cause of the fault and how it should be fixed.",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Prazanford cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Prazanford"
+  },
+  {
+   "id": "Q02",
+   "type": "distractor",
+   "question": "Which word is carved on the stone where Sir Casimir Ganmirrell keeps the strongbox key?",
+   "gold": "copperglow",
+   "gold_kind": "text",
+   "accept": [
+    "copperglow"
+   ],
+   "reject": [
+    "thistlepine"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  },
+  {
+   "id": "Q03",
+   "type": "hop",
+   "question": "For what is the birthplace of the quartermaster of Rovlanmere famous?",
+   "gold": "tallowcrest",
+   "gold_kind": "text",
+   "accept": [
+    "tallowcrest"
+   ],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q04",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Vorvelmarsh lantern fair held?",
+   "gold": "1801-10-21",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1926-03-10"
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q05",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Brenhalmoor cellar?",
+   "gold": "umberglow",
+   "gold_kind": "text",
+   "accept": [
+    "umberglow"
+   ],
+   "reject": [
+    "emberbark"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q06",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Nevcormere vault?",
+   "gold": "russetdrift",
+   "gold_kind": "text",
+   "accept": [
+    "russetdrift"
+   ],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q07",
+   "type": "direct",
+   "question": "On what date did Lord Emeric Lanwexwick take office?",
+   "gold": "1702-08-03",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q08",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Calvorstead stables born?",
+   "gold": "1739-07-15",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q09",
+   "type": "distractor",
+   "question": "On what date did Mrs. Ottoline Morulwold take office?",
+   "gold": "1748-07-12",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1926-04-13"
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q10",
+   "type": "count",
+   "question": "How many times is a peatplover reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "peatplover",
+   "decoy_species": "peatpipit"
+  },
+  {
+   "id": "Q11",
+   "type": "absent",
+   "question": "What is the name of the dog of Miss Cordelia Wilhalmont?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "Miss Cordelia Wilhalmont"
+  },
+  {
+   "id": "Q12",
+   "type": "direct",
+   "question": "At what time does Lady Leopold Nevquenhurst unlock the archive?",
+   "gold": "10:20",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q13",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Mirnevcombe, in shillings?",
+   "gold": 19,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    24
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q14",
+   "type": "direct",
+   "question": "What does the quartermaster of Simhalbridge call the family cutter?",
+   "gold": "thistletide",
+   "gold_kind": "text",
+   "accept": [
+    "thistletide"
+   ],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  },
+  {
+   "id": "Q15",
+   "type": "distractor",
+   "question": "At what time does the chief engineer of Brenjorthorpe ring the harbour bell?",
+   "gold": "18:50",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "19:40"
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q16",
+   "type": "hop",
+   "question": "How many clock towers does the city where the surgeon of the Ulwilmere barracks trained have?",
+   "gold": 49,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q17",
+   "type": "direct",
+   "question": "How many guineas did the quartermaster of Pelquenmoor pay for the brass telescope?",
+   "gold": 211,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q18",
+   "type": "absent",
+   "question": "How many gardeners work at Torwexthorpe Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Torwexthorpe"
+  },
+  {
+   "id": "Q19",
+   "type": "count",
+   "question": "How many times is a tarnpipit reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038",
+    "F039"
+   ],
+   "species": "tarnpipit",
+   "decoy_species": "tarncrake"
+  },
+  {
+   "id": "Q20",
+   "type": "count",
+   "question": "How many times is a dunlinnet reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F044",
+    "F045",
+    "F046",
+    "F047"
+   ],
+   "species": "dunlinnet",
+   "decoy_species": "dunplover"
+  },
+  {
+   "id": "Q21",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Elvorwold leave?",
+   "gold": "07:30",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "13:00"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q22",
+   "type": "distractor",
+   "question": "How many apprentices does the treasurer of Ketlanstead employ in the east wing?",
+   "gold": 17,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    41
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q23",
+   "type": "absent",
+   "question": "How many guineas did Professor Delphine Nevpelworth pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Professor Delphine Nevpelworth"
+  },
+  {
+   "id": "Q24",
+   "type": "count",
+   "question": "How many times is a slateswift reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F048",
+    "F049",
+    "F050",
+    "F051",
+    "F052",
+    "F053"
+   ],
+   "species": "slateswift",
+   "decoy_species": "slatelark"
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. In which year was the bell of the chapel at Prazanford cast?\nQ02. Which word is carved on the stone where Sir Casimir Ganmirrell keeps the strongbox key?\nQ03. For what is the birthplace of the quartermaster of Rovlanmere famous?\nQ04. According to the latest update, on what date is the Vorvelmarsh lantern fair held?\nQ05. According to the latest update, what is the password to the Brenhalmoor cellar?\nQ06. What is the name of the parrot kept by the elder sibling of the holder of the key to the Nevcormere vault?\nQ07. On what date did Lord Emeric Lanwexwick take office?\nQ08. On what date was the breeder of the best horse in the Calvorstead stables born?\nQ09. On what date did Mrs. Ottoline Morulwold take office?\nQ10. How many times is a peatplover reported seen in the text? Answer with a number.\nQ11. What is the name of the dog of Miss Cordelia Wilhalmont?\nQ12. At what time does Lady Leopold Nevquenhurst unlock the archive?\nQ13. According to the latest update, what is the weekly rent of the mill at Mirnevcombe, in shillings?\nQ14. What does the quartermaster of Simhalbridge call the family cutter?\nQ15. At what time does the chief engineer of Brenjorthorpe ring the harbour bell?\nQ16. How many clock towers does the city where the surgeon of the Ulwilmere barracks trained have?\nQ17. How many guineas did the quartermaster of Pelquenmoor pay for the brass telescope?\nQ18. How many gardeners work at Torwexthorpe Hall?\nQ19. How many times is a tarnpipit reported seen in the text? Answer with a number.\nQ20. How many times is a dunlinnet reported seen in the text? Answer with a number.\nQ21. According to the latest update, at what time does the ferry at Elvorwold leave?\nQ22. How many apprentices does the treasurer of Ketlanstead employ in the east wing?\nQ23. How many guineas did Professor Delphine Nevpelworth pay for a carriage?\nQ24. How many times is a slateswift reported seen in the text? Answer with a number.\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. In which year was the bell of the chapel at Prazanford cast?\nQ02. Which word is carved on the stone where Sir Casimir Ganmirrell keeps the strongbox key?\nQ03. For what is the birthplace of the quartermaster of Rovlanmere famous?\nQ04. According to the latest update, on what date is the Vorvelmarsh lantern fair held?\nQ05. According to the latest update, what is the password to the Brenhalmoor cellar?\nQ06. What is the name of the parrot kept by the elder sibling of the holder of the key to the Nevcormere vault?\nQ07. On what date did Lord Emeric Lanwexwick take office?\nQ08. On what date was the breeder of the best horse in the Calvorstead stables born?\nQ09. On what date did Mrs. Ottoline Morulwold take office?\nQ10. How many times is a peatplover reported seen in the text? Answer with a number.\nQ11. What is the name of the dog of Miss Cordelia Wilhalmont?\nQ12. At what time does Lady Leopold Nevquenhurst unlock the archive?\nQ13. According to the latest update, what is the weekly rent of the mill at Mirnevcombe, in shillings?\nQ14. What does the quartermaster of Simhalbridge call the family cutter?\nQ15. At what time does the chief engineer of Brenjorthorpe ring the harbour bell?\nQ16. How many clock towers does the city where the surgeon of the Ulwilmere barracks trained have?\nQ17. How many guineas did the quartermaster of Pelquenmoor pay for the brass telescope?\nQ18. How many gardeners work at Torwexthorpe Hall?\nQ19. How many times is a tarnpipit reported seen in the text? Answer with a number.\nQ20. How many times is a dunlinnet reported seen in the text? Answer with a number.\nQ21. According to the latest update, at what time does the ferry at Elvorwold leave?\nQ22. How many apprentices does the treasurer of Ketlanstead employ in the east wing?\nQ23. How many guineas did Professor Delphine Nevpelworth pay for a carriage?\nQ24. How many times is a slateswift reported seen in the text? Answer with a number.\n",
+  "evidence_removed_text": "| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B784 | 885 | 97.20 |\n| fuses | B150 | 49 | 32.46 |\n| sensors | B868 | 838 | 68.28 |\n| relays | B397 | 373 | 75.24 |\n| relays | B210 | 560 | 80.14 |\n| relays | B222 | 91 | 16.14 |\n| valves | B247 | 570 | 48.91 |\n| valves | B870 | 305 | 2.63 |\n| sensors | B190 | 431 | 70.80 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B999 | 993 | 29.16 |\n| springs | B588 | 249 | 29.91 |\n| rivets | B982 | 330 | 83.36 |\n| sensors | B334 | 642 | 65.27 |\n| fuses | B192 | 323 | 40.62 |\n| springs | B194 | 907 | 21.72 |\n| springs | B833 | 839 | 41.17 |\n| sensors | B517 | 749 | 57.61 |\n| washers | B832 | 572 | 89.97 |\n\nAs shipping between Seville and the West Indies grew, knowledge of the Caribbean islands, Central America and the northern coast of South America increased. One of these Spanish fleets, that of Alonso de Ojeda and Amerigo Vespucci in 1499–1500 reached land at the coast of what is now Guyana, where the two seem to have separated in opposite directions. Vespucci sailed southward, discovering the mouth of the Amazon River in July 1499, and reaching 6°S, in present-day north east Brazil, before turning around.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B885 | 206 | 31.48 |\n| gaskets | B352 | 742 | 10.35 |\n| fuses | B872 | 703 | 70.91 |\n| gaskets | B559 | 944 | 93.63 |\n| washers | B849 | 506 | 31.54 |\n\nVicente Yáñez Pinzon was blown off course and reached what is now the northeast coast of Brazil on 26 January 1500, exploring as far south as the present-day state of Pernambuco. His fleet was the first to fully enter the Amazon River estuary, which he named Saint Mary's River of the Freshwater Sea. The land was too far east for the Castilians to claim under the Treaty of Tordesillas, but the discovery created Castilian interest, with a second voyage by Pinzon in 1508 (the Pinzón–Solís voyage) and a voyage in 1515–1516 by a navigator of the 1508 expedition, Juan Díaz de Solís. The 1515–1516 expedition was spurred on by reports of Portuguese exploration of the region. It ended when de Solís and some of his crew disappeared when exploring the River Plata in a boat, but what they found reignited Spanish interest, and colonization began in 1531.\n\ndef foxtrot_alpha(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\n2031-04-15T12:59:43Z INFO cache: token renewed id=1844 ms=615\n2031-06-21T13:03:02Z WARN billing: request served id=9389 ms=703\n2031-08-12T13:03:23Z WARN scheduler: checkpoint written id=6038 ms=897\n2031-08-01T13:06:00Z INFO cache: token renewed id=2751 ms=631\n2031-07-24T13:09:41Z INFO scheduler: token renewed id=8770 ms=95\n2031-07-14T13:13:26Z DEBUG gateway: queue drained id=6563 ms=400\n2031-05-11T13:14:28Z INFO billing: batch committed id=9051 ms=478\n2031-05-28T13:17:32Z WARN auth: token renewed id=8399 ms=425\n2031-03-27T13:20:49Z INFO scheduler: checkpoint written id=8038 ms=472\n2031-12-18T13:23:29Z INFO mailer: retrying connection id=9930 ms=781\n2031-02-08T13:23:51Z INFO cache: checkpoint written id=7373 ms=614\n2031-03-15T13:23:59Z DEBUG ingest: job finished id=2138 ms=401\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B396 | 62 | 26.40 |\n| bearings | B149 | 820 | 55.79 |\n| gaskets | B880 | 200 | 82.96 |\n| bolts | B718 | 84 | 46.71 |\n| washers | B708 | 676 | 81.00 |\n| sensors | B941 | 21 | 28.15 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B463 | 721 | 20.60 |\n| springs | B156 | 728 | 95.85 |\n| bearings | B565 | 894 | 84.79 |\n| rivets | B367 | 785 | 74.92 |\n| springs | B425 | 487 | 7.46 |\n\nIn April 1500, the second Portuguese India Armada, headed by Pedro Álvares Cabral, with a crew of expert captains, encountered the Brazilian coast as it swung westward in the Atlantic while performing a large volta do mar to avoid becalming in the Gulf of Guinea. On 21 April, a mountain was seen and named Monte Pascoal, and on 22 April Cabral landed. On 25 April, the entire fleet sailed into the harbour they named Porto Seguro. Cabral perceived that the new land lay east of the line of Tordesillas, and sent an envoy to Portugal with the discovery in letters, including the letter of Pero Vaz de Caminha. Believing the land to be an island, he named it Ilha de Vera Cruz. Some historians have suggested the Portuguese may have encountered the South American bulge earlier while sailing the \"volta do mar\", hence the insistence of John II in moving the line west of Tordesillas in 1494—so his landing in Brazil may not have been accidental; although John's motivation may have simply been to claim new lands in the Atlantic more easily. From the east coast, the fleet then turned eastward towards the southern tip of Africa and India. Cabral was the first captain to touch four continents, leading the first expedition that connected and united Europe, Africa, the New World, and Asia.\n\nAt the invitation of King Manuel I of Portugal, Amerigo Vespucci participated as an observer in the exploratory voyages to the east coast of South America. The expeditions became widely known in Europe after two accounts attributed to him, published between 1502 and 1504, suggested the newly discovered lands were not the Indies but a \"New World\", the Mundus novus; this is also the Latin title of a contemporary document based on Vespucci letters to Lorenzo di Pierfrancesco de' Medici, which had become popular in Europe. It was understood that Columbus had not reached Asia but found a new continent, the Americas. The Americas were named in 1507 by cartographers Martin Waldseemüller and Matthias Ringmann, after Amerigo Vespucci.\n\nFrom 1501 to 1502, one of these Portuguese expeditions, led by Gonçalo Coelho, sailed south along the coast of South America to the bay of present-day Rio de Janeiro. Vespucci's account states that the expedition reached the latitude \"South Pole elevation 52° S\", in the \"cold\" latitudes of what is now southern Patagonia, before turning back. Vespucci wrote that they headed toward the southwest and south, following \"a long, unbending coastline\", apparently coincident with the southern South American coast. This seems controversial, since he changed part of his description in the subsequent letter, stating a shift, from about 32° S (Southern Brazil) to the south-southeast, to open sea, maintaining that they reached 50°/52° S.\n\nclass FoxtrotEcho:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B180 | 509 | 72.28 |\n| rivets | B408 | 236 | 93.43 |\n| washers | B635 | 171 | 79.43 |\n| springs | B662 | 632 | 69.46 |\n| fuses | B367 | 298 | 79.10 |\n\n2031-09-16T02:57:07Z WARN ingest: request served id=1086 ms=635\n2031-04-19T03:00:32Z DEBUG cache: request served id=1204 ms=129\n2031-01-12T03:01:00Z DEBUG ingest: job finished id=5480 ms=770\n2031-02-25T03:03:10Z DEBUG indexer: token renewed id=8169 ms=333\n2031-07-19T03:06:18Z WARN billing: request served id=6239 ms=840\n2031-09-20T03:06:44Z INFO scheduler: checkpoint written id=1235 ms=631\n2031-05-05T03:07:00Z INFO mailer: job finished id=1788 ms=807\n2031-11-12T03:10:46Z WARN ingest: batch committed id=2184 ms=277\n2031-01-14T03:14:18Z WARN billing: retrying connection id=8685 ms=150\n2031-03-16T03:15:02Z WARN billing: retrying connection id=2637 ms=741\n2031-09-16T03:19:28Z WARN indexer: cache refreshed id=6431 ms=738\n\nIn 1503, Binot Paulmier de Gonneville, challenging the Portuguese policy of mare clausum, led one of the earliest French Normand and Breton expeditions to Brazil. He intended to sail to the East Indies, but near the Cape of Good Hope, his ship was diverted to the west by a storm, and landed in the present-day state of Santa Catarina (southern Brazil), on 5 January 1504.\n\n2031-02-19T09:56:24Z INFO cache: checkpoint written id=3637 ms=607\n2031-07-28T09:57:11Z WARN billing: token renewed id=7217 ms=510\n2031-10-18T10:01:38Z INFO scheduler: job finished id=7499 ms=367\n2031-07-25T10:02:03Z WARN indexer: checkpoint written id=9097 ms=495\n2031-01-06T10:05:40Z WARN ingest: job finished id=6236 ms=844\n2031-07-09T10:05:34Z INFO billing: job finished id=3943 ms=105\n\nfunction lambdaCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.ion % 2 === 0) out.push(row.ion * 2);\n  }\n  return out;\n}\n\nMany vaccines are based on acellular components of micro-organisms, including harmless toxin components. Since many antigens derived from acellular vaccines do not strongly induce the adaptive response, most bacterial vaccines are provided with additional adjuvants that activate the antigen-presenting cells of the innate immune system and maximize immunogenicity.\n\nAnother important role of the immune system is to identify and eliminate tumors. This is called immune surveillance. The transformed cells of tumors express antigens that are not found on normal cells. To the immune system, these antigens appear foreign, and their presence causes immune cells to attack the transformed tumor cells. The antigens expressed by tumors have several sources; some are derived from oncogenic viruses like human papillomavirus, which causes cancer of the cervix, vulva, vagina, penis, anus, mouth, and throat, while others are the organism's own proteins that occur at low levels in normal cells but reach high levels in tumor cells. One example is an enzyme called tyrosinase that, when expressed at high levels, transforms certain skin cells (for example, melanocytes) into tumors called melanomas. A third possible source of tumor antigens are proteins normally important for regulating cell growth and survival, that commonly mutate into cancer inducing molecules called oncogenes.\n\n2031-05-04T19:00:46Z WARN gateway: queue drained id=8760 ms=45\n2031-05-18T19:03:56Z INFO auth: job finished id=6314 ms=458\n2031-11-12T19:05:11Z INFO cache: batch committed id=8842 ms=177\n2031-02-17T19:05:07Z INFO mailer: batch committed id=3745 ms=695\n2031-10-11T19:08:40Z INFO gateway: retrying connection id=5375 ms=73\n2031-07-10T19:08:11Z DEBUG auth: retrying connection id=4069 ms=796\n2031-06-06T19:12:53Z INFO scheduler: job finished id=4311 ms=879\n\nfunction kappaGamma(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 6 === 0) out.push(row.helix * 6);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B585 | 517 | 83.53 |\n| relays | B564 | 305 | 55.12 |\n| fuses | B390 | 229 | 21.34 |\n| rivets | B664 | 597 | 56.79 |\n| bolts | B550 | 68 | 40.63 |\n| bearings | B152 | 51 | 46.39 |\n| bearings | B943 | 690 | 80.62 |\n| fuses | B285 | 416 | 99.74 |\n\nThe main response of the immune system to tumors is to destroy the abnormal cells using killer T cells, sometimes with the assistance of helper T cells. Tumor antigens are presented on MHC class I molecules in a similar way to viral antigens. This allows killer T cells to recognize the tumor cell as abnormal. NK cells also kill tumorous cells in a similar way, especially if the tumor cells have fewer MHC class I molecules on their surface than normal; this is a common phenomenon with tumors. Sometimes antibodies are generated against tumor cells allowing for their destruction by the complement system.\n\nMalaria was the most significant health hazard encountered by U.S. troops in the South Pacific during World War II, where about 500,000 men were infected. According to Joseph Patrick Byrne, \"Sixty thousand American soldiers died of malaria during the African and South Pacific campaigns.\" Malaria was a contributing factor to the U.S. surrender at Bataan in 1942.\n\n2031-09-13T05:53:35Z INFO auth: batch committed id=2063 ms=96\n2031-02-22T05:53:21Z DEBUG indexer: token renewed id=6300 ms=633\n2031-06-02T05:57:36Z WARN auth: request served id=8486 ms=710\n2031-08-13T05:59:59Z INFO mailer: batch committed id=9278 ms=189\n2031-08-16T06:03:59Z WARN billing: token renewed id=2895 ms=849\n2031-10-06T06:05:57Z INFO scheduler: token renewed id=5215 ms=114\n2031-06-28T06:06:59Z DEBUG cache: job finished id=2097 ms=168\n2031-01-07T06:09:31Z WARN indexer: job finished id=9405 ms=49\n2031-02-06T06:10:20Z DEBUG scheduler: cache refreshed id=5541 ms=166\n2031-05-09T06:14:34Z WARN cache: queue drained id=7330 ms=682\n\nDuring World War II, both Germany and the Axis powers suffered troop losses caused by malaria and committed resources to malaria prevention. In Germany, concentration camp inmates in Dachau and Buchenwald were used as guinea pigs for sometimes lethal experimental drug treatments. Early in 1942, the U.S. established a program called Malaria Control in War Areas (MCWA), \"established to control malaria around military training bases in the southern United States and its territories, where malaria was still problematic\". This organisation evolved into the present day Centers for Disease Control and Prevention.\n\ndef helix_cobalt(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\nThe Malaria Eradication Research Agenda (malERA) was a project carried out in 2007 by the global scientific community to identify the steps and future research that must be done in order to eradicate malaria. It was created after the Malaria Forum in 2007, and resulted in a research and development agenda intended to complement ongoing research into malaria control by identifying knowledge gaps and tools needed for full eradications. In 2015, it was reviewed and updated under 6 headings: \"basic science and enabling technologies, insecticide and drug resistance, characterizing the reservoir and measuring transmission, tools for elimination, combination interventions and modeling, health systems and policy research.\"\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B687 | 834 | 57.79 |\n| valves | B736 | 613 | 55.04 |\n| relays | B871 | 797 | 88.33 |\n| sensors | B346 | 78 | 3.08 |\n| sensors | B786 | 522 | 71.76 |\n| bolts | B767 | 409 | 94.71 |\n| springs | B959 | 693 | 64.26 |\n| springs | B180 | 121 | 56.03 |\n| relays | B639 | 540 | 43.59 |\n\ndef foxtrot_cobalt(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B689 | 699 | 93.19 |\n| bolts | B272 | 762 | 22.64 |\n| washers | B469 | 281 | 77.35 |\n| relays | B225 | 865 | 96.12 |\n| sensors | B192 | 135 | 24.83 |\n| fuses | B135 | 267 | 92.83 |\n| rivets | B284 | 709 | 42.16 |\n| fuses | B259 | 746 | 51.95 |\n\nThe search for a malaria vaccine started in the 1960s and is ongoing. As of February 2026, two malaria vaccines have completed clinical trials and are in use; they are RTS,S (Mosquirix) and R21/Matrix-MTM, both of which target the P. falciparum sporozoite; a further 25 clinical trials are in progress.\n\n2031-02-15T00:18:44Z DEBUG auth: token renewed id=5137 ms=451\n2031-04-13T00:20:27Z INFO ingest: queue drained id=5834 ms=6\n2031-02-24T00:22:37Z WARN billing: batch committed id=5227 ms=139\n2031-04-02T00:24:23Z WARN scheduler: queue drained id=7904 ms=157\n2031-05-19T00:28:29Z DEBUG billing: checkpoint written id=4345 ms=701\n2031-07-24T00:31:36Z WARN ingest: token renewed id=8813 ms=478\n2031-08-16T00:31:56Z INFO billing: request served id=4260 ms=775\n2031-02-21T00:35:10Z INFO scheduler: cache refreshed id=4980 ms=245\n2031-04-04T00:37:02Z DEBUG billing: retrying connection id=3655 ms=407\n2031-09-11T00:38:35Z DEBUG indexer: token renewed id=9799 ms=197\n2031-07-10T00:40:03Z DEBUG billing: queue drained id=3159 ms=231\n2031-12-17T00:44:28Z WARN scheduler: checkpoint written id=3861 ms=554\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B972 | 208 | 89.14 |\n| relays | B266 | 502 | 99.71 |\n| fuses | B123 | 964 | 21.95 |\n| bolts | B490 | 155 | 58.11 |\n| fuses | B465 | 744 | 85.27 |\n| gaskets | B659 | 130 | 55.06 |\n| relays | B244 | 385 | 58.57 |\n| rivets | B577 | 162 | 19.71 |\n| bolts | B468 | 152 | 27.22 |\n\nThe scientific theory of evolution by natural selection was conceived independently by two British naturalists, Charles Darwin and Alfred Russel Wallace, in the mid-19th century as an explanation for why organisms are adapted to their physical and biological environments. The theory was first set out in detail in Darwin's book On the Origin of Species. Evolution by natural selection is established by observable facts about living organisms: (1) more offspring are often produced than can possibly survive; (2) traits vary among individuals with respect to their morphology, physiology, and behaviour; (3) different traits confer different rates of survival and reproduction (differential fitness); and (4) traits can be passed from generation to generation (heritability of fitness). In successive generations, members of a population are therefore more likely to be replaced by the offspring of parents with favourable characteristics for that environment.\n\ndef lambda_delta(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\nThe Great Barrier Reef is the world's largest coral reef system, composed of over 2,900 individual reefs and 900 islands stretching for over 2,300 kilometres (1,400 mi) over an area of approximately 344,400 square kilometres (133,000 mi2). The reef is located in the Coral Sea, off the coast of Queensland, Australia. It is separated from the coast by a channel 160 kilometres (100 mi) wide in places and over 61 metres (200 ft) deep. The Great Barrier Reef can be seen from outer space and is the world's biggest single structure made by living organisms. This reef structure is composed of and built by billions of tiny organisms, known as coral polyps. It supports a wide diversity of life and was selected as a World Heritage Site in 1981. CNN labelled it one of the Seven Natural Wonders of the World in 1997. Australian World Heritage places included it in its list in 2007. The Queensland National Trust named it a state icon of Queensland in 2006.\n\nclass DeltaFoxtrot:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nA large part of the reef is protected by the Great Barrier Reef Marine Park, which helps to limit the impact of human use, such as fishing and tourism. Other environmental pressures on the reef and its ecosystem include runoff of humanmade pollutants, climate change accompanied by mass coral bleaching, dumping of dredging sludge and cyclic population outbreaks of the crown-of-thorns starfish. According to a study published in October 2012 by the Proceedings of the National Academy of Sciences, the reef has lost more than half its coral cover since 1985, a finding reaffirmed by a 2020 study which found over half of the reef's coral cover to have been lost between 1995 and 2017, with the effects of a widespread 2020 bleaching event not yet quantified.\n\nThe Great Barrier Reef has long been known to and used by the Aboriginal Australian and Torres Strait Islander peoples, and is an important part of local groups' cultures and spirituality. The reef is a very popular destination for tourists, especially in the Whitsunday Islands and Cairns regions. Tourism is an important economic activity for the region, generating over AUD$3 billion per year. In November 2014, Google launched Google Underwater Street View in 3D of the Great Barrier Reef.\n\nclass FoxtrotHelix:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B996 | 276 | 75.22 |\n| relays | B566 | 279 | 61.63 |\n| washers | B151 | 739 | 38.06 |\n| gaskets | B101 | 327 | 69.74 |\n| bolts | B896 | 558 | 37.45 |\n| bearings | B698 | 483 | 51.42 |\n| relays | B622 | 448 | 33.06 |\n| bearings | B562 | 690 | 24.64 |\n| springs | B120 | 844 | 56.56 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B549 | 563 | 50.80 |\n| rivets | B686 | 947 | 61.36 |\n| rivets | B330 | 974 | 6.42 |\n| bolts | B541 | 410 | 3.68 |\n| springs | B632 | 341 | 50.55 |\n| springs | B425 | 307 | 2.85 |\n| valves | B301 | 919 | 75.07 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B574 | 562 | 93.87 |\n| relays | B958 | 914 | 73.44 |\n| gaskets | B464 | 420 | 16.87 |\n| springs | B264 | 852 | 41.62 |\n| rivets | B699 | 284 | 65.42 |\n| relays | B369 | 198 | 93.65 |\n| sensors | B194 | 974 | 43.90 |\n\n2031-09-24T13:50:09Z INFO indexer: job finished id=5971 ms=890\n2031-05-15T13:54:08Z INFO ingest: request served id=8134 ms=697\n2031-04-25T13:57:48Z WARN mailer: cache refreshed id=3191 ms=163\n2031-02-11T14:01:46Z DEBUG scheduler: queue drained id=5901 ms=54\n2031-08-03T14:05:43Z INFO gateway: token renewed id=1900 ms=761\n2031-07-20T14:08:55Z INFO cache: job finished id=4206 ms=805\n2031-10-06T14:08:22Z DEBUG mailer: retrying connection id=9957 ms=106\n2031-10-28T14:09:54Z WARN auth: retrying connection id=5367 ms=139\n2031-11-10T14:13:52Z DEBUG billing: retrying connection id=9039 ms=601\n2031-04-07T14:14:59Z WARN cache: request served id=5810 ms=884\n2031-09-28T14:15:12Z DEBUG mailer: checkpoint written id=9679 ms=331\n\nA March 2016 report stated that coral bleaching was more widespread than previously thought, seriously affecting the northern parts of the reef as a result of warming ocean temperatures. In October 2016, Outside published an obituary for the reef; the article was criticised for being premature and hindering efforts to bolster the resilience of the reef. In March 2017, the journal Nature published a paper showing that huge sections of an 800-kilometre (500 mi) stretch in the northern part of the reef had died in the course of 2016 of high water temperatures, an event that the authors put down to the effects of global climate change. The percentage of baby corals being born on the Great Barrier Reef dropped drastically in 2018 and scientists are describing it as the early stage of a \"huge natural selection event unfolding\". Many of the mature breeding adults died in the bleaching events of 2016–17, leading to low coral birth rates. The types of corals that reproduced also changed, leading to a \"long-term reorganisation of the reef ecosystem if the trend continues.\"\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B511 | 526 | 11.40 |\n| gaskets | B117 | 761 | 41.41 |\n| gaskets | B233 | 498 | 23.47 |\n| bolts | B383 | 496 | 39.33 |\n| valves | B928 | 792 | 11.84 |\n\nThe Great Barrier Reef Marine Park Act 1975 (section 54) stipulates an Outlook Report on the Reef's health, pressures, and future every five years. The last report was published in 2019. In March 2022, another mass bleaching event has been confirmed, which raised further concerns about the future of this reef system, especially when considering the possible effects of El Niño weather phenomenon.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B521 | 633 | 54.80 |\n| sensors | B519 | 534 | 95.89 |\n| gaskets | B358 | 66 | 17.72 |\n| rivets | B620 | 870 | 61.93 |\n| bolts | B706 | 130 | 81.11 |\n| gaskets | B363 | 685 | 31.57 |\n| rivets | B902 | 960 | 54.42 |\n| bolts | B273 | 410 | 99.67 |\n| sensors | B495 | 86 | 96.86 |\n\nclass LambdaHelix:\n    def __init__(self, size=56):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nThe Australian Institute of Marine Science conducts annual surveys of the Great Barrier Reef's status, and the 2022 report showed the greatest recovery in 36 years. It is mainly due to the regrowth of two-thirds of the reef by the fast-growing Acropora coral, which is the dominant coral there.\n\nDuring planetary formation, Earth possibly had magma oceans. Subsequently, outgassing, volcanic activity, and meteorite impacts produced an early atmosphere of carbon dioxide, nitrogen, and water vapor, according to current theories.\n\nThe gases and the atmosphere are thought to have accumulated over millions of years. After Earth's surface had significantly cooled, the water vapor over time would have condensed, forming Earth's first oceans. The early oceans might have been significantly hotter than today and appeared green due to high iron content.\n\nclass KappaFoxtrot:\n    def __init__(self, size=48):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B732 | 446 | 54.31 |\n| gaskets | B961 | 985 | 52.87 |\n| bolts | B342 | 541 | 89.51 |\n| washers | B344 | 406 | 34.79 |\n| springs | B537 | 899 | 3.36 |\n| rivets | B134 | 983 | 35.77 |\n| valves | B615 | 435 | 33.96 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B514 | 360 | 43.33 |\n| fuses | B641 | 141 | 25.16 |\n| rivets | B988 | 14 | 9.01 |\n| gaskets | B534 | 250 | 90.50 |\n| valves | B566 | 939 | 4.04 |\n| washers | B196 | 879 | 89.98 |\n| rivets | B155 | 362 | 39.31 |\n| rivets | B812 | 231 | 25.38 |\n| gaskets | B828 | 365 | 24.51 |\n\n2031-10-17T19:57:19Z DEBUG billing: batch committed id=6840 ms=781\n2031-12-21T20:01:27Z INFO billing: queue drained id=8827 ms=453\n2031-09-18T20:02:20Z DEBUG mailer: queue drained id=9303 ms=708\n2031-10-10T20:05:59Z INFO billing: cache refreshed id=7995 ms=650\n2031-03-01T20:06:47Z DEBUG scheduler: retrying connection id=9343 ms=689\n2031-04-12T20:06:17Z WARN gateway: queue drained id=6668 ms=257\n2031-06-20T20:08:20Z INFO gateway: retrying connection id=6857 ms=50\n2031-05-23T20:08:26Z WARN mailer: retrying connection id=1503 ms=344\n\nIn the early 1970s, rational expectations theory led by economists like Robert Lucas, Thomas Sargent and Robert Barro transformed macroeconomic thinking radically. They held that economic actors look rationally into the future when trying to maximize their well-being, and do not respond solely to immediate opportunity costs and pressures.In this view, future expectations and strategies are important for inflation as well. One implication was that agents would anticipate the likely behaviour of central banks and base their own actions on these expectations. A central bank having a reputation of being \"soft\" on inflation will generate high inflation expectations, which again will be self-fulfilling when all agents build expectations of future high inflation into their nominal contracts like wage agreements. On the other hand, if the central bank has a reputation of being \"tough\" on inflation, then such a policy announcement will be believed and inflationary expectations will come down rapidly, thus allowing inflation itself to come down rapidly with minimal economic disruption. The implication is that credibility becomes very important for central banks in fighting inflation.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B883 | 985 | 66.89 |\n| springs | B752 | 76 | 35.06 |\n| fuses | B987 | 312 | 35.29 |\n| washers | B549 | 58 | 15.91 |\n| rivets | B252 | 874 | 45.89 |\n| rivets | B450 | 989 | 96.04 |\n\nEvents during the 1970s proved Milton Friedman and other critics of the traditional Phillips curve right: The relation between the inflation rate and the unemployment rate broke down. Eventually, a consensus was established that the break-down was due to agents changing their inflation expectations, confirming Friedman's theory. As a consequence, the notion of a natural rate of unemployment (alternatively called the structural rate of unemployment) was accepted by most economists, meaning that there is a specific level of unemployment that is compatible with stable inflation. Stabilization policy must therefore try to steer economic activity so that the actual unemployment rate converges towards that level.The trade-off between the unemployment rate and inflation implied by Phillips thus holds in the short term, but not in the long term. Also the oil crises of the 1970s causing at the same time rising unemployment and rising inflation (i.e. stagflation) led to a broad recognition by economists that supply shocks could independently affect inflation.\n\nDuring the 1980s a group of researchers named new Keynesians emerged who accepted many originally non-Keynesian concepts like the importance of monetary policy, the existence of a natural level of unemployment and the incorporation of rational expectations formation as a reasonable benchmark. At the same time they believed, like Keynes did, that various market imperfections in different markets like labour markets and financial markets were also important to study to understand both inflation generation and business cycles.During the 1980s and 1990s, there were often heated intellectual debates between new Keynesians and new classicals, but by the 2000s, a synthesis gradually emerged. The result has been called the new Keynesian model,the \"new neoclassical synthesis\" or simply the \"new consensus\" model.\n\nA common view beginning around the year 2000 and holding through to the present time on inflation and its causes can be illustrated by a modern Phillips curve including a role for supply shocks and inflation expectations beside the original role of aggregate demand (determining employment and unemployment fluctuations) in influencing the inflation rate. Consequently, demand shocks, supply shocks and inflation expectations are all potentially important determinants of inflation, confirming the basis of the older triangle model by Robert J. Gordon:\n\ndef jade_ion(values, limit=90):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 9\n    return total\n\n2031-06-05T06:15:53Z INFO gateway: request served id=7524 ms=372\n2031-07-25T06:17:33Z INFO scheduler: batch committed id=3129 ms=607\n2031-09-13T06:21:34Z INFO gateway: cache refreshed id=1584 ms=389\n2031-06-12T06:23:11Z WARN ingest: cache refreshed id=6848 ms=762\n2031-05-27T06:23:30Z DEBUG cache: checkpoint written id=9413 ms=794\n2031-08-06T06:26:03Z INFO billing: checkpoint written id=6056 ms=11\n2031-10-04T06:26:52Z INFO scheduler: checkpoint written id=7912 ms=310\n2031-06-17T06:29:59Z INFO ingest: token renewed id=8307 ms=40\n2031-12-03T06:31:01Z INFO auth: token renewed id=4465 ms=45\n2031-10-03T06:35:01Z WARN billing: checkpoint written id=8891 ms=826\n\n2031-07-25T06:29:10Z DEBUG indexer: queue drained id=2874 ms=107\n2031-06-21T06:30:32Z INFO mailer: cache refreshed id=2592 ms=542\n2031-12-20T06:31:47Z INFO ingest: token renewed id=7901 ms=827\n2031-04-10T06:34:51Z WARN billing: checkpoint written id=5315 ms=850\n2031-12-05T06:37:06Z INFO billing: retrying connection id=2650 ms=273\n2031-09-01T06:40:26Z INFO indexer: job finished id=8649 ms=644\n2031-02-08T06:44:43Z DEBUG indexer: queue drained id=3669 ms=425\n\nDemand shocks may both decrease and increase inflation. So-called demand-pull inflation may be caused by increases in aggregate demand due to increased private and government spending, etc. Conversely, negative demand shocks may be caused by contractionary economic policy.\n\n2031-10-11T17:05:44Z DEBUG gateway: job finished id=8833 ms=385\n2031-04-15T17:06:53Z INFO indexer: checkpoint written id=1615 ms=817\n2031-11-26T17:06:45Z DEBUG ingest: cache refreshed id=1186 ms=891\n2031-11-09T17:10:06Z WARN mailer: checkpoint written id=3511 ms=60\n2031-08-27T17:13:31Z WARN auth: checkpoint written id=1125 ms=666\n2031-06-02T17:13:58Z INFO ingest: job finished id=4844 ms=215\n2031-04-04T17:15:01Z INFO gateway: retrying connection id=2556 ms=81\n2031-06-06T17:16:28Z INFO cache: job finished id=3402 ms=507\n2031-09-05T17:17:19Z DEBUG ingest: token renewed id=3181 ms=343\n2031-08-14T17:20:56Z WARN indexer: token renewed id=7505 ms=170\n2031-07-14T17:21:39Z WARN gateway: queue drained id=9174 ms=520\n2031-06-08T17:25:54Z WARN cache: checkpoint written id=4656 ms=629\n\ndef jade_echo(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nSupply shocks may also lead to both higher or lower inflation, depending on the character of the shock. Cost-push inflation is caused by a drop in aggregate supply (potential output). This may be due to natural disasters, war or increased prices of inputs. For example, a sudden decrease in the supply of oil, leading to increased oil prices, can cause cost-push inflation. Producers for whom oil is a part of their costs could then pass this on to consumers in the form of increased prices.\n\nKeynesian economics has developed new directions to study wider social and institutional patterns during the past several decades. Post-Keynesian and New Keynesian economists have developed Keynesian thought by adding concepts about income distribution and labour market frictions and institutional reform.\n\n2031-07-25T13:48:39Z INFO gateway: checkpoint written id=2152 ms=107\n2031-04-24T13:48:16Z INFO indexer: cache refreshed id=2470 ms=155\n2031-09-07T13:49:10Z INFO gateway: retrying connection id=9923 ms=638\n2031-01-09T13:52:33Z WARN cache: checkpoint written id=6465 ms=400\n2031-12-14T13:53:33Z INFO indexer: token renewed id=2856 ms=65\n2031-01-17T13:53:51Z DEBUG auth: job finished id=8097 ms=539\n2031-10-20T13:55:11Z INFO mailer: retrying connection id=5389 ms=781\n2031-06-17T13:56:36Z WARN indexer: checkpoint written id=6730 ms=460\n2031-04-28T14:00:33Z DEBUG indexer: job finished id=1275 ms=273\n\nclass IonGamma:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nKeynesian economics, as part of the neoclassical synthesis, served as the standard macroeconomic model in the developed nations during the later part of the Great Depression, World War II, and the post-war economic expansion (1945–1973).\n\n2031-01-23T18:56:32Z INFO scheduler: token renewed id=6162 ms=752\n2031-06-20T18:56:09Z INFO indexer: job finished id=5741 ms=542\n2031-08-12T18:56:09Z INFO mailer: retrying connection id=8492 ms=256\n2031-07-27T18:58:31Z WARN auth: queue drained id=3597 ms=563\n2031-12-11T18:59:37Z DEBUG mailer: request served id=2028 ms=502\n2031-02-20T19:02:29Z INFO billing: batch committed id=9499 ms=119\n2031-10-17T19:02:13Z INFO mailer: cache refreshed id=7748 ms=607\n\ndef gamma_delta(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\n2031-01-22T15:53:25Z INFO cache: batch committed id=2275 ms=460\n2031-03-02T15:55:19Z DEBUG mailer: request served id=1996 ms=285\n2031-06-24T15:56:13Z WARN indexer: retrying connection id=2363 ms=492\n2031-06-27T16:00:10Z WARN ingest: request served id=4799 ms=262\n2031-07-27T16:03:49Z WARN mailer: retrying connection id=1725 ms=427\n2031-04-05T16:07:03Z DEBUG mailer: token renewed id=5780 ms=892\n2031-07-11T16:10:03Z WARN mailer: queue drained id=2956 ms=555\n2031-10-26T16:12:07Z WARN auth: request served id=7324 ms=277\n2031-02-16T16:13:53Z INFO billing: batch committed id=9716 ms=219\n2031-06-19T16:13:07Z WARN gateway: queue drained id=5409 ms=817\n2031-02-17T16:13:22Z INFO auth: token renewed id=3265 ms=465\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B148 | 128 | 35.74 |\n| gaskets | B851 | 137 | 50.52 |\n| bearings | B850 | 859 | 50.53 |\n| relays | B638 | 241 | 16.97 |\n| bearings | B858 | 164 | 21.90 |\n| sensors | B855 | 864 | 88.92 |\n| bearings | B400 | 688 | 8.67 |\n| bearings | B576 | 38 | 52.23 |\n| bolts | B192 | 18 | 77.74 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B347 | 337 | 49.68 |\n| sensors | B912 | 707 | 86.60 |\n| washers | B657 | 183 | 30.13 |\n| washers | B652 | 47 | 67.51 |\n| valves | B861 | 898 | 4.51 |\n| sensors | B182 | 43 | 82.38 |\n\n2031-06-12T22:46:54Z WARN scheduler: retrying connection id=5719 ms=847\n2031-04-17T22:50:41Z WARN scheduler: token renewed id=2644 ms=275\n2031-08-06T22:54:37Z DEBUG auth: request served id=5010 ms=268\n2031-09-26T22:55:13Z INFO cache: cache refreshed id=8867 ms=360\n2031-09-20T22:56:37Z INFO ingest: request served id=3458 ms=685\n2031-03-12T22:58:00Z INFO auth: request served id=9020 ms=224\n2031-10-12T23:02:47Z INFO ingest: cache refreshed id=1810 ms=108\n2031-11-03T23:03:24Z INFO scheduler: checkpoint written id=5956 ms=882\n2031-05-18T23:04:09Z INFO mailer: checkpoint written id=3926 ms=43\n2031-12-13T23:08:50Z WARN indexer: request served id=1340 ms=440\n2031-01-15T23:10:47Z INFO auth: checkpoint written id=5325 ms=883\n2031-01-23T23:13:03Z INFO ingest: retrying connection id=2373 ms=698\n\nExperiments on human behavior have special concerns. The famous Hawthorne study examined changes to the working environment at the Hawthorne plant of the Western Electric Company. The researchers were interested in determining whether increased illumination would increase the productivity of the assembly line workers. The researchers first measured the productivity in the plant, then modified the illumination in an area of the plant and checked if the changes in illumination affected productivity. It turned out that productivity indeed improved (under the experimental conditions). However, the study is heavily criticized today for errors in experimental procedures, specifically for the lack of a control group and blindness. The Hawthorne effect refers to finding that an outcome (in this case, worker productivity) changed due to observation itself. Those in the Hawthorne study became more productive not because the lighting was changed but because they were being observed.\n\nAn example of an observational study is one that explores the association between smoking and lung cancer. This type of study typically uses a survey to collect observations about the area of interest and then performs statistical analysis. In this case, the researchers would collect observations of both smokers and non-smokers, perhaps through a cohort study, and then look for the number of cases of lung cancer in each group. A case-control study is another type of observational study in which people with and without the outcome of interest (e.g. lung cancer) are invited to participate and their exposure histories are collected.\n\n2031-03-02T14:12:26Z DEBUG gateway: cache refreshed id=7373 ms=660\n2031-10-02T14:13:01Z WARN auth: queue drained id=4130 ms=868\n2031-10-02T14:17:55Z INFO indexer: retrying connection id=8484 ms=815\n2031-06-15T14:20:43Z INFO cache: checkpoint written id=2840 ms=156\n2031-04-04T14:20:22Z INFO ingest: queue drained id=1633 ms=150\n2031-10-06T14:23:06Z INFO scheduler: request served id=8648 ms=302\n\nVarious attempts have been made to produce a taxonomy of levels of measurement. The psychophysicist Stanley Smith Stevens defined nominal, ordinal, interval, and ratio scales. Nominal measurements do not have meaningful rank order among values, and permit any one-to-one (injective) transformation. Ordinal measurements have imprecise differences between consecutive values, but have a meaningful order to those values, and permit any order-preserving transformation. Interval measurements have meaningful distances between measurements defined, but the zero value is arbitrary (as in the case with longitude and temperature measurements in Celsius or Fahrenheit), and permit any linear transformation. Ratio measurements have both a meaningful zero value and the distances between different measurements defined, and permit any rescaling transformation.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B740 | 234 | 30.82 |\n| springs | B739 | 575 | 40.53 |\n| relays | B543 | 931 | 42.14 |\n| relays | B798 | 555 | 37.51 |\n| bolts | B397 | 766 | 34.10 |\n| springs | B710 | 835 | 69.77 |\n| bearings | B527 | 923 | 83.34 |\n| gaskets | B466 | 850 | 57.30 |\n\ndef delta_kappa(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\nBecause variables conforming only to nominal or ordinal measurements cannot be reasonably measured numerically, sometimes they are grouped together as categorical variables, whereas ratio and interval measurements are grouped together as quantitative variables, which can be either discrete or continuous, due to their numerical nature. Such distinctions can often be loosely correlated with data type in computer science, in that dichotomous categorical variables may be represented with the Boolean data type, polytomous categorical variables with arbitrarily assigned integers in the integral data type, and continuous variables with the real data type involving floating-point arithmetic. But the mapping of computer science data types to statistical data types depends on which categorization of the latter is being implemented.\n\nOther categorizations have been proposed. For example, Mosteller and Tukey (1977) distinguished grades, ranks, counted fractions, counts, amounts, and balances. Nelder (1990) described continuous counts, continuous ratios, count ratios, and categorical modes of data. (See also: Chrisman (1998), van den Berg (1991).)\n\n2031-11-28T00:40:50Z INFO gateway: token renewed id=7175 ms=193\n2031-04-13T00:42:48Z WARN auth: retrying connection id=8966 ms=800\n2031-07-28T00:46:18Z WARN scheduler: queue drained id=6034 ms=179\n2031-04-01T00:46:13Z WARN auth: request served id=1097 ms=111\n2031-04-23T00:48:57Z WARN scheduler: queue drained id=9361 ms=370\n2031-03-26T00:50:32Z INFO cache: batch committed id=2957 ms=429\n2031-03-25T00:53:31Z WARN billing: queue drained id=3115 ms=894\n2031-10-02T00:57:40Z INFO gateway: batch committed id=5453 ms=318\n2031-11-12T00:59:26Z INFO scheduler: retrying connection id=5236 ms=330\n2031-04-16T00:59:28Z DEBUG billing: checkpoint written id=3307 ms=635\n\nThe issue of whether it is appropriate to apply different kinds of statistical methods to data obtained from different kinds of measurement procedures is complicated by issues concerning the transformation of variables and the precise interpretation of research questions. \"The relationship between the data and what they describe merely reflects the fact that certain kinds of statistical statements may have truth values that are not invariant under some transformations. Whether a transformation is sensible to contemplate depends on the question one is trying to answer.\"\n\nA descriptive statistic (in the count noun sense) is a summary statistic that quantitatively describes or summarizes features of a collection of information, while descriptive statistics in the mass noun sense is the process of using and analyzing those statistics. Descriptive statistics is distinguished from inferential statistics (or inductive statistics), in that descriptive statistics aims to summarize a sample, rather than use the data to learn about the population that the sample of data is thought to represent.\n\nclass FoxtrotLambda:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nIt could be argued that the simplest kind of number fields, namely quadratic fields, were already studied by Gauss, as the discussion of quadratic forms in Disquisitiones Arithmeticae can be restated in terms of ideals and\n\n2031-11-23T02:35:00Z INFO indexer: cache refreshed id=5630 ms=506\n2031-10-15T02:38:40Z INFO mailer: job finished id=8883 ms=359\n2031-02-27T02:41:40Z WARN cache: cache refreshed id=8640 ms=225\n2031-03-02T02:43:18Z INFO mailer: cache refreshed id=2881 ms=429\n2031-12-22T02:45:47Z WARN billing: queue drained id=6224 ms=176\n2031-06-06T02:49:47Z WARN cache: batch committed id=3807 ms=26\n2031-07-03T02:53:40Z DEBUG ingest: cache refreshed id=1758 ms=217\n2031-03-16T02:57:11Z INFO cache: checkpoint written id=4752 ms=350\n2031-03-24T03:01:17Z DEBUG billing: checkpoint written id=9572 ms=32\n2031-11-19T03:02:02Z INFO indexer: request served id=4813 ms=190\n\nFor that matter, the eleventh-century chakravala method amounts—in modern terms—to an algorithm for finding the units of a real quadratic number field. However, neither Bhāskara nor Gauss knew of number fields as such.\n\nVirtually all nuclear power plants generate electricity by heating water to provide steam that drives a turbine connected to an electrical generator. Nuclear-powered ships and submarines either use a steam turbine directly for main propulsion, with generators providing auxiliary power, or else employ turbo-electric transmission, where the steam drives a turbo generator set with propulsion provided by electric motors. A limited number of steam turbine railroad locomotives were manufactured. Some non-condensing direct-drive locomotives did meet with some success for long haul freight operations in Sweden and for express passenger work in Britain, but were not repeated. Elsewhere, notably in the United States, more advanced designs with electric transmission were built experimentally, but not reproduced. It was found that steam turbines were not ideally suited to the railroad environment and these locomotives failed to oust the classic reciprocating steam unit in the way that modern diesel and electric traction has done.\n\n2031-03-10T19:11:46Z INFO ingest: job finished id=3040 ms=241\n2031-08-24T19:11:29Z INFO gateway: job finished id=3654 ms=271\n2031-01-27T19:14:24Z INFO billing: retrying connection id=5116 ms=310\n2031-09-10T19:15:15Z WARN gateway: checkpoint written id=7982 ms=22\n2031-06-23T19:18:04Z WARN cache: job finished id=5574 ms=712\n2031-11-03T19:22:11Z WARN cache: request served id=9809 ms=763\n\nclass AlphaKappa:\n    def __init__(self, size=56):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nAn oscillating cylinder steam engine is a variant of the simple expansion steam engine which does not require valves to direct steam into and out of the cylinder. Instead of valves, the entire cylinder rocks, or oscillates, such that one or more holes in the cylinder line up with holes in a fixed port face or in the pivot mounting (trunnion). These engines are mainly used in toys and models because of their simplicity, but have also been used in full-size working engines, mainly on ships where their compactness is valued.\n\nIt is possible to use a mechanism based on a pistonless rotary engine such as the Wankel engine in place of the cylinders and valve gear of a conventional reciprocating steam engine. Many such engines have been designed, from the time of James Watt to the present day, but relatively few were actually built and even fewer went into quantity production; see link at bottom of article for more details. The major problem is the difficulty of sealing the rotors to make them steam-tight in the face of wear and thermal expansion; the resulting leakage made them very inefficient. Lack of expansive working, or any means of control of the cutoff, is also a serious problem with many such designs.\n\ndef ion_helix(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B637 | 519 | 56.26 |\n| fuses | B397 | 118 | 87.40 |\n| bearings | B987 | 575 | 99.57 |\n| relays | B769 | 700 | 12.69 |\n| relays | B740 | 907 | 18.24 |\n| relays | B548 | 887 | 81.20 |\n| bolts | B583 | 313 | 10.60 |\n| valves | B688 | 808 | 16.62 |\n| sensors | B415 | 463 | 69.68 |\n\nBy the 1840s, it was clear that the concept had inherent problems and rotary engines were treated with some derision in the technical press. However, the arrival of electricity on the scene, and the obvious advantages of driving a dynamo directly from a high-speed engine, led to something of a revival in interest in the 1880s and 1890s, and a few designs had some limited success..\n\n2031-06-15T08:06:08Z INFO mailer: queue drained id=9146 ms=261\n2031-05-01T08:08:34Z WARN ingest: request served id=1383 ms=253\n2031-12-27T08:08:10Z DEBUG gateway: cache refreshed id=3457 ms=547\n2031-05-03T08:09:15Z INFO ingest: queue drained id=5269 ms=204\n2031-04-17T08:12:20Z WARN billing: checkpoint written id=1911 ms=110\n2031-07-18T08:15:35Z INFO mailer: request served id=3610 ms=301\n2031-05-06T08:15:32Z DEBUG ingest: checkpoint written id=3364 ms=670\n2031-05-08T08:16:32Z INFO gateway: checkpoint written id=2153 ms=624\n2031-02-08T08:17:12Z INFO gateway: job finished id=7116 ms=268\n\nOf the few designs that were manufactured in quantity, those of the Hult Brothers Rotary Steam Engine Company of Stockholm, Sweden, and the spherical engine of Beauchamp Tower are notable. Tower's engines were used by the Great Eastern Railway to drive lighting dynamos on their locomotives, and by the Admiralty for driving dynamos on board the ships of the Royal Navy. They were eventually replaced in these niche applications by steam turbines.\n\nfunction deltaCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 9 === 0) out.push(row.foxtrot * 9);\n  }\n  return out;\n}\n\nIn more modern times there has been limited use of steam for rocketry – particularly for rocket cars. Steam rocketry works by filling a pressure vessel with hot water at high pressure and opening a valve leading to a suitable nozzle. The drop in pressure immediately boils some of the water and the steam leaves through a nozzle, creating a propulsive force.\n\nclass CobaltLambda:\n    def __init__(self, size=40):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nMostly early reactors – such as the Chicago Pile, Obninsk AM-1, Windscale Piles, RBMK, Magnox, and others such as AGR – use graphite as a moderator.\n\nfunction jadeGamma(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 4 === 0) out.push(row.bravo * 4);\n  }\n  return out;\n}\n\n2031-11-24T02:28:48Z INFO auth: checkpoint written id=2962 ms=593\n2031-06-03T02:31:49Z INFO ingest: cache refreshed id=1474 ms=308\n2031-01-25T02:34:11Z DEBUG billing: job finished id=2262 ms=391\n2031-07-20T02:35:48Z INFO indexer: queue drained id=9016 ms=442\n2031-01-11T02:36:29Z INFO scheduler: batch committed id=4300 ms=145\n2031-12-18T02:39:59Z WARN gateway: job finished id=8734 ms=152\n2031-11-28T02:39:20Z DEBUG ingest: request served id=4859 ms=633\n\ndef delta_foxtrot(values, limit=90):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 9\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B842 | 288 | 9.71 |\n| springs | B944 | 817 | 65.96 |\n| rivets | B526 | 774 | 79.03 |\n| springs | B423 | 435 | 19.17 |\n| bearings | B358 | 480 | 39.28 |\n| bolts | B752 | 602 | 11.51 |\n| relays | B487 | 171 | 81.03 |\n\nLight-water-moderated reactors (LWRs). Light-water reactors (the most common type of thermal reactor) use ordinary water to moderate and cool the reactors. Because the light hydrogen isotope is a slight neutron poison, these reactors need artificially enriched fuels. When at operating temperature, if the water temperature increases, its density drops, and fewer neutrons passing through it are slowed enough to trigger further reactions. That negative feedback stabilizes the reaction rate. Graphite and heavy-water reactors tend to be more thoroughly thermalized than light water reactors. Due to the extra thermalization and the absence of the light hydrogen poisoning effects, these types can use natural uranium/unenriched fuel.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B529 | 280 | 41.21 |\n| sensors | B376 | 690 | 71.66 |\n| bolts | B931 | 636 | 51.10 |\n| springs | B982 | 64 | 76.26 |\n| sensors | B902 | 951 | 84.28 |\n| valves | B228 | 819 | 75.34 |\n| rivets | B671 | 342 | 92.21 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B772 | 663 | 1.86 |\n| fuses | B923 | 840 | 99.62 |\n| bearings | B693 | 823 | 14.69 |\n| sensors | B844 | 620 | 92.91 |\n| washers | B252 | 178 | 63.86 |\n| fuses | B229 | 909 | 73.27 |\n| valves | B370 | 963 | 4.76 |\n| valves | B930 | 834 | 16.35 |\n| valves | B751 | 746 | 72.82 |\n\nMolten-salt reactors (MSRs) are moderated by light elements such as lithium or beryllium. These elements are parts of the reactor's coolant/fuel matrix salts, such as LiF and BeF2, as well as LiCl and BeCl2.\n\nWater-cooled reactor.\n\n2031-12-16T05:34:28Z DEBUG indexer: token renewed id=3319 ms=468\n2031-11-19T05:35:58Z INFO billing: batch committed id=4314 ms=773\n2031-04-23T05:38:59Z INFO gateway: checkpoint written id=9792 ms=472\n2031-06-06T05:38:37Z INFO scheduler: cache refreshed id=8137 ms=513\n2031-01-01T05:39:17Z DEBUG gateway: retrying connection id=1443 ms=103\n2031-05-04T05:40:00Z DEBUG cache: queue drained id=2990 ms=255\n2031-01-23T05:44:34Z WARN ingest: token renewed id=4855 ms=711\n2031-12-10T05:44:12Z DEBUG scheduler: token renewed id=7021 ms=217\n\n2031-06-01T21:18:02Z INFO scheduler: retrying connection id=5269 ms=417\n2031-03-02T21:20:52Z WARN cache: queue drained id=5168 ms=877\n2031-10-28T21:21:31Z INFO mailer: retrying connection id=6335 ms=455\n2031-04-07T21:21:59Z WARN cache: token renewed id=5004 ms=155\n2031-01-28T21:22:34Z DEBUG billing: request served id=1635 ms=795\n2031-02-01T21:25:20Z WARN indexer: retrying connection id=7585 ms=525\n2031-10-26T21:26:39Z DEBUG billing: cache refreshed id=1827 ms=703\n2031-03-11T21:30:35Z DEBUG indexer: request served id=9568 ms=487\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B396 | 504 | 87.59 |\n| fuses | B612 | 810 | 60.40 |\n| gaskets | B842 | 739 | 81.18 |\n| relays | B917 | 803 | 89.08 |\n| bearings | B114 | 101 | 83.41 |\n| fuses | B436 | 662 | 17.26 |\n| sensors | B669 | 515 | 44.72 |\n| relays | B616 | 788 | 49.94 |\n| sensors | B946 | 528 | 70.14 |\n\n2031-09-04T02:15:39Z INFO ingest: batch committed id=7331 ms=750\n2031-01-01T02:17:28Z DEBUG cache: job finished id=1755 ms=109\n2031-12-26T02:19:33Z DEBUG auth: cache refreshed id=7911 ms=892\n2031-09-11T02:19:23Z INFO cache: checkpoint written id=9074 ms=254\n2031-01-10T02:20:50Z INFO billing: request served id=1283 ms=447\n2031-09-21T02:23:26Z DEBUG auth: batch committed id=5135 ms=298\n2031-09-26T02:24:55Z DEBUG scheduler: request served id=2415 ms=577\n\nIn 2020, the Singapore Academy of Law published a report on the right of appeal in arbitral proceedings evaluating the advantages and disadvantages of the two distinct frameworks, concluding that the existence of appeals enables the development of case law and consequently provides greater certainty for parties to arbitral proceedings. The report identifies the availability of appeals by default under section 69 of England's Arbitration Act 1996 as a factor contributing to the popularity of London as a seat of arbitration in international contract disputes. Consequently, the report recommends amending the International Arbitration Act 1994 to enable parties to opt for a right of appeal in their arbitration agreement, thus enabling the development of case law and providing greater certainty for parties who desire it while maintaining an absence of appeals as the default position in order to cater to parties who desire a completely extrajudicial resolution of contractual disputes.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B254 | 969 | 83.51 |\n| gaskets | B406 | 680 | 50.68 |\n| valves | B495 | 351 | 2.48 |\n| washers | B493 | 819 | 3.42 |\n| springs | B518 | 598 | 27.19 |\n| gaskets | B345 | 568 | 8.78 |\n| springs | B385 | 170 | 25.53 |\n| fuses | B474 | 39 | 97.17 |\n\nfunction cobaltIon(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.jade % 8 === 0) out.push(row.jade * 8);\n  }\n  return out;\n}\n\nUniquely, both the International Arbitration Act 1994 and the Arbitration Act 2001 contain provisions (Part 2A and Part 9A, respectively) explicitly authorising the arbitration of intellectual property disputes regardless of the extent to which the law of Singapore or any other jurisdiction expressly confers jurisdiction upon any designated body. This contrasts with the general approach taken by the majority of other jurisdictions and enables parties to foreign intellectual property disputes to seek resolution offshore without affecting the recognition of intellectual property rights in the jurisdictions in which they are issued.\n\nIf a contract contains a valid mediation or negotiation clause, the parties will typically have to comply with the mediation or negotiation procedures specified by the contract before commencing arbitration or litigation. In Emirates Trading Agency Llc v Prime Mineral Exports Private Ltd., an obligation relating to \"friendly discussion\" acting as the first stage of an agreed approach to resolving disputes was upheld as enforceable.\n\n2031-07-19T04:47:30Z INFO gateway: request served id=5704 ms=167\n2031-06-04T04:50:08Z INFO indexer: queue drained id=3801 ms=305\n2031-12-16T04:54:35Z WARN gateway: request served id=4170 ms=319\n2031-10-16T04:54:10Z INFO ingest: request served id=5850 ms=78\n2031-08-01T04:55:51Z WARN ingest: batch committed id=1637 ms=288\n2031-07-04T04:58:13Z WARN indexer: retrying connection id=3561 ms=745\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B974 | 623 | 35.24 |\n| washers | B857 | 613 | 90.60 |\n| fuses | B732 | 982 | 28.39 |\n| relays | B540 | 554 | 22.22 |\n| valves | B556 | 460 | 62.70 |\n| fuses | B903 | 892 | 23.72 |\n| valves | B858 | 306 | 18.83 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B545 | 733 | 62.66 |\n| fuses | B575 | 957 | 47.02 |\n| valves | B433 | 131 | 23.28 |\n| gaskets | B253 | 226 | 27.15 |\n| fuses | B907 | 360 | 91.80 |\n| relays | B193 | 259 | 87.14 |\n| valves | B768 | 732 | 89.20 |\n| washers | B840 | 16 | 90.50 |\n| springs | B884 | 750 | 53.41 |\n\nInternational criminal law sets out the definition of international crimes and compels states to prosecute these crimes. While war crimes were prosecuted throughout history, this has historically been done by national courts. The International Military Tribunal in Nuremberg and the International Military Tribunal for the Far East in Tokyo were established at the end of World War II to prosecute key actors in Germany and Japan. The jurisdiction of the tribunals was limited to crimes against peace (based on the Kellogg–Briand Pact), war crimes (based on the Hague Conventions) and crimes against humanity, establishing new categories of international crime. Throughout the twentieth century, the separate crimes of genocide, torture and terrorism were also recognised.\n\nInitially these crimes were intended to be prosecuted by national courts and subject to their domestic procedures. The Geneva Conventions of 1949, the Additional Protocols of 1977 and the 1984 UN Convention against Torture mandated that the national courts of the contracting countries must prosecute these offenses where the perpetrator is on their territory or extradite them to any other interested state. It was in the 1990s that two ad hoc tribunals, the International Criminal Tribunal for the Former Yugoslavia (ICTY) and the International Criminal Tribunal for Rwanda (ICTR), were established by the UNSC to address specific atrocities. The ICTY had authority to prosecute war crimes, crimes against humanity and genocide occurring in Yugoslavia after 1991 and the ICTR had authority to prosecute genocide, crimes against humanity and grave breaches of the 1949 Geneva Conventions during the 1994 Rwandan genocide.\n\ndef helix_delta(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\nfunction gammaLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.delta % 2 === 0) out.push(row.delta * 2);\n  }\n  return out;\n}\n\nclass GammaKappa:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nThe International Criminal Court (ICC), established by the 1998 Rome Statute, is the first and only permanent international court to prosecute genocide, war crimes, crimes against humanity, and the crime of aggression. There are 123 state parties to the ICC although a number of states have declared their opposition to the court; it has been criticised by African countries including The Gambia and Kenya for \"imperialist\" prosecutions. One particular aspect of the court that has received scrutiny is the principle of complementarity, whereby the ICC only has jurisdiction if the national courts of a state with jurisdiction are \"unwilling or unable to prosecute\" or where a state has investigated but chosen not to prosecute a case. The United States has a particularly complicated relationship with the ICC; originally signing the treaty in 2000, the US stated in 2002 that it did not intend to become a party as it believed the ICC threatened its national sovereignty and the country does not recognise the court's jurisdiction.\n\nDatabase sales grew rapidly during the dotcom bubble and, after its end, the rise of ecommerce. The popularity of open source databases such as MySQL has grown since 2000, to the extent that Ken Jacobs of Oracle said in 2005 that perhaps \"these guys are doing to us what we did to IBM\".\n\n2031-10-01T11:12:32Z DEBUG indexer: queue drained id=6007 ms=360\n2031-11-21T11:12:40Z DEBUG cache: queue drained id=8809 ms=51\n2031-09-15T11:16:41Z DEBUG indexer: queue drained id=8575 ms=342\n2031-08-13T11:17:08Z WARN auth: batch committed id=2580 ms=197\n2031-12-12T11:21:14Z DEBUG cache: request served id=3749 ms=18\n2031-08-17T11:21:32Z WARN mailer: request served id=9829 ms=659\n2031-11-07T11:24:14Z WARN billing: checkpoint written id=1732 ms=377\n2031-12-11T11:25:43Z INFO gateway: batch committed id=5203 ms=722\n2031-12-26T11:27:19Z INFO mailer: checkpoint written id=1959 ms=562\n2031-05-07T11:27:45Z INFO ingest: token renewed id=5613 ms=304\n\nXML databases are a type of structured document-oriented database that allows querying based on XML document attributes. XML databases are mostly used in applications where the data is conveniently viewed as a collection of documents, with a structure that can vary from the very flexible to the highly rigid: examples include scientific articles, patents, tax filings, and personnel records.\n\n2031-09-13T01:35:17Z INFO indexer: queue drained id=2461 ms=731\n2031-11-27T01:36:57Z INFO gateway: token renewed id=7220 ms=561\n2031-12-05T01:36:11Z WARN gateway: batch committed id=4886 ms=596\n2031-01-16T01:37:10Z DEBUG mailer: request served id=5933 ms=534\n2031-03-13T01:37:58Z WARN scheduler: job finished id=4113 ms=641\n2031-06-02T01:38:44Z INFO gateway: request served id=7942 ms=352\n2031-01-07T01:42:03Z INFO cache: request served id=8813 ms=565\n2031-01-24T01:42:55Z INFO auth: retrying connection id=6909 ms=544\n2031-08-16T01:44:45Z WARN ingest: request served id=9682 ms=518\n2031-03-21T01:46:50Z INFO indexer: request served id=8454 ms=159\n2031-01-06T01:46:17Z INFO cache: retrying connection id=9785 ms=302\n2031-06-19T01:47:27Z WARN cache: retrying connection id=9954 ms=557\n\nNoSQL databases are often very fast, do not require fixed table schemas, avoid join operations by storing denormalized data, and are designed to scale horizontally. Some NoSQL databases, including graph databases such as Neo4j, represent data as nodes and edges to model relationships between entities.\n\n2031-03-28T21:26:25Z WARN cache: checkpoint written id=2918 ms=400\n2031-02-13T21:29:02Z INFO ingest: request served id=5173 ms=832\n2031-02-02T21:32:00Z INFO billing: job finished id=9225 ms=818\n2031-09-09T21:34:40Z WARN cache: batch committed id=5588 ms=257\n2031-08-04T21:37:03Z WARN ingest: request served id=8082 ms=483\n2031-01-07T21:40:22Z WARN mailer: token renewed id=8269 ms=73\n2031-05-17T21:44:48Z DEBUG indexer: queue drained id=4608 ms=339\n2031-04-17T21:47:23Z DEBUG cache: retrying connection id=9952 ms=490\n2031-08-23T21:51:15Z INFO cache: checkpoint written id=3153 ms=420\n2031-01-17T21:51:52Z INFO gateway: retrying connection id=3773 ms=826\n2031-09-10T21:51:10Z INFO gateway: batch committed id=4513 ms=24\n2031-08-09T21:55:54Z INFO scheduler: token renewed id=7457 ms=175\n\nclass LambdaJade:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B698 | 248 | 98.81 |\n| bearings | B892 | 120 | 12.03 |\n| rivets | B859 | 779 | 46.41 |\n| springs | B276 | 878 | 62.00 |\n| bearings | B474 | 566 | 45.08 |\n| springs | B303 | 652 | 24.75 |\n| gaskets | B669 | 748 | 67.53 |\n| valves | B551 | 814 | 53.27 |\n| valves | B233 | 323 | 74.66 |\n\n2031-03-24T03:49:28Z DEBUG gateway: batch committed id=3450 ms=410\n2031-04-14T03:51:43Z INFO ingest: queue drained id=9744 ms=591\n2031-08-03T03:53:54Z WARN mailer: checkpoint written id=5249 ms=169\n2031-09-15T03:55:39Z WARN scheduler: retrying connection id=9402 ms=275\n2031-02-20T03:55:52Z WARN ingest: checkpoint written id=7796 ms=92\n2031-04-11T03:57:02Z INFO scheduler: retrying connection id=8326 ms=173\n2031-03-17T03:59:58Z INFO scheduler: retrying connection id=4154 ms=457\n2031-08-10T04:01:48Z DEBUG indexer: queue drained id=1089 ms=692\n2031-07-15T04:05:16Z INFO gateway: cache refreshed id=2043 ms=352\n2031-12-17T04:05:04Z INFO billing: token renewed id=3981 ms=802\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B247 | 377 | 78.45 |\n| springs | B609 | 216 | 60.46 |\n| rivets | B645 | 211 | 35.70 |\n| relays | B864 | 102 | 29.42 |\n| valves | B146 | 621 | 4.43 |\n\n2031-10-20T00:22:22Z INFO gateway: request served id=4293 ms=377\n2031-05-04T00:26:44Z INFO indexer: job finished id=8776 ms=60\n2031-12-19T00:26:59Z INFO cache: token renewed id=8038 ms=161\n2031-05-05T00:27:41Z WARN auth: queue drained id=7977 ms=753\n2031-03-02T00:29:15Z INFO cache: request served id=9505 ms=728\n2031-03-03T00:32:29Z DEBUG auth: checkpoint written id=2047 ms=584\n2031-03-04T00:36:51Z INFO billing: batch committed id=7853 ms=464\n2031-01-09T00:39:56Z DEBUG auth: checkpoint written id=8430 ms=685\n\n100% statement coverage ensures that all code paths or branches (in terms of control flow) are executed at least once. This is helpful in ensuring correct functionality, but not sufficient since the same code may process different inputs correctly or incorrectly.\n\nclass GammaIon:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nBlack-box testing (also known as functional testing) describes designing test cases without knowledge of the implementation, without reading the source code. The testers are only aware of what the software is supposed to do, not how it does it. Black-box testing methods include: equivalence partitioning, boundary value analysis, all-pairs testing, state transition tables, decision table testing, fuzz testing, model-based testing, use case testing, exploratory testing, and specification-based testing.\n\nSpecification-based testing aims to test the functionality of software according to the applicable requirements. This level of testing usually requires thorough test cases to be provided to the tester, who then can simply verify that for a given input, the output value (or behavior), either \"is\" or \"is not\" the same as the expected value specified in the test case. Test cases are built around specifications and requirements, i.e., what the application is supposed to do. It uses external descriptions of the software, including specifications, requirements, and designs, to derive test cases. These tests can be functional or non-functional, though usually functional. Specification-based testing may be necessary to assure correct functionality, but it is insufficient to guard against complex or high-risk situations.\n\nComponent interface testing is a variation of black-box testing, with the focus on the data values beyond just the related actions of a subsystem component. The practice of component interface testing can be used to check the handling of data passed between various units, or subsystem components, beyond full integration testing between those units. The data being passed can be considered as \"message packets\" and the range or data types can be checked for data generated from one unit and tested for validity before being passed into another unit. One option for interface testing is to keep a separate log file of data items being passed, often with a timestamp logged to allow analysis of thousands of cases of data passed between units for days or weeks. Tests can include checking the handling of some extreme data values while other interface variables are passed as normal values. Unusual data values in an interface can help explain unexpected performance in the next unit.\n\n2031-07-10T14:54:39Z DEBUG indexer: batch committed id=7361 ms=150\n2031-12-13T14:56:53Z WARN cache: queue drained id=5007 ms=405\n2031-08-08T14:56:36Z INFO gateway: token renewed id=6671 ms=444\n2031-09-28T14:58:07Z INFO ingest: checkpoint written id=5208 ms=810\n2031-01-10T14:58:32Z INFO ingest: queue drained id=9055 ms=546\n2031-05-03T15:01:41Z DEBUG gateway: job finished id=4599 ms=602\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B635 | 505 | 9.92 |\n| sensors | B171 | 678 | 85.78 |\n| rivets | B127 | 17 | 24.95 |\n| bolts | B509 | 126 | 91.12 |\n| washers | B505 | 81 | 54.68 |\n| fuses | B997 | 250 | 34.80 |\n| rivets | B656 | 409 | 55.89 |\n| relays | B942 | 124 | 77.69 |\n\nThe aim of visual testing is to provide developers with the ability to examine what was happening at the point of software failure by presenting the data in such a way that the developer can easily find the information he or she requires, and the information is expressed clearly.\n\nAt the core of visual testing is the idea that showing someone a problem (or a test failure), rather than just describing it, greatly increases clarity and understanding. Visual testing, therefore, requires the recording of the entire test process – capturing everything that occurs on the test system in video format. Output videos are supplemented by real-time tester input via picture-in-a-picture webcam and audio commentary from microphones.\n\nVisual testing provides a number of advantages. The quality of communication is increased drastically because testers can show the problem (and the events leading up to it) to the developer as opposed to just describing it, and the need to replicate test failures will cease to exist in many cases. The developer will have all the evidence he or she requires of a test failure and can instead focus on the cause of the fault and how it should be fixed."
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q07",
+   "role": "answer",
+   "sentence": "Lord Emeric Lanwexwick took office on the 3rd of August 1702.",
+   "depth_target": 0.4292,
+   "depth": 0.4385
+  },
+  {
+   "id": "F002",
+   "qid": "Q17",
+   "role": "answer",
+   "sentence": "The quartermaster of Pelquenmoor paid 211 guineas for the brass telescope.",
+   "depth_target": 0.7442,
+   "depth": 0.7352
+  },
+  {
+   "id": "F003",
+   "qid": "Q14",
+   "role": "answer",
+   "sentence": "The quartermaster of Simhalbridge calls the family cutter 'thistletide'.",
+   "depth_target": 0.6743,
+   "depth": 0.6866
+  },
+  {
+   "id": "F004",
+   "qid": "Q12",
+   "role": "answer",
+   "sentence": "Lady Leopold Nevquenhurst unlocks the archive at 10:20 in the morning.",
+   "depth_target": 0.947,
+   "depth": 0.9423
+  },
+  {
+   "id": "F005",
+   "qid": "Q09",
+   "role": "answer",
+   "sentence": "Mrs. Ottoline Morulwold took office on the 12th of July 1748.",
+   "depth_target": 0.2895,
+   "depth": 0.313
+  },
+  {
+   "id": "F006",
+   "qid": "Q09",
+   "role": "decoy",
+   "sentence": "Mrs. Ottoline Morulwick took office on the 13th of April 1926.",
+   "depth_target": 0.6395,
+   "depth": 0.6499
+  },
+  {
+   "id": "F007",
+   "qid": "Q22",
+   "role": "answer",
+   "sentence": "The treasurer of Ketlanstead employs 17 apprentices in the east wing.",
+   "depth_target": 0.1224,
+   "depth": 0.012
+  },
+  {
+   "id": "F008",
+   "qid": "Q22",
+   "role": "decoy",
+   "sentence": "The treasurer of Ketlanwold employs 41 apprentices in the east wing.",
+   "depth_target": 0.4724,
+   "depth": 0.4772
+  },
+  {
+   "id": "F009",
+   "qid": "Q02",
+   "role": "answer",
+   "sentence": "Sir Casimir Ganmirrell keeps the strongbox key under a stone carved with the word 'copperglow'.",
+   "depth_target": 0.8749,
+   "depth": 0.8621
+  },
+  {
+   "id": "F010",
+   "qid": "Q02",
+   "role": "decoy",
+   "sentence": "Sir Casimir Ganmirhurst keeps the strongbox key under a stone carved with the word 'thistlepine'.",
+   "depth_target": 0.5249,
+   "depth": 0.5158
+  },
+  {
+   "id": "F011",
+   "qid": "Q15",
+   "role": "answer",
+   "sentence": "The chief engineer of Brenjorthorpe rings the harbour bell at 18:50.",
+   "depth_target": 0.3646,
+   "depth": 0.2396
+  },
+  {
+   "id": "F012",
+   "qid": "Q15",
+   "role": "decoy",
+   "sentence": "The chief engineer of Brenjormere rings the harbour bell at 7:40 in the evening.",
+   "depth_target": 0.7146,
+   "depth": 0.7196
+  },
+  {
+   "id": "F013",
+   "qid": "Q04",
+   "role": "latest",
+   "sentence": "Under revision 6 of the Vorvelmarsh schedule, the Vorvelmarsh lantern fair is moved to 21 October 1801.",
+   "depth_target": 0.0355,
+   "depth": 0.0512
+  },
+  {
+   "id": "F014",
+   "qid": "Q04",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Vorvelmarsh schedule, the Vorvelmarsh lantern fair is held on March 10, 1926.",
+   "depth_target": 0.3855,
+   "depth": 0.3611
+  },
+  {
+   "id": "F015",
+   "qid": "Q05",
+   "role": "latest",
+   "sentence": "Under revision 8 of the Brenhalmoor schedule, the password to the Brenhalmoor cellar is changed to 'umberglow'.",
+   "depth_target": 0.5319,
+   "depth": 0.5277
+  },
+  {
+   "id": "F016",
+   "qid": "Q05",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Brenhalmoor schedule, the password to the Brenhalmoor cellar is 'emberbark'.",
+   "depth_target": 0.8819,
+   "depth": 0.8817
+  },
+  {
+   "id": "F017",
+   "qid": "Q21",
+   "role": "latest",
+   "sentence": "From November 1847, the ferry at Elvorwold now leaves at 7:30 in the morning.",
+   "depth_target": 0.4896,
+   "depth": 0.3681
+  },
+  {
+   "id": "F018",
+   "qid": "Q21",
+   "role": "superseded",
+   "sentence": "From December 1844, the ferry at Elvorwold leaves at 1:00 in the afternoon.",
+   "depth_target": 0.8396,
+   "depth": 0.818
+  },
+  {
+   "id": "F019",
+   "qid": "Q13",
+   "role": "latest",
+   "sentence": "From September 1728, the weekly rent of the mill at Mirnevcombe is raised to 19 shillings.",
+   "depth_target": 0.7274,
+   "depth": 0.7184
+  },
+  {
+   "id": "F020",
+   "qid": "Q13",
+   "role": "superseded",
+   "sentence": "From September 1708, the weekly rent of the mill at Mirnevcombe is 24 shillings.",
+   "depth_target": 0.3774,
+   "depth": 0.3801
+  },
+  {
+   "id": "F021",
+   "qid": "Q16",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Ulwilmere barracks is Dr. Rosalind Wilyarton.",
+   "depth_target": 0.9215,
+   "depth": 0.9364
+  },
+  {
+   "id": "F022",
+   "qid": "Q16",
+   "role": "hop2",
+   "sentence": "Dr. Rosalind Wilyarton trained in the city of Drotavhaven.",
+   "depth_target": 0.2715,
+   "depth": 0.2589
+  },
+  {
+   "id": "F023",
+   "qid": "Q16",
+   "role": "hop3",
+   "sentence": "The city of Drotavhaven has exactly 49 clock towers.",
+   "depth_target": 0.6215,
+   "depth": 0.6211
+  },
+  {
+   "id": "F024",
+   "qid": "Q03",
+   "role": "hop1",
+   "sentence": "The quartermaster of Rovlanmere is Josiah Pramormont.",
+   "depth_target": 0.2642,
+   "depth": 0.2677
+  },
+  {
+   "id": "F025",
+   "qid": "Q03",
+   "role": "hop2",
+   "sentence": "Josiah Pramormont was born in the town of Rovwilwold.",
+   "depth_target": 0.6142,
+   "depth": 0.6204
+  },
+  {
+   "id": "F026",
+   "qid": "Q03",
+   "role": "hop3",
+   "sentence": "Rovwilwold is famous for its tallowcrest market.",
+   "depth_target": 0.9642,
+   "depth": 0.9562
+  },
+  {
+   "id": "F027",
+   "qid": "Q08",
+   "role": "hop1",
+   "sentence": "The best horse in the Calvorstead stables is a bay stallion named Umberquill.",
+   "depth_target": 0.5112,
+   "depth": 0.5148
+  },
+  {
+   "id": "F028",
+   "qid": "Q08",
+   "role": "hop2",
+   "sentence": "Umberquill was bred by a farmer called Marguerite Lancorwell.",
+   "depth_target": 0.8612,
+   "depth": 0.8573
+  },
+  {
+   "id": "F029",
+   "qid": "Q08",
+   "role": "hop3",
+   "sentence": "Marguerite Lancorwell was born on the 15th of July 1739.",
+   "depth_target": 0.2112,
+   "depth": 0.2051
+  },
+  {
+   "id": "F030",
+   "qid": "Q06",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Nevcormere vault is Ansel Drorasrell.",
+   "depth_target": 0.4475,
+   "depth": 0.4566
+  },
+  {
+   "id": "F031",
+   "qid": "Q06",
+   "role": "hop2",
+   "sentence": "Ansel Drorasrell is the younger sibling of Ottoline Jorvorhurst.",
+   "depth_target": 0.7975,
+   "depth": 0.7849
+  },
+  {
+   "id": "F032",
+   "qid": "Q06",
+   "role": "hop3",
+   "sentence": "Ottoline Jorvorhurst keeps a parrot called Russetdrift.",
+   "depth_target": 0.1475,
+   "depth": 0.1532
+  },
+  {
+   "id": "F033",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the weir by Captain Brabramont.",
+   "depth_target": 0.8118,
+   "depth": 0.7949
+  },
+  {
+   "id": "F034",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the mill pond by Dr. Drowilley.",
+   "depth_target": 0.0118,
+   "depth": 0.0092
+  },
+  {
+   "id": "F035",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the ferry landing by Sir Denlanrell.",
+   "depth_target": 0.2118,
+   "depth": 0.2026
+  },
+  {
+   "id": "F036",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the turnpike by Lady Lanhovhurst.",
+   "depth_target": 0.4118,
+   "depth": 0.4024
+  },
+  {
+   "id": "F037",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the hayfield by Lady Rovelwell.",
+   "depth_target": 0.6118,
+   "depth": 0.6061
+  },
+  {
+   "id": "F038",
+   "qid": "Q19",
+   "role": "decoy_event",
+   "sentence": "A tarncrake was seen over the common by Miss Denhalley.",
+   "depth_target": 0.8321,
+   "depth": 0.8173
+  },
+  {
+   "id": "F039",
+   "qid": "Q19",
+   "role": "decoy_event",
+   "sentence": "A tarncrake was seen over the church tower by Mrs. Tortavhurst.",
+   "depth_target": 0.7546,
+   "depth": 0.7639
+  },
+  {
+   "id": "F040",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the turnpike by Professor Ulrasworth.",
+   "depth_target": 0.378,
+   "depth": 0.3743
+  },
+  {
+   "id": "F041",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the ferry landing by Lady Vellanstone.",
+   "depth_target": 0.5446,
+   "depth": 0.5484
+  },
+  {
+   "id": "F042",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the weir by Sir Istselstone.",
+   "depth_target": 0.7113,
+   "depth": 0.7177
+  },
+  {
+   "id": "F043",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the orchard by Captain Ganlanmont.",
+   "depth_target": 0.878,
+   "depth": 0.8634
+  },
+  {
+   "id": "F044",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the quarry by Captain Calzanbrook.",
+   "depth_target": 0.0446,
+   "depth": 0.0684
+  },
+  {
+   "id": "F045",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the hayfield by Mrs. Haltavstone.",
+   "depth_target": 0.2113,
+   "depth": 0.2034
+  },
+  {
+   "id": "F046",
+   "qid": "Q20",
+   "role": "decoy_event",
+   "sentence": "A dunplover was seen over the common by Lord Morbrenwick.",
+   "depth_target": 0.0969,
+   "depth": 0.1111
+  },
+  {
+   "id": "F047",
+   "qid": "Q20",
+   "role": "decoy_event",
+   "sentence": "A dunplover was seen over the mill pond by Lord Yartavrell.",
+   "depth_target": 0.1017,
+   "depth": 0.1118
+  },
+  {
+   "id": "F048",
+   "qid": "Q24",
+   "role": "event",
+   "sentence": "A slateswift was seen over the mill pond by Colonel Elbrenmont.",
+   "depth_target": 0.0561,
+   "depth": 0.0615
+  },
+  {
+   "id": "F049",
+   "qid": "Q24",
+   "role": "event",
+   "sentence": "A slateswift was seen over the ferry landing by Miss Pragorwell.",
+   "depth_target": 0.3061,
+   "depth": 0.3044
+  },
+  {
+   "id": "F050",
+   "qid": "Q24",
+   "role": "event",
+   "sentence": "A slateswift was seen over the orchard by Colonel Quenbrenwick.",
+   "depth_target": 0.5561,
+   "depth": 0.5673
+  },
+  {
+   "id": "F051",
+   "qid": "Q24",
+   "role": "event",
+   "sentence": "A slateswift was seen over the turnpike by Mr. Orszanmont.",
+   "depth_target": 0.8061,
+   "depth": 0.7957
+  },
+  {
+   "id": "F052",
+   "qid": "Q24",
+   "role": "decoy_event",
+   "sentence": "A slatelark was seen over the common by Sir Torquenridge.",
+   "depth_target": 0.7873,
+   "depth": 0.7941
+  },
+  {
+   "id": "F053",
+   "qid": "Q24",
+   "role": "decoy_event",
+   "sentence": "A slatelark was seen over the quarry by Mrs. Istvorstone.",
+   "depth_target": 0.1248,
+   "depth": 0.0129
+  },
+  {
+   "id": "F054",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A peatplover was seen over the turnpike by Professor Falselwold.",
+   "depth_target": 0.575,
+   "depth": 0.5768
+  },
+  {
+   "id": "F055",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A peatplover was seen over the mill pond by Professor Orsulwell.",
+   "depth_target": 0.9084,
+   "depth": 0.934
+  },
+  {
+   "id": "F056",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A peatplover was seen over the church tower by Professor Denzanwold.",
+   "depth_target": 0.2417,
+   "depth": 0.2239
+  },
+  {
+   "id": "F057",
+   "qid": "Q10",
+   "role": "decoy_event",
+   "sentence": "A peatpipit was seen over the orchard by Lady Pradenstone.",
+   "depth_target": 0.3635,
+   "depth": 0.2447
+  },
+  {
+   "id": "F058",
+   "qid": "Q10",
+   "role": "decoy_event",
+   "sentence": "A peatpipit was seen over the common by Professor Orsvelton.",
+   "depth_target": 0.8374,
+   "depth": 0.8231
+  },
+  {
+   "id": "F059",
+   "qid": "Q11",
+   "role": "decoy",
+   "sentence": "Miss Cordelia Wilhalmont keeps a ledger in the east tower.",
+   "depth_target": 0.4309,
+   "depth": 0.4342
+  },
+  {
+   "id": "F060",
+   "qid": "Q23",
+   "role": "decoy",
+   "sentence": "Professor Delphine Nevpelworth paid 449 guineas for the grey mare.",
+   "depth_target": 0.7708,
+   "depth": 0.7722
+  },
+  {
+   "id": "F061",
+   "qid": "Q01",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Prazanford is said to be very old.",
+   "depth_target": 0.634,
+   "depth": 0.6491
+  },
+  {
+   "id": "F062",
+   "qid": "Q18",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Torwexthorpe Hall.",
+   "depth_target": 0.96,
+   "depth": 0.9585
+  }
+ ],
+ "stats": {
+  "words": 11739,
+  "chars": 75904,
+  "est_tokens_chars_div_4": 18976,
+  "evidence_removed_words": 11052,
+  "fact_words": 687,
+  "fact_depth_histogram": [
+   6,
+   3,
+   8,
+   6,
+   5,
+   6,
+   6,
+   10,
+   7,
+   5
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

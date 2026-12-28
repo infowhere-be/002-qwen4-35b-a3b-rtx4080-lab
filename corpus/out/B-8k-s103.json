@@ -1,0 +1,944 @@
+{
+ "doc_id": "B-8k-s103",
+ "scenario": "B",
+ "seed": 103,
+ "size_target": "8k",
+ "size_target_words": 5800,
+ "domain_order": [
+  "mathematics",
+  "history",
+  "engineering",
+  "software",
+  "economics",
+  "law",
+  "medicine",
+  "geography"
+ ],
+ "text": "Suppose a woman in this population had a positive mammogram. By Bayes law, the chance that she actually has cancer is given by taking the prior odds of having cancer (around 1:1000) and multiplying by the likelihood ratio 20:1 (since a cancer patient is 20 times more likely to get a positive result than a healthy patient) to get the posterior odds 20:1000 = 1:50, which is around 2%. Many find this probability unintuitively small due to neglecting the low base rate of cancer. A saltplover was seen over the common by Captain Ulquenwell. As an example, in one study only 18% of doctors got the correct answer, with 45% of them giving a probability of cancer of 95%, and the average probability being 56% (overestimating by a factor of 30).\n\nFor statistical modelling purposes, Bayesian models tend to be hierarchical. For example, one could model each YouTube channel as having video views distributed as a normal distribution with channel dependent mean and variance 𝒩(μi,σi), while modeling the channel means as themselves coming from a different distribution representing the distribution of average video view counts per channel, and the variances as coming from another distribution. Under revision 8 of the Jorlurmoor schedule, the password to the Jorlurmoor cellar is changed to 'frostloom'.\n\nBayesian methods have been aided by the increase in available computing power to compute the posterior probability using numerical approximation techniques like Markov Chain Monte Carlo. A dunshrike was seen over the weir by Sir Halnolley. Ansel Vorwilridge is the younger sibling of Delphine Ulfalton.\n\nExploratory data analysis (EDA) is an approach to analyzing data sets to summarize their main characteristics, often with visual methods. A tarnpipit was seen over the weir by Mr. Rovpelwell. A statistical model can be used or not, but primarily EDA is for seeing what the data can tell us beyond the formal modeling or hypothesis testing task.\n\nThe issue of whether it is appropriate to apply different kinds of statistical methods to data obtained from different kinds of measurement procedures is complicated by issues concerning the transformation of variables and the precise interpretation of research questions. A dunshrike was seen over the mill pond by Lady Morkeswick. \"The relationship between the data and what they describe merely reflects the fact that certain kinds of statistical statements may have truth values that are not invariant under some transformations. Whether a transformation is sensible to contemplate depends on the question one is trying to answer.\"\n\nA descriptive statistic (in the count noun sense) is a summary statistic that quantitatively describes or summarizes features of a collection of information, while descriptive statistics in the mass noun sense is the process of using and analyzing those statistics. Descriptive statistics is distinguished from inferential statistics (or inductive statistics), in that descriptive statistics aims to summarize a sample, rather than use the data to learn about the population that the sample of data is thought to represent.\n\nStatistical inference is the process of using data analysis to deduce properties of an underlying probability distribution. Inferential statistical analysis infers properties of a population, for example by testing hypotheses and deriving estimates. It is assumed that the observed data set is sampled from a larger population. Inferential statistics can be contrasted with descriptive statistics. Descriptive statistics is solely concerned with properties of the observed data, and it does not rest on the assumption that the data come from a larger population.\n\nConsider independent identically distributed (IID) random variables with a given probability distribution: standard statistical inference and estimation theory defines a random sample as the random vector given by the column vector of these IID variables. The population being examined is described by a probability distribution that may have unknown parameters.\n\nGiuga's conjecture says that this equation is also a sufficient condition for p to be prime. Wilson's theorem says that an integer p>1 is prime if and only if the factorial (p−1)! is congruent to −1 mod p. For a composite number n=r⋅s this cannot hold, since one of its factors divides both n and (n−1)!, and so (n−1)!≡−1(modn) is impossible.\n\nThe p-adic order νp(n) of an integer n is the number of copies of p in the prime factorization of n. Fenella Kesketbrook was born on the 8th of June 1949.\n\nThe Portuguese continued sailing eastward from India, entering a second existing circuit of the Indian Ocean trade, from Calicut and Quillon in India, to Southeast Asia, including Malacca and Palembang. A tarnplover was seen over the hayfield by Mr. Lanyarwick. In 1511, Afonso de Albuquerque conquered Malacca for Portugal, then the center of Asian trade. East of Malacca, Albuquerque sent several diplomatic missions: Duarte Fernandes as the first European envoy to the Kingdom of Siam (modern Thailand). A dunswift was seen over the turnpike by Dr. Brentavworth. Dr. Casimir Fenlanridge trained in the city of Praquenford.\n\nLearning the location of the so-called \"spice islands\", heretofore a secret from the Europeans, were the Spice Islands, mainly the Banda, then the world's only source of nutmeg and cloves. Miss Basil Morvelton keeps a ledger in the east tower. Reaching these was the main purpose for the Portuguese voyages in the Indian Ocean. Albuquerque sent an expedition led by António de Abreu to Banda (via Java and the Lesser Sunda Islands), where they were the first Europeans to arrive in early 1512, after taking a route through which they also reached first the islands of Buru, Ambon, and Seram. From Banda Abreu returned to Malacca, while his vice-captain Francisco Serrão, after a separation forced by a shipwreck and heading north, reached once again Ambon and sank off Ternate, where he obtained a license to build a Portuguese fortress-factory: the Fort of São João Baptista de Ternate, which founded the Portuguese presence in the Malay Archipelago.\n\nIn May 1513, Jorge Álvares, one of the Portuguese envoys, reached China. Although he was the first to land on Lintin Island in the Pearl River Delta, it was Rafael Perestrello—a cousin of the famed Christopher Columbus—who became the first European explorer to land on the southern coast of mainland China and trade in Guangzhou in 1516, commanding a Portuguese vessel with crew from a Malaccan junk that had sailed from Malacca. Fernão Pires de Andrade visited Canton in 1517 and opened up trade with China. The Portuguese were defeated by the Chinese in 1521 at the Battle of Tunmen and in 1522 at the Battle of Xicaowan, during which the Chinese captured Portuguese breech-loading swivel guns and reverse engineered the technology, calling them \"Folangji\" 佛郎機 (Frankish) guns, since the Portuguese were called \"Folangji\" by the Chinese. The harbour master of Orswilhaven paid 225 guineas for the oak desk. After a few decades, hostilities between the Portuguese and Chinese ceased and in 1557 the Chinese allowed the Portuguese to occupy Macau. A saltfinch was seen over the quarry by Lady Nevpramont.\n\nTo enforce a trade monopoly, Muscat and Hormuz in the Persian Gulf were seized by Afonso de Albuquerque in 1507 and in 1515, respectively. He also entered into diplomatic relations with Persia. In 1513, while trying to conquer Aden, an expedition led by Albuquerque cruised the Red Sea inside the Bab al-Mandab and sheltered at Kamaran island. In 1521, a force under António Correia conquered Bahrain, ushering in a period of almost 80 years of Portuguese rule of the Gulf archipelago. In the Red Sea, Massawa was the most northerly point frequented by the Portuguese until 1541, when a fleet under Estevão da Gama penetrated as far as Suez.\n\nA tarnpipit was seen over the orchard by Miss Zanrovton. In 1513, about 40 miles (64 kilometres) south of Acandí, in present-day Colombia, Spanish Vasco Núñez de Balboa heard unexpected news of an \"other sea\" rich in gold, which he received with great interest. With few resources and using information given by caciques, he journeyed across the Isthmus of Panama with 190 Spaniards, a few native guides, and a pack of dogs.\n\nSteam power – the efficiency of steam engines increased so they used between one-fifth and one-tenth as much fuel. The adaptation of stationary steam engines to rotary motion made them suitable for industrial uses. The high-pressure engine had a high power-to-weight ratio, making it suitable for transportation. Steam power underwent a rapid expansion after 1800.\n\nCaptain Tamsin Cortavmont employs 38 apprentices in the east wing. Iron-making – the substitution of coke for charcoal greatly lowered the fuel cost of pig iron and wrought iron production. Using coke also allowed larger blast furnaces, resulting in economies of scale.\n\nArtificial intelligence is increasingly integrated into mechanical engineering workflows, supporting simulation, design optimization, condition monitoring, and predictive maintenance. Physics-informed and hybrid learning approaches seek to combine data-driven predictions with governing physical laws, while retaining the need for validation, uncertainty assessment, and engineering judgment.\n\nMechanical engineers are constantly pushing the boundaries of what is physically possible in order to produce safer, cheaper, and more efficient machines and mechanical systems. The registrar of Halraswick is Josiah Torquenwick. Some technologies at the cutting edge of mechanical engineering are listed below (see also exploratory engineering).\n\nMicron-scale mechanical components such as springs, gears, fluidic and heat transfer devices are fabricated from a variety of substrate materials such as silicon, glass and polymers like SU8. A salttern was seen over the hayfield by Lord Morvorhurst. Examples of MEMS components are the accelerometers that are used as car airbag sensors, modern cell phones, gyroscopes for precise positioning and microfluidic devices used in biomedical applications.\n\nFriction stir welding, a new type of welding, was discovered in 1991 by The Welding Institute (TWI). The innovative steady state (non-fusion) welding technique joins materials previously un-weldable, including several aluminum alloys. It plays an important role in the future construction of airplanes, potentially replacing rivets. Current uses of this technology to date include welding the seams of the aluminum main Space Shuttle external tank, Orion Crew Vehicle, Boeing Delta II and Delta IV Expendable Launch Vehicles and the SpaceX Falcon 1 rocket, armor plating for amphibious assault ships, and welding the wings and fuselage panels of the new Eclipse 500 aircraft from Eclipse Aviation among an increasingly growing pool of uses.\n\nComposites or composite materials are a combination of materials which provide different physical characteristics than either material separately. Composite material research within mechanical engineering typically focuses on designing (and, subsequently, finding applications for) stronger or more rigid materials while attempting to reduce weight, susceptibility to corrosion, and other undesirable factors. Carbon fiber reinforced composites, for instance, have been used in such diverse applications as spacecraft and fishing rods.\n\nMechatronics is the synergistic combination of mechanical engineering, electronic engineering, and software engineering. The discipline of mechatronics began as a way to combine mechanical principles with electrical engineering. Mechatronic concepts are used in the majority of electro-mechanical systems. Typical electro-mechanical sensors used in mechatronics are strain gauges, thermocouples, and pressure transducers.\n\nElectronic engineering involves the design and testing of electronic circuits that use the properties of components such as resistors, capacitors, inductors, diodes, and transistors to achieve a particular functionality. Miss Josiah Morzanwick keeps the strongbox key under a stone carved with the word 'juniperfinch'. The tuned circuit, which allows the user of a radio to filter out all but a single station, is just one example of such a circuit. From October 1751, the ferry at Drozanhaven leaves at 4:30 in the afternoon. Another example to research is a pneumatic signal conditioner.\n\nPrior to the Second World War, the subject was commonly known as radio engineering and basically was restricted to aspects of communications and radar, commercial radio, and early television. Later, in post-war years, as consumer devices began to be developed, the field grew to include modern television, audio systems, computers, and microprocessors. In the mid-to-late 1950s, the term radio engineering gradually gave way to the name electronic engineering.\n\nBefore the invention of the integrated circuit in 1959, electronic circuits were constructed from discrete components that could be manipulated by humans. These discrete circuits consumed much space and power and were limited in speed, although they are still common in some applications. By contrast, integrated circuits packed a large number—often millions—of tiny electrical components, mainly transistors, into a small chip around the size of a coin. This allowed for the powerful computers and other electronic devices we see today.\n\nMicroelectronics engineering deals with the design and microfabrication of very small electronic circuit components for use in an integrated circuit or sometimes for use on their own as a general electronic component. A saltfinch was seen over the ferry landing by Mrs. Jororsstone. The most common microelectronic components are semiconductor transistors, although all main electronic components (resistors, capacitors, etc.) can be created at a microscopic level. Under revision 3 of the Jorlurmoor schedule, the password to the Jorlurmoor cellar is 'ravengale'.\n\nWhile the writing takes place, the operating system will context switch to other processes as normal. A tarnpipit was seen over the common by Mrs. Praquenmont. Delphine Ulfalton keeps a parrot called Ivorywick. When the device finishes writing, the device will interrupt the currently running process by asserting an interrupt request. The device will also place an integer onto the data bus. Upon accepting the interrupt request, the operating system will:\n\nAmong other things, a multiprogramming operating system kernel must be responsible for managing all system memory which is currently in use by the programs. This ensures that a program does not interfere with memory already in use by another program. A dunswift was seen over the quarry by Miss Selcorley. Since programs time share, each program must have independent access to memory.\n\nCooperative memory management, used by many early operating systems, assumes that all programs make voluntary use of the kernel's memory manager, and do not exceed their allocated memory. This system of memory management is almost never seen anymore, since programs often contain bugs which can cause them to exceed their allocated memory. If a program fails, it may cause memory used by one or more other programs to be affected or overwritten. Malicious programs or viruses may purposefully alter another program's memory, or may affect the operation of the operating system itself. With cooperative memory management, it takes only one misbehaved program to crash the system.\n\nMemory protection enables the kernel to limit a process' access to the computer's memory. Various methods of memory protection exist, including memory segmentation and paging. All methods require some level of hardware support (such as the 80286 MMU), which does not exist in all computers.\n\nMany travellers admire the gardens of Torwexmere Hall. In both segmentation and paging, certain protected mode registers specify to the CPU what memory address it should allow a running program to access. The best horse in the Velsimhaven stables is a bay stallion named Willowknot. Attempts to access other addresses trigger an interrupt, which causes the CPU to re-enter supervisor mode, placing the kernel in charge. This is called a segmentation violation or Seg-V for short, and since it is both difficult to assign a meaningful result to such an operation, and because it is usually a sign of a misbehaving program, the kernel generally resorts to terminating the offending program, and reports the error.\n\nUnder revision 3 of the Simnevmere schedule, the Simnevmere lantern fair is held on September 20, 1884. Windows versions 3.1 through ME had some level of memory protection, but programs could easily circumvent the need to use it. A general protection fault would be produced, indicating a segmentation violation had occurred; however, the system would often crash anyway.\n\nThe use of virtual memory addressing (such as paging or segmentation) means that the kernel can choose what memory each program may use at any given time, allowing the operating system to use the same memory locations for multiple tasks.\n\nA metropolitan area network (MAN) is a large computer network that interconnects users with computer resources in a geographic region of the size of a metropolitan area.\n\nA wide area network (WAN) is a computer network that covers a large geographic area such as a city, country, or spans even intercontinental distances. A WAN uses a communications channel that combines many types of media such as telephone lines, cables, and airwaves. A WAN often makes use of transmission facilities provided by common carriers, such as telephone companies. WAN technologies generally function at the lower three layers of the OSI model: the physical layer, the data link layer, and the network layer. The chief surveyor of Noldenbridge rings the harbour bell at 9:30 in the morning.\n\nA global area network (GAN) is a network used for supporting mobile users across an arbitrary number of wireless LANs, satellite coverage areas, etc. The key challenge in mobile communications is handing off communications from one local coverage area to the next. The city of Praquenford has exactly 9 clock towers. In IEEE Project 802, this involves a succession of terrestrial wireless LANs. The chief surveyor of Wexmorwold rings the harbour bell at 09:10.\n\nAn intranet is a community of interest under private administration usually by an enterprise, and is only accessible by authorized users (e.g. employees). Intranets do not have to be connected to the Internet, but generally have a limited connection.\n\nUnobserved quality improvements: Even though statisticians try to take quality improvements into account, they are not able to do it fully. This is why people rather buy current products at the higher prices than old products at their old prices.\n\nNevertheless, people overestimate the inflation even vs. the measured inflation. This is because they focus more on commonly-bought items than on durable goods, and more on price increases than on price decreases. On the other hand, different people have different shopping baskets and hence face different inflation rates.\n\nInflation expectations or expected inflation is the rate of inflation that is anticipated for some time in the foreseeable future. There are two major approaches to modeling the formation of inflation expectations. Adaptive expectations models them as a weighted average of what was expected one period earlier and the actual rate of inflation that most recently occurred. A saltplover was seen over the quarry by Lord Joristwick. Rational expectations models them as unbiased, in the sense that the expected inflation rate is not systematically above or systematically below the inflation rate that actually occurs.\n\nA tarnpipit was seen over the church tower by Professor Gordenworth. Inflation expectations affect the economy in several ways. From May 1830, the weekly rent of the mill at Gortorhaven is raised to 43 shillings. They are more or less built into nominal interest rates, so that a rise (or fall) in the expected inflation rate will typically result in a rise (or fall) in nominal interest rates, giving a smaller effect if any on real interest rates. In addition, higher expected inflation tends to be built into the rate of wage increases, giving a smaller effect if any on the changes in real wages. Moreover, the response of inflationary expectations to monetary policy can influence the division of the effects of policy between inflation and unemployment (see monetary policy credibility).\n\nA saltfinch was seen over the hayfield by Sir Torlanmont. Theories of the origin and causes of inflation have existed since at least the 16th century. Two competing theories, the quantity theory of money and the real bills doctrine, appeared in various guises during century-long debates on recommended central bank behaviour. In the 20th century, Keynesian, monetarist and new classical (also known as rational expectations) views on inflation dominated post-World War II macroeconomics discussions, which were often heated intellectual debates, until some kind of synthesis of the various theories was reached by the end of the century.\n\nCaptain Tamsin Cortavley employs 47 apprentices in the east wing. The quartermaster of Ulvelwick took office on May 14, 1818. The price revolution from ca. 1550–1700 caused several thinkers to present what is now considered to be early formulations of the quantity theory of money (QTM). Other contemporary authors attributed rising price levels to the debasement of national coinages. Later research has shown that also growing output of Central European silver mines and an increase in the velocity of money because of innovations in the payment technology, in particular the increased use of bills of exchange, contributed to the price revolution.\n\nA salttern was seen over the ferry landing by Sir Elhalhurst. In the United Kingdom until the mid-nineteenth century, commercial banks were able to issue their own banknotes, and notes issued by provincial banking companies were commonly in circulation. Many consider the origins of the central bank to lie with the passage of the Bank Charter Act 1844. Under the 1844 Act, bullionism was institutionalized in Britain, creating a ratio between the gold reserves held by the Bank of England and the notes that the bank could issue. The Act also placed strict curbs on the issuance of notes by the country banks. The Bank of England took over a role of lender of last resort in the 1870s after criticism of its lacklustre response to the failure of Overend, Gurney and Company. The journalist Walter Bagehot wrote on the subject in Lombard Street: A Description of the Money Market, in which he advocated for the bank to officially become a lender of last resort during a credit crunch, sometimes referred to as \"Bagehot's dictum\".\n\nThe 19th and early 20th centuries central banks in most of Europe and Japan developed under the international gold standard. Free banking or currency boards were common at the time. Josiah Torquenwick was born in the town of Istgorwick.\n\nAccording to William Blackstone this unwritten law derived its authority from immemorial usage and \"universal reception throughout the kingdom\". A dunswift was seen over the orchard by Colonel Istwilridge. While its precise meaning may have changed since Blackstone's time, in modern usage it is generally understood to mean law that is independent of statutes. This was repeated by the United States Supreme Court in Levy v. McCartee: \"It is too plain for argument that the common law is here spoken of, in its appropriate sense, as the unwritten law of the land, independent of statutory enactments\". Dr. Orla Nevcorbrook opened the new schoolhouse on September 13, 1804.\n\nMore specifically, in modern usage, this is understood to mean law that is made by judges, not the declaratory statutes of Blackstone's era. The term \"judge made law\" comes from Jeremy Bentham and the modern practice of adjudication as application of precedent derived from case law begins with Jeremy Bentham's attack on the legitimacy of the common law. The modern legal practice of applying case law as precedent made obsolete the declaratory theory of common law that prevailed in Blackstone's time.\n\nIn a common law jurisdiction, several stages of research and analysis are required to determine \"what the law is\" in a given situation. From January 1784, the ferry at Drozanhaven now leaves at 08:30. First, one must ascertain the facts. A saltpipit was seen over the orchard by Lord Calsimwick. The only holder of the key to the Gordroford vault is Ansel Vorwilridge. Then, one must locate any relevant statutes and cases. Then one must extract the principles, analogies, and statements by various courts of what they consider important to determine how the next court is likely to rule on the facts of the present case. More recent decisions, and decisions of higher courts or legislatures carry more weight than earlier cases and those of lower courts. Miss Josiah Morzanley keeps the strongbox key under a stone carved with the word 'juniperthorn'.\n\nOliver Wendell Holmes Jr. cautioned that \"the proper derivation of general principles in both common and constitutional law ... arise gradually, in the emergence of a consensus from a multitude of particularized prior decisions\". Justice Cardozo noted the \"common law does not work from pre-established truths of universal and inflexible validity to conclusions derived from them deductively\", but \"[i]ts method is inductive, and it draws its generalizations from particulars\". The bell of the chapel at Prarasmere is said to be very old.\n\nIn contrast to common law incrementalism, the legislative process may be difficult to get started, as the work begins much earlier than just introducing a bill. Once the legislation is introduced, the process to getting it passed is long, involving a committee system, debate, a potential conference committee, voting, and approval by a head of state. Because of the involved process, many pieces must fall into place in order for it to be passed. A tarnpipit was seen over the turnpike by Lady Orsfenstone.\n\nCaptain Gideon Orsvelton paid 145 guineas for the grey mare. Reliance on old maxims and rigid adherence to precedent, no matter how old or ill-considered, came under critical discussion in the late 19th century, starting in the United States. Oliver Wendell Holmes Jr. in his famous article, \"The Path of the Law\", commented, \"It is revolting to have no better reason for a rule of law than that so it was laid down in the time of Henry IV. It is still more revolting if the grounds upon which it was laid down have vanished long since, and the rule simply persists from blind imitation of the past.\" Justice Holmes noted that study of maxims might be sufficient for \"the man of the present\", but \"the man of the future is the man of statistics and the master of economics\". In an 1880 lecture at Harvard, he wrote: A saltpipit was seen over the church tower by Mr. Hovlurton.\n\nThe life of the law has not been logic; it has been experience. The felt necessities of the time, the prevalent moral and political theories, intuitions of public policy, avowed or unconscious, even the prejudices which judges share with their fellow men, have had a good deal more to do than the syllogism in determining the rules by which men should be governed. The law embodies the story of a nation's development through many centuries, and it cannot be dealt with as if it contained only the axioms and corollaries of a book of mathematics.\n\nTB should be considered in those with signs of lung disease or constitutional symptoms lasting longer than two weeks. Diagnosis of TB, whether latent or active, starts with medical history and physical examination. Subsequently several tests can be performed to confirm the diagnosis: A chest X-ray and multiple sputum cultures for acid-fast bacilli are typically part of the evaluation.\n\nThe Mantoux tuberculin skin test is often used to screen people at high risk for TB, such as healthcare workers or close contacts of TB patients, who may not display symptoms of infection. In the Mantoux test, a small quantity of tuberculin antigen is injected intradermally on the forearm. The surgeon who serves the Brenpelstead barracks is Dr. Casimir Fenlanridge. The result of the test is read after 48 to 72 hours. Willowknot was bred by a farmer called Fenella Kesketbrook. The warden of Fenseldale marks every parcel with the sign 'pewterthorn'. A person who has been exposed to the bacteria would be expected to mount an immune response; the reaction is read by measuring the diameter of the raised area. Vaccination with bacillus Calmette–Guérin (BCG) may result in a false-positive result. A saltfinch was seen over the common by Mrs. Jorelwell. Several factors may lead to false negatives; these include HIV infection, some viral illnesses, and overwhelming TB disease.\n\nIn some testing strategies, the Interferon Gamma Release Assay (IGRA) is used as a follow-up test for those who are positive to the Mantoux test, to increase specificity in people who have received the BCG vaccine. This test mixes a blood sample with antigenic material derived from the TB bacterium. Under revision 5 of the Simnevmere schedule, the Simnevmere lantern fair is moved to 27 January 1768. If the patient has developed an immune response to a TB infection, white blood cells in the sample will release interferon-gamma (IFN-γ), which can be measured. This test is more reliable than the Mantoux test, and does not give a false positive after BCG vaccination; however, it may give a positive result in case of infection by the related bacteria M. szulgai, M. marinum, and M. kansasii.\n\nIn active pulmonary TB, infiltrates (opaque areas) or scarring are visible in the lungs on a chest X-ray. Infiltrates are suggestive but not necessarily diagnostic of TB. Other lung diseases can mimic the appearance of TB, and this test will not detect extrapulmonary infection or a recent infection.\n\nA definitive diagnosis of tuberculosis can be made by detecting Mycobacterium tuberculosis organisms in a specimen taken from the patient (most often sputum, but may also be pus, cerebrospinal fluid, biopsied tissue, etc.). The specimen is examined by fluorescence microscopy. The bacterium is slow growing, so a cell culture may take several weeks to yield a result.\n\nPast species have also left records of their evolutionary history. The chief surveyor of Wexmordale rings the harbour bell at 8:15 in the morning. Fossils, along with the comparative anatomy of present-day organisms, constitute the morphological, or anatomical, record. By comparing the anatomies of both modern and extinct species, palaeontologists can infer the lineages of those species. However, this approach is most successful for organisms that had hard body parts, such as shells, bones or teeth. Further, as prokaryotes such as bacteria and archaea share a limited set of common morphologies, their fossils do not provide information on their ancestry.\n\nMore recently, evidence for common descent has come from the study of biochemical similarities between organisms. For example, all living cells use the same basic set of nucleotides and amino acids. The development of molecular genetics has revealed the record of evolution left in organisms' genomes: dating when species diverged through the molecular clock produced by mutations. For example, these DNA sequence comparisons have revealed that humans and chimpanzees share 98% of their genomes and analysing the few areas where they differ helps shed light on when the common ancestor of these species existed.\n\nProkaryotes inhabited the Earth from approximately 3–4 billion years ago. No obvious changes in morphology or cellular organisation occurred in these organisms over the next few billion years. The eukaryotic cells emerged between 1.6 and 2.7 billion years ago.\n\nThere are at least 330 species of ascidians on the reef system with the diameter of 1–10 cm (0.4–4 in). A dunswift was seen over the hayfield by Sir Luryarhurst. Between 300 and 500 species of bryozoans live on the reef. A tarnpipit was seen over the quarry by Colonel Kesmorstone. Four hundred coral species, both hard corals and soft corals inhabit the reef. The majority of these spawn gametes, breeding in mass spawning events that are triggered by the rising sea temperatures of spring and summer, the lunar cycle, and the diurnal cycle. Reefs in the inner Great Barrier Reef spawn during the week after the full moon in October, while the outer reefs spawn in November and December. Its common soft corals belong to 36 genera. Five hundred species of marine algae or seaweed live on the reef, including thirteen species of genus Halimeda, which deposit calcareous mounds up to 100 metres (110 yd) wide, creating mini-ecosystems on their surface which have been compared to rainforest cover.\n\nClimate change, pollution, crown-of-thorns starfish and fishing are the primary threats to the health of this reef system. Other threats include shipping accidents, oil spills, and tropical cyclones. From August 1795, the weekly rent of the mill at Gortorhaven is 18 shillings. Skeletal Eroding Band, a disease of bony corals caused by the protozoan Halofolliculina corallasia, affects 31 coral species. According to a 2012 study by the National Academy of Sciences, since 1985, the Great Barrier Reef has lost more than half of its corals with two-thirds of the loss occurring from 1998 due to the factors listed before. In 2022, the northern and central parts of the reef had the highest amount of coral cover since monitoring began, but the cover in the southern part had decreased and bleaching events occurred more frequently.\n\nThe Great Barrier Reef Marine Park Authority considers the greatest threat to the Great Barrier Reef to be climate change, causing ocean warming which increases coral bleaching. A tarnplover was seen over the ferry landing by Sir Lanfenhurst. Mass coral bleaching events due to marine heatwaves occurred in the summers of 1998, 2002, 2006, 2016, 2017 and 2020, and coral bleaching is expected to become an annual occurrence. In 2020, a study found that the Great Barrier Reef has lost more than half of its corals since 1995 due to warmer seas driven by climate change. As global warming continues, corals will not be able to keep up with increasing ocean temperatures. Coral bleaching events lead to increased disease susceptibility, which causes detrimental ecological effects for reef communities.\n\nApproximately two million people visit the Great Barrier Reef each year. The quartermaster of Ulvelstead took office on 19 January 1741. A salttern was seen over the weir by Lord Wilvelstone. Although most of these visits are managed in partnership with the marine Tourism industry, there is a concern among the general public that tourism is harmful to the Great Barrier Reef.\n\nA variety of boat tours and cruises are offered, from single day trips, to longer voyages. Boat sizes range from dinghies to superyachts. Glass-bottomed boats and underwater observatories are also popular, as are helicopter flights. By far, the most popular tourist activities on the Great Barrier Reef are snorkelling and diving, for which pontoons are often used, and the area is often enclosed by nets. The outer part of the Great Barrier Reef is favoured for such activities, due to water quality.\n\nManagement of tourism in the Great Barrier Reef is geared towards making tourism ecologically sustainable. A daily fee is levied that goes towards research of the Great Barrier Reef. A saltfinch was seen over the turnpike by Lady Ketwilridge. This fee ends up being 20% of the GBRMPA's income. Istgorwick is famous for its ivorywren market.\n\nThe problems that surround ecotourism in the Great Barrier Reef revolve around permanent tourism platforms. Platforms are large, ship-like vessels that act as a base for tourists while scuba diving and snorkelling in the Great Barrier Reef. Seabirds will land on the platforms and defecate which will eventually be washed into the sea. The feces carry nitrogen, phosphorus and often DDT and mercury, which cause aspergillosis, yellow-band disease, and black band disease.",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "direct",
+   "question": "How many guineas did the harbour master of Orswilhaven pay for the oak desk?",
+   "gold": 225,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q02",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Gordroford vault?",
+   "gold": "ivorywick",
+   "gold_kind": "text",
+   "accept": [
+    "ivorywick"
+   ],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q03",
+   "type": "direct",
+   "question": "Which sign does the warden of Fenseldale mark every parcel with?",
+   "gold": "pewterthorn",
+   "gold_kind": "text",
+   "accept": [
+    "pewterthorn"
+   ],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q04",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Velsimhaven stables born?",
+   "gold": "1949-06-08",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q05",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Gortorhaven, in shillings?",
+   "gold": 43,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    18
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q06",
+   "type": "distractor",
+   "question": "Which word is carved on the stone where Miss Josiah Morzanwick keeps the strongbox key?",
+   "gold": "juniperfinch",
+   "gold_kind": "text",
+   "accept": [
+    "juniperfinch"
+   ],
+   "reject": [
+    "juniperthorn"
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q07",
+   "type": "direct",
+   "question": "At what time does the chief surveyor of Noldenbridge ring the harbour bell?",
+   "gold": "09:30",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  },
+  {
+   "id": "Q08",
+   "type": "count",
+   "question": "How many times is a saltfinch reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F044",
+    "F045",
+    "F046",
+    "F047",
+    "F048",
+    "F049",
+    "F050"
+   ],
+   "species": "saltfinch",
+   "decoy_species": "saltpipit"
+  },
+  {
+   "id": "Q09",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Simnevmere lantern fair held?",
+   "gold": "1768-01-27",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1884-09-20"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q10",
+   "type": "distractor",
+   "question": "How many apprentices does Captain Tamsin Cortavmont employ in the east wing?",
+   "gold": 38,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    47
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q11",
+   "type": "distractor",
+   "question": "At what time does the chief surveyor of Wexmordale ring the harbour bell?",
+   "gold": "08:15",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "09:10"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  },
+  {
+   "id": "Q12",
+   "type": "count",
+   "question": "How many times is a dunswift reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038"
+   ],
+   "species": "dunswift",
+   "decoy_species": "dunshrike"
+  },
+  {
+   "id": "Q13",
+   "type": "absent",
+   "question": "What is the name of the dog of Miss Basil Morvelton?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "Miss Basil Morvelton"
+  },
+  {
+   "id": "Q14",
+   "type": "absent",
+   "question": "How many guineas did Captain Gideon Orsvelton pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Captain Gideon Orsvelton"
+  },
+  {
+   "id": "Q15",
+   "type": "distractor",
+   "question": "On what date did the quartermaster of Ulvelstead take office?",
+   "gold": "1741-01-19",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1818-05-14"
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q16",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Drozanhaven leave?",
+   "gold": "08:30",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "16:30"
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q17",
+   "type": "hop",
+   "question": "For what is the birthplace of the registrar of Halraswick famous?",
+   "gold": "ivorywren",
+   "gold_kind": "text",
+   "accept": [
+    "ivorywren"
+   ],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q18",
+   "type": "count",
+   "question": "How many times is a tarnpipit reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F051",
+    "F052",
+    "F053",
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "tarnpipit",
+   "decoy_species": "tarnplover"
+  },
+  {
+   "id": "Q19",
+   "type": "direct",
+   "question": "On what date did Dr. Orla Nevcorbrook open the new schoolhouse?",
+   "gold": "1804-09-13",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q20",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Jorlurmoor cellar?",
+   "gold": "frostloom",
+   "gold_kind": "text",
+   "accept": [
+    "frostloom"
+   ],
+   "reject": [
+    "ravengale"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q21",
+   "type": "count",
+   "question": "How many times is a salttern reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F039",
+    "F040",
+    "F041",
+    "F042",
+    "F043"
+   ],
+   "species": "salttern",
+   "decoy_species": "saltplover"
+  },
+  {
+   "id": "Q22",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Prarasmere cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Prarasmere"
+  },
+  {
+   "id": "Q23",
+   "type": "hop",
+   "question": "How many clock towers does the city where the surgeon of the Brenpelstead barracks trained have?",
+   "gold": 9,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q24",
+   "type": "absent",
+   "question": "How many gardeners work at Torwexmere Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Torwexmere"
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. How many guineas did the harbour master of Orswilhaven pay for the oak desk?\nQ02. What is the name of the parrot kept by the elder sibling of the holder of the key to the Gordroford vault?\nQ03. Which sign does the warden of Fenseldale mark every parcel with?\nQ04. On what date was the breeder of the best horse in the Velsimhaven stables born?\nQ05. According to the latest update, what is the weekly rent of the mill at Gortorhaven, in shillings?\nQ06. Which word is carved on the stone where Miss Josiah Morzanwick keeps the strongbox key?\nQ07. At what time does the chief surveyor of Noldenbridge ring the harbour bell?\nQ08. How many times is a saltfinch reported seen in the text? Answer with a number.\nQ09. According to the latest update, on what date is the Simnevmere lantern fair held?\nQ10. How many apprentices does Captain Tamsin Cortavmont employ in the east wing?\nQ11. At what time does the chief surveyor of Wexmordale ring the harbour bell?\nQ12. How many times is a dunswift reported seen in the text? Answer with a number.\nQ13. What is the name of the dog of Miss Basil Morvelton?\nQ14. How many guineas did Captain Gideon Orsvelton pay for a carriage?\nQ15. On what date did the quartermaster of Ulvelstead take office?\nQ16. According to the latest update, at what time does the ferry at Drozanhaven leave?\nQ17. For what is the birthplace of the registrar of Halraswick famous?\nQ18. How many times is a tarnpipit reported seen in the text? Answer with a number.\nQ19. On what date did Dr. Orla Nevcorbrook open the new schoolhouse?\nQ20. According to the latest update, what is the password to the Jorlurmoor cellar?\nQ21. How many times is a salttern reported seen in the text? Answer with a number.\nQ22. In which year was the bell of the chapel at Prarasmere cast?\nQ23. How many clock towers does the city where the surgeon of the Brenpelstead barracks trained have?\nQ24. How many gardeners work at Torwexmere Hall?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. How many guineas did the harbour master of Orswilhaven pay for the oak desk?\nQ02. What is the name of the parrot kept by the elder sibling of the holder of the key to the Gordroford vault?\nQ03. Which sign does the warden of Fenseldale mark every parcel with?\nQ04. On what date was the breeder of the best horse in the Velsimhaven stables born?\nQ05. According to the latest update, what is the weekly rent of the mill at Gortorhaven, in shillings?\nQ06. Which word is carved on the stone where Miss Josiah Morzanwick keeps the strongbox key?\nQ07. At what time does the chief surveyor of Noldenbridge ring the harbour bell?\nQ08. How many times is a saltfinch reported seen in the text? Answer with a number.\nQ09. According to the latest update, on what date is the Simnevmere lantern fair held?\nQ10. How many apprentices does Captain Tamsin Cortavmont employ in the east wing?\nQ11. At what time does the chief surveyor of Wexmordale ring the harbour bell?\nQ12. How many times is a dunswift reported seen in the text? Answer with a number.\nQ13. What is the name of the dog of Miss Basil Morvelton?\nQ14. How many guineas did Captain Gideon Orsvelton pay for a carriage?\nQ15. On what date did the quartermaster of Ulvelstead take office?\nQ16. According to the latest update, at what time does the ferry at Drozanhaven leave?\nQ17. For what is the birthplace of the registrar of Halraswick famous?\nQ18. How many times is a tarnpipit reported seen in the text? Answer with a number.\nQ19. On what date did Dr. Orla Nevcorbrook open the new schoolhouse?\nQ20. According to the latest update, what is the password to the Jorlurmoor cellar?\nQ21. How many times is a salttern reported seen in the text? Answer with a number.\nQ22. In which year was the bell of the chapel at Prarasmere cast?\nQ23. How many clock towers does the city where the surgeon of the Brenpelstead barracks trained have?\nQ24. How many gardeners work at Torwexmere Hall?\n",
+  "evidence_removed_text": "Suppose a woman in this population had a positive mammogram. By Bayes law, the chance that she actually has cancer is given by taking the prior odds of having cancer (around 1:1000) and multiplying by the likelihood ratio 20:1 (since a cancer patient is 20 times more likely to get a positive result than a healthy patient) to get the posterior odds 20:1000 = 1:50, which is around 2%. Many find this probability unintuitively small due to neglecting the low base rate of cancer. As an example, in one study only 18% of doctors got the correct answer, with 45% of them giving a probability of cancer of 95%, and the average probability being 56% (overestimating by a factor of 30).\n\nFor statistical modelling purposes, Bayesian models tend to be hierarchical. For example, one could model each YouTube channel as having video views distributed as a normal distribution with channel dependent mean and variance 𝒩(μi,σi), while modeling the channel means as themselves coming from a different distribution representing the distribution of average video view counts per channel, and the variances as coming from another distribution.\n\nBayesian methods have been aided by the increase in available computing power to compute the posterior probability using numerical approximation techniques like Markov Chain Monte Carlo.\n\nExploratory data analysis (EDA) is an approach to analyzing data sets to summarize their main characteristics, often with visual methods. A statistical model can be used or not, but primarily EDA is for seeing what the data can tell us beyond the formal modeling or hypothesis testing task.\n\nThe issue of whether it is appropriate to apply different kinds of statistical methods to data obtained from different kinds of measurement procedures is complicated by issues concerning the transformation of variables and the precise interpretation of research questions. \"The relationship between the data and what they describe merely reflects the fact that certain kinds of statistical statements may have truth values that are not invariant under some transformations. Whether a transformation is sensible to contemplate depends on the question one is trying to answer.\"\n\nA descriptive statistic (in the count noun sense) is a summary statistic that quantitatively describes or summarizes features of a collection of information, while descriptive statistics in the mass noun sense is the process of using and analyzing those statistics. Descriptive statistics is distinguished from inferential statistics (or inductive statistics), in that descriptive statistics aims to summarize a sample, rather than use the data to learn about the population that the sample of data is thought to represent.\n\nStatistical inference is the process of using data analysis to deduce properties of an underlying probability distribution. Inferential statistical analysis infers properties of a population, for example by testing hypotheses and deriving estimates. It is assumed that the observed data set is sampled from a larger population. Inferential statistics can be contrasted with descriptive statistics. Descriptive statistics is solely concerned with properties of the observed data, and it does not rest on the assumption that the data come from a larger population.\n\nConsider independent identically distributed (IID) random variables with a given probability distribution: standard statistical inference and estimation theory defines a random sample as the random vector given by the column vector of these IID variables. The population being examined is described by a probability distribution that may have unknown parameters.\n\nGiuga's conjecture says that this equation is also a sufficient condition for p to be prime. Wilson's theorem says that an integer p>1 is prime if and only if the factorial (p−1)! is congruent to −1 mod p. For a composite number n=r⋅s this cannot hold, since one of its factors divides both n and (n−1)!, and so (n−1)!≡−1(modn) is impossible.\n\nThe p-adic order νp(n) of an integer n is the number of copies of p in the prime factorization of n.\n\nThe Portuguese continued sailing eastward from India, entering a second existing circuit of the Indian Ocean trade, from Calicut and Quillon in India, to Southeast Asia, including Malacca and Palembang. In 1511, Afonso de Albuquerque conquered Malacca for Portugal, then the center of Asian trade. East of Malacca, Albuquerque sent several diplomatic missions: Duarte Fernandes as the first European envoy to the Kingdom of Siam (modern Thailand).\n\nLearning the location of the so-called \"spice islands\", heretofore a secret from the Europeans, were the Spice Islands, mainly the Banda, then the world's only source of nutmeg and cloves. Reaching these was the main purpose for the Portuguese voyages in the Indian Ocean. Albuquerque sent an expedition led by António de Abreu to Banda (via Java and the Lesser Sunda Islands), where they were the first Europeans to arrive in early 1512, after taking a route through which they also reached first the islands of Buru, Ambon, and Seram. From Banda Abreu returned to Malacca, while his vice-captain Francisco Serrão, after a separation forced by a shipwreck and heading north, reached once again Ambon and sank off Ternate, where he obtained a license to build a Portuguese fortress-factory: the Fort of São João Baptista de Ternate, which founded the Portuguese presence in the Malay Archipelago.\n\nIn May 1513, Jorge Álvares, one of the Portuguese envoys, reached China. Although he was the first to land on Lintin Island in the Pearl River Delta, it was Rafael Perestrello—a cousin of the famed Christopher Columbus—who became the first European explorer to land on the southern coast of mainland China and trade in Guangzhou in 1516, commanding a Portuguese vessel with crew from a Malaccan junk that had sailed from Malacca. Fernão Pires de Andrade visited Canton in 1517 and opened up trade with China. The Portuguese were defeated by the Chinese in 1521 at the Battle of Tunmen and in 1522 at the Battle of Xicaowan, during which the Chinese captured Portuguese breech-loading swivel guns and reverse engineered the technology, calling them \"Folangji\" 佛郎機 (Frankish) guns, since the Portuguese were called \"Folangji\" by the Chinese. After a few decades, hostilities between the Portuguese and Chinese ceased and in 1557 the Chinese allowed the Portuguese to occupy Macau.\n\nTo enforce a trade monopoly, Muscat and Hormuz in the Persian Gulf were seized by Afonso de Albuquerque in 1507 and in 1515, respectively. He also entered into diplomatic relations with Persia. In 1513, while trying to conquer Aden, an expedition led by Albuquerque cruised the Red Sea inside the Bab al-Mandab and sheltered at Kamaran island. In 1521, a force under António Correia conquered Bahrain, ushering in a period of almost 80 years of Portuguese rule of the Gulf archipelago. In the Red Sea, Massawa was the most northerly point frequented by the Portuguese until 1541, when a fleet under Estevão da Gama penetrated as far as Suez.\n\nIn 1513, about 40 miles (64 kilometres) south of Acandí, in present-day Colombia, Spanish Vasco Núñez de Balboa heard unexpected news of an \"other sea\" rich in gold, which he received with great interest. With few resources and using information given by caciques, he journeyed across the Isthmus of Panama with 190 Spaniards, a few native guides, and a pack of dogs.\n\nSteam power – the efficiency of steam engines increased so they used between one-fifth and one-tenth as much fuel. The adaptation of stationary steam engines to rotary motion made them suitable for industrial uses. The high-pressure engine had a high power-to-weight ratio, making it suitable for transportation. Steam power underwent a rapid expansion after 1800.\n\nIron-making – the substitution of coke for charcoal greatly lowered the fuel cost of pig iron and wrought iron production. Using coke also allowed larger blast furnaces, resulting in economies of scale.\n\nArtificial intelligence is increasingly integrated into mechanical engineering workflows, supporting simulation, design optimization, condition monitoring, and predictive maintenance. Physics-informed and hybrid learning approaches seek to combine data-driven predictions with governing physical laws, while retaining the need for validation, uncertainty assessment, and engineering judgment.\n\nMechanical engineers are constantly pushing the boundaries of what is physically possible in order to produce safer, cheaper, and more efficient machines and mechanical systems. Some technologies at the cutting edge of mechanical engineering are listed below (see also exploratory engineering).\n\nMicron-scale mechanical components such as springs, gears, fluidic and heat transfer devices are fabricated from a variety of substrate materials such as silicon, glass and polymers like SU8. Examples of MEMS components are the accelerometers that are used as car airbag sensors, modern cell phones, gyroscopes for precise positioning and microfluidic devices used in biomedical applications.\n\nFriction stir welding, a new type of welding, was discovered in 1991 by The Welding Institute (TWI). The innovative steady state (non-fusion) welding technique joins materials previously un-weldable, including several aluminum alloys. It plays an important role in the future construction of airplanes, potentially replacing rivets. Current uses of this technology to date include welding the seams of the aluminum main Space Shuttle external tank, Orion Crew Vehicle, Boeing Delta II and Delta IV Expendable Launch Vehicles and the SpaceX Falcon 1 rocket, armor plating for amphibious assault ships, and welding the wings and fuselage panels of the new Eclipse 500 aircraft from Eclipse Aviation among an increasingly growing pool of uses.\n\nComposites or composite materials are a combination of materials which provide different physical characteristics than either material separately. Composite material research within mechanical engineering typically focuses on designing (and, subsequently, finding applications for) stronger or more rigid materials while attempting to reduce weight, susceptibility to corrosion, and other undesirable factors. Carbon fiber reinforced composites, for instance, have been used in such diverse applications as spacecraft and fishing rods.\n\nMechatronics is the synergistic combination of mechanical engineering, electronic engineering, and software engineering. The discipline of mechatronics began as a way to combine mechanical principles with electrical engineering. Mechatronic concepts are used in the majority of electro-mechanical systems. Typical electro-mechanical sensors used in mechatronics are strain gauges, thermocouples, and pressure transducers.\n\nElectronic engineering involves the design and testing of electronic circuits that use the properties of components such as resistors, capacitors, inductors, diodes, and transistors to achieve a particular functionality. The tuned circuit, which allows the user of a radio to filter out all but a single station, is just one example of such a circuit. Another example to research is a pneumatic signal conditioner.\n\nPrior to the Second World War, the subject was commonly known as radio engineering and basically was restricted to aspects of communications and radar, commercial radio, and early television. Later, in post-war years, as consumer devices began to be developed, the field grew to include modern television, audio systems, computers, and microprocessors. In the mid-to-late 1950s, the term radio engineering gradually gave way to the name electronic engineering.\n\nBefore the invention of the integrated circuit in 1959, electronic circuits were constructed from discrete components that could be manipulated by humans. These discrete circuits consumed much space and power and were limited in speed, although they are still common in some applications. By contrast, integrated circuits packed a large number—often millions—of tiny electrical components, mainly transistors, into a small chip around the size of a coin. This allowed for the powerful computers and other electronic devices we see today.\n\nMicroelectronics engineering deals with the design and microfabrication of very small electronic circuit components for use in an integrated circuit or sometimes for use on their own as a general electronic component. The most common microelectronic components are semiconductor transistors, although all main electronic components (resistors, capacitors, etc.) can be created at a microscopic level.\n\nWhile the writing takes place, the operating system will context switch to other processes as normal. When the device finishes writing, the device will interrupt the currently running process by asserting an interrupt request. The device will also place an integer onto the data bus. Upon accepting the interrupt request, the operating system will:\n\nAmong other things, a multiprogramming operating system kernel must be responsible for managing all system memory which is currently in use by the programs. This ensures that a program does not interfere with memory already in use by another program. Since programs time share, each program must have independent access to memory.\n\nCooperative memory management, used by many early operating systems, assumes that all programs make voluntary use of the kernel's memory manager, and do not exceed their allocated memory. This system of memory management is almost never seen anymore, since programs often contain bugs which can cause them to exceed their allocated memory. If a program fails, it may cause memory used by one or more other programs to be affected or overwritten. Malicious programs or viruses may purposefully alter another program's memory, or may affect the operation of the operating system itself. With cooperative memory management, it takes only one misbehaved program to crash the system.\n\nMemory protection enables the kernel to limit a process' access to the computer's memory. Various methods of memory protection exist, including memory segmentation and paging. All methods require some level of hardware support (such as the 80286 MMU), which does not exist in all computers.\n\nIn both segmentation and paging, certain protected mode registers specify to the CPU what memory address it should allow a running program to access. Attempts to access other addresses trigger an interrupt, which causes the CPU to re-enter supervisor mode, placing the kernel in charge. This is called a segmentation violation or Seg-V for short, and since it is both difficult to assign a meaningful result to such an operation, and because it is usually a sign of a misbehaving program, the kernel generally resorts to terminating the offending program, and reports the error.\n\nWindows versions 3.1 through ME had some level of memory protection, but programs could easily circumvent the need to use it. A general protection fault would be produced, indicating a segmentation violation had occurred; however, the system would often crash anyway.\n\nThe use of virtual memory addressing (such as paging or segmentation) means that the kernel can choose what memory each program may use at any given time, allowing the operating system to use the same memory locations for multiple tasks.\n\nA metropolitan area network (MAN) is a large computer network that interconnects users with computer resources in a geographic region of the size of a metropolitan area.\n\nA wide area network (WAN) is a computer network that covers a large geographic area such as a city, country, or spans even intercontinental distances. A WAN uses a communications channel that combines many types of media such as telephone lines, cables, and airwaves. A WAN often makes use of transmission facilities provided by common carriers, such as telephone companies. WAN technologies generally function at the lower three layers of the OSI model: the physical layer, the data link layer, and the network layer.\n\nA global area network (GAN) is a network used for supporting mobile users across an arbitrary number of wireless LANs, satellite coverage areas, etc. The key challenge in mobile communications is handing off communications from one local coverage area to the next. In IEEE Project 802, this involves a succession of terrestrial wireless LANs.\n\nAn intranet is a community of interest under private administration usually by an enterprise, and is only accessible by authorized users (e.g. employees). Intranets do not have to be connected to the Internet, but generally have a limited connection.\n\nUnobserved quality improvements: Even though statisticians try to take quality improvements into account, they are not able to do it fully. This is why people rather buy current products at the higher prices than old products at their old prices.\n\nNevertheless, people overestimate the inflation even vs. the measured inflation. This is because they focus more on commonly-bought items than on durable goods, and more on price increases than on price decreases. On the other hand, different people have different shopping baskets and hence face different inflation rates.\n\nInflation expectations or expected inflation is the rate of inflation that is anticipated for some time in the foreseeable future. There are two major approaches to modeling the formation of inflation expectations. Adaptive expectations models them as a weighted average of what was expected one period earlier and the actual rate of inflation that most recently occurred. Rational expectations models them as unbiased, in the sense that the expected inflation rate is not systematically above or systematically below the inflation rate that actually occurs.\n\nInflation expectations affect the economy in several ways. They are more or less built into nominal interest rates, so that a rise (or fall) in the expected inflation rate will typically result in a rise (or fall) in nominal interest rates, giving a smaller effect if any on real interest rates. In addition, higher expected inflation tends to be built into the rate of wage increases, giving a smaller effect if any on the changes in real wages. Moreover, the response of inflationary expectations to monetary policy can influence the division of the effects of policy between inflation and unemployment (see monetary policy credibility).\n\nTheories of the origin and causes of inflation have existed since at least the 16th century. Two competing theories, the quantity theory of money and the real bills doctrine, appeared in various guises during century-long debates on recommended central bank behaviour. In the 20th century, Keynesian, monetarist and new classical (also known as rational expectations) views on inflation dominated post-World War II macroeconomics discussions, which were often heated intellectual debates, until some kind of synthesis of the various theories was reached by the end of the century.\n\nThe price revolution from ca. 1550–1700 caused several thinkers to present what is now considered to be early formulations of the quantity theory of money (QTM). Other contemporary authors attributed rising price levels to the debasement of national coinages. Later research has shown that also growing output of Central European silver mines and an increase in the velocity of money because of innovations in the payment technology, in particular the increased use of bills of exchange, contributed to the price revolution.\n\nIn the United Kingdom until the mid-nineteenth century, commercial banks were able to issue their own banknotes, and notes issued by provincial banking companies were commonly in circulation. Many consider the origins of the central bank to lie with the passage of the Bank Charter Act 1844. Under the 1844 Act, bullionism was institutionalized in Britain, creating a ratio between the gold reserves held by the Bank of England and the notes that the bank could issue. The Act also placed strict curbs on the issuance of notes by the country banks. The Bank of England took over a role of lender of last resort in the 1870s after criticism of its lacklustre response to the failure of Overend, Gurney and Company. The journalist Walter Bagehot wrote on the subject in Lombard Street: A Description of the Money Market, in which he advocated for the bank to officially become a lender of last resort during a credit crunch, sometimes referred to as \"Bagehot's dictum\".\n\nThe 19th and early 20th centuries central banks in most of Europe and Japan developed under the international gold standard. Free banking or currency boards were common at the time.\n\nAccording to William Blackstone this unwritten law derived its authority from immemorial usage and \"universal reception throughout the kingdom\". While its precise meaning may have changed since Blackstone's time, in modern usage it is generally understood to mean law that is independent of statutes. This was repeated by the United States Supreme Court in Levy v. McCartee: \"It is too plain for argument that the common law is here spoken of, in its appropriate sense, as the unwritten law of the land, independent of statutory enactments\".\n\nMore specifically, in modern usage, this is understood to mean law that is made by judges, not the declaratory statutes of Blackstone's era. The term \"judge made law\" comes from Jeremy Bentham and the modern practice of adjudication as application of precedent derived from case law begins with Jeremy Bentham's attack on the legitimacy of the common law. The modern legal practice of applying case law as precedent made obsolete the declaratory theory of common law that prevailed in Blackstone's time.\n\nIn a common law jurisdiction, several stages of research and analysis are required to determine \"what the law is\" in a given situation. First, one must ascertain the facts. Then, one must locate any relevant statutes and cases. Then one must extract the principles, analogies, and statements by various courts of what they consider important to determine how the next court is likely to rule on the facts of the present case. More recent decisions, and decisions of higher courts or legislatures carry more weight than earlier cases and those of lower courts.\n\nOliver Wendell Holmes Jr. cautioned that \"the proper derivation of general principles in both common and constitutional law ... arise gradually, in the emergence of a consensus from a multitude of particularized prior decisions\". Justice Cardozo noted the \"common law does not work from pre-established truths of universal and inflexible validity to conclusions derived from them deductively\", but \"[i]ts method is inductive, and it draws its generalizations from particulars\".\n\nIn contrast to common law incrementalism, the legislative process may be difficult to get started, as the work begins much earlier than just introducing a bill. Once the legislation is introduced, the process to getting it passed is long, involving a committee system, debate, a potential conference committee, voting, and approval by a head of state. Because of the involved process, many pieces must fall into place in order for it to be passed.\n\nReliance on old maxims and rigid adherence to precedent, no matter how old or ill-considered, came under critical discussion in the late 19th century, starting in the United States. Oliver Wendell Holmes Jr. in his famous article, \"The Path of the Law\", commented, \"It is revolting to have no better reason for a rule of law than that so it was laid down in the time of Henry IV. It is still more revolting if the grounds upon which it was laid down have vanished long since, and the rule simply persists from blind imitation of the past.\" Justice Holmes noted that study of maxims might be sufficient for \"the man of the present\", but \"the man of the future is the man of statistics and the master of economics\". In an 1880 lecture at Harvard, he wrote:\n\nThe life of the law has not been logic; it has been experience. The felt necessities of the time, the prevalent moral and political theories, intuitions of public policy, avowed or unconscious, even the prejudices which judges share with their fellow men, have had a good deal more to do than the syllogism in determining the rules by which men should be governed. The law embodies the story of a nation's development through many centuries, and it cannot be dealt with as if it contained only the axioms and corollaries of a book of mathematics.\n\nTB should be considered in those with signs of lung disease or constitutional symptoms lasting longer than two weeks. Diagnosis of TB, whether latent or active, starts with medical history and physical examination. Subsequently several tests can be performed to confirm the diagnosis: A chest X-ray and multiple sputum cultures for acid-fast bacilli are typically part of the evaluation.\n\nThe Mantoux tuberculin skin test is often used to screen people at high risk for TB, such as healthcare workers or close contacts of TB patients, who may not display symptoms of infection. In the Mantoux test, a small quantity of tuberculin antigen is injected intradermally on the forearm. The result of the test is read after 48 to 72 hours. A person who has been exposed to the bacteria would be expected to mount an immune response; the reaction is read by measuring the diameter of the raised area. Vaccination with bacillus Calmette–Guérin (BCG) may result in a false-positive result. Several factors may lead to false negatives; these include HIV infection, some viral illnesses, and overwhelming TB disease.\n\nIn some testing strategies, the Interferon Gamma Release Assay (IGRA) is used as a follow-up test for those who are positive to the Mantoux test, to increase specificity in people who have received the BCG vaccine. This test mixes a blood sample with antigenic material derived from the TB bacterium. If the patient has developed an immune response to a TB infection, white blood cells in the sample will release interferon-gamma (IFN-γ), which can be measured. This test is more reliable than the Mantoux test, and does not give a false positive after BCG vaccination; however, it may give a positive result in case of infection by the related bacteria M. szulgai, M. marinum, and M. kansasii.\n\nIn active pulmonary TB, infiltrates (opaque areas) or scarring are visible in the lungs on a chest X-ray. Infiltrates are suggestive but not necessarily diagnostic of TB. Other lung diseases can mimic the appearance of TB, and this test will not detect extrapulmonary infection or a recent infection.\n\nA definitive diagnosis of tuberculosis can be made by detecting Mycobacterium tuberculosis organisms in a specimen taken from the patient (most often sputum, but may also be pus, cerebrospinal fluid, biopsied tissue, etc.). The specimen is examined by fluorescence microscopy. The bacterium is slow growing, so a cell culture may take several weeks to yield a result.\n\nPast species have also left records of their evolutionary history. Fossils, along with the comparative anatomy of present-day organisms, constitute the morphological, or anatomical, record. By comparing the anatomies of both modern and extinct species, palaeontologists can infer the lineages of those species. However, this approach is most successful for organisms that had hard body parts, such as shells, bones or teeth. Further, as prokaryotes such as bacteria and archaea share a limited set of common morphologies, their fossils do not provide information on their ancestry.\n\nMore recently, evidence for common descent has come from the study of biochemical similarities between organisms. For example, all living cells use the same basic set of nucleotides and amino acids. The development of molecular genetics has revealed the record of evolution left in organisms' genomes: dating when species diverged through the molecular clock produced by mutations. For example, these DNA sequence comparisons have revealed that humans and chimpanzees share 98% of their genomes and analysing the few areas where they differ helps shed light on when the common ancestor of these species existed.\n\nProkaryotes inhabited the Earth from approximately 3–4 billion years ago. No obvious changes in morphology or cellular organisation occurred in these organisms over the next few billion years. The eukaryotic cells emerged between 1.6 and 2.7 billion years ago.\n\nThere are at least 330 species of ascidians on the reef system with the diameter of 1–10 cm (0.4–4 in). Between 300 and 500 species of bryozoans live on the reef. Four hundred coral species, both hard corals and soft corals inhabit the reef. The majority of these spawn gametes, breeding in mass spawning events that are triggered by the rising sea temperatures of spring and summer, the lunar cycle, and the diurnal cycle. Reefs in the inner Great Barrier Reef spawn during the week after the full moon in October, while the outer reefs spawn in November and December. Its common soft corals belong to 36 genera. Five hundred species of marine algae or seaweed live on the reef, including thirteen species of genus Halimeda, which deposit calcareous mounds up to 100 metres (110 yd) wide, creating mini-ecosystems on their surface which have been compared to rainforest cover.\n\nClimate change, pollution, crown-of-thorns starfish and fishing are the primary threats to the health of this reef system. Other threats include shipping accidents, oil spills, and tropical cyclones. Skeletal Eroding Band, a disease of bony corals caused by the protozoan Halofolliculina corallasia, affects 31 coral species. According to a 2012 study by the National Academy of Sciences, since 1985, the Great Barrier Reef has lost more than half of its corals with two-thirds of the loss occurring from 1998 due to the factors listed before. In 2022, the northern and central parts of the reef had the highest amount of coral cover since monitoring began, but the cover in the southern part had decreased and bleaching events occurred more frequently.\n\nThe Great Barrier Reef Marine Park Authority considers the greatest threat to the Great Barrier Reef to be climate change, causing ocean warming which increases coral bleaching. Mass coral bleaching events due to marine heatwaves occurred in the summers of 1998, 2002, 2006, 2016, 2017 and 2020, and coral bleaching is expected to become an annual occurrence. In 2020, a study found that the Great Barrier Reef has lost more than half of its corals since 1995 due to warmer seas driven by climate change. As global warming continues, corals will not be able to keep up with increasing ocean temperatures. Coral bleaching events lead to increased disease susceptibility, which causes detrimental ecological effects for reef communities.\n\nApproximately two million people visit the Great Barrier Reef each year. Although most of these visits are managed in partnership with the marine Tourism industry, there is a concern among the general public that tourism is harmful to the Great Barrier Reef.\n\nA variety of boat tours and cruises are offered, from single day trips, to longer voyages. Boat sizes range from dinghies to superyachts. Glass-bottomed boats and underwater observatories are also popular, as are helicopter flights. By far, the most popular tourist activities on the Great Barrier Reef are snorkelling and diving, for which pontoons are often used, and the area is often enclosed by nets. The outer part of the Great Barrier Reef is favoured for such activities, due to water quality.\n\nManagement of tourism in the Great Barrier Reef is geared towards making tourism ecologically sustainable. A daily fee is levied that goes towards research of the Great Barrier Reef. This fee ends up being 20% of the GBRMPA's income.\n\nThe problems that surround ecotourism in the Great Barrier Reef revolve around permanent tourism platforms. Platforms are large, ship-like vessels that act as a base for tourists while scuba diving and snorkelling in the Great Barrier Reef. Seabirds will land on the platforms and defecate which will eventually be washed into the sea. The feces carry nitrogen, phosphorus and often DDT and mercury, which cause aspergillosis, yellow-band disease, and black band disease."
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q03",
+   "role": "answer",
+   "sentence": "The warden of Fenseldale marks every parcel with the sign 'pewterthorn'.",
+   "depth_target": 0.7721,
+   "depth": 0.7846
+  },
+  {
+   "id": "F002",
+   "qid": "Q19",
+   "role": "answer",
+   "sentence": "Dr. Orla Nevcorbrook opened the new schoolhouse on September 13, 1804.",
+   "depth_target": 0.6287,
+   "depth": 0.6533
+  },
+  {
+   "id": "F003",
+   "qid": "Q07",
+   "role": "answer",
+   "sentence": "The chief surveyor of Noldenbridge rings the harbour bell at 9:30 in the morning.",
+   "depth_target": 0.4733,
+   "depth": 0.4899
+  },
+  {
+   "id": "F004",
+   "qid": "Q01",
+   "role": "answer",
+   "sentence": "The harbour master of Orswilhaven paid 225 guineas for the oak desk.",
+   "depth_target": 0.1619,
+   "depth": 0.1914
+  },
+  {
+   "id": "F005",
+   "qid": "Q15",
+   "role": "answer",
+   "sentence": "The quartermaster of Ulvelstead took office on 19 January 1741.",
+   "depth_target": 0.9311,
+   "depth": 0.9554
+  },
+  {
+   "id": "F006",
+   "qid": "Q15",
+   "role": "decoy",
+   "sentence": "The quartermaster of Ulvelwick took office on May 14, 1818.",
+   "depth_target": 0.5811,
+   "depth": 0.5858
+  },
+  {
+   "id": "F007",
+   "qid": "Q06",
+   "role": "answer",
+   "sentence": "Miss Josiah Morzanwick keeps the strongbox key under a stone carved with the word 'juniperfinch'.",
+   "depth_target": 0.3253,
+   "depth": 0.3313
+  },
+  {
+   "id": "F008",
+   "qid": "Q06",
+   "role": "decoy",
+   "sentence": "Miss Josiah Morzanley keeps the strongbox key under a stone carved with the word 'juniperthorn'.",
+   "depth_target": 0.6753,
+   "depth": 0.69
+  },
+  {
+   "id": "F009",
+   "qid": "Q11",
+   "role": "answer",
+   "sentence": "The chief surveyor of Wexmordale rings the harbour bell at 8:15 in the morning.",
+   "depth_target": 0.8291,
+   "depth": 0.8406
+  },
+  {
+   "id": "F010",
+   "qid": "Q11",
+   "role": "decoy",
+   "sentence": "The chief surveyor of Wexmorwold rings the harbour bell at 09:10.",
+   "depth_target": 0.4791,
+   "depth": 0.503
+  },
+  {
+   "id": "F011",
+   "qid": "Q10",
+   "role": "answer",
+   "sentence": "Captain Tamsin Cortavmont employs 38 apprentices in the east wing.",
+   "depth_target": 0.2409,
+   "depth": 0.2381
+  },
+  {
+   "id": "F012",
+   "qid": "Q10",
+   "role": "decoy",
+   "sentence": "Captain Tamsin Cortavley employs 47 apprentices in the east wing.",
+   "depth_target": 0.5909,
+   "depth": 0.5839
+  },
+  {
+   "id": "F013",
+   "qid": "Q05",
+   "role": "latest",
+   "sentence": "From May 1830, the weekly rent of the mill at Gortorhaven is raised to 43 shillings.",
+   "depth_target": 0.5536,
+   "depth": 0.548
+  },
+  {
+   "id": "F014",
+   "qid": "Q05",
+   "role": "superseded",
+   "sentence": "From August 1795, the weekly rent of the mill at Gortorhaven is 18 shillings.",
+   "depth_target": 0.9036,
+   "depth": 0.914
+  },
+  {
+   "id": "F015",
+   "qid": "Q20",
+   "role": "latest",
+   "sentence": "Under revision 8 of the Jorlurmoor schedule, the password to the Jorlurmoor cellar is changed to 'frostloom'.",
+   "depth_target": 0.0188,
+   "depth": 0.0328
+  },
+  {
+   "id": "F016",
+   "qid": "Q20",
+   "role": "superseded",
+   "sentence": "Under revision 3 of the Jorlurmoor schedule, the password to the Jorlurmoor cellar is 'ravengale'.",
+   "depth_target": 0.3688,
+   "depth": 0.3818
+  },
+  {
+   "id": "F017",
+   "qid": "Q09",
+   "role": "latest",
+   "sentence": "Under revision 5 of the Simnevmere schedule, the Simnevmere lantern fair is moved to 27 January 1768.",
+   "depth_target": 0.7899,
+   "depth": 0.8067
+  },
+  {
+   "id": "F018",
+   "qid": "Q09",
+   "role": "superseded",
+   "sentence": "Under revision 3 of the Simnevmere schedule, the Simnevmere lantern fair is held on September 20, 1884.",
+   "depth_target": 0.4399,
+   "depth": 0.4541
+  },
+  {
+   "id": "F019",
+   "qid": "Q16",
+   "role": "latest",
+   "sentence": "From January 1784, the ferry at Drozanhaven now leaves at 08:30.",
+   "depth_target": 0.6753,
+   "depth": 0.6729
+  },
+  {
+   "id": "F020",
+   "qid": "Q16",
+   "role": "superseded",
+   "sentence": "From October 1751, the ferry at Drozanhaven leaves at 4:30 in the afternoon.",
+   "depth_target": 0.3253,
+   "depth": 0.3376
+  },
+  {
+   "id": "F021",
+   "qid": "Q23",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Brenpelstead barracks is Dr. Casimir Fenlanridge.",
+   "depth_target": 0.7795,
+   "depth": 0.7794
+  },
+  {
+   "id": "F022",
+   "qid": "Q23",
+   "role": "hop2",
+   "sentence": "Dr. Casimir Fenlanridge trained in the city of Praquenford.",
+   "depth_target": 0.1295,
+   "depth": 0.1404
+  },
+  {
+   "id": "F023",
+   "qid": "Q23",
+   "role": "hop3",
+   "sentence": "The city of Praquenford has exactly 9 clock towers.",
+   "depth_target": 0.4795,
+   "depth": 0.4994
+  },
+  {
+   "id": "F024",
+   "qid": "Q04",
+   "role": "hop1",
+   "sentence": "The best horse in the Velsimhaven stables is a bay stallion named Willowknot.",
+   "depth_target": 0.4231,
+   "depth": 0.4401
+  },
+  {
+   "id": "F025",
+   "qid": "Q04",
+   "role": "hop2",
+   "sentence": "Willowknot was bred by a farmer called Fenella Kesketbrook.",
+   "depth_target": 0.7731,
+   "depth": 0.7829
+  },
+  {
+   "id": "F026",
+   "qid": "Q04",
+   "role": "hop3",
+   "sentence": "Fenella Kesketbrook was born on the 8th of June 1949.",
+   "depth_target": 0.1231,
+   "depth": 0.1234
+  },
+  {
+   "id": "F027",
+   "qid": "Q17",
+   "role": "hop1",
+   "sentence": "The registrar of Halraswick is Josiah Torquenwick.",
+   "depth_target": 0.2738,
+   "depth": 0.2613
+  },
+  {
+   "id": "F028",
+   "qid": "Q17",
+   "role": "hop2",
+   "sentence": "Josiah Torquenwick was born in the town of Istgorwick.",
+   "depth_target": 0.6238,
+   "depth": 0.6352
+  },
+  {
+   "id": "F029",
+   "qid": "Q17",
+   "role": "hop3",
+   "sentence": "Istgorwick is famous for its ivorywren market.",
+   "depth_target": 0.9738,
+   "depth": 0.9857
+  },
+  {
+   "id": "F030",
+   "qid": "Q02",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Gordroford vault is Ansel Vorwilridge.",
+   "depth_target": 0.6767,
+   "depth": 0.6773
+  },
+  {
+   "id": "F031",
+   "qid": "Q02",
+   "role": "hop2",
+   "sentence": "Ansel Vorwilridge is the younger sibling of Delphine Ulfalton.",
+   "depth_target": 0.0267,
+   "depth": 0.0424
+  },
+  {
+   "id": "F032",
+   "qid": "Q02",
+   "role": "hop3",
+   "sentence": "Delphine Ulfalton keeps a parrot called Ivorywick.",
+   "depth_target": 0.3767,
+   "depth": 0.3889
+  },
+  {
+   "id": "F033",
+   "qid": "Q12",
+   "role": "event",
+   "sentence": "A dunswift was seen over the hayfield by Sir Luryarhurst.",
+   "depth_target": 0.8881,
+   "depth": 0.8839
+  },
+  {
+   "id": "F034",
+   "qid": "Q12",
+   "role": "event",
+   "sentence": "A dunswift was seen over the turnpike by Dr. Brentavworth.",
+   "depth_target": 0.1381,
+   "depth": 0.1388
+  },
+  {
+   "id": "F035",
+   "qid": "Q12",
+   "role": "event",
+   "sentence": "A dunswift was seen over the quarry by Miss Selcorley.",
+   "depth_target": 0.3881,
+   "depth": 0.404
+  },
+  {
+   "id": "F036",
+   "qid": "Q12",
+   "role": "event",
+   "sentence": "A dunswift was seen over the orchard by Colonel Istwilridge.",
+   "depth_target": 0.6381,
+   "depth": 0.6407
+  },
+  {
+   "id": "F037",
+   "qid": "Q12",
+   "role": "decoy_event",
+   "sentence": "A dunshrike was seen over the weir by Sir Halnolley.",
+   "depth_target": 0.0345,
+   "depth": 0.041
+  },
+  {
+   "id": "F038",
+   "qid": "Q12",
+   "role": "decoy_event",
+   "sentence": "A dunshrike was seen over the mill pond by Lady Morkeswick.",
+   "depth_target": 0.0536,
+   "depth": 0.0612
+  },
+  {
+   "id": "F039",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A salttern was seen over the hayfield by Lord Morvorhurst.",
+   "depth_target": 0.2754,
+   "depth": 0.2712
+  },
+  {
+   "id": "F040",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A salttern was seen over the ferry landing by Sir Elhalhurst.",
+   "depth_target": 0.6087,
+   "depth": 0.6019
+  },
+  {
+   "id": "F041",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A salttern was seen over the weir by Lord Wilvelstone.",
+   "depth_target": 0.9421,
+   "depth": 0.9572
+  },
+  {
+   "id": "F042",
+   "qid": "Q21",
+   "role": "decoy_event",
+   "sentence": "A saltplover was seen over the common by Captain Ulquenwell.",
+   "depth_target": 0.01,
+   "depth": 0.0132
+  },
+  {
+   "id": "F043",
+   "qid": "Q21",
+   "role": "decoy_event",
+   "sentence": "A saltplover was seen over the quarry by Lord Joristwick.",
+   "depth_target": 0.539,
+   "depth": 0.5378
+  },
+  {
+   "id": "F044",
+   "qid": "Q08",
+   "role": "event",
+   "sentence": "A saltfinch was seen over the hayfield by Sir Torlanmont.",
+   "depth_target": 0.5705,
+   "depth": 0.5664
+  },
+  {
+   "id": "F045",
+   "qid": "Q08",
+   "role": "event",
+   "sentence": "A saltfinch was seen over the common by Mrs. Jorelwell.",
+   "depth_target": 0.7705,
+   "depth": 0.7934
+  },
+  {
+   "id": "F046",
+   "qid": "Q08",
+   "role": "event",
+   "sentence": "A saltfinch was seen over the turnpike by Lady Ketwilridge.",
+   "depth_target": 0.9705,
+   "depth": 0.9827
+  },
+  {
+   "id": "F047",
+   "qid": "Q08",
+   "role": "event",
+   "sentence": "A saltfinch was seen over the quarry by Lady Nevpramont.",
+   "depth_target": 0.1705,
+   "depth": 0.1971
+  },
+  {
+   "id": "F048",
+   "qid": "Q08",
+   "role": "event",
+   "sentence": "A saltfinch was seen over the ferry landing by Mrs. Jororsstone.",
+   "depth_target": 0.3705,
+   "depth": 0.3749
+  },
+  {
+   "id": "F049",
+   "qid": "Q08",
+   "role": "decoy_event",
+   "sentence": "A saltpipit was seen over the orchard by Lord Calsimwick.",
+   "depth_target": 0.662,
+   "depth": 0.6757
+  },
+  {
+   "id": "F050",
+   "qid": "Q08",
+   "role": "decoy_event",
+   "sentence": "A saltpipit was seen over the church tower by Mr. Hovlurton.",
+   "depth_target": 0.7159,
+   "depth": 0.7439
+  },
+  {
+   "id": "F051",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the weir by Mr. Rovpelwell.",
+   "depth_target": 0.0471,
+   "depth": 0.048
+  },
+  {
+   "id": "F052",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the orchard by Miss Zanrovton.",
+   "depth_target": 0.2137,
+   "depth": 0.2164
+  },
+  {
+   "id": "F053",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the common by Mrs. Praquenmont.",
+   "depth_target": 0.3804,
+   "depth": 0.3873
+  },
+  {
+   "id": "F054",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the church tower by Professor Gordenworth.",
+   "depth_target": 0.5471,
+   "depth": 0.5445
+  },
+  {
+   "id": "F055",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the turnpike by Lady Orsfenstone.",
+   "depth_target": 0.7137,
+   "depth": 0.7198
+  },
+  {
+   "id": "F056",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the quarry by Colonel Kesmorstone.",
+   "depth_target": 0.8804,
+   "depth": 0.8871
+  },
+  {
+   "id": "F057",
+   "qid": "Q18",
+   "role": "decoy_event",
+   "sentence": "A tarnplover was seen over the hayfield by Mr. Lanyarwick.",
+   "depth_target": 0.1408,
+   "depth": 0.1304
+  },
+  {
+   "id": "F058",
+   "qid": "Q18",
+   "role": "decoy_event",
+   "sentence": "A tarnplover was seen over the ferry landing by Sir Lanfenhurst.",
+   "depth_target": 0.9127,
+   "depth": 0.9363
+  },
+  {
+   "id": "F059",
+   "qid": "Q14",
+   "role": "decoy",
+   "sentence": "Captain Gideon Orsvelton paid 145 guineas for the grey mare.",
+   "depth_target": 0.7175,
+   "depth": 0.7215
+  },
+  {
+   "id": "F060",
+   "qid": "Q22",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Prarasmere is said to be very old.",
+   "depth_target": 0.6798,
+   "depth": 0.7058
+  },
+  {
+   "id": "F061",
+   "qid": "Q24",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Torwexmere Hall.",
+   "depth_target": 0.4214,
+   "depth": 0.4345
+  },
+  {
+   "id": "F062",
+   "qid": "Q13",
+   "role": "decoy",
+   "sentence": "Miss Basil Morvelton keeps a ledger in the east tower.",
+   "depth_target": 0.1506,
+   "depth": 0.1473
+  }
+ ],
+ "stats": {
+  "words": 5737,
+  "chars": 36382,
+  "est_tokens_chars_div_4": 9095,
+  "evidence_removed_words": 5054,
+  "fact_words": 683,
+  "fact_depth_histogram": [
+   6,
+   7,
+   4,
+   6,
+   6,
+   7,
+   8,
+   8,
+   4,
+   6
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

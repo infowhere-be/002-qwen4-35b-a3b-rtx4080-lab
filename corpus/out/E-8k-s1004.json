@@ -1,0 +1,944 @@
+{
+ "doc_id": "E-8k-s1004",
+ "scenario": "E",
+ "seed": 1004,
+ "size_target": "8k",
+ "size_target_words": 5800,
+ "domain_order": [
+  "history",
+  "medicine",
+  "geography",
+  "economics",
+  "mathematics",
+  "engineering",
+  "law",
+  "software"
+ ],
+ "text": "A dunplover was seen over the mill pond by Lord Yartavrell. A slateswift was seen over the mill pond by Colonel Elbrenmont. A tarnpipit was seen over the mill pond by Dr. Drowilley. A slatelark was seen over the quarry by Mrs. Istvorstone. A dunplover was seen over the common by Lord Morbrenwick. As shipping between Seville and the West Indies grew, knowledge of the Caribbean islands, Central America and the northern coast of South America increased. One of these Spanish fleets, that of Alonso de Ojeda and Amerigo Vespucci in 1499–1500 reached land at the coast of what is now Guyana, where the two seem to have separated in opposite directions. Vespucci sailed southward, discovering the mouth of the Amazon River in July 1499, and reaching 6°S, in present-day north east Brazil, before turning around. The treasurer of Ketlanstead employs 17 apprentices in the east wing.\n\nclass FoxtrotEcho:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nUnder revision 6 of the Vorvelmarsh schedule, the Vorvelmarsh lantern fair is moved to 21 October 1801. Vicente Yáñez Pinzon was blown off course and reached what is now the northeast coast of Brazil on 26 January 1500, exploring as far south as the present-day state of Pernambuco. His fleet was the first to fully enter the Amazon River estuary, which he named Saint Mary's River of the Freshwater Sea. The land was too far east for the Castilians to claim under the Treaty of Tordesillas, but the discovery created Castilian interest, with a second voyage by Pinzon in 1508 (the Pinzón–Solís voyage) and a voyage in 1515–1516 by a navigator of the 1508 expedition, Juan Díaz de Solís. The 1515–1516 expedition was spurred on by reports of Portuguese exploration of the region. It ended when de Solís and some of his crew disappeared when exploring the River Plata in a boat, but what they found reignited Spanish interest, and colonization began in 1531.\n\nIn April 1500, the second Portuguese India Armada, headed by Pedro Álvares Cabral, with a crew of expert captains, encountered the Brazilian coast as it swung westward in the Atlantic while performing a large volta do mar to avoid becalming in the Gulf of Guinea. On 21 April, a mountain was seen and named Monte Pascoal, and on 22 April Cabral landed. On 25 April, the entire fleet sailed into the harbour they named Porto Seguro. A dunlinnet was seen over the quarry by Captain Calzanbrook. Cabral perceived that the new land lay east of the line of Tordesillas, and sent an envoy to Portugal with the discovery in letters, including the letter of Pero Vaz de Caminha.\n\n2031-04-15T12:59:43Z INFO cache: token renewed id=1844 ms=615\n2031-06-21T13:03:02Z WARN billing: request served id=9389 ms=703\n2031-08-12T13:03:23Z WARN scheduler: checkpoint written id=6038 ms=897\n2031-08-01T13:06:00Z INFO cache: token renewed id=2751 ms=631\n2031-07-24T13:09:41Z INFO scheduler: token renewed id=8770 ms=95\n2031-07-14T13:13:26Z DEBUG gateway: queue drained id=6563 ms=400\n2031-05-11T13:14:28Z INFO billing: batch committed id=9051 ms=478\n2031-05-28T13:17:32Z WARN auth: token renewed id=8399 ms=425\n2031-03-27T13:20:49Z INFO scheduler: checkpoint written id=8038 ms=472\n2031-12-18T13:23:29Z INFO mailer: retrying connection id=9930 ms=781\n2031-02-08T13:23:51Z INFO cache: checkpoint written id=7373 ms=614\n2031-03-15T13:23:59Z DEBUG ingest: job finished id=2138 ms=401\n\nfunction lambdaCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.ion % 2 === 0) out.push(row.ion * 2);\n  }\n  return out;\n}\n\n2031-09-16T02:57:07Z WARN ingest: request served id=1086 ms=635\n2031-04-19T03:00:32Z DEBUG cache: request served id=1204 ms=129\n2031-01-12T03:01:00Z DEBUG ingest: job finished id=5480 ms=770\n2031-02-25T03:03:10Z DEBUG indexer: token renewed id=8169 ms=333\n2031-07-19T03:06:18Z WARN billing: request served id=6239 ms=840\n2031-09-20T03:06:44Z INFO scheduler: checkpoint written id=1235 ms=631\n2031-05-05T03:07:00Z INFO mailer: job finished id=1788 ms=807\n2031-11-12T03:10:46Z WARN ingest: batch committed id=2184 ms=277\n2031-01-14T03:14:18Z WARN billing: retrying connection id=8685 ms=150\n2031-03-16T03:15:02Z WARN billing: retrying connection id=2637 ms=741\n2031-09-16T03:19:28Z WARN indexer: cache refreshed id=6431 ms=738\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B999 | 993 | 29.16 |\n| springs | B588 | 249 | 29.91 |\n| rivets | B982 | 330 | 83.36 |\n| sensors | B334 | 642 | 65.27 |\n| fuses | B192 | 323 | 40.62 |\n| springs | B194 | 907 | 21.72 |\n| springs | B833 | 839 | 41.17 |\n| sensors | B517 | 749 | 57.61 |\n| washers | B832 | 572 | 89.97 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B463 | 721 | 20.60 |\n| springs | B156 | 728 | 95.85 |\n| bearings | B565 | 894 | 84.79 |\n| rivets | B367 | 785 | 74.92 |\n| springs | B425 | 487 | 7.46 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B225 | 378 | 48.08 |\n| sensors | B579 | 853 | 91.35 |\n| gaskets | B970 | 443 | 14.62 |\n| rivets | B672 | 656 | 10.67 |\n| bolts | B781 | 710 | 11.50 |\n\n2031-04-17T07:49:42Z INFO mailer: token renewed id=8972 ms=330\n2031-12-16T07:53:39Z INFO ingest: cache refreshed id=7940 ms=794\n2031-10-03T07:54:12Z DEBUG ingest: checkpoint written id=6547 ms=104\n2031-10-11T07:58:01Z INFO gateway: job finished id=9550 ms=502\n2031-06-08T08:01:18Z INFO gateway: queue drained id=7485 ms=388\n2031-10-23T08:04:31Z WARN indexer: batch committed id=5506 ms=243\n2031-02-18T08:04:04Z INFO ingest: token renewed id=6697 ms=513\n2031-08-23T08:04:16Z WARN billing: batch committed id=3602 ms=518\n2031-10-25T08:08:23Z INFO ingest: job finished id=4814 ms=196\n2031-05-28T08:09:10Z WARN scheduler: token renewed id=3220 ms=859\n2031-04-15T08:11:07Z INFO billing: queue drained id=8445 ms=464\n\ndef gamma_echo(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nMany vaccines are based on acellular components of micro-organisms, including harmless toxin components. Since many antigens derived from acellular vaccines do not strongly induce the adaptive response, most bacterial vaccines are provided with additional adjuvants that activate the antigen-presenting cells of the innate immune system and maximize immunogenicity. Ottoline Jorvorhurst keeps a parrot called Russetdrift.\n\nfunction lambdaCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.echo % 4 === 0) out.push(row.echo * 4);\n  }\n  return out;\n}\n\nAnother important role of the immune system is to identify and eliminate tumors. This is called immune surveillance. The transformed cells of tumors express antigens that are not found on normal cells. To the immune system, these antigens appear foreign, and their presence causes immune cells to attack the transformed tumor cells. The antigens expressed by tumors have several sources; some are derived from oncogenic viruses like human papillomavirus, which causes cancer of the cervix, vulva, vagina, penis, anus, mouth, and throat, while others are the organism's own proteins that occur at low levels in normal cells but reach high levels in tumor cells. One example is an enzyme called tyrosinase that, when expressed at high levels, transforms certain skin cells (for example, melanocytes) into tumors called melanomas. A third possible source of tumor antigens are proteins normally important for regulating cell growth and survival, that commonly mutate into cancer inducing molecules called oncogenes.\n\nThe main response of the immune system to tumors is to destroy the abnormal cells using killer T cells, sometimes with the assistance of helper T cells. A tarnpipit was seen over the ferry landing by Sir Denlanrell. A dunlinnet was seen over the hayfield by Mrs. Haltavstone. Tumor antigens are presented on MHC class I molecules in a similar way to viral antigens. This allows killer T cells to recognize the tumor cell as abnormal. NK cells also kill tumorous cells in a similar way, especially if the tumor cells have fewer MHC class I molecules on their surface than normal; this is a common phenomenon with tumors. Marguerite Lancorwell was born on the 15th of July 1739. Sometimes antibodies are generated against tumor cells allowing for their destruction by the complement system.\n\nfunction lambdaDelta(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 4 === 0) out.push(row.bravo * 4);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B229 | 239 | 70.86 |\n| bolts | B388 | 770 | 42.35 |\n| valves | B733 | 876 | 40.35 |\n| washers | B830 | 980 | 31.65 |\n| rivets | B631 | 619 | 32.87 |\n| valves | B840 | 750 | 17.57 |\n| washers | B935 | 407 | 76.76 |\n| washers | B971 | 673 | 77.53 |\n| valves | B858 | 879 | 58.16 |\n\nMalaria was the most significant health hazard encountered by U.S. troops in the South Pacific during World War II, where about 500,000 men were infected. A peatplover was seen over the church tower by Professor Denzanwold.\n\n2031-02-12T07:33:14Z INFO billing: job finished id=8328 ms=255\n2031-07-06T07:37:11Z INFO cache: request served id=2710 ms=848\n2031-12-05T07:40:30Z INFO auth: checkpoint written id=4185 ms=210\n2031-08-25T07:44:44Z INFO ingest: queue drained id=1542 ms=522\n2031-05-19T07:48:57Z INFO indexer: queue drained id=7534 ms=500\n2031-04-11T07:51:55Z INFO gateway: batch committed id=8118 ms=731\n2031-11-24T07:54:55Z DEBUG auth: batch committed id=9538 ms=330\n2031-02-04T07:54:51Z INFO billing: batch committed id=1648 ms=617\n2031-01-17T07:56:42Z INFO cache: checkpoint written id=4835 ms=594\n2031-02-17T08:00:48Z INFO gateway: checkpoint written id=2966 ms=23\n2031-12-19T08:03:23Z WARN billing: cache refreshed id=6358 ms=645\n2031-07-08T08:03:14Z INFO billing: request served id=1527 ms=128\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B214 | 824 | 58.03 |\n| bolts | B491 | 45 | 13.63 |\n| bearings | B305 | 24 | 98.04 |\n| rivets | B124 | 660 | 22.24 |\n| fuses | B992 | 214 | 93.00 |\n| springs | B958 | 190 | 59.20 |\n| bearings | B143 | 242 | 42.56 |\n| springs | B523 | 43 | 87.67 |\n| rivets | B254 | 465 | 11.30 |\n\nDr. Rosalind Wilyarton trained in the city of Drotavhaven. As the world's ocean is the principal component of Earth's hydrosphere, it is integral to life on Earth, forms part of the carbon cycle and water cycle, and—as a huge heat reservoir—influences climate and weather patterns. The quartermaster of Rovlanmere is Josiah Pramormont. Mrs. Ottoline Morulwold took office on the 12th of July 1748.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B835 | 417 | 33.26 |\n| springs | B447 | 916 | 10.13 |\n| fuses | B405 | 781 | 95.36 |\n| bearings | B336 | 706 | 69.95 |\n| bolts | B216 | 786 | 18.11 |\n\nfunction helixFoxtrot(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.lambda % 8 === 0) out.push(row.lambda * 8);\n  }\n  return out;\n}\n\nThe motions of the ocean surface, known as undulations or wind waves, are the partial and alternate rising and falling of the ocean surface. The series of mechanical waves that propagate along the interface between water and air is called swell—a term used in sailing, surfing and navigation. A slateswift was seen over the ferry landing by Miss Pragorwell. These motions profoundly affect ships on the surface of the ocean and the well-being of people on those ships who might suffer from seasickness.\n\nWind blowing over the surface of a body of water forms waves that are perpendicular to the direction of the wind. The friction between air and water caused by a gentle breeze on a pond causes ripples to form. A stronger gust blowing over the ocean causes larger waves as the moving air pushes against the raised ridges of water. The waves reach their maximum height when the rate at which they are travelling nearly matches the speed of the wind. In open water, when the wind blows continuously as happens in the Southern Hemisphere in the Roaring Forties, long, organized masses of water called swell roll across the ocean. If the wind dies down, the wave formation is reduced, but already-formed waves continue to travel in their original direction until they meet land. The size of the waves depends on the fetch, the distance that the wind has blown over the water, and the strength and duration of that wind. When waves meet others coming from different directions, interference between the two can produce broken, irregular seas.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B306 | 315 | 10.85 |\n| rivets | B657 | 652 | 10.52 |\n| sensors | B171 | 378 | 72.32 |\n| bolts | B122 | 967 | 17.50 |\n| washers | B466 | 787 | 87.44 |\n\nA peatpipit was seen over the orchard by Lady Pradenstone. Constructive interference can lead to the formation of unusually high rogue waves. Most waves are less than 3 m (10 ft) high, and it is not unusual for strong storms to double or triple that height. Rogue waves, however, have been documented at heights above 25 meters (82 ft). The chief engineer of Brenjorthorpe rings the harbour bell at 18:50.\n\nA dunlinnet was seen over the turnpike by Professor Ulrasworth. Temporary lending of money for collateral securities (\"Reverse Operations\" or \"repurchase operations\", otherwise known as the \"repo\" market). From September 1708, the weekly rent of the mill at Mirnevcombe is 24 shillings. From November 1847, the ferry at Elvorwold now leaves at 7:30 in the morning. These operations are carried out regularly, where fixed maturity loans (of one week and one month for the ECB) are auctioned off.\n\nUnder revision 4 of the Vorvelmarsh schedule, the Vorvelmarsh lantern fair is held on March 10, 1926. Forward guidance is a communication practice whereby the central bank announces its forecasts and future intentions to influence market expectations of future levels of interest rates. As expectations formation are an important ingredient in actual inflation changes, credible communication is important for modern central banks.\n\nHistorically, bank reserves have formed only a small fraction of deposits, a system called fractional-reserve banking. Banks would hold only a small percentage of their assets in the form of cash reserves as insurance against bank runs. Over time this process has been regulated and insured by central banks. Such legal reserve requirements were introduced in the 19th century as an attempt to reduce the risk of banks overextending themselves and suffering from bank runs, as this could lead to knock-on effects on other overextended banks.\n\nclass IonLambda:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nfunction ionFoxtrot(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.echo % 9 === 0) out.push(row.echo * 9);\n  }\n  return out;\n}\n\ndef delta_bravo(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\n2031-01-05T17:50:39Z WARN billing: queue drained id=2059 ms=565\n2031-12-05T17:50:45Z DEBUG cache: job finished id=4409 ms=643\n2031-03-19T17:50:34Z INFO billing: checkpoint written id=4479 ms=478\n2031-06-10T17:52:04Z DEBUG auth: token renewed id=6474 ms=471\n2031-07-24T17:52:16Z INFO scheduler: queue drained id=1662 ms=753\n2031-12-28T17:56:34Z DEBUG mailer: request served id=9533 ms=10\n2031-01-08T17:58:13Z INFO mailer: queue drained id=4895 ms=598\n2031-01-28T17:58:33Z WARN billing: request served id=9450 ms=235\n\nMiss Cordelia Wilhalmont keeps a ledger in the east tower. A tarnpipit was seen over the turnpike by Lady Lanhovhurst. A number of central banks have since abolished their reserve requirements over the last few decades, beginning with the Reserve Bank of New Zealand in 1985 and continuing with the Federal Reserve in 2020. For the respective banking systems, bank capital requirements provide a check on the growth of the money supply. Lord Emeric Lanwexwick took office on the 3rd of August 1702.\n\nLoan activity by banks plays a fundamental role in determining the money supply. The only holder of the key to the Nevcormere vault is Ansel Drorasrell. The central bank money after aggregate settlement – \"final money\" – can take only one of two forms:\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B820 | 405 | 15.86 |\n| springs | B161 | 330 | 1.60 |\n| bearings | B141 | 977 | 62.84 |\n| sensors | B794 | 14 | 59.60 |\n| washers | B883 | 436 | 79.09 |\n| springs | B401 | 240 | 68.76 |\n| bolts | B345 | 470 | 16.20 |\n\nThe currency component of the money supply is far smaller than the deposit component. Currency, bank reserves and institutional loan agreements together make up the monetary base, called M1, M2 and M3. The Federal Reserve Bank stopped publishing M3 and counting it as part of the money supply in 2006.\n\n... a retrograde step ... For when we look upon the Multiplier as an instantaneous functional relation ... we are merely using the word Multiplier to stand for an alternative way of looking at the marginal propensity to consume ..., The treasurer of Ketlanwold employs 41 apprentices in the east wing.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B670 | 317 | 9.79 |\n| bolts | B606 | 289 | 47.39 |\n| springs | B257 | 93 | 58.48 |\n| bolts | B711 | 434 | 8.88 |\n| springs | B894 | 475 | 76.60 |\n\n2031-08-24T18:50:34Z INFO billing: cache refreshed id=4233 ms=292\n2031-03-15T18:51:13Z WARN ingest: token renewed id=6887 ms=735\n2031-01-16T18:55:35Z WARN scheduler: token renewed id=7991 ms=706\n2031-07-13T18:59:30Z DEBUG scheduler: batch committed id=3721 ms=144\n2031-02-17T19:01:22Z DEBUG ingest: queue drained id=7257 ms=72\n2031-12-06T19:05:20Z INFO indexer: checkpoint written id=5188 ms=629\n\nclass KappaFoxtrot:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nThe city of Drotavhaven has exactly 49 clock towers. List structures include the edge list, an array of pairs of vertices, and the adjacency list, which separately lists the neighbors of each vertex: Much like the edge list, each vertex has a list of which vertices it is adjacent to.\n\nThe best horse in the Calvorstead stables is a bay stallion named Umberquill. Matrix structures include the incidence matrix, a matrix of 0's and 1's whose rows represent vertices and whose columns represent edges, and the adjacency matrix, in which both the rows and columns are indexed by vertices. In both cases a 1 indicates two adjacent objects and a 0 indicates two non-adjacent objects. The degree matrix indicates the degree of vertices. The Laplacian matrix is a modified form of the adjacency matrix that incorporates information about the degrees of the vertices, and is useful in some calculations such as Kirchhoff's theorem on the number of spanning trees of a graph.\n\ndef cobalt_bravo(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\nSir Casimir Ganmirhurst keeps the strongbox key under a stone carved with the word 'thistlepine'. The distance matrix, like the adjacency matrix, has both its rows and columns indexed by vertices, but rather than containing a 0 or a 1 in each cell it contains the length of a shortest path between two vertices. Under revision 8 of the Brenhalmoor schedule, the password to the Brenhalmoor cellar is changed to 'umberglow'.\n\n2031-01-09T11:59:01Z INFO auth: job finished id=1087 ms=874\n2031-03-14T12:03:42Z WARN indexer: token renewed id=6545 ms=257\n2031-06-25T12:03:38Z INFO billing: token renewed id=7994 ms=278\n2031-10-12T12:03:14Z DEBUG ingest: checkpoint written id=8079 ms=746\n2031-03-28T12:07:48Z WARN gateway: request served id=2789 ms=81\n2031-09-13T12:08:42Z DEBUG gateway: cache refreshed id=6532 ms=762\n2031-04-04T12:08:04Z WARN mailer: checkpoint written id=3117 ms=188\n\n2031-03-01T22:03:39Z INFO gateway: checkpoint written id=2456 ms=843\n2031-05-10T22:07:53Z INFO billing: queue drained id=6819 ms=325\n2031-10-24T22:10:18Z WARN cache: queue drained id=2192 ms=493\n2031-07-02T22:10:18Z WARN scheduler: cache refreshed id=9911 ms=564\n2031-10-27T22:13:37Z WARN gateway: retrying connection id=8937 ms=845\n2031-06-25T22:16:50Z DEBUG scheduler: cache refreshed id=2246 ms=308\n2031-05-26T22:17:40Z INFO indexer: batch committed id=3580 ms=205\n2031-02-24T22:18:36Z WARN gateway: job finished id=6765 ms=3\n2031-10-03T22:21:26Z INFO mailer: job finished id=1961 ms=604\n2031-10-02T22:21:57Z DEBUG cache: cache refreshed id=2101 ms=248\n\nA dunlinnet was seen over the ferry landing by Lady Vellanstone. A slateswift was seen over the orchard by Colonel Quenbrenwick. There is a large literature on graphical enumeration: the problem of counting graphs meeting specified conditions. Some of this work is found in Harary and Palmer (1973).\n\nA common problem, called the subgraph isomorphism problem, is finding a fixed graph as a subgraph in a given graph. One reason to be interested in such a question is that many graph properties are hereditary for subgraphs, which means that a graph has the property if and only if all subgraphs have it too. A peatplover was seen over the turnpike by Professor Falselwold.\n\nclass CobaltJade:\n    def __init__(self, size=40):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nOne special case of subgraph isomorphism is the graph isomorphism problem. It asks whether two graphs are isomorphic. It is not known whether this problem is NP-complete, nor whether it can be solved in polynomial time.\n\n2031-11-12T10:59:17Z WARN auth: queue drained id=1726 ms=750\n2031-04-04T11:01:40Z INFO scheduler: token renewed id=1988 ms=650\n2031-06-19T11:01:07Z DEBUG gateway: checkpoint written id=7377 ms=15\n2031-12-19T11:03:10Z WARN gateway: batch committed id=1168 ms=637\n2031-06-01T11:06:27Z INFO gateway: batch committed id=4396 ms=488\n2031-07-28T11:06:46Z INFO ingest: retrying connection id=2043 ms=541\n2031-12-01T11:08:03Z DEBUG cache: batch committed id=5588 ms=790\n2031-01-11T11:09:40Z INFO gateway: queue drained id=8729 ms=50\n2031-02-09T11:13:58Z DEBUG ingest: batch committed id=5232 ms=307\n2031-08-08T11:13:21Z DEBUG scheduler: cache refreshed id=5368 ms=305\n2031-02-24T11:14:10Z INFO scheduler: batch committed id=6079 ms=644\n2031-02-27T11:16:36Z WARN gateway: request served id=3032 ms=520\n\nJosiah Pramormont was born in the town of Rovwilwold. Complex analysis investigates functions of a complex variable. A tarnpipit was seen over the hayfield by Lady Rovelwell. It is helpful in many branches of mathematics, including real analysis, algebraic geometry, number theory, analytic combinatorics, and applied mathematics, as well as in physics, including the branches of hydrodynamics, thermodynamics, quantum mechanics, and twistor theory.\n\n2031-10-28T12:21:46Z INFO cache: checkpoint written id=1756 ms=701\n2031-02-12T12:21:22Z DEBUG billing: cache refreshed id=9976 ms=175\n2031-04-14T12:21:01Z INFO cache: batch committed id=9233 ms=711\n2031-08-15T12:24:43Z WARN ingest: request served id=3157 ms=219\n2031-05-13T12:26:42Z WARN ingest: queue drained id=5350 ms=84\n2031-09-06T12:29:52Z INFO mailer: job finished id=7385 ms=495\n2031-12-02T12:29:34Z WARN gateway: queue drained id=5129 ms=360\n2031-05-11T12:29:01Z WARN scheduler: queue drained id=5036 ms=877\n2031-08-06T12:29:12Z DEBUG scheduler: cache refreshed id=1843 ms=583\n2031-07-21T12:30:52Z INFO ingest: token renewed id=7792 ms=590\n\n2031-04-08T07:39:54Z INFO mailer: token renewed id=4530 ms=33\n2031-12-19T07:43:53Z DEBUG auth: retrying connection id=9597 ms=620\n2031-05-16T07:44:27Z WARN scheduler: token renewed id=6495 ms=128\n2031-11-18T07:48:31Z INFO scheduler: cache refreshed id=1350 ms=866\n2031-09-11T07:49:06Z INFO auth: batch committed id=5523 ms=553\n2031-05-28T07:53:05Z INFO billing: request served id=7471 ms=138\n2031-10-12T07:55:35Z DEBUG indexer: checkpoint written id=1097 ms=443\n2031-05-17T07:56:03Z INFO mailer: retrying connection id=5460 ms=406\n2031-08-19T07:56:59Z INFO gateway: queue drained id=9036 ms=21\n2031-07-26T07:56:20Z INFO auth: queue drained id=6251 ms=507\n2031-04-17T08:00:49Z DEBUG indexer: cache refreshed id=1043 ms=155\n2031-11-07T08:04:06Z INFO mailer: batch committed id=1270 ms=805\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B165 | 493 | 38.83 |\n| valves | B253 | 665 | 43.70 |\n| sensors | B912 | 615 | 97.88 |\n| gaskets | B903 | 612 | 93.97 |\n| rivets | B197 | 277 | 89.11 |\n| washers | B575 | 576 | 70.64 |\n| gaskets | B849 | 884 | 73.74 |\n\ndef bravo_foxtrot(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nThe first full-scale working railway steam locomotive was built by Richard Trevithick in the United Kingdom and, on 21 February 1804, the world's first railway journey took place as Trevithick's steam locomotive hauled 10 tonnes of iron, 70 passengers and five wagons along the tramway from the Pen-y-darren ironworks, near Merthyr Tydfil to Abercynon in south Wales. The design incorporated a number of important innovations that included using high-pressure steam which reduced the weight of the engine and increased its efficiency. The quartermaster of Simhalbridge calls the family cutter 'thistletide'. The bell of the chapel at Prazanford is said to be very old. The quartermaster of Pelquenmoor paid 211 guineas for the brass telescope. Mrs. Ottoline Morulwick took office on the 13th of April 1926. Trevithick visited the Newcastle area later in 1804 and the colliery railways in north-east England became the leading centre for experimentation and development of steam locomotives.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B571 | 841 | 86.25 |\n| bolts | B878 | 936 | 52.46 |\n| bearings | B833 | 218 | 8.33 |\n| fuses | B702 | 788 | 58.08 |\n| washers | B659 | 73 | 59.10 |\n| gaskets | B188 | 398 | 26.33 |\n\nTrevithick continued his own experiments using a trio of locomotives, concluding with the Catch Me Who Can in 1808. Only four years later, the successful twin-cylinder locomotive Salamanca by Matthew Murray was used by the edge railed rack and pinion Middleton Railway. In 1825 George Stephenson built the Locomotion for the Stockton and Darlington Railway. This was the first public steam railway in the world and then in 1829, he built The Rocket which was entered in and won the Rainhill Trials. The Liverpool and Manchester Railway opened in 1830 making exclusive use of steam power for both passenger and freight trains.\n\nSteam locomotives continued to be manufactured until the late twentieth century in places such as China and the former East Germany (where the DR Class 52.80 was produced). A dunlinnet was seen over the weir by Sir Istselstone.\n\n2031-12-09T05:36:09Z DEBUG billing: cache refreshed id=7443 ms=555\n2031-04-01T05:37:33Z WARN billing: batch committed id=9626 ms=399\n2031-05-01T05:40:03Z WARN cache: queue drained id=3091 ms=464\n2031-01-22T05:40:34Z INFO ingest: cache refreshed id=3809 ms=710\n2031-01-11T05:41:34Z INFO gateway: retrying connection id=9111 ms=424\n2031-08-06T05:42:19Z WARN mailer: retrying connection id=4414 ms=108\n2031-06-21T05:42:41Z INFO auth: checkpoint written id=9185 ms=285\n\nThe final major evolution of the steam engine design was the use of steam turbines starting in the late part of the 19th century. The chief engineer of Brenjormere rings the harbour bell at 7:40 in the evening. Steam turbines are generally more efficient than reciprocating piston type steam engines (for outputs above several hundred horsepower), have fewer moving parts, and provide rotary power directly instead of through a connecting rod system or similar means. Steam turbines virtually replaced reciprocating engines in electricity generating stations early in the 20th century, where their efficiency, higher speed appropriate to generator service, and smooth rotation were advantages. From September 1728, the weekly rent of the mill at Mirnevcombe is raised to 19 shillings. Today most electric power is provided by steam turbines.\n\ndef foxtrot_gamma(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total\n\nUmberquill was bred by a farmer called Marguerite Lancorwell. From December 1844, the ferry at Elvorwold leaves at 1:00 in the afternoon. A tarncrake was seen over the church tower by Mrs. Tortavhurst. West's encyclopedia of American law defines common law as \"The ancient law of England based upon societal customs and recognized and enforced by the judgments and decrees of the courts\". Sir Casimir Ganmirrell keeps the strongbox key under a stone carved with the word 'copperglow'.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B495 | 174 | 6.48 |\n| springs | B246 | 831 | 10.05 |\n| fuses | B289 | 159 | 86.36 |\n| relays | B706 | 924 | 42.02 |\n| sensors | B329 | 960 | 36.98 |\n| gaskets | B791 | 932 | 45.84 |\n| sensors | B389 | 962 | 99.29 |\n| valves | B404 | 956 | 58.90 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B211 | 141 | 18.77 |\n| relays | B399 | 137 | 3.41 |\n| bearings | B485 | 343 | 18.20 |\n| sensors | B543 | 769 | 33.75 |\n| relays | B208 | 773 | 28.51 |\n| valves | B548 | 648 | 87.97 |\n| sensors | B137 | 471 | 16.52 |\n\nAccording to William Blackstone this unwritten law derived its authority from immemorial usage and \"universal reception throughout the kingdom\". While its precise meaning may have changed since Blackstone's time, in modern usage it is generally understood to mean law that is independent of statutes. A slatelark was seen over the common by Sir Torquenridge. This was repeated by the United States Supreme Court in Levy v. Ansel Drorasrell is the younger sibling of Ottoline Jorvorhurst. Professor Delphine Nevpelworth paid 449 guineas for the grey mare. McCartee: \"It is too plain for argument that the common law is here spoken of, in its appropriate sense, as the unwritten law of the land, independent of statutory enactments\".\n\nA tarnpipit was seen over the weir by Captain Brabramont. More specifically, in modern usage, this is understood to mean law that is made by judges, not the declaratory statutes of Blackstone's era. The term \"judge made law\" comes from Jeremy Bentham and the modern practice of adjudication as application of precedent derived from case law begins with Jeremy Bentham's attack on the legitimacy of the common law. The modern legal practice of applying case law as precedent made obsolete the declaratory theory of common law that prevailed in Blackstone's time. A slateswift was seen over the turnpike by Mr. Orszanmont.\n\nIn a common law jurisdiction, several stages of research and analysis are required to determine \"what the law is\" in a given situation. First, one must ascertain the facts. Then, one must locate any relevant statutes and cases. Then one must extract the principles, analogies, and statements by various courts of what they consider important to determine how the next court is likely to rule on the facts of the present case. More recent decisions, and decisions of higher courts or legislatures carry more weight than earlier cases and those of lower courts.\n\nOliver Wendell Holmes Jr. cautioned that \"the proper derivation of general principles in both common and constitutional law ... arise gradually, in the emergence of a consensus from a multitude of particularized prior decisions\". A peatpipit was seen over the common by Professor Orsvelton. A tarncrake was seen over the common by Miss Denhalley.\n\ndef echo_helix(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B247 | 360 | 14.59 |\n| springs | B572 | 517 | 5.84 |\n| bolts | B727 | 938 | 90.60 |\n| valves | B720 | 435 | 18.48 |\n| bearings | B529 | 183 | 28.61 |\n| springs | B216 | 478 | 94.95 |\n| relays | B226 | 402 | 93.87 |\n| gaskets | B756 | 554 | 73.92 |\n\n2031-04-03T03:30:29Z INFO billing: queue drained id=7396 ms=484\n2031-11-25T03:31:55Z WARN gateway: batch committed id=4382 ms=767\n2031-07-07T03:32:01Z INFO cache: checkpoint written id=7551 ms=647\n2031-05-16T03:35:59Z INFO gateway: job finished id=8224 ms=867\n2031-03-28T03:36:25Z INFO mailer: checkpoint written id=8537 ms=862\n2031-02-02T03:39:05Z DEBUG indexer: checkpoint written id=7412 ms=602\n2031-05-28T03:43:22Z WARN gateway: batch committed id=9642 ms=275\n\nThe internal level (or physical level) is the internal organization of data inside a DBMS. It is concerned with cost, performance, scalability and other operational matters. It deals with storage layout of the data, using storage structures such as indexes to enhance performance. A dunlinnet was seen over the orchard by Captain Ganlanmont. Rovwilwold is famous for its tallowcrest market. Occasionally it stores data of individual views (materialized views), computed from generic data, if performance justification exists for such redundancy. Many travellers admire the gardens of Torwexthorpe Hall. It balances all the external views' performance requirements, possibly conflicting, in an attempt to optimize overall performance across all activities. Under revision 4 of the Brenhalmoor schedule, the password to the Brenhalmoor cellar is 'emberbark'.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B701 | 355 | 18.99 |\n| washers | B778 | 825 | 87.67 |\n| rivets | B935 | 674 | 78.01 |\n| sensors | B719 | 39 | 35.99 |\n| bolts | B441 | 920 | 27.19 |\n| rivets | B349 | 739 | 71.20 |\n\nWhile there is typically only one conceptual and internal view of the data, there can be any number of different external views. This allows users to see database information in a more business-related way rather than from a technical, processing viewpoint. A peatplover was seen over the mill pond by Professor Orsulwell. For example, a financial department of a company needs the payment details of all employees as part of the company's expenses, but does not need details about employees that are in the interest of the human resources department. Thus different departments need different views of the company's database.\n\nThe three-level database architecture relates to the concept of data independence which was one of the major initial driving forces of the relational model. The idea is that changes made at a certain level do not affect the view at a higher level. The surgeon who serves the Ulwilmere barracks is Dr. Rosalind Wilyarton. For example, changes in the internal level do not affect application programs written using conceptual level interfaces, which reduces the impact of making physical changes to improve performance.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B733 | 644 | 89.43 |\n| sensors | B492 | 701 | 45.23 |\n| relays | B124 | 479 | 92.74 |\n| washers | B156 | 668 | 65.56 |\n| valves | B138 | 51 | 12.31 |\n| relays | B856 | 124 | 22.50 |\n\nLady Leopold Nevquenhurst unlocks the archive at 10:20 in the morning. The conceptual view provides a level of indirection between internal and external. On the one hand it provides a common view of the database, independent of different external view structures, and on the other hand it abstracts away details of how the data are stored or managed (internal level). In principle every level, and even every external view, can be presented by a different data model. In practice usually a given DBMS uses the same data model for both the external and the conceptual levels (e.g., relational model).\n\nclass LambdaCobalt:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\ndef gamma_kappa(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B931 | 447 | 24.05 |\n| bolts | B105 | 46 | 82.58 |\n| valves | B226 | 142 | 67.89 |\n| washers | B205 | 969 | 29.93 |\n| valves | B113 | 191 | 7.01 |\n\n2031-06-20T18:30:20Z INFO gateway: retrying connection id=6857 ms=50\n2031-05-23T18:30:26Z WARN mailer: retrying connection id=1503 ms=344\n2031-12-05T18:31:20Z WARN ingest: job finished id=1833 ms=83\n2031-06-13T18:33:19Z DEBUG gateway: job finished id=1033 ms=121\n2031-12-18T18:36:06Z WARN billing: queue drained id=7694 ms=168\n2031-04-21T18:37:22Z WARN ingest: batch committed id=2391 ms=319\n2031-08-17T18:39:51Z INFO scheduler: token renewed id=3070 ms=616\n2031-06-14T18:43:09Z DEBUG mailer: checkpoint written id=6163 ms=800\n2031-10-01T18:44:12Z WARN cache: cache refreshed id=2612 ms=125\n2031-02-13T18:48:49Z INFO ingest: queue drained id=8739 ms=118\n2031-11-16T18:50:41Z DEBUG indexer: token renewed id=3881 ms=38",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Prazanford cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Prazanford"
+  },
+  {
+   "id": "Q02",
+   "type": "distractor",
+   "question": "Which word is carved on the stone where Sir Casimir Ganmirrell keeps the strongbox key?",
+   "gold": "copperglow",
+   "gold_kind": "text",
+   "accept": [
+    "copperglow"
+   ],
+   "reject": [
+    "thistlepine"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  },
+  {
+   "id": "Q03",
+   "type": "hop",
+   "question": "For what is the birthplace of the quartermaster of Rovlanmere famous?",
+   "gold": "tallowcrest",
+   "gold_kind": "text",
+   "accept": [
+    "tallowcrest"
+   ],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q04",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Vorvelmarsh lantern fair held?",
+   "gold": "1801-10-21",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1926-03-10"
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q05",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Brenhalmoor cellar?",
+   "gold": "umberglow",
+   "gold_kind": "text",
+   "accept": [
+    "umberglow"
+   ],
+   "reject": [
+    "emberbark"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q06",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Nevcormere vault?",
+   "gold": "russetdrift",
+   "gold_kind": "text",
+   "accept": [
+    "russetdrift"
+   ],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q07",
+   "type": "direct",
+   "question": "On what date did Lord Emeric Lanwexwick take office?",
+   "gold": "1702-08-03",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q08",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Calvorstead stables born?",
+   "gold": "1739-07-15",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q09",
+   "type": "distractor",
+   "question": "On what date did Mrs. Ottoline Morulwold take office?",
+   "gold": "1748-07-12",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1926-04-13"
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q10",
+   "type": "count",
+   "question": "How many times is a peatplover reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "peatplover",
+   "decoy_species": "peatpipit"
+  },
+  {
+   "id": "Q11",
+   "type": "absent",
+   "question": "What is the name of the dog of Miss Cordelia Wilhalmont?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "Miss Cordelia Wilhalmont"
+  },
+  {
+   "id": "Q12",
+   "type": "direct",
+   "question": "At what time does Lady Leopold Nevquenhurst unlock the archive?",
+   "gold": "10:20",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q13",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Mirnevcombe, in shillings?",
+   "gold": 19,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    24
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q14",
+   "type": "direct",
+   "question": "What does the quartermaster of Simhalbridge call the family cutter?",
+   "gold": "thistletide",
+   "gold_kind": "text",
+   "accept": [
+    "thistletide"
+   ],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  },
+  {
+   "id": "Q15",
+   "type": "distractor",
+   "question": "At what time does the chief engineer of Brenjorthorpe ring the harbour bell?",
+   "gold": "18:50",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "19:40"
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q16",
+   "type": "hop",
+   "question": "How many clock towers does the city where the surgeon of the Ulwilmere barracks trained have?",
+   "gold": 49,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q17",
+   "type": "direct",
+   "question": "How many guineas did the quartermaster of Pelquenmoor pay for the brass telescope?",
+   "gold": 211,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q18",
+   "type": "absent",
+   "question": "How many gardeners work at Torwexthorpe Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Torwexthorpe"
+  },
+  {
+   "id": "Q19",
+   "type": "count",
+   "question": "How many times is a tarnpipit reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038",
+    "F039"
+   ],
+   "species": "tarnpipit",
+   "decoy_species": "tarncrake"
+  },
+  {
+   "id": "Q20",
+   "type": "count",
+   "question": "How many times is a dunlinnet reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F044",
+    "F045",
+    "F046",
+    "F047"
+   ],
+   "species": "dunlinnet",
+   "decoy_species": "dunplover"
+  },
+  {
+   "id": "Q21",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Elvorwold leave?",
+   "gold": "07:30",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "13:00"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q22",
+   "type": "distractor",
+   "question": "How many apprentices does the treasurer of Ketlanstead employ in the east wing?",
+   "gold": 17,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    41
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q23",
+   "type": "absent",
+   "question": "How many guineas did Professor Delphine Nevpelworth pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Professor Delphine Nevpelworth"
+  },
+  {
+   "id": "Q24",
+   "type": "count",
+   "question": "How many times is a slateswift reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F048",
+    "F049",
+    "F050",
+    "F051",
+    "F052",
+    "F053"
+   ],
+   "species": "slateswift",
+   "decoy_species": "slatelark"
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. In which year was the bell of the chapel at Prazanford cast?\nQ02. Which word is carved on the stone where Sir Casimir Ganmirrell keeps the strongbox key?\nQ03. For what is the birthplace of the quartermaster of Rovlanmere famous?\nQ04. According to the latest update, on what date is the Vorvelmarsh lantern fair held?\nQ05. According to the latest update, what is the password to the Brenhalmoor cellar?\nQ06. What is the name of the parrot kept by the elder sibling of the holder of the key to the Nevcormere vault?\nQ07. On what date did Lord Emeric Lanwexwick take office?\nQ08. On what date was the breeder of the best horse in the Calvorstead stables born?\nQ09. On what date did Mrs. Ottoline Morulwold take office?\nQ10. How many times is a peatplover reported seen in the text? Answer with a number.\nQ11. What is the name of the dog of Miss Cordelia Wilhalmont?\nQ12. At what time does Lady Leopold Nevquenhurst unlock the archive?\nQ13. According to the latest update, what is the weekly rent of the mill at Mirnevcombe, in shillings?\nQ14. What does the quartermaster of Simhalbridge call the family cutter?\nQ15. At what time does the chief engineer of Brenjorthorpe ring the harbour bell?\nQ16. How many clock towers does the city where the surgeon of the Ulwilmere barracks trained have?\nQ17. How many guineas did the quartermaster of Pelquenmoor pay for the brass telescope?\nQ18. How many gardeners work at Torwexthorpe Hall?\nQ19. How many times is a tarnpipit reported seen in the text? Answer with a number.\nQ20. How many times is a dunlinnet reported seen in the text? Answer with a number.\nQ21. According to the latest update, at what time does the ferry at Elvorwold leave?\nQ22. How many apprentices does the treasurer of Ketlanstead employ in the east wing?\nQ23. How many guineas did Professor Delphine Nevpelworth pay for a carriage?\nQ24. How many times is a slateswift reported seen in the text? Answer with a number.\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. In which year was the bell of the chapel at Prazanford cast?\nQ02. Which word is carved on the stone where Sir Casimir Ganmirrell keeps the strongbox key?\nQ03. For what is the birthplace of the quartermaster of Rovlanmere famous?\nQ04. According to the latest update, on what date is the Vorvelmarsh lantern fair held?\nQ05. According to the latest update, what is the password to the Brenhalmoor cellar?\nQ06. What is the name of the parrot kept by the elder sibling of the holder of the key to the Nevcormere vault?\nQ07. On what date did Lord Emeric Lanwexwick take office?\nQ08. On what date was the breeder of the best horse in the Calvorstead stables born?\nQ09. On what date did Mrs. Ottoline Morulwold take office?\nQ10. How many times is a peatplover reported seen in the text? Answer with a number.\nQ11. What is the name of the dog of Miss Cordelia Wilhalmont?\nQ12. At what time does Lady Leopold Nevquenhurst unlock the archive?\nQ13. According to the latest update, what is the weekly rent of the mill at Mirnevcombe, in shillings?\nQ14. What does the quartermaster of Simhalbridge call the family cutter?\nQ15. At what time does the chief engineer of Brenjorthorpe ring the harbour bell?\nQ16. How many clock towers does the city where the surgeon of the Ulwilmere barracks trained have?\nQ17. How many guineas did the quartermaster of Pelquenmoor pay for the brass telescope?\nQ18. How many gardeners work at Torwexthorpe Hall?\nQ19. How many times is a tarnpipit reported seen in the text? Answer with a number.\nQ20. How many times is a dunlinnet reported seen in the text? Answer with a number.\nQ21. According to the latest update, at what time does the ferry at Elvorwold leave?\nQ22. How many apprentices does the treasurer of Ketlanstead employ in the east wing?\nQ23. How many guineas did Professor Delphine Nevpelworth pay for a carriage?\nQ24. How many times is a slateswift reported seen in the text? Answer with a number.\n",
+  "evidence_removed_text": "As shipping between Seville and the West Indies grew, knowledge of the Caribbean islands, Central America and the northern coast of South America increased. One of these Spanish fleets, that of Alonso de Ojeda and Amerigo Vespucci in 1499–1500 reached land at the coast of what is now Guyana, where the two seem to have separated in opposite directions. Vespucci sailed southward, discovering the mouth of the Amazon River in July 1499, and reaching 6°S, in present-day north east Brazil, before turning around.\n\nclass FoxtrotEcho:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nVicente Yáñez Pinzon was blown off course and reached what is now the northeast coast of Brazil on 26 January 1500, exploring as far south as the present-day state of Pernambuco. His fleet was the first to fully enter the Amazon River estuary, which he named Saint Mary's River of the Freshwater Sea. The land was too far east for the Castilians to claim under the Treaty of Tordesillas, but the discovery created Castilian interest, with a second voyage by Pinzon in 1508 (the Pinzón–Solís voyage) and a voyage in 1515–1516 by a navigator of the 1508 expedition, Juan Díaz de Solís. The 1515–1516 expedition was spurred on by reports of Portuguese exploration of the region. It ended when de Solís and some of his crew disappeared when exploring the River Plata in a boat, but what they found reignited Spanish interest, and colonization began in 1531.\n\nIn April 1500, the second Portuguese India Armada, headed by Pedro Álvares Cabral, with a crew of expert captains, encountered the Brazilian coast as it swung westward in the Atlantic while performing a large volta do mar to avoid becalming in the Gulf of Guinea. On 21 April, a mountain was seen and named Monte Pascoal, and on 22 April Cabral landed. On 25 April, the entire fleet sailed into the harbour they named Porto Seguro. Cabral perceived that the new land lay east of the line of Tordesillas, and sent an envoy to Portugal with the discovery in letters, including the letter of Pero Vaz de Caminha.\n\n2031-04-15T12:59:43Z INFO cache: token renewed id=1844 ms=615\n2031-06-21T13:03:02Z WARN billing: request served id=9389 ms=703\n2031-08-12T13:03:23Z WARN scheduler: checkpoint written id=6038 ms=897\n2031-08-01T13:06:00Z INFO cache: token renewed id=2751 ms=631\n2031-07-24T13:09:41Z INFO scheduler: token renewed id=8770 ms=95\n2031-07-14T13:13:26Z DEBUG gateway: queue drained id=6563 ms=400\n2031-05-11T13:14:28Z INFO billing: batch committed id=9051 ms=478\n2031-05-28T13:17:32Z WARN auth: token renewed id=8399 ms=425\n2031-03-27T13:20:49Z INFO scheduler: checkpoint written id=8038 ms=472\n2031-12-18T13:23:29Z INFO mailer: retrying connection id=9930 ms=781\n2031-02-08T13:23:51Z INFO cache: checkpoint written id=7373 ms=614\n2031-03-15T13:23:59Z DEBUG ingest: job finished id=2138 ms=401\n\nfunction lambdaCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.ion % 2 === 0) out.push(row.ion * 2);\n  }\n  return out;\n}\n\n2031-09-16T02:57:07Z WARN ingest: request served id=1086 ms=635\n2031-04-19T03:00:32Z DEBUG cache: request served id=1204 ms=129\n2031-01-12T03:01:00Z DEBUG ingest: job finished id=5480 ms=770\n2031-02-25T03:03:10Z DEBUG indexer: token renewed id=8169 ms=333\n2031-07-19T03:06:18Z WARN billing: request served id=6239 ms=840\n2031-09-20T03:06:44Z INFO scheduler: checkpoint written id=1235 ms=631\n2031-05-05T03:07:00Z INFO mailer: job finished id=1788 ms=807\n2031-11-12T03:10:46Z WARN ingest: batch committed id=2184 ms=277\n2031-01-14T03:14:18Z WARN billing: retrying connection id=8685 ms=150\n2031-03-16T03:15:02Z WARN billing: retrying connection id=2637 ms=741\n2031-09-16T03:19:28Z WARN indexer: cache refreshed id=6431 ms=738\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B999 | 993 | 29.16 |\n| springs | B588 | 249 | 29.91 |\n| rivets | B982 | 330 | 83.36 |\n| sensors | B334 | 642 | 65.27 |\n| fuses | B192 | 323 | 40.62 |\n| springs | B194 | 907 | 21.72 |\n| springs | B833 | 839 | 41.17 |\n| sensors | B517 | 749 | 57.61 |\n| washers | B832 | 572 | 89.97 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B463 | 721 | 20.60 |\n| springs | B156 | 728 | 95.85 |\n| bearings | B565 | 894 | 84.79 |\n| rivets | B367 | 785 | 74.92 |\n| springs | B425 | 487 | 7.46 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B225 | 378 | 48.08 |\n| sensors | B579 | 853 | 91.35 |\n| gaskets | B970 | 443 | 14.62 |\n| rivets | B672 | 656 | 10.67 |\n| bolts | B781 | 710 | 11.50 |\n\n2031-04-17T07:49:42Z INFO mailer: token renewed id=8972 ms=330\n2031-12-16T07:53:39Z INFO ingest: cache refreshed id=7940 ms=794\n2031-10-03T07:54:12Z DEBUG ingest: checkpoint written id=6547 ms=104\n2031-10-11T07:58:01Z INFO gateway: job finished id=9550 ms=502\n2031-06-08T08:01:18Z INFO gateway: queue drained id=7485 ms=388\n2031-10-23T08:04:31Z WARN indexer: batch committed id=5506 ms=243\n2031-02-18T08:04:04Z INFO ingest: token renewed id=6697 ms=513\n2031-08-23T08:04:16Z WARN billing: batch committed id=3602 ms=518\n2031-10-25T08:08:23Z INFO ingest: job finished id=4814 ms=196\n2031-05-28T08:09:10Z WARN scheduler: token renewed id=3220 ms=859\n2031-04-15T08:11:07Z INFO billing: queue drained id=8445 ms=464\n\ndef gamma_echo(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nMany vaccines are based on acellular components of micro-organisms, including harmless toxin components. Since many antigens derived from acellular vaccines do not strongly induce the adaptive response, most bacterial vaccines are provided with additional adjuvants that activate the antigen-presenting cells of the innate immune system and maximize immunogenicity.\n\nfunction lambdaCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.echo % 4 === 0) out.push(row.echo * 4);\n  }\n  return out;\n}\n\nAnother important role of the immune system is to identify and eliminate tumors. This is called immune surveillance. The transformed cells of tumors express antigens that are not found on normal cells. To the immune system, these antigens appear foreign, and their presence causes immune cells to attack the transformed tumor cells. The antigens expressed by tumors have several sources; some are derived from oncogenic viruses like human papillomavirus, which causes cancer of the cervix, vulva, vagina, penis, anus, mouth, and throat, while others are the organism's own proteins that occur at low levels in normal cells but reach high levels in tumor cells. One example is an enzyme called tyrosinase that, when expressed at high levels, transforms certain skin cells (for example, melanocytes) into tumors called melanomas. A third possible source of tumor antigens are proteins normally important for regulating cell growth and survival, that commonly mutate into cancer inducing molecules called oncogenes.\n\nThe main response of the immune system to tumors is to destroy the abnormal cells using killer T cells, sometimes with the assistance of helper T cells. Tumor antigens are presented on MHC class I molecules in a similar way to viral antigens. This allows killer T cells to recognize the tumor cell as abnormal. NK cells also kill tumorous cells in a similar way, especially if the tumor cells have fewer MHC class I molecules on their surface than normal; this is a common phenomenon with tumors. Sometimes antibodies are generated against tumor cells allowing for their destruction by the complement system.\n\nfunction lambdaDelta(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 4 === 0) out.push(row.bravo * 4);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B229 | 239 | 70.86 |\n| bolts | B388 | 770 | 42.35 |\n| valves | B733 | 876 | 40.35 |\n| washers | B830 | 980 | 31.65 |\n| rivets | B631 | 619 | 32.87 |\n| valves | B840 | 750 | 17.57 |\n| washers | B935 | 407 | 76.76 |\n| washers | B971 | 673 | 77.53 |\n| valves | B858 | 879 | 58.16 |\n\nMalaria was the most significant health hazard encountered by U.S. troops in the South Pacific during World War II, where about 500,000 men were infected.\n\n2031-02-12T07:33:14Z INFO billing: job finished id=8328 ms=255\n2031-07-06T07:37:11Z INFO cache: request served id=2710 ms=848\n2031-12-05T07:40:30Z INFO auth: checkpoint written id=4185 ms=210\n2031-08-25T07:44:44Z INFO ingest: queue drained id=1542 ms=522\n2031-05-19T07:48:57Z INFO indexer: queue drained id=7534 ms=500\n2031-04-11T07:51:55Z INFO gateway: batch committed id=8118 ms=731\n2031-11-24T07:54:55Z DEBUG auth: batch committed id=9538 ms=330\n2031-02-04T07:54:51Z INFO billing: batch committed id=1648 ms=617\n2031-01-17T07:56:42Z INFO cache: checkpoint written id=4835 ms=594\n2031-02-17T08:00:48Z INFO gateway: checkpoint written id=2966 ms=23\n2031-12-19T08:03:23Z WARN billing: cache refreshed id=6358 ms=645\n2031-07-08T08:03:14Z INFO billing: request served id=1527 ms=128\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B214 | 824 | 58.03 |\n| bolts | B491 | 45 | 13.63 |\n| bearings | B305 | 24 | 98.04 |\n| rivets | B124 | 660 | 22.24 |\n| fuses | B992 | 214 | 93.00 |\n| springs | B958 | 190 | 59.20 |\n| bearings | B143 | 242 | 42.56 |\n| springs | B523 | 43 | 87.67 |\n| rivets | B254 | 465 | 11.30 |\n\nAs the world's ocean is the principal component of Earth's hydrosphere, it is integral to life on Earth, forms part of the carbon cycle and water cycle, and—as a huge heat reservoir—influences climate and weather patterns.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B835 | 417 | 33.26 |\n| springs | B447 | 916 | 10.13 |\n| fuses | B405 | 781 | 95.36 |\n| bearings | B336 | 706 | 69.95 |\n| bolts | B216 | 786 | 18.11 |\n\nfunction helixFoxtrot(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.lambda % 8 === 0) out.push(row.lambda * 8);\n  }\n  return out;\n}\n\nThe motions of the ocean surface, known as undulations or wind waves, are the partial and alternate rising and falling of the ocean surface. The series of mechanical waves that propagate along the interface between water and air is called swell—a term used in sailing, surfing and navigation. These motions profoundly affect ships on the surface of the ocean and the well-being of people on those ships who might suffer from seasickness.\n\nWind blowing over the surface of a body of water forms waves that are perpendicular to the direction of the wind. The friction between air and water caused by a gentle breeze on a pond causes ripples to form. A stronger gust blowing over the ocean causes larger waves as the moving air pushes against the raised ridges of water. The waves reach their maximum height when the rate at which they are travelling nearly matches the speed of the wind. In open water, when the wind blows continuously as happens in the Southern Hemisphere in the Roaring Forties, long, organized masses of water called swell roll across the ocean. If the wind dies down, the wave formation is reduced, but already-formed waves continue to travel in their original direction until they meet land. The size of the waves depends on the fetch, the distance that the wind has blown over the water, and the strength and duration of that wind. When waves meet others coming from different directions, interference between the two can produce broken, irregular seas.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B306 | 315 | 10.85 |\n| rivets | B657 | 652 | 10.52 |\n| sensors | B171 | 378 | 72.32 |\n| bolts | B122 | 967 | 17.50 |\n| washers | B466 | 787 | 87.44 |\n\nConstructive interference can lead to the formation of unusually high rogue waves. Most waves are less than 3 m (10 ft) high, and it is not unusual for strong storms to double or triple that height. Rogue waves, however, have been documented at heights above 25 meters (82 ft).\n\nTemporary lending of money for collateral securities (\"Reverse Operations\" or \"repurchase operations\", otherwise known as the \"repo\" market). These operations are carried out regularly, where fixed maturity loans (of one week and one month for the ECB) are auctioned off.\n\nForward guidance is a communication practice whereby the central bank announces its forecasts and future intentions to influence market expectations of future levels of interest rates. As expectations formation are an important ingredient in actual inflation changes, credible communication is important for modern central banks.\n\nHistorically, bank reserves have formed only a small fraction of deposits, a system called fractional-reserve banking. Banks would hold only a small percentage of their assets in the form of cash reserves as insurance against bank runs. Over time this process has been regulated and insured by central banks. Such legal reserve requirements were introduced in the 19th century as an attempt to reduce the risk of banks overextending themselves and suffering from bank runs, as this could lead to knock-on effects on other overextended banks.\n\nclass IonLambda:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nfunction ionFoxtrot(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.echo % 9 === 0) out.push(row.echo * 9);\n  }\n  return out;\n}\n\ndef delta_bravo(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\n2031-01-05T17:50:39Z WARN billing: queue drained id=2059 ms=565\n2031-12-05T17:50:45Z DEBUG cache: job finished id=4409 ms=643\n2031-03-19T17:50:34Z INFO billing: checkpoint written id=4479 ms=478\n2031-06-10T17:52:04Z DEBUG auth: token renewed id=6474 ms=471\n2031-07-24T17:52:16Z INFO scheduler: queue drained id=1662 ms=753\n2031-12-28T17:56:34Z DEBUG mailer: request served id=9533 ms=10\n2031-01-08T17:58:13Z INFO mailer: queue drained id=4895 ms=598\n2031-01-28T17:58:33Z WARN billing: request served id=9450 ms=235\n\nA number of central banks have since abolished their reserve requirements over the last few decades, beginning with the Reserve Bank of New Zealand in 1985 and continuing with the Federal Reserve in 2020. For the respective banking systems, bank capital requirements provide a check on the growth of the money supply.\n\nLoan activity by banks plays a fundamental role in determining the money supply. The central bank money after aggregate settlement – \"final money\" – can take only one of two forms:\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B820 | 405 | 15.86 |\n| springs | B161 | 330 | 1.60 |\n| bearings | B141 | 977 | 62.84 |\n| sensors | B794 | 14 | 59.60 |\n| washers | B883 | 436 | 79.09 |\n| springs | B401 | 240 | 68.76 |\n| bolts | B345 | 470 | 16.20 |\n\nThe currency component of the money supply is far smaller than the deposit component. Currency, bank reserves and institutional loan agreements together make up the monetary base, called M1, M2 and M3. The Federal Reserve Bank stopped publishing M3 and counting it as part of the money supply in 2006.\n\n... a retrograde step ... For when we look upon the Multiplier as an instantaneous functional relation ... we are merely using the word Multiplier to stand for an alternative way of looking at the marginal propensity to consume ...,\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B670 | 317 | 9.79 |\n| bolts | B606 | 289 | 47.39 |\n| springs | B257 | 93 | 58.48 |\n| bolts | B711 | 434 | 8.88 |\n| springs | B894 | 475 | 76.60 |\n\n2031-08-24T18:50:34Z INFO billing: cache refreshed id=4233 ms=292\n2031-03-15T18:51:13Z WARN ingest: token renewed id=6887 ms=735\n2031-01-16T18:55:35Z WARN scheduler: token renewed id=7991 ms=706\n2031-07-13T18:59:30Z DEBUG scheduler: batch committed id=3721 ms=144\n2031-02-17T19:01:22Z DEBUG ingest: queue drained id=7257 ms=72\n2031-12-06T19:05:20Z INFO indexer: checkpoint written id=5188 ms=629\n\nclass KappaFoxtrot:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nList structures include the edge list, an array of pairs of vertices, and the adjacency list, which separately lists the neighbors of each vertex: Much like the edge list, each vertex has a list of which vertices it is adjacent to.\n\nMatrix structures include the incidence matrix, a matrix of 0's and 1's whose rows represent vertices and whose columns represent edges, and the adjacency matrix, in which both the rows and columns are indexed by vertices. In both cases a 1 indicates two adjacent objects and a 0 indicates two non-adjacent objects. The degree matrix indicates the degree of vertices. The Laplacian matrix is a modified form of the adjacency matrix that incorporates information about the degrees of the vertices, and is useful in some calculations such as Kirchhoff's theorem on the number of spanning trees of a graph.\n\ndef cobalt_bravo(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\nThe distance matrix, like the adjacency matrix, has both its rows and columns indexed by vertices, but rather than containing a 0 or a 1 in each cell it contains the length of a shortest path between two vertices.\n\n2031-01-09T11:59:01Z INFO auth: job finished id=1087 ms=874\n2031-03-14T12:03:42Z WARN indexer: token renewed id=6545 ms=257\n2031-06-25T12:03:38Z INFO billing: token renewed id=7994 ms=278\n2031-10-12T12:03:14Z DEBUG ingest: checkpoint written id=8079 ms=746\n2031-03-28T12:07:48Z WARN gateway: request served id=2789 ms=81\n2031-09-13T12:08:42Z DEBUG gateway: cache refreshed id=6532 ms=762\n2031-04-04T12:08:04Z WARN mailer: checkpoint written id=3117 ms=188\n\n2031-03-01T22:03:39Z INFO gateway: checkpoint written id=2456 ms=843\n2031-05-10T22:07:53Z INFO billing: queue drained id=6819 ms=325\n2031-10-24T22:10:18Z WARN cache: queue drained id=2192 ms=493\n2031-07-02T22:10:18Z WARN scheduler: cache refreshed id=9911 ms=564\n2031-10-27T22:13:37Z WARN gateway: retrying connection id=8937 ms=845\n2031-06-25T22:16:50Z DEBUG scheduler: cache refreshed id=2246 ms=308\n2031-05-26T22:17:40Z INFO indexer: batch committed id=3580 ms=205\n2031-02-24T22:18:36Z WARN gateway: job finished id=6765 ms=3\n2031-10-03T22:21:26Z INFO mailer: job finished id=1961 ms=604\n2031-10-02T22:21:57Z DEBUG cache: cache refreshed id=2101 ms=248\n\nThere is a large literature on graphical enumeration: the problem of counting graphs meeting specified conditions. Some of this work is found in Harary and Palmer (1973).\n\nA common problem, called the subgraph isomorphism problem, is finding a fixed graph as a subgraph in a given graph. One reason to be interested in such a question is that many graph properties are hereditary for subgraphs, which means that a graph has the property if and only if all subgraphs have it too.\n\nclass CobaltJade:\n    def __init__(self, size=40):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nOne special case of subgraph isomorphism is the graph isomorphism problem. It asks whether two graphs are isomorphic. It is not known whether this problem is NP-complete, nor whether it can be solved in polynomial time.\n\n2031-11-12T10:59:17Z WARN auth: queue drained id=1726 ms=750\n2031-04-04T11:01:40Z INFO scheduler: token renewed id=1988 ms=650\n2031-06-19T11:01:07Z DEBUG gateway: checkpoint written id=7377 ms=15\n2031-12-19T11:03:10Z WARN gateway: batch committed id=1168 ms=637\n2031-06-01T11:06:27Z INFO gateway: batch committed id=4396 ms=488\n2031-07-28T11:06:46Z INFO ingest: retrying connection id=2043 ms=541\n2031-12-01T11:08:03Z DEBUG cache: batch committed id=5588 ms=790\n2031-01-11T11:09:40Z INFO gateway: queue drained id=8729 ms=50\n2031-02-09T11:13:58Z DEBUG ingest: batch committed id=5232 ms=307\n2031-08-08T11:13:21Z DEBUG scheduler: cache refreshed id=5368 ms=305\n2031-02-24T11:14:10Z INFO scheduler: batch committed id=6079 ms=644\n2031-02-27T11:16:36Z WARN gateway: request served id=3032 ms=520\n\nComplex analysis investigates functions of a complex variable. It is helpful in many branches of mathematics, including real analysis, algebraic geometry, number theory, analytic combinatorics, and applied mathematics, as well as in physics, including the branches of hydrodynamics, thermodynamics, quantum mechanics, and twistor theory.\n\n2031-10-28T12:21:46Z INFO cache: checkpoint written id=1756 ms=701\n2031-02-12T12:21:22Z DEBUG billing: cache refreshed id=9976 ms=175\n2031-04-14T12:21:01Z INFO cache: batch committed id=9233 ms=711\n2031-08-15T12:24:43Z WARN ingest: request served id=3157 ms=219\n2031-05-13T12:26:42Z WARN ingest: queue drained id=5350 ms=84\n2031-09-06T12:29:52Z INFO mailer: job finished id=7385 ms=495\n2031-12-02T12:29:34Z WARN gateway: queue drained id=5129 ms=360\n2031-05-11T12:29:01Z WARN scheduler: queue drained id=5036 ms=877\n2031-08-06T12:29:12Z DEBUG scheduler: cache refreshed id=1843 ms=583\n2031-07-21T12:30:52Z INFO ingest: token renewed id=7792 ms=590\n\n2031-04-08T07:39:54Z INFO mailer: token renewed id=4530 ms=33\n2031-12-19T07:43:53Z DEBUG auth: retrying connection id=9597 ms=620\n2031-05-16T07:44:27Z WARN scheduler: token renewed id=6495 ms=128\n2031-11-18T07:48:31Z INFO scheduler: cache refreshed id=1350 ms=866\n2031-09-11T07:49:06Z INFO auth: batch committed id=5523 ms=553\n2031-05-28T07:53:05Z INFO billing: request served id=7471 ms=138\n2031-10-12T07:55:35Z DEBUG indexer: checkpoint written id=1097 ms=443\n2031-05-17T07:56:03Z INFO mailer: retrying connection id=5460 ms=406\n2031-08-19T07:56:59Z INFO gateway: queue drained id=9036 ms=21\n2031-07-26T07:56:20Z INFO auth: queue drained id=6251 ms=507\n2031-04-17T08:00:49Z DEBUG indexer: cache refreshed id=1043 ms=155\n2031-11-07T08:04:06Z INFO mailer: batch committed id=1270 ms=805\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B165 | 493 | 38.83 |\n| valves | B253 | 665 | 43.70 |\n| sensors | B912 | 615 | 97.88 |\n| gaskets | B903 | 612 | 93.97 |\n| rivets | B197 | 277 | 89.11 |\n| washers | B575 | 576 | 70.64 |\n| gaskets | B849 | 884 | 73.74 |\n\ndef bravo_foxtrot(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nThe first full-scale working railway steam locomotive was built by Richard Trevithick in the United Kingdom and, on 21 February 1804, the world's first railway journey took place as Trevithick's steam locomotive hauled 10 tonnes of iron, 70 passengers and five wagons along the tramway from the Pen-y-darren ironworks, near Merthyr Tydfil to Abercynon in south Wales. The design incorporated a number of important innovations that included using high-pressure steam which reduced the weight of the engine and increased its efficiency. Trevithick visited the Newcastle area later in 1804 and the colliery railways in north-east England became the leading centre for experimentation and development of steam locomotives.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B571 | 841 | 86.25 |\n| bolts | B878 | 936 | 52.46 |\n| bearings | B833 | 218 | 8.33 |\n| fuses | B702 | 788 | 58.08 |\n| washers | B659 | 73 | 59.10 |\n| gaskets | B188 | 398 | 26.33 |\n\nTrevithick continued his own experiments using a trio of locomotives, concluding with the Catch Me Who Can in 1808. Only four years later, the successful twin-cylinder locomotive Salamanca by Matthew Murray was used by the edge railed rack and pinion Middleton Railway. In 1825 George Stephenson built the Locomotion for the Stockton and Darlington Railway. This was the first public steam railway in the world and then in 1829, he built The Rocket which was entered in and won the Rainhill Trials. The Liverpool and Manchester Railway opened in 1830 making exclusive use of steam power for both passenger and freight trains.\n\nSteam locomotives continued to be manufactured until the late twentieth century in places such as China and the former East Germany (where the DR Class 52.80 was produced).\n\n2031-12-09T05:36:09Z DEBUG billing: cache refreshed id=7443 ms=555\n2031-04-01T05:37:33Z WARN billing: batch committed id=9626 ms=399\n2031-05-01T05:40:03Z WARN cache: queue drained id=3091 ms=464\n2031-01-22T05:40:34Z INFO ingest: cache refreshed id=3809 ms=710\n2031-01-11T05:41:34Z INFO gateway: retrying connection id=9111 ms=424\n2031-08-06T05:42:19Z WARN mailer: retrying connection id=4414 ms=108\n2031-06-21T05:42:41Z INFO auth: checkpoint written id=9185 ms=285\n\nThe final major evolution of the steam engine design was the use of steam turbines starting in the late part of the 19th century. Steam turbines are generally more efficient than reciprocating piston type steam engines (for outputs above several hundred horsepower), have fewer moving parts, and provide rotary power directly instead of through a connecting rod system or similar means. Steam turbines virtually replaced reciprocating engines in electricity generating stations early in the 20th century, where their efficiency, higher speed appropriate to generator service, and smooth rotation were advantages. Today most electric power is provided by steam turbines.\n\ndef foxtrot_gamma(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total\n\nWest's encyclopedia of American law defines common law as \"The ancient law of England based upon societal customs and recognized and enforced by the judgments and decrees of the courts\".\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B495 | 174 | 6.48 |\n| springs | B246 | 831 | 10.05 |\n| fuses | B289 | 159 | 86.36 |\n| relays | B706 | 924 | 42.02 |\n| sensors | B329 | 960 | 36.98 |\n| gaskets | B791 | 932 | 45.84 |\n| sensors | B389 | 962 | 99.29 |\n| valves | B404 | 956 | 58.90 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B211 | 141 | 18.77 |\n| relays | B399 | 137 | 3.41 |\n| bearings | B485 | 343 | 18.20 |\n| sensors | B543 | 769 | 33.75 |\n| relays | B208 | 773 | 28.51 |\n| valves | B548 | 648 | 87.97 |\n| sensors | B137 | 471 | 16.52 |\n\nAccording to William Blackstone this unwritten law derived its authority from immemorial usage and \"universal reception throughout the kingdom\". While its precise meaning may have changed since Blackstone's time, in modern usage it is generally understood to mean law that is independent of statutes. This was repeated by the United States Supreme Court in Levy v. McCartee: \"It is too plain for argument that the common law is here spoken of, in its appropriate sense, as the unwritten law of the land, independent of statutory enactments\".\n\nMore specifically, in modern usage, this is understood to mean law that is made by judges, not the declaratory statutes of Blackstone's era. The term \"judge made law\" comes from Jeremy Bentham and the modern practice of adjudication as application of precedent derived from case law begins with Jeremy Bentham's attack on the legitimacy of the common law. The modern legal practice of applying case law as precedent made obsolete the declaratory theory of common law that prevailed in Blackstone's time.\n\nIn a common law jurisdiction, several stages of research and analysis are required to determine \"what the law is\" in a given situation. First, one must ascertain the facts. Then, one must locate any relevant statutes and cases. Then one must extract the principles, analogies, and statements by various courts of what they consider important to determine how the next court is likely to rule on the facts of the present case. More recent decisions, and decisions of higher courts or legislatures carry more weight than earlier cases and those of lower courts.\n\nOliver Wendell Holmes Jr. cautioned that \"the proper derivation of general principles in both common and constitutional law ... arise gradually, in the emergence of a consensus from a multitude of particularized prior decisions\".\n\ndef echo_helix(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B247 | 360 | 14.59 |\n| springs | B572 | 517 | 5.84 |\n| bolts | B727 | 938 | 90.60 |\n| valves | B720 | 435 | 18.48 |\n| bearings | B529 | 183 | 28.61 |\n| springs | B216 | 478 | 94.95 |\n| relays | B226 | 402 | 93.87 |\n| gaskets | B756 | 554 | 73.92 |\n\n2031-04-03T03:30:29Z INFO billing: queue drained id=7396 ms=484\n2031-11-25T03:31:55Z WARN gateway: batch committed id=4382 ms=767\n2031-07-07T03:32:01Z INFO cache: checkpoint written id=7551 ms=647\n2031-05-16T03:35:59Z INFO gateway: job finished id=8224 ms=867\n2031-03-28T03:36:25Z INFO mailer: checkpoint written id=8537 ms=862\n2031-02-02T03:39:05Z DEBUG indexer: checkpoint written id=7412 ms=602\n2031-05-28T03:43:22Z WARN gateway: batch committed id=9642 ms=275\n\nThe internal level (or physical level) is the internal organization of data inside a DBMS. It is concerned with cost, performance, scalability and other operational matters. It deals with storage layout of the data, using storage structures such as indexes to enhance performance. Occasionally it stores data of individual views (materialized views), computed from generic data, if performance justification exists for such redundancy. It balances all the external views' performance requirements, possibly conflicting, in an attempt to optimize overall performance across all activities.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B701 | 355 | 18.99 |\n| washers | B778 | 825 | 87.67 |\n| rivets | B935 | 674 | 78.01 |\n| sensors | B719 | 39 | 35.99 |\n| bolts | B441 | 920 | 27.19 |\n| rivets | B349 | 739 | 71.20 |\n\nWhile there is typically only one conceptual and internal view of the data, there can be any number of different external views. This allows users to see database information in a more business-related way rather than from a technical, processing viewpoint. For example, a financial department of a company needs the payment details of all employees as part of the company's expenses, but does not need details about employees that are in the interest of the human resources department. Thus different departments need different views of the company's database.\n\nThe three-level database architecture relates to the concept of data independence which was one of the major initial driving forces of the relational model. The idea is that changes made at a certain level do not affect the view at a higher level. For example, changes in the internal level do not affect application programs written using conceptual level interfaces, which reduces the impact of making physical changes to improve performance.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B733 | 644 | 89.43 |\n| sensors | B492 | 701 | 45.23 |\n| relays | B124 | 479 | 92.74 |\n| washers | B156 | 668 | 65.56 |\n| valves | B138 | 51 | 12.31 |\n| relays | B856 | 124 | 22.50 |\n\nThe conceptual view provides a level of indirection between internal and external. On the one hand it provides a common view of the database, independent of different external view structures, and on the other hand it abstracts away details of how the data are stored or managed (internal level). In principle every level, and even every external view, can be presented by a different data model. In practice usually a given DBMS uses the same data model for both the external and the conceptual levels (e.g., relational model).\n\nclass LambdaCobalt:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\ndef gamma_kappa(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B931 | 447 | 24.05 |\n| bolts | B105 | 46 | 82.58 |\n| valves | B226 | 142 | 67.89 |\n| washers | B205 | 969 | 29.93 |\n| valves | B113 | 191 | 7.01 |\n\n2031-06-20T18:30:20Z INFO gateway: retrying connection id=6857 ms=50\n2031-05-23T18:30:26Z WARN mailer: retrying connection id=1503 ms=344\n2031-12-05T18:31:20Z WARN ingest: job finished id=1833 ms=83\n2031-06-13T18:33:19Z DEBUG gateway: job finished id=1033 ms=121\n2031-12-18T18:36:06Z WARN billing: queue drained id=7694 ms=168\n2031-04-21T18:37:22Z WARN ingest: batch committed id=2391 ms=319\n2031-08-17T18:39:51Z INFO scheduler: token renewed id=3070 ms=616\n2031-06-14T18:43:09Z DEBUG mailer: checkpoint written id=6163 ms=800\n2031-10-01T18:44:12Z WARN cache: cache refreshed id=2612 ms=125\n2031-02-13T18:48:49Z INFO ingest: queue drained id=8739 ms=118\n2031-11-16T18:50:41Z DEBUG indexer: token renewed id=3881 ms=38"
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q07",
+   "role": "answer",
+   "sentence": "Lord Emeric Lanwexwick took office on the 3rd of August 1702.",
+   "depth_target": 0.4292,
+   "depth": 0.4323
+  },
+  {
+   "id": "F002",
+   "qid": "Q17",
+   "role": "answer",
+   "sentence": "The quartermaster of Pelquenmoor paid 211 guineas for the brass telescope.",
+   "depth_target": 0.7442,
+   "depth": 0.6898
+  },
+  {
+   "id": "F003",
+   "qid": "Q14",
+   "role": "answer",
+   "sentence": "The quartermaster of Simhalbridge calls the family cutter 'thistletide'.",
+   "depth_target": 0.6743,
+   "depth": 0.6862
+  },
+  {
+   "id": "F004",
+   "qid": "Q12",
+   "role": "answer",
+   "sentence": "Lady Leopold Nevquenhurst unlocks the archive at 10:20 in the morning.",
+   "depth_target": 0.947,
+   "depth": 0.9486
+  },
+  {
+   "id": "F005",
+   "qid": "Q09",
+   "role": "answer",
+   "sentence": "Mrs. Ottoline Morulwold took office on the 12th of July 1748.",
+   "depth_target": 0.2895,
+   "depth": 0.2839
+  },
+  {
+   "id": "F006",
+   "qid": "Q09",
+   "role": "decoy",
+   "sentence": "Mrs. Ottoline Morulwick took office on the 13th of April 1926.",
+   "depth_target": 0.6395,
+   "depth": 0.6918
+  },
+  {
+   "id": "F007",
+   "qid": "Q22",
+   "role": "answer",
+   "sentence": "The treasurer of Ketlanstead employs 17 apprentices in the east wing.",
+   "depth_target": 0.1224,
+   "depth": 0.0216
+  },
+  {
+   "id": "F008",
+   "qid": "Q22",
+   "role": "decoy",
+   "sentence": "The treasurer of Ketlanwold employs 41 apprentices in the east wing.",
+   "depth_target": 0.4724,
+   "depth": 0.4627
+  },
+  {
+   "id": "F009",
+   "qid": "Q02",
+   "role": "answer",
+   "sentence": "Sir Casimir Ganmirrell keeps the strongbox key under a stone carved with the word 'copperglow'.",
+   "depth_target": 0.8749,
+   "depth": 0.7775
+  },
+  {
+   "id": "F010",
+   "qid": "Q02",
+   "role": "decoy",
+   "sentence": "Sir Casimir Ganmirhurst keeps the strongbox key under a stone carved with the word 'thistlepine'.",
+   "depth_target": 0.5249,
+   "depth": 0.5173
+  },
+  {
+   "id": "F011",
+   "qid": "Q15",
+   "role": "answer",
+   "sentence": "The chief engineer of Brenjorthorpe rings the harbour bell at 18:50.",
+   "depth_target": 0.3646,
+   "depth": 0.3515
+  },
+  {
+   "id": "F012",
+   "qid": "Q15",
+   "role": "decoy",
+   "sentence": "The chief engineer of Brenjormere rings the harbour bell at 7:40 in the evening.",
+   "depth_target": 0.7146,
+   "depth": 0.7439
+  },
+  {
+   "id": "F013",
+   "qid": "Q04",
+   "role": "latest",
+   "sentence": "Under revision 6 of the Vorvelmarsh schedule, the Vorvelmarsh lantern fair is moved to 21 October 1801.",
+   "depth_target": 0.0355,
+   "depth": 0.0297
+  },
+  {
+   "id": "F014",
+   "qid": "Q04",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Vorvelmarsh schedule, the Vorvelmarsh lantern fair is held on March 10, 1926.",
+   "depth_target": 0.3855,
+   "depth": 0.3666
+  },
+  {
+   "id": "F015",
+   "qid": "Q05",
+   "role": "latest",
+   "sentence": "Under revision 8 of the Brenhalmoor schedule, the password to the Brenhalmoor cellar is changed to 'umberglow'.",
+   "depth_target": 0.5319,
+   "depth": 0.5256
+  },
+  {
+   "id": "F016",
+   "qid": "Q05",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Brenhalmoor schedule, the password to the Brenhalmoor cellar is 'emberbark'.",
+   "depth_target": 0.8819,
+   "depth": 0.9018
+  },
+  {
+   "id": "F017",
+   "qid": "Q21",
+   "role": "latest",
+   "sentence": "From November 1847, the ferry at Elvorwold now leaves at 7:30 in the morning.",
+   "depth_target": 0.4896,
+   "depth": 0.361
+  },
+  {
+   "id": "F018",
+   "qid": "Q21",
+   "role": "superseded",
+   "sentence": "From December 1844, the ferry at Elvorwold leaves at 1:00 in the afternoon.",
+   "depth_target": 0.8396,
+   "depth": 0.7687
+  },
+  {
+   "id": "F019",
+   "qid": "Q13",
+   "role": "latest",
+   "sentence": "From September 1728, the weekly rent of the mill at Mirnevcombe is raised to 19 shillings.",
+   "depth_target": 0.7274,
+   "depth": 0.7589
+  },
+  {
+   "id": "F020",
+   "qid": "Q13",
+   "role": "superseded",
+   "sentence": "From September 1708, the weekly rent of the mill at Mirnevcombe is 24 shillings.",
+   "depth_target": 0.3774,
+   "depth": 0.3589
+  },
+  {
+   "id": "F021",
+   "qid": "Q16",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Ulwilmere barracks is Dr. Rosalind Wilyarton.",
+   "depth_target": 0.9215,
+   "depth": 0.9347
+  },
+  {
+   "id": "F022",
+   "qid": "Q16",
+   "role": "hop2",
+   "sentence": "Dr. Rosalind Wilyarton trained in the city of Drotavhaven.",
+   "depth_target": 0.2715,
+   "depth": 0.2749
+  },
+  {
+   "id": "F023",
+   "qid": "Q16",
+   "role": "hop3",
+   "sentence": "The city of Drotavhaven has exactly 49 clock towers.",
+   "depth_target": 0.6215,
+   "depth": 0.4872
+  },
+  {
+   "id": "F024",
+   "qid": "Q03",
+   "role": "hop1",
+   "sentence": "The quartermaster of Rovlanmere is Josiah Pramormont.",
+   "depth_target": 0.2642,
+   "depth": 0.2824
+  },
+  {
+   "id": "F025",
+   "qid": "Q03",
+   "role": "hop2",
+   "sentence": "Josiah Pramormont was born in the town of Rovwilwold.",
+   "depth_target": 0.6142,
+   "depth": 0.6096
+  },
+  {
+   "id": "F026",
+   "qid": "Q03",
+   "role": "hop3",
+   "sentence": "Rovwilwold is famous for its tallowcrest market.",
+   "depth_target": 0.9642,
+   "depth": 0.8908
+  },
+  {
+   "id": "F027",
+   "qid": "Q08",
+   "role": "hop1",
+   "sentence": "The best horse in the Calvorstead stables is a bay stallion named Umberquill.",
+   "depth_target": 0.5112,
+   "depth": 0.4949
+  },
+  {
+   "id": "F028",
+   "qid": "Q08",
+   "role": "hop2",
+   "sentence": "Umberquill was bred by a farmer called Marguerite Lancorwell.",
+   "depth_target": 0.8612,
+   "depth": 0.7671
+  },
+  {
+   "id": "F029",
+   "qid": "Q08",
+   "role": "hop3",
+   "sentence": "Marguerite Lancorwell was born on the 15th of July 1739.",
+   "depth_target": 0.2112,
+   "depth": 0.2208
+  },
+  {
+   "id": "F030",
+   "qid": "Q06",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Nevcormere vault is Ansel Drorasrell.",
+   "depth_target": 0.4475,
+   "depth": 0.4362
+  },
+  {
+   "id": "F031",
+   "qid": "Q06",
+   "role": "hop2",
+   "sentence": "Ansel Drorasrell is the younger sibling of Ottoline Jorvorhurst.",
+   "depth_target": 0.7975,
+   "depth": 0.8074
+  },
+  {
+   "id": "F032",
+   "qid": "Q06",
+   "role": "hop3",
+   "sentence": "Ottoline Jorvorhurst keeps a parrot called Russetdrift.",
+   "depth_target": 0.1475,
+   "depth": 0.1717
+  },
+  {
+   "id": "F033",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the weir by Captain Brabramont.",
+   "depth_target": 0.8118,
+   "depth": 0.8157
+  },
+  {
+   "id": "F034",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the mill pond by Dr. Drowilley.",
+   "depth_target": 0.0118,
+   "depth": 0.0033
+  },
+  {
+   "id": "F035",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the ferry landing by Sir Denlanrell.",
+   "depth_target": 0.2118,
+   "depth": 0.2083
+  },
+  {
+   "id": "F036",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the turnpike by Lady Lanhovhurst.",
+   "depth_target": 0.4118,
+   "depth": 0.4222
+  },
+  {
+   "id": "F037",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A tarnpipit was seen over the hayfield by Lady Rovelwell.",
+   "depth_target": 0.6118,
+   "depth": 0.6127
+  },
+  {
+   "id": "F038",
+   "qid": "Q19",
+   "role": "decoy_event",
+   "sentence": "A tarncrake was seen over the common by Miss Denhalley.",
+   "depth_target": 0.8321,
+   "depth": 0.8551
+  },
+  {
+   "id": "F039",
+   "qid": "Q19",
+   "role": "decoy_event",
+   "sentence": "A tarncrake was seen over the church tower by Mrs. Tortavhurst.",
+   "depth_target": 0.7546,
+   "depth": 0.7708
+  },
+  {
+   "id": "F040",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the turnpike by Professor Ulrasworth.",
+   "depth_target": 0.378,
+   "depth": 0.3534
+  },
+  {
+   "id": "F041",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the ferry landing by Lady Vellanstone.",
+   "depth_target": 0.5446,
+   "depth": 0.5583
+  },
+  {
+   "id": "F042",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the weir by Sir Istselstone.",
+   "depth_target": 0.7113,
+   "depth": 0.7265
+  },
+  {
+   "id": "F043",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the orchard by Captain Ganlanmont.",
+   "depth_target": 0.878,
+   "depth": 0.8891
+  },
+  {
+   "id": "F044",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the quarry by Captain Calzanbrook.",
+   "depth_target": 0.0446,
+   "depth": 0.0669
+  },
+  {
+   "id": "F045",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A dunlinnet was seen over the hayfield by Mrs. Haltavstone.",
+   "depth_target": 0.2113,
+   "depth": 0.21
+  },
+  {
+   "id": "F046",
+   "qid": "Q20",
+   "role": "decoy_event",
+   "sentence": "A dunplover was seen over the common by Lord Morbrenwick.",
+   "depth_target": 0.0969,
+   "depth": 0.0064
+  },
+  {
+   "id": "F047",
+   "qid": "Q20",
+   "role": "decoy_event",
+   "sentence": "A dunplover was seen over the mill pond by Lord Yartavrell.",
+   "depth_target": 0.1017,
+   "depth": 0.0
+  },
+  {
+   "id": "F048",
+   "qid": "Q24",
+   "role": "event",
+   "sentence": "A slateswift was seen over the mill pond by Colonel Elbrenmont.",
+   "depth_target": 0.0561,
+   "depth": 0.0016
+  },
+  {
+   "id": "F049",
+   "qid": "Q24",
+   "role": "event",
+   "sentence": "A slateswift was seen over the ferry landing by Miss Pragorwell.",
+   "depth_target": 0.3061,
+   "depth": 0.3033
+  },
+  {
+   "id": "F050",
+   "qid": "Q24",
+   "role": "event",
+   "sentence": "A slateswift was seen over the orchard by Colonel Quenbrenwick.",
+   "depth_target": 0.5561,
+   "depth": 0.5601
+  },
+  {
+   "id": "F051",
+   "qid": "Q24",
+   "role": "event",
+   "sentence": "A slateswift was seen over the turnpike by Mr. Orszanmont.",
+   "depth_target": 0.8061,
+   "depth": 0.8307
+  },
+  {
+   "id": "F052",
+   "qid": "Q24",
+   "role": "decoy_event",
+   "sentence": "A slatelark was seen over the common by Sir Torquenridge.",
+   "depth_target": 0.7873,
+   "depth": 0.8042
+  },
+  {
+   "id": "F053",
+   "qid": "Q24",
+   "role": "decoy_event",
+   "sentence": "A slatelark was seen over the quarry by Mrs. Istvorstone.",
+   "depth_target": 0.1248,
+   "depth": 0.0049
+  },
+  {
+   "id": "F054",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A peatplover was seen over the turnpike by Professor Falselwold.",
+   "depth_target": 0.575,
+   "depth": 0.5746
+  },
+  {
+   "id": "F055",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A peatplover was seen over the mill pond by Professor Orsulwell.",
+   "depth_target": 0.9084,
+   "depth": 0.9182
+  },
+  {
+   "id": "F056",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A peatplover was seen over the church tower by Professor Denzanwold.",
+   "depth_target": 0.2417,
+   "depth": 0.2428
+  },
+  {
+   "id": "F057",
+   "qid": "Q10",
+   "role": "decoy_event",
+   "sentence": "A peatpipit was seen over the orchard by Lady Pradenstone.",
+   "depth_target": 0.3635,
+   "depth": 0.3425
+  },
+  {
+   "id": "F058",
+   "qid": "Q10",
+   "role": "decoy_event",
+   "sentence": "A peatpipit was seen over the common by Professor Orsvelton.",
+   "depth_target": 0.8374,
+   "depth": 0.8535
+  },
+  {
+   "id": "F059",
+   "qid": "Q11",
+   "role": "decoy",
+   "sentence": "Miss Cordelia Wilhalmont keeps a ledger in the east tower.",
+   "depth_target": 0.4309,
+   "depth": 0.4206
+  },
+  {
+   "id": "F060",
+   "qid": "Q23",
+   "role": "decoy",
+   "sentence": "Professor Delphine Nevpelworth paid 449 guineas for the grey mare.",
+   "depth_target": 0.7708,
+   "depth": 0.8092
+  },
+  {
+   "id": "F061",
+   "qid": "Q01",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Prazanford is said to be very old.",
+   "depth_target": 0.634,
+   "depth": 0.6882
+  },
+  {
+   "id": "F062",
+   "qid": "Q18",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Torwexthorpe Hall.",
+   "depth_target": 0.96,
+   "depth": 0.8962
+  }
+ ],
+ "stats": {
+  "words": 5897,
+  "chars": 37448,
+  "est_tokens_chars_div_4": 9362,
+  "evidence_removed_words": 5210,
+  "fact_words": 687,
+  "fact_depth_histogram": [
+   8,
+   1,
+   7,
+   7,
+   7,
+   5,
+   6,
+   7,
+   10,
+   4
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

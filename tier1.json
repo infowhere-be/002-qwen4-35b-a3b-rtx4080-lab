@@ -1,0 +1,513 @@
+{
+  "_comment": "Tier 1 battery configuration. Models and flags reuse pilot.json (every flag is listed in results/runs/20261227T171811Z/flags.txt, build b13729). 'perf' feeds only the GPU-time estimate: values marked pilot are measured, the rest are extrapolations and are replaced by measured durations after the first night.",
+  "image_tag": "b13729",
+  "port": 18099,
+  "models_dir": "~/qwen4-bench/models",
+  "blobs_dir": "/mnt/models-ssd/models/blobs",
+  "manifests_dir": "/mnt/models-ssd/models/manifests/registry.ollama.ai",
+  "ollama_url": "http://127.0.0.1:11434",
+  "order_seed": 20261229,
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "seed": 42
+  },
+  "timeouts": {
+    "load_s": 900,
+    "request_s": 900,
+    "wait_gpu_s": 1800
+  },
+  "warmup": {
+    "min": 2,
+    "max": 5,
+    "tol": 0.05,
+    "cold_n_predict": 64,
+    "cond_n_predict": 8
+  },
+  "yield": {
+    "poll_s": 60,
+    "watch_s": 30
+  },
+  "night": {
+    "window_min": 270,
+    "contingency": 1.15,
+    "min_block_start_min": 30
+  },
+  "max_attempts": 2,
+  "models": [
+    {
+      "name": "qwen4-iq4",
+      "family": "qwen4",
+      "resident": false,
+      "ngl": 999,
+      "path": "~/qwen4-bench/models/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+      "flags": [
+        "-fa",
+        "on",
+        "-ot",
+        "per_layer_token_embd=CPU",
+        "--reasoning",
+        "off",
+        "--lazy-mode",
+        "on",
+        "-cmoe",
+        "--moe-cache-fit",
+        "--load-mode",
+        "mmap"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    {
+      "name": "qwen4-q3",
+      "family": "qwen4",
+      "resident": false,
+      "ngl": 999,
+      "path": "~/qwen4-bench/models/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+      "flags": [
+        "-fa",
+        "on",
+        "-ot",
+        "per_layer_token_embd=CPU",
+        "--reasoning",
+        "off",
+        "--lazy-mode",
+        "on",
+        "-cmoe",
+        "--moe-cache-fit",
+        "--load-mode",
+        "mmap"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    {
+      "name": "qwen3-30b-a3b",
+      "family": "qwen3-moe",
+      "resident": false,
+      "ngl": 999,
+      "path": "~/qwen4-bench/models/extra/Qwen3-30B-A3B-Q4_K_M.gguf",
+      "flags": [
+        "-fa",
+        "on",
+        "--reasoning",
+        "off",
+        "-cmoe",
+        "--moe-cache-fit",
+        "--load-mode",
+        "mmap"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    {
+      "name": "gpt-oss-20b",
+      "family": "gpt-oss",
+      "resident": true,
+      "ngl": 999,
+      "path": "~/qwen4-bench/models/extra/gpt-oss-20b-MXFP4.gguf",
+      "flags": [
+        "-fa",
+        "on",
+        "--reasoning-effort",
+        "low",
+        "--fit",
+        "off"
+      ],
+      "template_kwargs": {
+        "reasoning_effort": "low"
+      },
+      "hidden_marker": "<|channel|>final<|message|>",
+      "acc_n_predict": 8192
+    },
+    {
+      "name": "gpt-oss-20b-offload",
+      "family": "gpt-oss",
+      "resident": false,
+      "ngl": 999,
+      "path": "~/qwen4-bench/models/extra/gpt-oss-20b-MXFP4.gguf",
+      "flags": [
+        "-fa",
+        "on",
+        "--reasoning-effort",
+        "low",
+        "-cmoe",
+        "--moe-cache-fit",
+        "--load-mode",
+        "mmap"
+      ],
+      "template_kwargs": {
+        "reasoning_effort": "low"
+      },
+      "hidden_marker": "<|channel|>final<|message|>",
+      "acc_n_predict": 8192,
+      "ablation_of": "gpt-oss-20b"
+    },
+    {
+      "name": "qwen3-14b-q4",
+      "family": "qwen3",
+      "resident": true,
+      "ngl": 999,
+      "path": "/mnt/models-ssd/models/blobs/sha256-a8cc1361f3145dc01f6d77c6c82c9116b9ffe3c97b34716fe20418455876c40e",
+      "flags": [
+        "-fa",
+        "on",
+        "--reasoning",
+        "off",
+        "--fit",
+        "off"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    {
+      "name": "qwen3-14b-q8",
+      "family": "qwen3",
+      "resident": false,
+      "ngl": 999,
+      "path": "",
+      "ollama_manifest": "library/qwen3/14b-q8_0",
+      "flags": [
+        "-fa",
+        "on",
+        "--reasoning",
+        "off"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      },
+      "ngl_search": {
+        "hint": 36,
+        "hi": 64
+      }
+    },
+    {
+      "name": "gemma4",
+      "family": "gemma",
+      "resident": true,
+      "ngl": 999,
+      "path": "~/qwen4-bench/models/extra/gemma-4-E4B-it-Q4_K_M.gguf",
+      "flags": [
+        "-fa",
+        "on",
+        "--fit",
+        "off",
+        "--reasoning",
+        "off"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    {
+      "name": "llama3.1-8b",
+      "family": "llama",
+      "resident": true,
+      "ngl": 999,
+      "path": "/mnt/models-ssd/models/blobs/sha256-667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29",
+      "flags": [
+        "-fa",
+        "on",
+        "--fit",
+        "off"
+      ],
+      "template_kwargs": {}
+    },
+    {
+      "name": "qwen3-32b-q4",
+      "family": "qwen3",
+      "resident": false,
+      "ngl": 999,
+      "path": "~/qwen4-bench/models/extra/Qwen3-32B-Q4_K_M.gguf",
+      "flags": [
+        "-fa",
+        "on",
+        "--reasoning",
+        "off"
+      ],
+      "template_kwargs": {
+        "enable_thinking": false
+      },
+      "ngl_search": {
+        "hint": 44,
+        "hi": 64
+      }
+    }
+  ],
+  "stage_order": [
+    "T1B",
+    "T1C",
+    "T1E",
+    "T1D",
+    "T1A"
+  ],
+  "stages": {
+    "T1A": {
+      "models": [
+        "qwen4-iq4",
+        "qwen3-30b-a3b",
+        "gpt-oss-20b",
+        "qwen3-14b-q4",
+        "gemma4",
+        "llama3.1-8b"
+      ],
+      "scenarios": [
+        "A",
+        "B",
+        "E"
+      ],
+      "sizes": [
+        "8k",
+        "16k",
+        "32k"
+      ],
+      "seed_blocks": [
+        [
+          1001,
+          1002
+        ],
+        [
+          1003,
+          1004
+        ],
+        [
+          1005,
+          1006
+        ]
+      ],
+      "n_predict": 1024,
+      "doc_tokens": {
+        "8k": 9300,
+        "16k": 18500,
+        "32k": 37000
+      },
+      "ctx_margin": 512
+    },
+    "T1B": {
+      "models": [
+        "qwen4-iq4",
+        "gpt-oss-20b",
+        "qwen3-14b-q4",
+        "gemma4",
+        "qwen3-32b-q4"
+      ],
+      "input_tokens": [
+        128,
+        512,
+        2048,
+        8192
+      ],
+      "output_tokens": [
+        32,
+        256
+      ],
+      "reps": 5,
+      "ctx_total": 10240
+    },
+    "T1C": {
+      "models": [
+        "qwen4-iq4",
+        "gpt-oss-20b",
+        "qwen3-14b-q4",
+        "gemma4"
+      ],
+      "concurrency": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "mixes": [
+        "homogeneous",
+        "mixed"
+      ],
+      "waves": 5,
+      "waves_fallback": 3,
+      "budget_min": 240,
+      "input_tokens": 2048,
+      "output_tokens": 512,
+      "ctx_per_slot": 3072,
+      "homogeneous_scenario": "B",
+      "text_size": "8k"
+    },
+    "T1D": {
+      "models": [
+        "qwen4-iq4",
+        "qwen3-30b-a3b"
+      ],
+      "cache_fractions": {
+        "fit": 1.0,
+        "p75": 0.75,
+        "p50": 0.5,
+        "p25": 0.25
+      },
+      "load_modes": [
+        "mmap",
+        "none"
+      ],
+      "workloads": [
+        "homogeneous",
+        "diverse"
+      ],
+      "reps": 5,
+      "input_tokens": 1024,
+      "output_tokens": 1536,
+      "ctx_total": 4096
+    },
+    "T1E": {
+      "models": [
+        "gpt-oss-20b",
+        "gpt-oss-20b-offload"
+      ],
+      "workloads": [
+        "homogeneous",
+        "diverse"
+      ],
+      "reps": 5,
+      "input_tokens": 1024,
+      "output_tokens": 1536,
+      "ctx_total": 4096
+    }
+  },
+  "perf": {
+    "qwen4-iq4": {
+      "load_s": 10.4,
+      "prefill_tps": 2900,
+      "decode_tps": 110,
+      "floor_s": 0.3,
+      "acc_out": 262,
+      "wave_s": {
+        "1": 5.3,
+        "2": 6.7,
+        "4": 10.1
+      },
+      "source": "pilot 28/12"
+    },
+    "gpt-oss-20b": {
+      "load_s": 7.9,
+      "prefill_tps": 8900,
+      "decode_tps": 194,
+      "floor_s": 0.05,
+      "acc_out": 3400,
+      "wave_s": {
+        "1": 2.8,
+        "2": 3.9,
+        "4": 5.75
+      },
+      "source": "pilot 28/12 (acc_out: mean of the 4 documents, hidden tokens included)"
+    },
+    "qwen3-14b-q4": {
+      "load_s": 22.0,
+      "prefill_tps": 3800,
+      "decode_tps": 61,
+      "floor_s": 0.07,
+      "acc_out": 262,
+      "wave_s": {
+        "1": 8.0,
+        "2": 9.2,
+        "4": 11.5
+      },
+      "source": "pilot 28/12"
+    },
+    "gemma4": {
+      "load_s": 36.1,
+      "prefill_tps": 16000,
+      "decode_tps": 140,
+      "floor_s": 0.03,
+      "acc_out": 250,
+      "wave_s": {
+        "1": 3.6,
+        "2": 4.06,
+        "4": 5.26
+      },
+      "source": "pilot 28/12"
+    },
+    "qwen3-32b-q4": {
+      "load_s": 12.0,
+      "prefill_tps": 820,
+      "decode_tps": 5.3,
+      "floor_s": 0.47,
+      "acc_out": 290,
+      "ngl_search_s": 120,
+      "wave_s": {
+        "1": 75.5,
+        "2": 92.5,
+        "4": 136
+      },
+      "source": "pilot 28/12 (ngl 46 at 12K context; fewer layers fit at larger contexts, so 16K and 32K are optimistic)"
+    },
+    "qwen4-q3": {
+      "load_s": 12.0,
+      "prefill_tps": 2900,
+      "decode_tps": 110,
+      "floor_s": 0.3,
+      "acc_out": 262,
+      "wave_s": {
+        "1": 5.3,
+        "2": 6.7,
+        "4": 10.1
+      },
+      "source": "extrapolated from qwen4-iq4"
+    },
+    "qwen3-30b-a3b": {
+      "load_s": 14.0,
+      "prefill_tps": 2500,
+      "decode_tps": 90,
+      "floor_s": 0.3,
+      "acc_out": 262,
+      "wave_s": {
+        "1": 6.0,
+        "2": 7.5,
+        "4": 11.0
+      },
+      "source": "extrapolated from qwen4-iq4 (same -cmoe offload design)"
+    },
+    "gpt-oss-20b-offload": {
+      "load_s": 12.0,
+      "prefill_tps": 3000,
+      "decode_tps": 90,
+      "floor_s": 0.3,
+      "acc_out": 3400,
+      "wave_s": {
+        "1": 6.0,
+        "2": 7.5,
+        "4": 11.0
+      },
+      "source": "extrapolated: gpt-oss-20b with experts forced to the CPU"
+    },
+    "qwen3-14b-q8": {
+      "load_s": 30.0,
+      "prefill_tps": 1800,
+      "decode_tps": 17,
+      "floor_s": 0.2,
+      "acc_out": 262,
+      "ngl_search_s": 150,
+      "wave_s": {
+        "1": 32,
+        "2": 38,
+        "4": 52
+      },
+      "source": "extrapolated: 15.7 GB file does not fit in 16 GB with context, partial dense offload"
+    },
+    "llama3.1-8b": {
+      "load_s": 15.0,
+      "prefill_tps": 9000,
+      "decode_tps": 115,
+      "floor_s": 0.04,
+      "acc_out": 250,
+      "wave_s": {
+        "1": 4.8,
+        "2": 6.0,
+        "4": 8.0
+      },
+      "source": "extrapolated from published 8B Q4 speeds on this class of GPU"
+    }
+  },
+  "_comment_reduced": "28/12 16:20: owner removed qwen3-32b-q4, qwen3-14b-q8 and qwen4-q3 (accuracy and concurrency) and scenarios C and D (accuracy) from the remaining Tier 1 cells; finished cells are kept."
+}

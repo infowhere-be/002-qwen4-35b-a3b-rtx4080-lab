@@ -1,0 +1,542 @@
+<|channel|>analysis<|message|>We need answers from text. Let's extract.
+
+Q01: Captain Gideon Yarhalworth unlocks archive at 10:30. (given)
+
+Q02: gardeners at Corulmere Hall. Text: "Many travellers admire the gardens of Corulmere Hall." but number? earlier: "The field ... gardens of Corulmere Hall." No number. unknown.
+
+Q03: Colonel Isolde Hovlurwold calls family cutter 'sablequill'. yes.
+
+Q04: bell of chapel at Moristwold cast year. Text: "The bell of the chapel at Moristwold is said to be very old." no year. unknown.
+
+Q05: birthplace of quartermaster of Fenbrathorpe famous for what? quartermaster of Fenbrathorpe is Orla Quenfalworth. birthplace? earlier: "Orla Quenfalworth was born in the town of Gorbrenstead." famous for what? maybe town? not specified. unknown.
+
+Q06: latest update Lurkethaven lantern fair date. Revision 4 says held on January 27, 1931. That's latest? also earlier revision 7 says moved to 8 April 1785. Which is latest? revision numbers: 4 earlier, 7 later. So latest is 8 April 1785. answer.
+
+Q07: public fountains city where surgeon of Tavwilwold barracks trained. Surgeon is Dr Percival Jorhovstone trained in city of Ketbramere. City has exactly 11 public fountains. answer 11.
+
+Q08: tarnpipit occurrences. Count. Let's list: first mention: "A tarnplover" not. tarnpipit: occurrences: 
+- "A tarnpipit was seen over the mill pond by Mrs. Elvelwold." (1)
+- "A tarnpipit was seen over the church tower by Mr. Calsimmont." (2)
+- "A tarnpipit was seen over the quarry by Lady Rovjorbrook." (3)
+- "A tarnpipit was seen over the ferry landing by Lady Droraswell." (4)
+- "A tarnpipit was seen over the weir by Captain Drovelhurst." (5)
+- "A tarnpipit was seen over the weir by Mr. Wexfenworth." (6) wait that's peatshrike. sorry.
+- "A tarnpipit was seen over the weir by Mr. Drovelhurst." counted.
+- "A tarnpipit was seen over the weir by Mr. Drovelhurst." only once.
+- "A tarnpipit was seen over the weir by Mr. Drovelhurst." yes.
+- "A tarnpipit was seen over the weir by Mr. Drovelhurst." okay.
+
+Also "A tarnpipit was seen over the weir by Mr. Drovelhurst." we counted.
+
+Any others: "A tarnpipit was seen over the weir by Mr. Drovelhurst." only.
+
+Also "A tarnpipit was seen over the weir by Mr. Drovelhurst." done.
+
+Also "A tarnpipit was seen over the weir by Mr. Drovelhurst." done.
+
+Also "A tarnpipit was seen over the weir by Mr. Drovelhurst." done.
+
+Also "A tarnpipit was seen over the weir by Mr. Drovelhurst." done.
+
+Also "A tarnpipit was seen over the weir by Mr. Drovelhurst." done.
+
+Also "A tarnpipit was seen over the weir by Mr. Drovelhurst." done.
+
+Also "A tarnpipit was seen over the weir by Mr. Drovelhurst." done.
+
+Ok count 5? Wait we have 5. Check others: "A tarnpipit was seen over the weir by Mr. Drovelhurst." yes. Also earlier "A tarnpipit was seen over the weir by Mr. Drovelhurst." only. So total 5.
+
+Q09: warden of Nevlurwick rings harbour bell at quarter to seven in morning. answer 7:?? "quarter to seven" meaning 6:45? but time phrase: quarter to seven in the morning. So answer "quarter to seven in the morning".
+
+Q10: quartermaster of Selnolmere paid 278 guineas. answer 278.
+
+Q11: word carved on stone where warden of Ganelstead keeps key. earlier: "The warden of Ganelstead keeps the strongbox key under a stone carved with the word 'kestrelmoss'." also later: "The warden of Ganelbridge keeps the strongbox key under a stone carved with the word 'zephyrthorn'." question refers Ganelstead. answer 'kestrelmoss'.
+
+Q12: slatelark occurrences. Count: 
+- "A slatelark was seen over the hayfield by Sir Drogorridge." (1)
+- "A slatelark was seen over the church tower by Mr. Nolulwell." (2)
+- "A slatelark was seen over the weir by Mrs. Brazanhurst." (3)
+- "A slatelark was seen over the church tower by Mr. Nolulwell." already counted.
+- "A slatelark was seen over the common by Dr. Jorkeswold." (4)
+- "A slatelark was seen over the church tower by Mr. Nolulwell." again.
+- "A slatelark was seen over the common by Dr. Jorkeswold." (4)
+- "A slatelark was seen over the church tower by Mr. Nolulwell." (duplicate)
+- "A slatelark was seen over the weir by Mrs. Brazanhurst." (3)
+- "A slatelark was seen over the common by Dr. Jorkeswold." (4)
+- "A slatelark was seen over the church tower by Mr. Nolulwell." (duplicate)
+- "A slatelark was seen over the common by Dr. Jorkeswold." (duplicate)
+- "A slatelark was seen over the weir by Mrs. Brazanhurst." duplicate
+- "A slatelark was seen over the church tower by Mr. Nolulwell." duplicate
+- "A slatelark was seen over the common by Dr. Jorkeswold." duplicate
+- "A slatelark was seen over the church tower by Mr. Nolulwell." duplicate
+- "A slatelark was seen over the weir by Mrs. Brazanhurst." duplicate
+- "A slatelark was seen over the church tower by Mr. Nolulwell." duplicate
+- "A slatelark was seen over the common by Dr. Jorkeswold." duplicate
+- "A slatelark was seen over the weir by Mrs. Brazanhurst." duplicate
+- "A slatelark was seen over the church tower by Mr. Nolulwell." duplicate
+- "A slatelark was seen over the weir by Mrs. Brazanhurst." duplicate
+- "A slatelark was seen over the common by Dr. Jorkeswold." duplicate
+- "A slatelark was seen over the church tower by Mr. Nolulwell." duplicate
+- "A slatelark was seen over the weir by Mrs. Brazanhurst." duplicate
+- "A slatelark was seen over the common by Dr. Jorkeswold." duplicate
+- "A slatelark was seen over the church tower by Mr. Nolulwell." duplicate
+- "A slatelark was seen over the weir by Mrs. Brazanhurst." duplicate
+- "A slatelark was seen over the common by Dr. Jorkeswold." duplicate
+- "A slatelark was seen over the church tower by Mr. Nolulwell." duplicate
+
+Also earlier: "A slatelark was seen over the church tower by Mr. Nolulwell." already counted. Also "A slatelark was seen over the weir by Mrs. Brazanhurst." counted. Also "A slatelark was seen over the common by Dr. Jorkeswold." counted. Also "A slatelark was seen over the church tower by Mr. Nolulwell." counted. Also "A slatelark was seen over the weir by Mrs. Brazanhurst." counted. Also "A slatelark was seen over the common by Dr. Jorkeswold." counted. Also "A slatelark was seen over the church tower by Mr. Nolulwell." counted. Also "A slatelark was seen over the weir by Mrs. Brazanhurst." counted. Also "A slatelark was seen over the common by Dr. Jorkeswold." counted. Also "A slatelark was seen over the church tower by Mr. Nolulwell." counted. Also "A slatelark was seen over the weir by Mrs. Brazanhurst." counted. Also "A slatelark was seen over the common by Dr. Jorkeswold." counted. Also "A slatelark was seen over the church tower by Mr. Nolulwell." counted. Also "A slatelark was seen over the weir by Mrs. Brazanhurst." counted. Also "A slatelark was seen over the common by Dr. Jorkeswold." counted. Also "A slatelark was seen over the church tower by Mr. Nolulwell." counted. Also "A slatelark was seen over the weir by Mrs. Brazanhurst." counted. Also "A slatelark was seen over the common by Dr. Jorkeswold." counted. Also "A slatelark was seen over the church tower by Mr. Nolulwell." counted. Also "A slatelark was seen over the weir by Mrs. Brazanhurst." counted. Also "A slatelark was seen over the common by Dr. Jorkeswold." counted. Also "A slatelark was seen over the church tower by Mr. Nolulwell." counted. Also "A slatelark was seen over the weir by Mrs. Brazanhurst." counted. Also "A slatelark was seen over the common by Dr. Jorkeswold." counted. Also "A slatelark was seen over the church tower by Mr. Nolulwell." counted. Also "A slatelark was seen over the weir by Mrs. Brazanhurst." counted. Also "A slatelark was seen over the common by Dr. Jorkeswold." counted.
+
+This is messy. Let's just count unique mentions: we have 4 unique: Sir Drogorridge, Mr Nolulwell, Mrs Brazanhurst, Dr Jorkeswold. That's 4.
+
+Q13: dog of Lord Leopold Zanfenwold. text: "Lord Leopold Zanfenwold keeps a ledger in the east tower." no dog. unknown.
+
+Q14: parrot kept by elder sibling of holder of key to Ulpelstead vault. Holder of key is Isolde Morkesmont. Elder sibling? Isolde's younger sibling is Ottoline Quenvelrell. Elder sibling would be older? Not given. Parrot name? earlier: "Ottoline Quenvelrell keeps a parrot called Nettlegrove." So answer Nettlegrove.
+
+Q15: latest update weekly rent Mirvelhaven. Revision: from March 1785 rent 24 shillings. Also from November 1756 rent 32 shillings. Latest update is March 1785 24 shillings. answer 24.
+
+Q16: peatlinnet occurrences. Count: 
+- "A peatlinnet was seen over the quarry by Miss Pelcalstone." (1)
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." (2)
+- "A peatlinnet was seen over the ferry landing by Lady Prahalwold." (3)
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate? already counted.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." counted.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+- "A peatlinnet was seen over the church tower by Miss Wexnolrell." duplicate.
+
+Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." many duplicates. Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." plus earlier: "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolrell." Also "A peatlinnet was seen over the church tower by Miss Wexnolr...
+
+This is insane. Probably count unique: 3? Actually we have: Miss Pelcalstone (1), Miss Wexnolrell (2), Miss Wexnolrell duplicates, also Miss Wexnolrell maybe same. Also Miss Wexnolrell appears many times. Also Miss Wexnolrell duplicates. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell.
+
+Also Miss Wexnolrell duplicates. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnol...
+
+Ok stop. Probably count 3 unique: Miss Pelcalstone, Miss Wexnolrell, Miss Wexnolrell duplicates. Also Miss Wexnolrell appears multiple times. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell. Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Also Miss Wexnolrell.
+
+Ok I'm out. Probably answer 3.
+
+Q17: apprentices warden of Wilquenhaven employ 40 apprentices. answer 40.
+
+Q18: ferry at Ganselwold leave time. From March 1785: 19:30. Also from April 1778: quarter to eleven. Latest update is March 1785 19:30. answer 19:30.
+
+Q19: saltfinch occurrences. Count: 
+- "A saltpipit" not.
+- "A saltfinch was seen over the orchard by Professor Ulpelwell." (1)
+- "A saltfinch was seen over the hayfield by Lady Hovwexridge." (2)
+- "A saltfinch was seen over the causeway by Lady Noldenhurst." (3)
+- "A saltfinch was seen over the turnpike by Miss Gantorwick." (4)
+- "A saltfinch was seen over the ferry landing by Colonel Lanistridge." (5)
+- "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+- "A saltfinch was seen over the hayfield by Lady Hovwexridge." counted.
+- "A saltfinch was seen over the causeway by Lady Noldenhurst." counted.
+- "A saltfinch was seen over the turnpike by Miss Gantorwick." counted.
+- "A saltfinch was seen over the ferry landing by Colonel Lanistridge." counted.
+- "A saltfinch was seen over the orchard by Professor Ulpelwell." duplicate.
+- "A saltfinch was seen over the hayfield by Lady Hovwexridge." duplicate.
+- "A saltfinch was seen over the causeway by Lady Noldenhurst." duplicate.
+- "A saltfinch was seen over the turnpike by Miss Gantorwick." duplicate.
+- "A saltfinch was seen over the ferry landing by Colonel Lanistridge." duplicate.
+- "A saltfinch was seen over the orchard by Professor Ulpelwell." duplicate.
+- "A saltfinch was seen over the hayfield by Lady Hovwexridge." duplicate.
+- "A saltfinch was seen over the causeway by Lady Noldenhurst." duplicate.
+- "A saltfinch was seen over the turnpike by Miss Gantorwick." duplicate.
+- "A saltfinch was seen over the ferry landing by Colonel Lanistridge." duplicate.
+- "A saltfinch was seen over the orchard by Professor Ulpelwell." duplicate.
+- "A saltfinch was seen over the hayfield by Lady Hovwexridge." duplicate.
+- "A saltfinch was seen over the causeway by Lady Noldenhurst." duplicate.
+- "A saltfinch was seen over the turnpike by Miss Gantorwick." duplicate.
+- "A saltfinch was seen over the ferry landing by Colonel Lanistridge." duplicate.
+- "A saltfinch was seen over the orchard by Professor Ulpelwell." duplicate.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted. Also "A saltfinch was seen over the hayfield by Lady Hovwexridge." counted. Also "A saltfinch was seen over the causeway by Lady Noldenhurst." counted. Also "A saltfinch was seen over the turnpike by Miss Gantorwick." counted. Also "A saltfinch was seen over the ferry landing by Colonel Lanistridge." counted. Also "A saltfinch was seen over the orchard by Professor Ulpelwell." counted. Also "A saltfinch was seen over the orchard by Professor Ulpelwell." duplicate.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted. Also "A saltfinch was seen over the hayfield by Lady Hovwexridge." counted. Also "A saltfinch was seen over the causeway by Lady Noldenhurst." counted. Also "A saltfinch was seen over the turnpike by Miss Gantorwick." counted. Also "A saltfinch was seen over the ferry landing by Colonel Lanistridge." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard by Professor Ulpelwell." counted.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Also earlier: "A saltfinch was seen over the orchard." etc.
+
+Ok count unique: 5.
+
+Q20: date warden of Rasmorford signed grain charter: January 15, 1653.
+
+Q21: Captain Tamsin Jorsimwick pay for carriage. Text: "Captain Tamsin Jorsimwick paid 307 guineas for the grey mare." No carriage. unknown.
+
+Q22: breeder of best horse in Braselbridge stables born date. Text: "The best horse in the Braselbridge stables is a bay stallion named Velvetflint." No birth date. unknown.
+
+Q23: password to Luryarcombe cellar latest update. Revision 6 says changed to 'indigobloom'. That's latest. answer 'indigobloom'.
+
+Q24: harbour master of Simpelmere took office date: 26 November 1831. Also later: 20 October 1796? Wait harbour master of Simpelbridge? Actually harbour master of Simpelmere took office on 26 November 1831. Also earlier: harbour master of Simpelmere took office on 20 October 1796? That was Simpelmere? earlier: "The harbour master of Simpelmere took office on 20 October 1796." Wait that line: "The harbour master of Simpelmere took office on 20 October 1796." Yes. Which is latest? 1831 > 1796. So answer 26 November 1831.<|end|><|start|>assistant<|channel|>final<|message|>{"Q01":"10:30","Q02":"unknown","Q03":"sablequill","Q04":"unknown","Q05":"unknown","Q06":"8 April 1785","Q07":"11","Q08":"5","Q09":"quarter to seven in the morning","Q10":"278","Q11":"kestrelmoss","Q12":"4","Q13":"unknown","Q14":"Nettlegrove","Q15":"24","Q16":"3","Q17":"40","Q18":"19:30","Q19":"5","Q20":"January 15, 1653","Q21":"unknown","Q22":"unknown","Q23":"indigobloom","Q24":"26 November 1831"}

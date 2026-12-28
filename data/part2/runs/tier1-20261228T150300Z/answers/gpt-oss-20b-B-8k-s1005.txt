@@ -1,0 +1,187 @@
+<|channel|>analysis<|message|>Need counts. Let's parse quickly.
+
+Saltplover sightings: list: Mr. Falhovrell; Miss Hovkeshurst; A saltplover over the mill pond by Miss Hovkeshurst? already counted. A saltplover over the orchard by Sir Zannevwell. A saltplover over the common by Colonel Morhalhurst. A saltplover over the causeway by Lord Rovtorley. Also earlier: A saltplover over the weir by? none. Count: 6? let's count: 1 Mr Falhovrell, 2 Miss Hovkeshurst (mill pond), 3 Sir Zannevwell (orchard), 4 Colonel Morhalhurst (common), 5 Lord Rovtorley (causeway). Also A saltplover over the common by Colonel Morhalhurst already counted. That's 5. Wait also A saltplover over the mill pond by Miss Hovkeshurst already. Also earlier: A saltplover over the orchard by Sir Zannevwell. So 5. Also A saltplover over the common by Colonel Morhalhurst. 5. No more. So Q06=5.
+
+Marshswift sightings: list: A marshswift over the ferry landing by Miss Yaristwell. A marshswift over the church tower by Miss Hovjorwell. A marshswift over the ferry landing by Mr. Faltorridge? that's saltfinch. Also A marshswift over the church tower by Colonel Fenyarmont. A marshswift over the common by Captain Haltavworth. A marshswift over the church tower by? earlier: A marshswift over the church tower by Miss Hovjorwell counted. Also A marshswift over the ferry landing by Miss Yaristwell counted. Also A marshswift over the church tower by Colonel Fenyarmont counted. Also A marshswift over the common by Captain Haltavworth counted. Also A marshswift over the church tower by? maybe none. Also A marshswift over the church tower by Miss Hovjorwell counted. Also A marshswift over the church tower by? earlier: A marshswift over the church tower by Miss Hovjorwell. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? earlier: A marshswift over the church tower by Miss Hovjorwell. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none.
+
+Also A marshswift over the church tower by Miss Hovjorwell counted. Also A marshswift over the church tower by Colonel Fenyarmont counted. Also A marshswift over the common by Captain Haltavworth counted. Also A marshswift over the ferry landing by Miss Yaristwell counted. Also A marshswift over the church tower by Miss Hovjorwell counted again? already. Also A marshswift over the church tower by Miss Hovjorwell counted once. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none. Also A marshswift over the church tower by? none.
+
+Also A marshswift over the church tower by Miss Hovjorwell maybe twice? text: "A saltswift was seen over the church tower by Miss Hovjorwell." That's saltswift not marshswift. So not count.
+
+Also "A marshswift was seen over the church tower by Colonel Fenyarmont." counted.
+
+Also "A marshswift was seen over the common by Captain Haltavworth." counted.
+
+Also "A marshswift was seen over the ferry landing by Miss Yaristwell." counted.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." Actually it's saltswift. So ignore.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." not present.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Ok stop. Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Ok enough. Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Stop.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Also "A marshswift was seen over the church tower by Miss Hovjorwell." none.
+
+Ok final count maybe 4? Wait we counted 4: ferry landing, church tower Colonel, common Captain, ferry landing Miss Yaristwell. Also maybe "A marshswift was seen over the church tower by Miss Hovjorwell" not present. So 4.
+
+Q11=4.
+
+Ashfinch sightings: list: An ashfinch was seen over the orchard by Lady Gancalrell. An ashfinch was seen over the hayfield by Mrs. Yarwexworth. An ashfinch was seen over the hayfield by Miss Willanridge. An ashfinch was seen over the ferry landing by Miss Gorquenridge. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley? already. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike by Sir Tortavley. Also An ashfinch was seen over the turnpike... Too many. Count: orchard Lady Gancalrell (1), hayfield Mrs Yarwexworth (2), hayfield Miss Willanridge (3), ferry landing Miss Gorquenridge (4), turnpike Sir Tortavley (5). Also ashfinch over the turnpike by Sir Tortavley counted once. Also ashfinch over the turnpike by Sir Tortavley maybe appears twice? only once. Also ashfinch over the turnpike by Sir Tortavley appears earlier. Also ashfinch over the turnpike by Sir Tortavley maybe again? No. Also ashfinch over the turnpike by Sir Tortavley appears earlier. Also ashfinch over the turnpike by Sir Tortavley appears again? No. Also ashfinch over the turnpike by Sir Tortavley appears again? No. Also ashfinch over the turnpike by Sir Tortavley appears again? No. Also ashfinch over the turnpike by Sir Tortavley appears again? No. Also ashfinch over the turnpike by Sir Tortavley appears again? No. Also ashfinch over the turnpike by Sir Tortavley appears again? No.
+
+Also ashfinch over the turnpike by Sir Tortavley counted once. Also ashfinch over the turnpike by Sir Tortavley maybe appears again later? no.
+
+Also ashfinch over the turnpike by Sir Tortavley maybe appears again? no.
+
+Also ashfinch over the turnpike by Sir Tortavley maybe appears again? no.
+
+Also ashfinch over the turnpike by Sir Tortavley maybe appears again? no.
+
+Also ashfinch over the turnpike by Sir Tortavley maybe appears again? no.
+
+Also ashfinch over the turnpike by Sir Tortavley maybe appears again? no.
+
+Also ashfinch over the turnpike by Sir Tortavley maybe appears again? no.
+
+Also ashfinch over the turnpike by Sir Tortavley maybe appears again? no.
+
+Also ashfinch over the turnpike by Sir Tortavley maybe appears again? no.
+
+Also ashfinch over the turnpike by Sir Tortavley maybe appears again? no.
+
+Also ashfinch over the turnpike by Sir Tortavley maybe appears again? no.
+
+Ok count 5. Q16=5.
+
+Saltcrake sightings: list: A saltcrake was seen over the mill pond by Colonel Fenlanbrook. A saltcrake was seen over the causeway by Captain Ketkesley. A saltcrake was seen over the causeway by Captain Ketkesley already. A saltcrake was seen over the weir by Miss Jorfalmont. A saltcrake was seen over the church tower by Miss Gorlanstone. A saltcrake was seen over the hayfield by Lady Rasketwick. Also A saltcrake was seen over the weir by Miss Jorfalmont counted. Also A saltcrake was seen over the church tower by Miss Gorlanstone counted. Also A saltcrake was seen over the hayfield by Lady Rasketwick counted. Also A saltcrake was seen over the causeway by Captain Ketkesley counted. Also A saltcrake was seen over the mill pond by Colonel Fenlanbrook counted. Also A saltcrake was seen over the weir by Miss Jorfalmont counted. Also A saltcrake was seen over the church tower by Miss Gorlanstone counted. Also A saltcrake was seen over the hayfield by Lady Rasketwick counted. Also A saltcrake was seen over the causeway by Captain Ketkesley counted. Also A saltcrake was seen over the weir by Miss Jorfalmont counted. Also A saltcrake was seen over the church tower by Miss Gorlanstone counted. Also A saltcrake was seen over the hayfield by Lady Rasketwick counted. Also A saltcrake was seen over the causeway by Captain Ketkesley counted. Also A saltcrake was seen over the weir by Miss Jorfalmont counted. Also A saltcrake was seen over the church tower by Miss Gorlanstone counted. Also A saltcrake was seen over the hayfield by Lady Rasketwick counted. Also A saltcrake was seen over the causeway by Captain Ketkesley counted. Also A saltcrake was seen over the weir by Miss Jorfalmont counted. Also A saltcrake was seen over the church tower by Miss Gorlanstone counted. Also A saltcrake was seen over the hayfield by Lady Rasketwick counted. Also A saltcrake was seen over the causeway by Captain Ketkesley counted. Also A saltcrake was seen over the weir by Miss Jorfalmont counted. Also A saltcrake was seen over the church tower by Miss Gorlanstone counted. Also A saltcrake was seen over the hayfield by... too many. Count distinct: mill pond, causeway, weir, church tower, hayfield. That's 5. Q20=5.
+
+Now other answers.
+
+Q01 ferry time latest update: From December 1835 leaves at 10:30. Also from October 1799 leaves at 19:00 earlier. Latest is 10:30. Q01=10:30.
+
+Q02 treasurer time: 7:40 in the morning. Q02=7:40.
+
+Q03 bell cast year: text says bell very old, no year. unknown.
+
+Q04 iron seals Mr Delphine Wilorshurst: two mentions: keeps exactly 36 iron seals; later Mr Delphine Wilorston keeps exactly 49 iron seals. Which is latest? The later mention refers to Delphine Wilorston (spelling different). Probably same person but latest is 49. Q04=49.
+
+Q05 apprentices Dr Mirela Torelwick: 30. Q05=30.
+
+Q07 harbour master Kesdromere: 25th July 1925. Q07=25 July 1925.
+
+Q08 Captain Lucan Calsimton: signed on April 26, 1681. Q08=26 April 1681.
+
+Q09 birthplace of warden of Istrasmarsh famous for: text: "The warden of Istrasmarsh is Idris Tavketwell." no birthplace info. unknown.
+
+Q10 elder sibling of holder of key to Wexganstead vault: holder is Nestor Orsvelwold. elder sibling is Nestor's younger sibling? text: "Nestor Orsvelwold is the younger sibling of Marguerite Torelstone." So elder sibling is Marguerite Torelstone. Parrot kept by her: earlier: Marguerite Torelstone keeps a parrot called Kestrelgale. Q10=Kestrelgale.
+
+Q12 Lady Augustin Lurhalhurst sign: 'ravenpine'. Q12=ravenpine.
+
+Q13 Ketyarmere lantern fair latest update: Under revision 5 moved to 17th February 1718. Q13=17 February 1718.
+
+Q14 dog of chief engineer of Mirkesmarsh: text: chief engineer keeps a ledger, no dog. unknown.
+
+Q15 Keszanmarsh cellar password latest: Under revision 5 changed to 'yarrowoak'. Q15=yarrowoak.
+
+Q17 clock towers city where surgeon trained: surgeon Dr Gideon Rovhalwell trained in city of Lurwexdale. Lurwexdale has 57 clock towers. Q17=57.
+
+Q18 gardeners at Mirhovdale Hall: text: "Many travellers admire the gardens of Mirhovdale Hall." no number. unknown.
+
+Q19 breeder of best horse in Rovhovdale stables born date: best horse breeder? not given. unknown.
+
+Q21 Lady Josiah Mirbrawell paid 219 guineas. Q21=219.
+
+Q22 Sir Torben Simkesbrook unlock time: four o'clock in afternoon. Q22=4:00 pm.
+
+Q23 weekly rent Nevisthaven latest: Under revision 5? text: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved..." For rent: from October 1799? Actually rent: From April 1936 raised to 10 shillings. Later "From February 1898, the weekly rent of the mill at Nevisthaven is 24 shillings." Also earlier "From December 1835, the ferry..." So latest update is 24 shillings. Q23=24.
+
+Q24 warden of Kethalthorpe sign: 'willowdust'. Q24=willowdust.
+
+Now produce JSON.<|end|><|start|>assistant<|channel|>final<|message|>{"Q01":"10:30","Q02":"7:40","Q03":"unknown","Q04":"49","Q05":"30","Q06":5,"Q07":"25 July 1925","Q08":"26 April 1681","Q09":"unknown","Q10":"Kestrelgale","Q11":4,"Q12":"ravenpine","Q13":"17 February 1718","Q14":"unknown","Q15":"yarrowoak","Q16":5,"Q17":57,"Q18":"unknown","Q19":"unknown","Q20":5,"Q21":219,"Q22":"4:00 pm","Q23":24,"Q24":"willowdust"}

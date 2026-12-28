@@ -58,7 +58,7 @@ def test_build_page_data_tool(tmp_path):
                        capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
     data = json.loads(re.search(r'<script id="labdata"[^>]*>(.*?)</script>', page.read_text(), re.S)[1].replace("<\\/", "</"))
-    assert {a["name"]: a["total"] for a in data["answers"]}["Qwen4-35B (4 bits)"] == 24
-    assert data["race"]["Qwen4-35B (4 bits)"]["32768"][2] == 24
+    assert {a["name"]: a["total"] for a in data["answers"]}["Qwen4-35B-A3B (4 bits)"] == 24
+    assert data["race"]["Qwen4-35B-A3B (4 bits)"]["32768"][2] == 24
     assert data["race"]["mistral-small 22B"]["16384"][2:] == [None, "TRUNCATED"]
     assert data["race"]["phi4 14B"]["32768"][2:] == [None, "NA_CONTEXT"]

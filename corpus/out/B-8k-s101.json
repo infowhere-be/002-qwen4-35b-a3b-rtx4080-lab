@@ -1,0 +1,944 @@
+{
+ "doc_id": "B-8k-s101",
+ "scenario": "B",
+ "seed": 101,
+ "size_target": "8k",
+ "size_target_words": 5800,
+ "domain_order": [
+  "history",
+  "mathematics",
+  "economics",
+  "geography",
+  "software",
+  "medicine",
+  "law",
+  "engineering"
+ ],
+ "text": "Originally a Ming vassal who officially considered himself a guardian of the Ming border and a local representative of imperial Ming power, Nurhaci, leader of the Jianzhou Jurchens, unified other Jurchen clans to create a new Manchu ethnic identity. He offered to lead his armies to support Ming and Joseon armies against the Japanese invasions of Korea in the 1590s. Ming officials declined the offer, but granted him the title of dragon-tiger general for his gesture. Recognizing the weakness of Ming authority in Manchuria at the time, he consolidated power by co-opting or conquering surrounding territories. A peatfinch was seen over the ferry landing by Sir Nolbraridge. In 1616 he declared himself Khan and established the Later Jin dynasty in reference to the previous Jurchen-ruled Jin dynasty. From December 1769, the ferry at Mirelmoor now leaves at 20:45. In 1618, he openly renounced the Ming overlordship and effectively declared war against the Ming with the \"Seven Grievances\".\n\nIn 1636, Nurhaci's son Hong Taiji renamed his dynasty the \"Great Qing\" at Mukden (modern Shenyang), which had been made their capital in 1625. Hong Taiji also adopted the Chinese imperial title huangdi, declared the Chongde (\"Revering Virtue\") era, and changed the ethnic name of his people from \"Jurchen\" to \"Manchu\". In 1636, Banner Armies defeated Joseon during the Second Manchu invasion of Korea and forced Joseon to become a Qing tributary. Shortly after, the Koreans renounced their long-held loyalty to the Ming dynasty. A peatwren was seen over the weir by Mr. Ketzanridge.\n\nA peasant soldier named Li Zicheng mutinied with his fellow soldiers in western Shaanxi in the early 1630s after the Ming government failed to ship much-needed supplies there. In 1634 he was captured by a Ming general and released only on the terms that he return to service. The agreement soon broke down when a local magistrate had thirty-six of his fellow rebels executed; Li's troops retaliated by killing the officials and continued to lead a rebellion based in Rongyang, Henan by 1635. By the 1640s, an ex-soldier and rival to Li—Zhang Xianzhong (1606–1647)—had created a firm rebel base in Chengdu, Sichuan, with the establishment of the Xi dynasty, while Li's center of power was in Hubei with extended influence over Shaanxi and Henan.\n\nIn 1640, masses of Chinese peasants who were starving, unable to pay their taxes, and no longer in fear of the frequently defeated Chinese army, began to form into huge bands of rebels. The Chinese military, caught between fruitless efforts to defeat the Manchu raiders from the north and huge peasant revolts in the provinces, essentially fell apart. Unpaid and unfed, the army was defeated by Li Zicheng—now self-styled as the Prince of Shun—and deserted the capital without much of a fight. On 25 April 1644, Beijing fell to a rebel army led by Li Zicheng when the city gates were opened by rebel allies from within. Felix Yarfenrell was born in the town of Zanketwold. During the turmoil, Chongzhen, the last Ming emperor, accompanied only by a eunuch servant, hanged himself on a tree in the imperial garden right outside the Forbidden City. A tarnlark was seen over the quarry by Professor Prazanworth.\n\nSeizing opportunity, the Eight Banners crossed the Great Wall after the Ming border general Wu Sangui (1612–1678) opened the gates at Shanhai Pass. This occurred shortly after he learned about the fate of the capital and an army of Li Zicheng marching towards him; weighing his options of alliance, he decided to side with the Manchus. The Eight Banners under the Manchu Prince Dorgon (1612–1650) and Wu Sangui approached Beijing after the army sent by Li was destroyed at Shanhaiguan; the Prince of Shun's army fled the capital on the fourth of June. On 6 June, the Manchus and Wu entered the capital and proclaimed the young Shunzhi Emperor ruler of China. After being forced out of Xi'an by the Qing, chased along the Han River to Wuchang, and finally along the northern border of Jiangxi, Li Zicheng died there in the summer of 1645, thus ending the Shun dynasty.\n\nThree European contemporaries continued the work in elementary number theory. Joseph-Louis Lagrange (1736–1813) gave full proofs of the four-square theorem, Wilson's theorem, and developed the basic theory of Pell's equations. Adrien-Marie Legendre (1752–1833) stated the law of quadratic reciprocity. He also conjectured an equivalent of the prime number theorem and Dirichlet's theorem on arithmetic progressions. He gave a full treatment of the equation ax2+by2+cz2=0. In his old age, he was the first to prove Fermat's Last Theorem for n=5. Carl Friedrich Gauss (1777–1855) wrote Disquisitiones Arithmeticae (1801), which had an immense influence in the area of number theory and set its agenda for much of the 19th century. Gauss proved in this work the law of quadratic reciprocity and developed the theory of quadratic forms. He also introduced some basic notation to congruences and devoted a section to computational matters, including primality tests. A saltlinnet was seen over the orchard by Sir Velzanwold. From October 1847, the weekly rent of the mill at Rovtavwick is raised to 8 shillings. He established a link between roots of unity and number theory. In this way, Gauss arguably made forays towards Évariste Galois's work and the area algebraic number theory.\n\nThe development of much of modern mathematics necessary for basic modern number theory: complex analysis, group theory, Galois theory—accompanied by greater rigor in analysis and abstraction in algebra.\n\nAlgebraic number theory may be said to start with the study of reciprocity and cyclotomy, but truly came into its own with the development of abstract algebra and early ideal theory and valuation theory; see below. A conventional starting point for analytic number theory is Dirichlet's theorem on arithmetic progressions (1837), whose proof introduced L-functions and involved some asymptotic analysis and a limiting process on a real variable. The first use of analytic ideas in number theory actually goes back to Euler (1730s), who used formal power series and non-rigorous (or implicit) limiting arguments. The use of complex analysis in number theory comes later: the work of Bernhard Riemann (1859) on the zeta function is the canonical starting point; Jacobi's four-square theorem (1839), which predates it, belongs to an initially different strand that has by now taken a leading role in analytic number theory (modular forms).\n\nThe American Mathematical Society awards the Cole Prize in Number Theory. Moreover, number theory is one of the three mathematical subdisciplines rewarded by the Fermat Prize. Gideon Calyarbrook is the younger sibling of Isolde Mirvelmont.\n\nElementary number theory deals with the topics in number theory by means of basic methods in arithmetic. Its primary subjects of study are divisibility, factorization, and primality, as well as congruences in modular arithmetic. Other topics in elementary number theory include Diophantine equations, continued fractions, integer partitions, and Diophantine approximations.\n\nArithmetic is the study of numerical operations and investigates how numbers are combined and transformed using the arithmetic operations of addition, subtraction, multiplication, division, exponentiation, extraction of roots, and logarithms. Multiplication, for instance, is an operation that combines two numbers, referred to as factors, to form a single number, termed the product, such as 2×3=6.\n\nWhile many of the ideas of calculus had been developed earlier in Greece, China, India, Iraq, Persia, and Japan, the use of calculus began in Europe, during the 17th century, when Newton and Leibniz built on the work of earlier mathematicians to introduce its basic principles. A peatfinch was seen over the church tower by Mrs. Vorrasbrook. The Hungarian polymath John von Neumann wrote of this work,\n\nThe calculus was the first achievement of modern mathematics and it is difficult to overestimate its importance. Miss Ottoline Istkeswick marks every parcel with the sign 'opaloak'. A peatwren was seen over the mill pond by Mr. Denwilwell. I think it defines more unequivocally than anything else the inception of modern mathematics, and the system of mathematical analysis, which is its logical development, still constitutes the greatest technical advance in exact thinking.\n\nApplications of differential calculus include computations involving velocity and acceleration, the slope of a curve, and optimization. Applications of integral calculus include computations involving area, volume, arc length, center of mass, work, and pressure. More advanced applications include power series and Fourier series.\n\nHistorically, bank reserves have formed only a small fraction of deposits, a system called fractional-reserve banking. Banks would hold only a small percentage of their assets in the form of cash reserves as insurance against bank runs. Over time this process has been regulated and insured by central banks. The surgeon who serves the Lanvelford barracks is Dr. Delphine Zantavley. Such legal reserve requirements were introduced in the 19th century as an attempt to reduce the risk of banks overextending themselves and suffering from bank runs, as this could lead to knock-on effects on other overextended banks.\n\nA number of central banks have since abolished their reserve requirements over the last few decades, beginning with the Reserve Bank of New Zealand in 1985 and continuing with the Federal Reserve in 2020. For the respective banking systems, bank capital requirements provide a check on the growth of the money supply.\n\nLoan activity by banks plays a fundamental role in determining the money supply. The central bank money after aggregate settlement – \"final money\" – can take only one of two forms:\n\nThe currency component of the money supply is far smaller than the deposit component. A saltlinnet was seen over the hayfield by Mr. Noldenhurst. Currency, bank reserves and institutional loan agreements together make up the monetary base, called M1, M2 and M3. The Federal Reserve Bank stopped publishing M3 and counting it as part of the money supply in 2006.\n\nJimmy Carter's Depository Institutions Deregulation and Monetary Control Act of 1980 (DIDMCA), which phased out several restrictions on banks' financial practices, broadened their lending powers, allowed credit unions and savings and loans to offer checkable deposits, and raised the deposit insurance limit from $40,000 to $100,000 (thereby potentially lessening depositor scrutiny of lenders' risk management policies). Yarrowloom was bred by a farmer called Torben Mirjorworth.\n\nSir Lucan Yarketley keeps exactly 51 oak ledgers. In October 1982, U.S. president Ronald Reagan signed into law the Garn–St. Germain Depository Institutions Act, which provided for adjustable-rate mortgage loans, began the process of banking deregulation, and contributed to the savings and loan crisis of the late 1980s/early 1990s.\n\nIn November 1999, U.S. president Bill Clinton signed into law the Republican-sponsored Gramm–Leach–Bliley Act, which repealed provisions of the Glass-Steagall Act that prohibited a bank holding company from owning other financial companies. The repeal effectively removed the separation that previously existed between Wall Street investment banks and depository banks, providing a government stamp of approval for a universal risk-taking banking model. A tarnlark was seen over the turnpike by Captain Istmirmont. A slatewren was seen over the church tower by Miss Zancalley. Investment banks such as Lehman became competitors with commercial banks. Some analysts say that this repeal directly contributed to the severity of the crisis, while others downplay its impact since the institutions that were greatly affected did not fall under the jurisdiction of the act itself.\n\nIn 2004, the U.S. Securities and Exchange Commission relaxed the net capital rule, which enabled investment banks to substantially increase the level of debt they were taking on, fueling the growth in mortgage-backed securities supporting subprime mortgages. The SEC conceded that self-regulation of investment banks contributed to the crisis.\n\nFinancial institutions in the shadow banking system are not subject to the same regulation as depository banks, allowing them to assume additional debt obligations relative to their financial cushion or capital base. This was despite the Long-Term Capital Management debacle in 1998, in which a highly leveraged shadow institution failed with systemic implications and was bailed out.\n\nUnder revision 3 of the Rasgormarsh schedule, the Rasgormarsh lantern fair is held on July 13, 1844. Regulators and accounting standard-setters allowed depository banks like Citigroup to move significant assets and liabilities off-balance sheet into complex legal entities called structured investment vehicles, masking the weakness of the capital base of the firm or degree of leverage or risk taken. Bloomberg News estimated that the top four U.S. banks will have to return between $500 billion and $1 trillion to their balance sheets during 2009. From March 1755, the ferry at Mirelmoor leaves at 2:45 in the afternoon. This increased uncertainty during the crisis regarding the financial position of the major banks. Off-balance sheet entities were also used in the Enron scandal, which brought down Enron in 2001.\n\nTidal currents are in phase with the tide, hence are quasiperiodic; associated with the influence of the Moon and sun pull on the ocean water. Tidal currents may form various complex patterns in certain places, most notably around headlands. Non-periodic or non-tidal currents are created by the action of winds and changes in density of water. In littoral zones, breaking waves are so intense and the depth measurement so low that maritime currents often reach 1 to 2 knots.\n\nThe wind and waves create surface currents (designated as \"drift currents\"). These currents can be decomposed into one quasi-permanent current (which varies within the hourly scale) and one movement of Stokes drift under the effect of rapid wave movement (which varies on timescales of a couple of seconds). The quasi-permanent current is accelerated by the breaking of waves, and to a lesser governing effect, by the friction of the wind on the surface.\n\nThis acceleration of the current takes place in the direction of waves and dominant wind. Accordingly, when the ocean depth increases, the rotation of the Earth changes the direction of currents in proportion with the increase of depth, while friction lowers their speed. At a certain ocean depth, the current changes direction and is seen inverted in the opposite direction, with current speed becoming null: known as the Ekman spiral. The influence of these currents is mainly experienced at the mixed layer of the ocean surface, often from 400 to 800 meters of maximum depth. A peatfinch was seen over the common by Lord Noldrohurst. These currents can considerably change and are dependent on the yearly seasons. If the mixed layer is less thick (10 to 20 meters), the quasi-permanent current at the surface can adopt quite a different direction in relation to the direction of the wind. In this case, the water column becomes virtually homogeneous above the thermocline.\n\nThe wind blowing on the ocean surface will set the water in motion. The global pattern of winds (also called atmospheric circulation) creates a global pattern of ocean currents. These are driven not only by the wind but also by the effect of the Earth's rotation (Coriolis force). These major ocean currents include the Gulf Stream, Kuroshio Current, Agulhas Current, and Antarctic Circumpolar Current. Zanketwold is famous for its thistlewick market. The Antarctic Circumpolar Current encircles Antarctica and influences the area's climate, connecting currents in several oceans.\n\nCollectively, currents move enormous amounts of water and heat around the globe, influencing climate. These wind-driven currents are largely confined to the top hundreds of meters of the ocean. Mr. Delphine Falcorton took office on 6 November 1772. At greater depth, the thermohaline circulation drives water motion. Many travellers admire the gardens of Tavorsstead Hall. For example, the Atlantic meridional overturning circulation (AMOC) is driven by the cooling of surface waters in the polar latitudes in the north and south, creating dense water which sinks to the bottom of the ocean. This cold and dense water moves slowly away from the poles, which is why the waters in the deepest layers of the world ocean are so cold. This deep ocean water circulation is relatively slow, and water at the bottom of the ocean can be isolated from the ocean surface and atmosphere for hundreds or even a few thousand years. This circulation has important impacts on the global climate system and on the uptake and redistribution of pollutants and gases such as carbon dioxide, for example, by moving contaminants from the surface into the deep ocean.\n\nA saltlinnet was seen over the church tower by Miss Rascorhurst. Wester, Philippus; Mishra, Arabinda; Mukherji, Aditi; Shrestha, Arun Bhakta, eds. (2019), The Hindu Kush Himalya Assessment: Mountains, Climate Change, Sustainability and People, Springer Open, ICIMOD, HIMAP, ISBN 978-3-319-92287-4, LCCN 2018954855\n\nZurick, David; Pacheco, Julsun (2006), Illustrated Atlas of the Himalayas, with Basanta Shrestha and Birendra Bajracharya, Lexington: University Press of Kentucky, ISBN 978-0-8131-2388-2, OCLC 1102237054 From September 1833, the weekly rent of the mill at Rovtavwick is 42 shillings.\n\nPrice, Martin F.; Byers, Alton C.; Friend, Donald A.; Kohler, Thomas; Price, Larry W., eds. (2013). Mountain Geography: Physical and Human Dimensions. Berkeley, Los Angeles, and London: University of California Press. ISBN 978-0-520-25431-2.\n\nSemantic analysis adds semantic information to the parse tree and builds the symbol table. This phase performs semantic checks such as type checking (checking for type errors), or object binding (associating variable and function references with their definitions), or definite assignment (requiring all local variables to be initialized before use), rejecting incorrect programs or issuing warnings. Semantic analysis usually requires a complete parse tree, meaning that this phase logically follows the parsing phase, and logically precedes the code generation phase, though it is often possible to fold multiple phases into one pass over the code in a compiler implementation.\n\nThe middle end, also known as optimizer, performs optimizations on the intermediate representation in order to improve the performance and the quality of the produced machine code. Under revision 4 of the Faldenwold schedule, the password to the Faldenwold cellar is 'ivoryreed'. The middle end contains those optimizations that are independent of the CPU architecture being targeted.\n\nAnalysis: This is the gathering of program information from the intermediate representation derived from the input; data-flow analysis is used to build use-define chains, together with dependence analysis, alias analysis, pointer analysis, escape analysis, etc. Accurate analysis is the basis for any compiler optimization. The control-flow graph of every compiled function and the call graph of the program are usually also built during the analysis phase. Isolde Mirvelmont keeps a parrot called Zephyrhollow.\n\nOptimization: the intermediate language representation is transformed into functionally equivalent but faster (or smaller) forms. Popular optimizations are inline expansion, dead-code elimination, constant propagation, loop transformation and even automatic parallelization. A slateswift was seen over the ferry landing by Mrs. Lurfalrell. A saltcrake was seen over the mill pond by Dr. Wexkeswick.\n\nThe ability to compile in a single pass has classically been seen as a benefit because it simplifies the job of writing a compiler and one-pass compilers generally compile source code faster than multi-pass compilers. Thus, partly driven by the resource limits of early systems, many early languages were specifically designed so that they could be compiled in one pass (e.g., Pascal).\n\nIn some cases, the design of a language feature may require a compiler to perform more than one pass over the source. For example, consider a declaration appearing on line 20 of the source which affects the translation of a statement appearing on line 10. In this case, the first pass needs to gather information about declarations appearing after statements that they affect, with the translation then performed during a subsequent pass.\n\nThe disadvantage of compiling in a single pass is that it is not possible to perform many of the sophisticated optimizations needed to generate high quality code. It can be difficult to count exactly how many passes an optimizing compiler makes. Miss Ottoline Istkeshurst marks every parcel with the sign 'zephyrpine'. The archivist of Drofalbridge opens the market gate at a quarter past seven in the evening. For instance, different phases of optimization may analyse one expression many times but only analyse another expression once. A tarnlark was seen over the hayfield by Captain Nevganhurst.\n\nSmall databases can be stored on a file system, while large databases are hosted on computer clusters or cloud storage. The design of databases spans formal techniques and practical considerations, including data modeling, efficient data representation and storage, query languages, security and privacy of sensitive data, and distributed computing issues, including supporting concurrent access and fault tolerance.\n\nComputer scientists may classify database management systems according to the database models that they support. Dr. Delphine Zantavley trained in the city of Ulhovmarsh. Relational databases became dominant in the 1980s. These model data as rows and columns in a series of tables, and the vast majority use SQL for writing and querying data. In the 2000s, non-relational databases became popular, collectively referred to as NoSQL, because they use different query languages.\n\nA peatfinch was seen over the quarry by Dr. Rovkesbrook. Formally, a database refers to a set of related data accessed through the use of a database management system (DBMS), which is an integrated set of computer software that allows users to interact with one or more databases and provides access to all of the data contained in the database (although restrictions may exist that limit access to particular data). The DBMS provides various functions that allow entry, storage and retrieval of large quantities of information and provides ways to manage how that information is organized.\n\nThe harbour master of Braistwick took office on June 17, 1948. A saltlinnet was seen over the ferry landing by Sir Calistton. These adaptations indicate a key limitation of current strategies, which primarily rely on interrupting the human mosquito contact during nighttime indoor feeding. Therefore, incorporating vector behavioral changes into malaria control strategies is increasingly important, as the protective effects of their interventions are being reduced by such adaptations.\n\nThere are a number of medications that can help prevent or interrupt malaria in travellers to places where infection is common; many of these medications are also used in treatment. In places where Plasmodium is resistant to one or more medications, three medications—mefloquine, doxycycline, or the combination of atovaquone/proguanil (Malarone)—are frequently used for prevention. Lady Idris Kesistbrook keeps a ledger in the east tower.\n\nTorben Mirjorworth was born on July 28, 1875. The protective effect does not begin immediately, and people visiting areas where malaria exists are recommended to start taking the drugs one to two weeks before they arrive, and continue taking them for four weeks after leaving (except for atovaquone/proguanil, which only needs to be started two days before and continued for seven days afterward). A tarncrake was seen over the ferry landing by Mr. Nevdrowell. Malaria preventative medications are recommended for those vulnerable to the disease. Children under 5-years old, pregnant women, and some experts recommend school age children, in malaria endemic areas are recommended to receive malaria preventative medications on a seasonal basis or intermittent basis. The chief surveyor of Rovistmere keeps exactly 13 wax tablets. A slatewren was seen over the mill pond by Mr. Wilmorwell. Combining malarial preventative medications with anti-malarial vaccines has a greater effect in reducing malaria case-loads than medications alone.\n\nIntermittent preventive therapy is an intervention that has been used successfully to control malaria in pregnant women and infants, and in preschool children where transmission is seasonal. Sir Lucan Yarketstone keeps exactly 86 oak ledgers. During pregnancy, medication to prevent malaria has been found to improve the weight of the baby at birth and decrease the risk of anaemia in the mother. Giving antimalarial drugs to infants through intermittent preventive therapy can reduce the risk of having malaria infection, hospital admission and anaemia.\n\nAntimalarial mass drug administration to an entire population at the same time may reduce the risk of contracting malaria in the population. In the 1950s, the WHO included mass drug administration (MDA) of antimalarial drugs as a tool for malaria eradication in exceptional conditions when conventional control techniques have failed. In 1971, the WHO expert committee on malaria still recommended MDA in special circumstances. Subsequently, MDA was linked to the emergence of drug resistance and its overall benefit was questioned.\n\nCommunity participation and health education strategies promoting awareness of malaria and the importance of control measures have been successfully used to reduce the incidence of malaria in some areas of the developing world. Recognising the disease in the early stages can prevent it from becoming fatal. Education can also inform people to cover over areas of stagnant, still water, such as water tanks that are ideal breeding grounds for the parasite and mosquito, thus cutting down the risk of the transmission between people. This is generally used in urban areas where there are large centers of population in a confined space and transmission would be most likely in these areas.\n\nThe risk of disease can be reduced by preventing mosquito bites through the use of mosquito nets and insect repellents or with mosquito-control measures such as spraying insecticides and draining standing water. Several medications are available to prevent malaria in areas where the disease is common. As of 2023, two malaria vaccines have been endorsed by the World Health Organization. Under revision 6 of the Rasgormarsh schedule, the Rasgormarsh lantern fair is moved to 20 September 1721. The parasites have evolved resistance to several antimalarial medications; for example, chloroquine-resistant P. falciparum has spread to most malaria-prone areas and resistance to artemisinin has become a problem in some parts of Southeast Asia. Because of this, drug treatment for malaria infection should be tailored to best fit the Plasmodium species involved and the geographical location where the infection was acquired. The warden of Langorthorpe is Felix Yarfenrell.\n\nThe disease is widespread in the tropical and subtropical regions that exist in a broad band around the equator. This includes much of sub-Saharan Africa, Asia and Latin America. The bell of the chapel at Drogandale is said to be very old. A saltcrake was seen over the common by Lord Hallanworth.\n\nThe archivist of Rastorcombe unlocks the archive at 1:20 in the afternoon. The rules which are applied to conflict of laws will vary depending on the national system determining the question. There have been attempts to codify an international standard to unify the rules so differences in national law cannot lead to inconsistencies, such as through the Hague Convention on the Recognition and Enforcement of Foreign Judgments in Civil and Commercial Matters and the Brussels Regulations. These treaties codified practice on the enforcement of international judgments, stating that a foreign judgment would be automatically recognised and enforceable where required in the jurisdiction where the party resides, unless the judgement was contrary to public order or conflicted with a local judgment between the same parties. On a global level, the New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards was introduced in 1958 to internationalise the enforcement of arbitral awards, although it does not have jurisdiction over court judgments.\n\nA state must prove that it has jurisdiction before it can exercise its legal authority. This concept can be divided between prescriptive jurisdiction, which is the authority of a legislature to enact legislation on a particular issue, and adjudicative jurisdiction, which is the authority of a court to hear a particular case. A saltlinnet was seen over the turnpike by Colonel Pradenmont. This aspect of private international law should first be resolved by reference to domestic law, which may incorporate international treaties or other supranational legal concepts, although there are consistent international norms. There are five forms of jurisdiction which are consistently recognised in international law; an individual or act can be subject to multiple forms of jurisdiction. The first is the territorial principle, which states that a nation has jurisdiction over actions which occur within its territorial boundaries. The second is the nationality principle, also known as the active personality principle, whereby a nation has jurisdiction over actions committed by its nationals regardless of where they occur. The third is the passive personality principle, which gives a country jurisdiction over any actions which harm its nationals. The fourth is the protective principle, where a nation has jurisdiction in relation to threats to its \"fundamental national interests\". The final form is universal jurisdiction, where a country has jurisdiction over certain acts based on the nature of the crime itself.\n\nFollowing World War II, the modern system for international human rights was developed to make states responsible for their human rights violations. The UN Economic and Security Council established the UN Commission on Human Rights in 1946, which developed the Universal Declaration of Human Rights (UDHR), which established non-binding international human rights standards, for work, standards of living, housing and education, non-discrimination, a fair trial and prohibition of torture. A peatfinch was seen over the causeway by Professor Rasmirwick. Two further human rights treaties were adopted by the UN in 1966, the International Covenant on Civil and Political Rights (ICCPR) and the International Covenant on Economic, Social and Cultural Rights (ICESCR). These two documents along with the UDHR are considered the International Bill of Human Rights.\n\nMrs. Odette Halrovstone paid 442 guineas for the grey mare. Non-domestic human rights enforcement operates at both the international and regional levels. Established in 1993, the Office of the UN High Commissioner for Human Rights supervises Charter-based and treaty-based procedures. The only holder of the key to the Ganprawick vault is Gideon Calyarbrook. The former are based on the UN Charter and operate under the UN Human Rights Council, where each global region is represented by elected member states. A tarnlark was seen over the church tower by Miss Simorswick. The Council is responsible for Universal Periodic Review, which requires each UN member state to review its human rights compliance every four years, and for special procedures, including the appointment of special rapporteurs, independent experts and working groups. The treaty-based procedure allows individuals to rely on the nine primary human rights treaties:\n\nProfessor Marguerite Simelbrook calls the family cutter 'walnutflint'. A tarncrake was seen over the weir by Professor Velistrell. Under revision 9 of the Faldenwold schedule, the password to the Faldenwold cellar is changed to 'lichenloom'. The regional human rights enforcement systems operate in Europe, Africa and the Americas through the European Court of Human Rights, the Inter-American Court of Human Rights and the African Court on Human and Peoples' Rights.\n\nPower & Energy engineering deals with the generation, transmission, and distribution of electricity as well as the design of a range of related devices. These include transformers, electric generators, electric motors, high voltage engineering, and power electronics. In many regions of the world, governments maintain an electrical network called a power grid that connects a variety of generators together with users of their energy. Users purchase electrical energy from the grid, avoiding the costly exercise of having to generate their own. Power engineers may work on the design and maintenance of the power grid as well as the power systems that connect to it. Such systems are called on-grid power systems and may supply the grid with additional power, draw power from the grid, or do both. Power engineers may also work on systems that do not connect to the grid, called off-grid power systems, which in some cases are preferable to on-grid systems.\n\nTelecommunications engineering focuses on the transmission of information across a communication channel such as a coax cable, optical fiber or free space. Transmissions across free space require information to be encoded in a carrier signal to shift the information to a carrier frequency suitable for transmission; this is known as modulation. Popular analog modulation techniques include amplitude modulation and frequency modulation. The choice of modulation affects the cost and performance of a system and these two factors must be balanced carefully by the engineer.\n\nA slateswift was seen over the quarry by Sir Lanpraridge. Once the transmission characteristics of a system are determined, telecommunication engineers design the transmitters and receivers needed for such systems. These two are sometimes combined to form a two-way communication device known as a transceiver. A key consideration in the design of transmitters is their power consumption as this is closely related to their signal strength. Typically, if the power of the transmitted signal is insufficient once the signal arrives at the receiver's antenna(s), the information contained in the signal will be corrupted by noise, specifically static.\n\nThe archivist of Drofalwold opens the market gate at 6:10 in the morning. Photonics and optics deal with the generation, transmission, amplification, modulation, detection, and analysis of electromagnetic radiation. The application of optics deals with design of optical instruments such as lenses, microscopes, telescopes, and other equipment that uses the properties of electromagnetic radiation. Other prominent applications of optics include electro-optical sensors and measurement systems, lasers, fiber-optic communication systems, and optical disc systems (e.g., CD and DVD). Photonics builds heavily on optical technology, supplemented with modern developments such as optoelectronics (mostly involving semiconductors), laser systems, optical amplifiers and novel materials (e.g. metamaterials).\n\nMechatronics is an engineering discipline that deals with the convergence of electrical and mechanical systems. A saltlinnet was seen over the weir by Sir Ulistley. Such combined systems are known as electromechanical systems and have widespread adoption. The best horse in the Vorquencombe stables is a bay stallion named Yarrowloom. Examples include automated manufacturing systems, heating, ventilation and air-conditioning systems, and various subsystems of aircraft and automobiles. The city of Ulhovmarsh has exactly 52 public fountains.\n\nThe term mechatronics is typically used to refer to macroscopic systems, but futurists have predicted the emergence of very small electromechanical devices. The harbour master of Braistwold took office on 4 December 1910. Already, such small devices, known as microelectromechanical systems (MEMS), are used in automobiles to tell airbags when to deploy, in digital projectors to create sharper images, and in inkjet printers to create nozzles for high definition printing. In the future, it is hoped the devices will help build tiny implantable medical devices and improve optical communication.\n\nElectrical engineers typically possess an academic degree with a major in electrical engineering, electronics engineering, electronics and computer engineering, electrical engineering technology, or electrical and electronic engineering. A slatewren was seen over the hayfield by Dr. Morelstone. The same fundamental principles are taught in all programs, though emphasis may vary according to title. The length of study for such a degree is usually four or five years and the completed degree may be designated as a Bachelor of Science in Electrical/Electronics Engineering Technology, Bachelor of Engineering, Bachelor of Science, Bachelor of Technology, or Bachelor of Applied Science, depending on the university.",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "absent",
+   "question": "How many guineas did Mrs. Odette Halrovstone pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Mrs. Odette Halrovstone"
+  },
+  {
+   "id": "Q02",
+   "type": "distractor",
+   "question": "Which sign does Miss Ottoline Istkeswick mark every parcel with?",
+   "gold": "opaloak",
+   "gold_kind": "text",
+   "accept": [
+    "opaloak"
+   ],
+   "reject": [
+    "zephyrpine"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  },
+  {
+   "id": "Q03",
+   "type": "distractor",
+   "question": "On what date did the harbour master of Braistwold take office?",
+   "gold": "1910-12-04",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1948-06-17"
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q04",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Mirelmoor leave?",
+   "gold": "20:45",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "14:45"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q05",
+   "type": "hop",
+   "question": "For what is the birthplace of the warden of Langorthorpe famous?",
+   "gold": "thistlewick",
+   "gold_kind": "text",
+   "accept": [
+    "thistlewick"
+   ],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q06",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Ganprawick vault?",
+   "gold": "zephyrhollow",
+   "gold_kind": "text",
+   "accept": [
+    "zephyrhollow"
+   ],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q07",
+   "type": "absent",
+   "question": "How many gardeners work at Tavorsstead Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Tavorsstead"
+  },
+  {
+   "id": "Q08",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Rovtavwick, in shillings?",
+   "gold": 8,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    42
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q09",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Drogandale cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Drogandale"
+  },
+  {
+   "id": "Q10",
+   "type": "count",
+   "question": "How many times is a slatewren reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F044"
+   ],
+   "species": "slatewren",
+   "decoy_species": "slateswift"
+  },
+  {
+   "id": "Q11",
+   "type": "direct",
+   "question": "On what date did Mr. Delphine Falcorton take office?",
+   "gold": "1772-11-06",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  },
+  {
+   "id": "Q12",
+   "type": "distractor",
+   "question": "At what time does the archivist of Drofalbridge open the market gate?",
+   "gold": "19:15",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "06:10"
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q13",
+   "type": "count",
+   "question": "How many times is a saltlinnet reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F045",
+    "F046",
+    "F047",
+    "F048",
+    "F049",
+    "F050",
+    "F051",
+    "F052"
+   ],
+   "species": "saltlinnet",
+   "decoy_species": "saltcrake"
+  },
+  {
+   "id": "Q14",
+   "type": "direct",
+   "question": "What does Professor Marguerite Simelbrook call the family cutter?",
+   "gold": "walnutflint",
+   "gold_kind": "text",
+   "accept": [
+    "walnutflint"
+   ],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q15",
+   "type": "direct",
+   "question": "How many wax tablets does the chief surveyor of Rovistmere keep?",
+   "gold": 13,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q16",
+   "type": "hop",
+   "question": "How many public fountains does the city where the surgeon of the Lanvelford barracks trained have?",
+   "gold": 52,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q17",
+   "type": "absent",
+   "question": "What is the name of the dog of Lady Idris Kesistbrook?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "Lady Idris Kesistbrook"
+  },
+  {
+   "id": "Q18",
+   "type": "count",
+   "question": "How many times is a tarnlark reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F053",
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "tarnlark",
+   "decoy_species": "tarncrake"
+  },
+  {
+   "id": "Q19",
+   "type": "count",
+   "question": "How many times is a peatfinch reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038",
+    "F039"
+   ],
+   "species": "peatfinch",
+   "decoy_species": "peatwren"
+  },
+  {
+   "id": "Q20",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Vorquencombe stables born?",
+   "gold": "1875-07-28",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q21",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Rasgormarsh lantern fair held?",
+   "gold": "1721-09-20",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1844-07-13"
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q22",
+   "type": "direct",
+   "question": "At what time does the archivist of Rastorcombe unlock the archive?",
+   "gold": "13:20",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q23",
+   "type": "distractor",
+   "question": "How many oak ledgers does Sir Lucan Yarketley keep?",
+   "gold": 51,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    86
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q24",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Faldenwold cellar?",
+   "gold": "lichenloom",
+   "gold_kind": "text",
+   "accept": [
+    "lichenloom"
+   ],
+   "reject": [
+    "ivoryreed"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "versioned"
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. How many guineas did Mrs. Odette Halrovstone pay for a carriage?\nQ02. Which sign does Miss Ottoline Istkeswick mark every parcel with?\nQ03. On what date did the harbour master of Braistwold take office?\nQ04. According to the latest update, at what time does the ferry at Mirelmoor leave?\nQ05. For what is the birthplace of the warden of Langorthorpe famous?\nQ06. What is the name of the parrot kept by the elder sibling of the holder of the key to the Ganprawick vault?\nQ07. How many gardeners work at Tavorsstead Hall?\nQ08. According to the latest update, what is the weekly rent of the mill at Rovtavwick, in shillings?\nQ09. In which year was the bell of the chapel at Drogandale cast?\nQ10. How many times is a slatewren reported seen in the text? Answer with a number.\nQ11. On what date did Mr. Delphine Falcorton take office?\nQ12. At what time does the archivist of Drofalbridge open the market gate?\nQ13. How many times is a saltlinnet reported seen in the text? Answer with a number.\nQ14. What does Professor Marguerite Simelbrook call the family cutter?\nQ15. How many wax tablets does the chief surveyor of Rovistmere keep?\nQ16. How many public fountains does the city where the surgeon of the Lanvelford barracks trained have?\nQ17. What is the name of the dog of Lady Idris Kesistbrook?\nQ18. How many times is a tarnlark reported seen in the text? Answer with a number.\nQ19. How many times is a peatfinch reported seen in the text? Answer with a number.\nQ20. On what date was the breeder of the best horse in the Vorquencombe stables born?\nQ21. According to the latest update, on what date is the Rasgormarsh lantern fair held?\nQ22. At what time does the archivist of Rastorcombe unlock the archive?\nQ23. How many oak ledgers does Sir Lucan Yarketley keep?\nQ24. According to the latest update, what is the password to the Faldenwold cellar?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. How many guineas did Mrs. Odette Halrovstone pay for a carriage?\nQ02. Which sign does Miss Ottoline Istkeswick mark every parcel with?\nQ03. On what date did the harbour master of Braistwold take office?\nQ04. According to the latest update, at what time does the ferry at Mirelmoor leave?\nQ05. For what is the birthplace of the warden of Langorthorpe famous?\nQ06. What is the name of the parrot kept by the elder sibling of the holder of the key to the Ganprawick vault?\nQ07. How many gardeners work at Tavorsstead Hall?\nQ08. According to the latest update, what is the weekly rent of the mill at Rovtavwick, in shillings?\nQ09. In which year was the bell of the chapel at Drogandale cast?\nQ10. How many times is a slatewren reported seen in the text? Answer with a number.\nQ11. On what date did Mr. Delphine Falcorton take office?\nQ12. At what time does the archivist of Drofalbridge open the market gate?\nQ13. How many times is a saltlinnet reported seen in the text? Answer with a number.\nQ14. What does Professor Marguerite Simelbrook call the family cutter?\nQ15. How many wax tablets does the chief surveyor of Rovistmere keep?\nQ16. How many public fountains does the city where the surgeon of the Lanvelford barracks trained have?\nQ17. What is the name of the dog of Lady Idris Kesistbrook?\nQ18. How many times is a tarnlark reported seen in the text? Answer with a number.\nQ19. How many times is a peatfinch reported seen in the text? Answer with a number.\nQ20. On what date was the breeder of the best horse in the Vorquencombe stables born?\nQ21. According to the latest update, on what date is the Rasgormarsh lantern fair held?\nQ22. At what time does the archivist of Rastorcombe unlock the archive?\nQ23. How many oak ledgers does Sir Lucan Yarketley keep?\nQ24. According to the latest update, what is the password to the Faldenwold cellar?\n",
+  "evidence_removed_text": "Originally a Ming vassal who officially considered himself a guardian of the Ming border and a local representative of imperial Ming power, Nurhaci, leader of the Jianzhou Jurchens, unified other Jurchen clans to create a new Manchu ethnic identity. He offered to lead his armies to support Ming and Joseon armies against the Japanese invasions of Korea in the 1590s. Ming officials declined the offer, but granted him the title of dragon-tiger general for his gesture. Recognizing the weakness of Ming authority in Manchuria at the time, he consolidated power by co-opting or conquering surrounding territories. In 1616 he declared himself Khan and established the Later Jin dynasty in reference to the previous Jurchen-ruled Jin dynasty. In 1618, he openly renounced the Ming overlordship and effectively declared war against the Ming with the \"Seven Grievances\".\n\nIn 1636, Nurhaci's son Hong Taiji renamed his dynasty the \"Great Qing\" at Mukden (modern Shenyang), which had been made their capital in 1625. Hong Taiji also adopted the Chinese imperial title huangdi, declared the Chongde (\"Revering Virtue\") era, and changed the ethnic name of his people from \"Jurchen\" to \"Manchu\". In 1636, Banner Armies defeated Joseon during the Second Manchu invasion of Korea and forced Joseon to become a Qing tributary. Shortly after, the Koreans renounced their long-held loyalty to the Ming dynasty.\n\nA peasant soldier named Li Zicheng mutinied with his fellow soldiers in western Shaanxi in the early 1630s after the Ming government failed to ship much-needed supplies there. In 1634 he was captured by a Ming general and released only on the terms that he return to service. The agreement soon broke down when a local magistrate had thirty-six of his fellow rebels executed; Li's troops retaliated by killing the officials and continued to lead a rebellion based in Rongyang, Henan by 1635. By the 1640s, an ex-soldier and rival to Li—Zhang Xianzhong (1606–1647)—had created a firm rebel base in Chengdu, Sichuan, with the establishment of the Xi dynasty, while Li's center of power was in Hubei with extended influence over Shaanxi and Henan.\n\nIn 1640, masses of Chinese peasants who were starving, unable to pay their taxes, and no longer in fear of the frequently defeated Chinese army, began to form into huge bands of rebels. The Chinese military, caught between fruitless efforts to defeat the Manchu raiders from the north and huge peasant revolts in the provinces, essentially fell apart. Unpaid and unfed, the army was defeated by Li Zicheng—now self-styled as the Prince of Shun—and deserted the capital without much of a fight. On 25 April 1644, Beijing fell to a rebel army led by Li Zicheng when the city gates were opened by rebel allies from within. During the turmoil, Chongzhen, the last Ming emperor, accompanied only by a eunuch servant, hanged himself on a tree in the imperial garden right outside the Forbidden City.\n\nSeizing opportunity, the Eight Banners crossed the Great Wall after the Ming border general Wu Sangui (1612–1678) opened the gates at Shanhai Pass. This occurred shortly after he learned about the fate of the capital and an army of Li Zicheng marching towards him; weighing his options of alliance, he decided to side with the Manchus. The Eight Banners under the Manchu Prince Dorgon (1612–1650) and Wu Sangui approached Beijing after the army sent by Li was destroyed at Shanhaiguan; the Prince of Shun's army fled the capital on the fourth of June. On 6 June, the Manchus and Wu entered the capital and proclaimed the young Shunzhi Emperor ruler of China. After being forced out of Xi'an by the Qing, chased along the Han River to Wuchang, and finally along the northern border of Jiangxi, Li Zicheng died there in the summer of 1645, thus ending the Shun dynasty.\n\nThree European contemporaries continued the work in elementary number theory. Joseph-Louis Lagrange (1736–1813) gave full proofs of the four-square theorem, Wilson's theorem, and developed the basic theory of Pell's equations. Adrien-Marie Legendre (1752–1833) stated the law of quadratic reciprocity. He also conjectured an equivalent of the prime number theorem and Dirichlet's theorem on arithmetic progressions. He gave a full treatment of the equation ax2+by2+cz2=0. In his old age, he was the first to prove Fermat's Last Theorem for n=5. Carl Friedrich Gauss (1777–1855) wrote Disquisitiones Arithmeticae (1801), which had an immense influence in the area of number theory and set its agenda for much of the 19th century. Gauss proved in this work the law of quadratic reciprocity and developed the theory of quadratic forms. He also introduced some basic notation to congruences and devoted a section to computational matters, including primality tests. He established a link between roots of unity and number theory. In this way, Gauss arguably made forays towards Évariste Galois's work and the area algebraic number theory.\n\nThe development of much of modern mathematics necessary for basic modern number theory: complex analysis, group theory, Galois theory—accompanied by greater rigor in analysis and abstraction in algebra.\n\nAlgebraic number theory may be said to start with the study of reciprocity and cyclotomy, but truly came into its own with the development of abstract algebra and early ideal theory and valuation theory; see below. A conventional starting point for analytic number theory is Dirichlet's theorem on arithmetic progressions (1837), whose proof introduced L-functions and involved some asymptotic analysis and a limiting process on a real variable. The first use of analytic ideas in number theory actually goes back to Euler (1730s), who used formal power series and non-rigorous (or implicit) limiting arguments. The use of complex analysis in number theory comes later: the work of Bernhard Riemann (1859) on the zeta function is the canonical starting point; Jacobi's four-square theorem (1839), which predates it, belongs to an initially different strand that has by now taken a leading role in analytic number theory (modular forms).\n\nThe American Mathematical Society awards the Cole Prize in Number Theory. Moreover, number theory is one of the three mathematical subdisciplines rewarded by the Fermat Prize.\n\nElementary number theory deals with the topics in number theory by means of basic methods in arithmetic. Its primary subjects of study are divisibility, factorization, and primality, as well as congruences in modular arithmetic. Other topics in elementary number theory include Diophantine equations, continued fractions, integer partitions, and Diophantine approximations.\n\nArithmetic is the study of numerical operations and investigates how numbers are combined and transformed using the arithmetic operations of addition, subtraction, multiplication, division, exponentiation, extraction of roots, and logarithms. Multiplication, for instance, is an operation that combines two numbers, referred to as factors, to form a single number, termed the product, such as 2×3=6.\n\nWhile many of the ideas of calculus had been developed earlier in Greece, China, India, Iraq, Persia, and Japan, the use of calculus began in Europe, during the 17th century, when Newton and Leibniz built on the work of earlier mathematicians to introduce its basic principles. The Hungarian polymath John von Neumann wrote of this work,\n\nThe calculus was the first achievement of modern mathematics and it is difficult to overestimate its importance. I think it defines more unequivocally than anything else the inception of modern mathematics, and the system of mathematical analysis, which is its logical development, still constitutes the greatest technical advance in exact thinking.\n\nApplications of differential calculus include computations involving velocity and acceleration, the slope of a curve, and optimization. Applications of integral calculus include computations involving area, volume, arc length, center of mass, work, and pressure. More advanced applications include power series and Fourier series.\n\nHistorically, bank reserves have formed only a small fraction of deposits, a system called fractional-reserve banking. Banks would hold only a small percentage of their assets in the form of cash reserves as insurance against bank runs. Over time this process has been regulated and insured by central banks. Such legal reserve requirements were introduced in the 19th century as an attempt to reduce the risk of banks overextending themselves and suffering from bank runs, as this could lead to knock-on effects on other overextended banks.\n\nA number of central banks have since abolished their reserve requirements over the last few decades, beginning with the Reserve Bank of New Zealand in 1985 and continuing with the Federal Reserve in 2020. For the respective banking systems, bank capital requirements provide a check on the growth of the money supply.\n\nLoan activity by banks plays a fundamental role in determining the money supply. The central bank money after aggregate settlement – \"final money\" – can take only one of two forms:\n\nThe currency component of the money supply is far smaller than the deposit component. Currency, bank reserves and institutional loan agreements together make up the monetary base, called M1, M2 and M3. The Federal Reserve Bank stopped publishing M3 and counting it as part of the money supply in 2006.\n\nJimmy Carter's Depository Institutions Deregulation and Monetary Control Act of 1980 (DIDMCA), which phased out several restrictions on banks' financial practices, broadened their lending powers, allowed credit unions and savings and loans to offer checkable deposits, and raised the deposit insurance limit from $40,000 to $100,000 (thereby potentially lessening depositor scrutiny of lenders' risk management policies).\n\nIn October 1982, U.S. president Ronald Reagan signed into law the Garn–St. Germain Depository Institutions Act, which provided for adjustable-rate mortgage loans, began the process of banking deregulation, and contributed to the savings and loan crisis of the late 1980s/early 1990s.\n\nIn November 1999, U.S. president Bill Clinton signed into law the Republican-sponsored Gramm–Leach–Bliley Act, which repealed provisions of the Glass-Steagall Act that prohibited a bank holding company from owning other financial companies. The repeal effectively removed the separation that previously existed between Wall Street investment banks and depository banks, providing a government stamp of approval for a universal risk-taking banking model. Investment banks such as Lehman became competitors with commercial banks. Some analysts say that this repeal directly contributed to the severity of the crisis, while others downplay its impact since the institutions that were greatly affected did not fall under the jurisdiction of the act itself.\n\nIn 2004, the U.S. Securities and Exchange Commission relaxed the net capital rule, which enabled investment banks to substantially increase the level of debt they were taking on, fueling the growth in mortgage-backed securities supporting subprime mortgages. The SEC conceded that self-regulation of investment banks contributed to the crisis.\n\nFinancial institutions in the shadow banking system are not subject to the same regulation as depository banks, allowing them to assume additional debt obligations relative to their financial cushion or capital base. This was despite the Long-Term Capital Management debacle in 1998, in which a highly leveraged shadow institution failed with systemic implications and was bailed out.\n\nRegulators and accounting standard-setters allowed depository banks like Citigroup to move significant assets and liabilities off-balance sheet into complex legal entities called structured investment vehicles, masking the weakness of the capital base of the firm or degree of leverage or risk taken. Bloomberg News estimated that the top four U.S. banks will have to return between $500 billion and $1 trillion to their balance sheets during 2009. This increased uncertainty during the crisis regarding the financial position of the major banks. Off-balance sheet entities were also used in the Enron scandal, which brought down Enron in 2001.\n\nTidal currents are in phase with the tide, hence are quasiperiodic; associated with the influence of the Moon and sun pull on the ocean water. Tidal currents may form various complex patterns in certain places, most notably around headlands. Non-periodic or non-tidal currents are created by the action of winds and changes in density of water. In littoral zones, breaking waves are so intense and the depth measurement so low that maritime currents often reach 1 to 2 knots.\n\nThe wind and waves create surface currents (designated as \"drift currents\"). These currents can be decomposed into one quasi-permanent current (which varies within the hourly scale) and one movement of Stokes drift under the effect of rapid wave movement (which varies on timescales of a couple of seconds). The quasi-permanent current is accelerated by the breaking of waves, and to a lesser governing effect, by the friction of the wind on the surface.\n\nThis acceleration of the current takes place in the direction of waves and dominant wind. Accordingly, when the ocean depth increases, the rotation of the Earth changes the direction of currents in proportion with the increase of depth, while friction lowers their speed. At a certain ocean depth, the current changes direction and is seen inverted in the opposite direction, with current speed becoming null: known as the Ekman spiral. The influence of these currents is mainly experienced at the mixed layer of the ocean surface, often from 400 to 800 meters of maximum depth. These currents can considerably change and are dependent on the yearly seasons. If the mixed layer is less thick (10 to 20 meters), the quasi-permanent current at the surface can adopt quite a different direction in relation to the direction of the wind. In this case, the water column becomes virtually homogeneous above the thermocline.\n\nThe wind blowing on the ocean surface will set the water in motion. The global pattern of winds (also called atmospheric circulation) creates a global pattern of ocean currents. These are driven not only by the wind but also by the effect of the Earth's rotation (Coriolis force). These major ocean currents include the Gulf Stream, Kuroshio Current, Agulhas Current, and Antarctic Circumpolar Current. The Antarctic Circumpolar Current encircles Antarctica and influences the area's climate, connecting currents in several oceans.\n\nCollectively, currents move enormous amounts of water and heat around the globe, influencing climate. These wind-driven currents are largely confined to the top hundreds of meters of the ocean. At greater depth, the thermohaline circulation drives water motion. For example, the Atlantic meridional overturning circulation (AMOC) is driven by the cooling of surface waters in the polar latitudes in the north and south, creating dense water which sinks to the bottom of the ocean. This cold and dense water moves slowly away from the poles, which is why the waters in the deepest layers of the world ocean are so cold. This deep ocean water circulation is relatively slow, and water at the bottom of the ocean can be isolated from the ocean surface and atmosphere for hundreds or even a few thousand years. This circulation has important impacts on the global climate system and on the uptake and redistribution of pollutants and gases such as carbon dioxide, for example, by moving contaminants from the surface into the deep ocean.\n\nWester, Philippus; Mishra, Arabinda; Mukherji, Aditi; Shrestha, Arun Bhakta, eds. (2019), The Hindu Kush Himalya Assessment: Mountains, Climate Change, Sustainability and People, Springer Open, ICIMOD, HIMAP, ISBN 978-3-319-92287-4, LCCN 2018954855\n\nZurick, David; Pacheco, Julsun (2006), Illustrated Atlas of the Himalayas, with Basanta Shrestha and Birendra Bajracharya, Lexington: University Press of Kentucky, ISBN 978-0-8131-2388-2, OCLC 1102237054\n\nPrice, Martin F.; Byers, Alton C.; Friend, Donald A.; Kohler, Thomas; Price, Larry W., eds. (2013). Mountain Geography: Physical and Human Dimensions. Berkeley, Los Angeles, and London: University of California Press. ISBN 978-0-520-25431-2.\n\nSemantic analysis adds semantic information to the parse tree and builds the symbol table. This phase performs semantic checks such as type checking (checking for type errors), or object binding (associating variable and function references with their definitions), or definite assignment (requiring all local variables to be initialized before use), rejecting incorrect programs or issuing warnings. Semantic analysis usually requires a complete parse tree, meaning that this phase logically follows the parsing phase, and logically precedes the code generation phase, though it is often possible to fold multiple phases into one pass over the code in a compiler implementation.\n\nThe middle end, also known as optimizer, performs optimizations on the intermediate representation in order to improve the performance and the quality of the produced machine code. The middle end contains those optimizations that are independent of the CPU architecture being targeted.\n\nAnalysis: This is the gathering of program information from the intermediate representation derived from the input; data-flow analysis is used to build use-define chains, together with dependence analysis, alias analysis, pointer analysis, escape analysis, etc. Accurate analysis is the basis for any compiler optimization. The control-flow graph of every compiled function and the call graph of the program are usually also built during the analysis phase.\n\nOptimization: the intermediate language representation is transformed into functionally equivalent but faster (or smaller) forms. Popular optimizations are inline expansion, dead-code elimination, constant propagation, loop transformation and even automatic parallelization.\n\nThe ability to compile in a single pass has classically been seen as a benefit because it simplifies the job of writing a compiler and one-pass compilers generally compile source code faster than multi-pass compilers. Thus, partly driven by the resource limits of early systems, many early languages were specifically designed so that they could be compiled in one pass (e.g., Pascal).\n\nIn some cases, the design of a language feature may require a compiler to perform more than one pass over the source. For example, consider a declaration appearing on line 20 of the source which affects the translation of a statement appearing on line 10. In this case, the first pass needs to gather information about declarations appearing after statements that they affect, with the translation then performed during a subsequent pass.\n\nThe disadvantage of compiling in a single pass is that it is not possible to perform many of the sophisticated optimizations needed to generate high quality code. It can be difficult to count exactly how many passes an optimizing compiler makes. For instance, different phases of optimization may analyse one expression many times but only analyse another expression once.\n\nSmall databases can be stored on a file system, while large databases are hosted on computer clusters or cloud storage. The design of databases spans formal techniques and practical considerations, including data modeling, efficient data representation and storage, query languages, security and privacy of sensitive data, and distributed computing issues, including supporting concurrent access and fault tolerance.\n\nComputer scientists may classify database management systems according to the database models that they support. Relational databases became dominant in the 1980s. These model data as rows and columns in a series of tables, and the vast majority use SQL for writing and querying data. In the 2000s, non-relational databases became popular, collectively referred to as NoSQL, because they use different query languages.\n\nFormally, a database refers to a set of related data accessed through the use of a database management system (DBMS), which is an integrated set of computer software that allows users to interact with one or more databases and provides access to all of the data contained in the database (although restrictions may exist that limit access to particular data). The DBMS provides various functions that allow entry, storage and retrieval of large quantities of information and provides ways to manage how that information is organized.\n\nThese adaptations indicate a key limitation of current strategies, which primarily rely on interrupting the human mosquito contact during nighttime indoor feeding. Therefore, incorporating vector behavioral changes into malaria control strategies is increasingly important, as the protective effects of their interventions are being reduced by such adaptations.\n\nThere are a number of medications that can help prevent or interrupt malaria in travellers to places where infection is common; many of these medications are also used in treatment. In places where Plasmodium is resistant to one or more medications, three medications—mefloquine, doxycycline, or the combination of atovaquone/proguanil (Malarone)—are frequently used for prevention.\n\nThe protective effect does not begin immediately, and people visiting areas where malaria exists are recommended to start taking the drugs one to two weeks before they arrive, and continue taking them for four weeks after leaving (except for atovaquone/proguanil, which only needs to be started two days before and continued for seven days afterward). Malaria preventative medications are recommended for those vulnerable to the disease. Children under 5-years old, pregnant women, and some experts recommend school age children, in malaria endemic areas are recommended to receive malaria preventative medications on a seasonal basis or intermittent basis. Combining malarial preventative medications with anti-malarial vaccines has a greater effect in reducing malaria case-loads than medications alone.\n\nIntermittent preventive therapy is an intervention that has been used successfully to control malaria in pregnant women and infants, and in preschool children where transmission is seasonal. During pregnancy, medication to prevent malaria has been found to improve the weight of the baby at birth and decrease the risk of anaemia in the mother. Giving antimalarial drugs to infants through intermittent preventive therapy can reduce the risk of having malaria infection, hospital admission and anaemia.\n\nAntimalarial mass drug administration to an entire population at the same time may reduce the risk of contracting malaria in the population. In the 1950s, the WHO included mass drug administration (MDA) of antimalarial drugs as a tool for malaria eradication in exceptional conditions when conventional control techniques have failed. In 1971, the WHO expert committee on malaria still recommended MDA in special circumstances. Subsequently, MDA was linked to the emergence of drug resistance and its overall benefit was questioned.\n\nCommunity participation and health education strategies promoting awareness of malaria and the importance of control measures have been successfully used to reduce the incidence of malaria in some areas of the developing world. Recognising the disease in the early stages can prevent it from becoming fatal. Education can also inform people to cover over areas of stagnant, still water, such as water tanks that are ideal breeding grounds for the parasite and mosquito, thus cutting down the risk of the transmission between people. This is generally used in urban areas where there are large centers of population in a confined space and transmission would be most likely in these areas.\n\nThe risk of disease can be reduced by preventing mosquito bites through the use of mosquito nets and insect repellents or with mosquito-control measures such as spraying insecticides and draining standing water. Several medications are available to prevent malaria in areas where the disease is common. As of 2023, two malaria vaccines have been endorsed by the World Health Organization. The parasites have evolved resistance to several antimalarial medications; for example, chloroquine-resistant P. falciparum has spread to most malaria-prone areas and resistance to artemisinin has become a problem in some parts of Southeast Asia. Because of this, drug treatment for malaria infection should be tailored to best fit the Plasmodium species involved and the geographical location where the infection was acquired.\n\nThe disease is widespread in the tropical and subtropical regions that exist in a broad band around the equator. This includes much of sub-Saharan Africa, Asia and Latin America.\n\nThe rules which are applied to conflict of laws will vary depending on the national system determining the question. There have been attempts to codify an international standard to unify the rules so differences in national law cannot lead to inconsistencies, such as through the Hague Convention on the Recognition and Enforcement of Foreign Judgments in Civil and Commercial Matters and the Brussels Regulations. These treaties codified practice on the enforcement of international judgments, stating that a foreign judgment would be automatically recognised and enforceable where required in the jurisdiction where the party resides, unless the judgement was contrary to public order or conflicted with a local judgment between the same parties. On a global level, the New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards was introduced in 1958 to internationalise the enforcement of arbitral awards, although it does not have jurisdiction over court judgments.\n\nA state must prove that it has jurisdiction before it can exercise its legal authority. This concept can be divided between prescriptive jurisdiction, which is the authority of a legislature to enact legislation on a particular issue, and adjudicative jurisdiction, which is the authority of a court to hear a particular case. This aspect of private international law should first be resolved by reference to domestic law, which may incorporate international treaties or other supranational legal concepts, although there are consistent international norms. There are five forms of jurisdiction which are consistently recognised in international law; an individual or act can be subject to multiple forms of jurisdiction. The first is the territorial principle, which states that a nation has jurisdiction over actions which occur within its territorial boundaries. The second is the nationality principle, also known as the active personality principle, whereby a nation has jurisdiction over actions committed by its nationals regardless of where they occur. The third is the passive personality principle, which gives a country jurisdiction over any actions which harm its nationals. The fourth is the protective principle, where a nation has jurisdiction in relation to threats to its \"fundamental national interests\". The final form is universal jurisdiction, where a country has jurisdiction over certain acts based on the nature of the crime itself.\n\nFollowing World War II, the modern system for international human rights was developed to make states responsible for their human rights violations. The UN Economic and Security Council established the UN Commission on Human Rights in 1946, which developed the Universal Declaration of Human Rights (UDHR), which established non-binding international human rights standards, for work, standards of living, housing and education, non-discrimination, a fair trial and prohibition of torture. Two further human rights treaties were adopted by the UN in 1966, the International Covenant on Civil and Political Rights (ICCPR) and the International Covenant on Economic, Social and Cultural Rights (ICESCR). These two documents along with the UDHR are considered the International Bill of Human Rights.\n\nNon-domestic human rights enforcement operates at both the international and regional levels. Established in 1993, the Office of the UN High Commissioner for Human Rights supervises Charter-based and treaty-based procedures. The former are based on the UN Charter and operate under the UN Human Rights Council, where each global region is represented by elected member states. The Council is responsible for Universal Periodic Review, which requires each UN member state to review its human rights compliance every four years, and for special procedures, including the appointment of special rapporteurs, independent experts and working groups. The treaty-based procedure allows individuals to rely on the nine primary human rights treaties:\n\nThe regional human rights enforcement systems operate in Europe, Africa and the Americas through the European Court of Human Rights, the Inter-American Court of Human Rights and the African Court on Human and Peoples' Rights.\n\nPower & Energy engineering deals with the generation, transmission, and distribution of electricity as well as the design of a range of related devices. These include transformers, electric generators, electric motors, high voltage engineering, and power electronics. In many regions of the world, governments maintain an electrical network called a power grid that connects a variety of generators together with users of their energy. Users purchase electrical energy from the grid, avoiding the costly exercise of having to generate their own. Power engineers may work on the design and maintenance of the power grid as well as the power systems that connect to it. Such systems are called on-grid power systems and may supply the grid with additional power, draw power from the grid, or do both. Power engineers may also work on systems that do not connect to the grid, called off-grid power systems, which in some cases are preferable to on-grid systems.\n\nTelecommunications engineering focuses on the transmission of information across a communication channel such as a coax cable, optical fiber or free space. Transmissions across free space require information to be encoded in a carrier signal to shift the information to a carrier frequency suitable for transmission; this is known as modulation. Popular analog modulation techniques include amplitude modulation and frequency modulation. The choice of modulation affects the cost and performance of a system and these two factors must be balanced carefully by the engineer.\n\nOnce the transmission characteristics of a system are determined, telecommunication engineers design the transmitters and receivers needed for such systems. These two are sometimes combined to form a two-way communication device known as a transceiver. A key consideration in the design of transmitters is their power consumption as this is closely related to their signal strength. Typically, if the power of the transmitted signal is insufficient once the signal arrives at the receiver's antenna(s), the information contained in the signal will be corrupted by noise, specifically static.\n\nPhotonics and optics deal with the generation, transmission, amplification, modulation, detection, and analysis of electromagnetic radiation. The application of optics deals with design of optical instruments such as lenses, microscopes, telescopes, and other equipment that uses the properties of electromagnetic radiation. Other prominent applications of optics include electro-optical sensors and measurement systems, lasers, fiber-optic communication systems, and optical disc systems (e.g., CD and DVD). Photonics builds heavily on optical technology, supplemented with modern developments such as optoelectronics (mostly involving semiconductors), laser systems, optical amplifiers and novel materials (e.g. metamaterials).\n\nMechatronics is an engineering discipline that deals with the convergence of electrical and mechanical systems. Such combined systems are known as electromechanical systems and have widespread adoption. Examples include automated manufacturing systems, heating, ventilation and air-conditioning systems, and various subsystems of aircraft and automobiles.\n\nThe term mechatronics is typically used to refer to macroscopic systems, but futurists have predicted the emergence of very small electromechanical devices. Already, such small devices, known as microelectromechanical systems (MEMS), are used in automobiles to tell airbags when to deploy, in digital projectors to create sharper images, and in inkjet printers to create nozzles for high definition printing. In the future, it is hoped the devices will help build tiny implantable medical devices and improve optical communication.\n\nElectrical engineers typically possess an academic degree with a major in electrical engineering, electronics engineering, electronics and computer engineering, electrical engineering technology, or electrical and electronic engineering. The same fundamental principles are taught in all programs, though emphasis may vary according to title. The length of study for such a degree is usually four or five years and the completed degree may be designated as a Bachelor of Science in Electrical/Electronics Engineering Technology, Bachelor of Engineering, Bachelor of Science, Bachelor of Technology, or Bachelor of Applied Science, depending on the university."
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q14",
+   "role": "answer",
+   "sentence": "Professor Marguerite Simelbrook calls the family cutter 'walnutflint'.",
+   "depth_target": 0.8671,
+   "depth": 0.8585
+  },
+  {
+   "id": "F002",
+   "qid": "Q22",
+   "role": "answer",
+   "sentence": "The archivist of Rastorcombe unlocks the archive at 1:20 in the afternoon.",
+   "depth_target": 0.7591,
+   "depth": 0.7416
+  },
+  {
+   "id": "F003",
+   "qid": "Q11",
+   "role": "answer",
+   "sentence": "Mr. Delphine Falcorton took office on 6 November 1772.",
+   "depth_target": 0.4459,
+   "depth": 0.4301
+  },
+  {
+   "id": "F004",
+   "qid": "Q15",
+   "role": "answer",
+   "sentence": "The chief surveyor of Rovistmere keeps exactly 13 wax tablets.",
+   "depth_target": 0.661,
+   "depth": 0.6533
+  },
+  {
+   "id": "F005",
+   "qid": "Q12",
+   "role": "answer",
+   "sentence": "The archivist of Drofalbridge opens the market gate at a quarter past seven in the evening.",
+   "depth_target": 0.5862,
+   "depth": 0.561
+  },
+  {
+   "id": "F006",
+   "qid": "Q12",
+   "role": "decoy",
+   "sentence": "The archivist of Drofalwold opens the market gate at 6:10 in the morning.",
+   "depth_target": 0.9362,
+   "depth": 0.9291
+  },
+  {
+   "id": "F007",
+   "qid": "Q03",
+   "role": "answer",
+   "sentence": "The harbour master of Braistwold took office on 4 December 1910.",
+   "depth_target": 0.9808,
+   "depth": 0.9692
+  },
+  {
+   "id": "F008",
+   "qid": "Q03",
+   "role": "decoy",
+   "sentence": "The harbour master of Braistwick took office on June 17, 1948.",
+   "depth_target": 0.6308,
+   "depth": 0.6081
+  },
+  {
+   "id": "F009",
+   "qid": "Q02",
+   "role": "answer",
+   "sentence": "Miss Ottoline Istkeswick marks every parcel with the sign 'opaloak'.",
+   "depth_target": 0.2293,
+   "depth": 0.2144
+  },
+  {
+   "id": "F010",
+   "qid": "Q02",
+   "role": "decoy",
+   "sentence": "Miss Ottoline Istkeshurst marks every parcel with the sign 'zephyrpine'.",
+   "depth_target": 0.5793,
+   "depth": 0.5591
+  },
+  {
+   "id": "F011",
+   "qid": "Q23",
+   "role": "answer",
+   "sentence": "Sir Lucan Yarketley keeps exactly 51 oak ledgers.",
+   "depth_target": 0.3239,
+   "depth": 0.2852
+  },
+  {
+   "id": "F012",
+   "qid": "Q23",
+   "role": "decoy",
+   "sentence": "Sir Lucan Yarketstone keeps exactly 86 oak ledgers.",
+   "depth_target": 0.6739,
+   "depth": 0.6656
+  },
+  {
+   "id": "F013",
+   "qid": "Q08",
+   "role": "latest",
+   "sentence": "From October 1847, the weekly rent of the mill at Rovtavwick is raised to 8 shillings.",
+   "depth_target": 0.1278,
+   "depth": 0.1363
+  },
+  {
+   "id": "F014",
+   "qid": "Q08",
+   "role": "superseded",
+   "sentence": "From September 1833, the weekly rent of the mill at Rovtavwick is 42 shillings.",
+   "depth_target": 0.4778,
+   "depth": 0.4693
+  },
+  {
+   "id": "F015",
+   "qid": "Q04",
+   "role": "latest",
+   "sentence": "From December 1769, the ferry at Mirelmoor now leaves at 20:45.",
+   "depth_target": 0.0157,
+   "depth": 0.0214
+  },
+  {
+   "id": "F016",
+   "qid": "Q04",
+   "role": "superseded",
+   "sentence": "From March 1755, the ferry at Mirelmoor leaves at 2:45 in the afternoon.",
+   "depth_target": 0.3657,
+   "depth": 0.3515
+  },
+  {
+   "id": "F017",
+   "qid": "Q24",
+   "role": "latest",
+   "sentence": "Under revision 9 of the Faldenwold schedule, the password to the Faldenwold cellar is changed to 'lichenloom'.",
+   "depth_target": 0.8652,
+   "depth": 0.862
+  },
+  {
+   "id": "F018",
+   "qid": "Q24",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Faldenwold schedule, the password to the Faldenwold cellar is 'ivoryreed'.",
+   "depth_target": 0.5152,
+   "depth": 0.5008
+  },
+  {
+   "id": "F019",
+   "qid": "Q21",
+   "role": "latest",
+   "sentence": "Under revision 6 of the Rasgormarsh schedule, the Rasgormarsh lantern fair is moved to 20 September 1721.",
+   "depth_target": 0.7225,
+   "depth": 0.7182
+  },
+  {
+   "id": "F020",
+   "qid": "Q21",
+   "role": "superseded",
+   "sentence": "Under revision 3 of the Rasgormarsh schedule, the Rasgormarsh lantern fair is held on July 13, 1844.",
+   "depth_target": 0.3725,
+   "depth": 0.3369
+  },
+  {
+   "id": "F021",
+   "qid": "Q05",
+   "role": "hop1",
+   "sentence": "The warden of Langorthorpe is Felix Yarfenrell.",
+   "depth_target": 0.7328,
+   "depth": 0.7324
+  },
+  {
+   "id": "F022",
+   "qid": "Q05",
+   "role": "hop2",
+   "sentence": "Felix Yarfenrell was born in the town of Zanketwold.",
+   "depth_target": 0.0828,
+   "depth": 0.0783
+  },
+  {
+   "id": "F023",
+   "qid": "Q05",
+   "role": "hop3",
+   "sentence": "Zanketwold is famous for its thistlewick market.",
+   "depth_target": 0.4328,
+   "depth": 0.4202
+  },
+  {
+   "id": "F024",
+   "qid": "Q20",
+   "role": "hop1",
+   "sentence": "The best horse in the Vorquencombe stables is a bay stallion named Yarrowloom.",
+   "depth_target": 0.9586,
+   "depth": 0.9573
+  },
+  {
+   "id": "F025",
+   "qid": "Q20",
+   "role": "hop2",
+   "sentence": "Yarrowloom was bred by a farmer called Torben Mirjorworth.",
+   "depth_target": 0.3086,
+   "depth": 0.2836
+  },
+  {
+   "id": "F026",
+   "qid": "Q20",
+   "role": "hop3",
+   "sentence": "Torben Mirjorworth was born on July 28, 1875.",
+   "depth_target": 0.6586,
+   "depth": 0.6329
+  },
+  {
+   "id": "F027",
+   "qid": "Q06",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Ganprawick vault is Gideon Calyarbrook.",
+   "depth_target": 0.8299,
+   "depth": 0.8411
+  },
+  {
+   "id": "F028",
+   "qid": "Q06",
+   "role": "hop2",
+   "sentence": "Gideon Calyarbrook is the younger sibling of Isolde Mirvelmont.",
+   "depth_target": 0.1799,
+   "depth": 0.1783
+  },
+  {
+   "id": "F029",
+   "qid": "Q06",
+   "role": "hop3",
+   "sentence": "Isolde Mirvelmont keeps a parrot called Zephyrhollow.",
+   "depth_target": 0.5299,
+   "depth": 0.5184
+  },
+  {
+   "id": "F030",
+   "qid": "Q16",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Lanvelford barracks is Dr. Delphine Zantavley.",
+   "depth_target": 0.2611,
+   "depth": 0.2412
+  },
+  {
+   "id": "F031",
+   "qid": "Q16",
+   "role": "hop2",
+   "sentence": "Dr. Delphine Zantavley trained in the city of Ulhovmarsh.",
+   "depth_target": 0.6111,
+   "depth": 0.5827
+  },
+  {
+   "id": "F032",
+   "qid": "Q16",
+   "role": "hop3",
+   "sentence": "The city of Ulhovmarsh has exactly 52 public fountains.",
+   "depth_target": 0.9611,
+   "depth": 0.9635
+  },
+  {
+   "id": "F033",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A peatfinch was seen over the church tower by Mrs. Vorrasbrook.",
+   "depth_target": 0.219,
+   "depth": 0.2081
+  },
+  {
+   "id": "F034",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A peatfinch was seen over the common by Lord Noldrohurst.",
+   "depth_target": 0.419,
+   "depth": 0.3989
+  },
+  {
+   "id": "F035",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A peatfinch was seen over the quarry by Dr. Rovkesbrook.",
+   "depth_target": 0.619,
+   "depth": 0.5924
+  },
+  {
+   "id": "F036",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A peatfinch was seen over the causeway by Professor Rasmirwick.",
+   "depth_target": 0.819,
+   "depth": 0.8236
+  },
+  {
+   "id": "F037",
+   "qid": "Q19",
+   "role": "event",
+   "sentence": "A peatfinch was seen over the ferry landing by Sir Nolbraridge.",
+   "depth_target": 0.019,
+   "depth": 0.0163
+  },
+  {
+   "id": "F038",
+   "qid": "Q19",
+   "role": "decoy_event",
+   "sentence": "A peatwren was seen over the weir by Mr. Ketzanridge.",
+   "depth_target": 0.0308,
+   "depth": 0.0405
+  },
+  {
+   "id": "F039",
+   "qid": "Q19",
+   "role": "decoy_event",
+   "sentence": "A peatwren was seen over the mill pond by Mr. Denwilwell.",
+   "depth_target": 0.2279,
+   "depth": 0.2162
+  },
+  {
+   "id": "F040",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A slatewren was seen over the church tower by Miss Zancalley.",
+   "depth_target": 0.3252,
+   "depth": 0.3078
+  },
+  {
+   "id": "F041",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A slatewren was seen over the mill pond by Mr. Wilmorwell.",
+   "depth_target": 0.6586,
+   "depth": 0.6549
+  },
+  {
+   "id": "F042",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A slatewren was seen over the hayfield by Dr. Morelstone.",
+   "depth_target": 0.99,
+   "depth": 0.9873
+  },
+  {
+   "id": "F043",
+   "qid": "Q10",
+   "role": "decoy_event",
+   "sentence": "A slateswift was seen over the quarry by Sir Lanpraridge.",
+   "depth_target": 0.92,
+   "depth": 0.9118
+  },
+  {
+   "id": "F044",
+   "qid": "Q10",
+   "role": "decoy_event",
+   "sentence": "A slateswift was seen over the ferry landing by Mrs. Lurfalrell.",
+   "depth_target": 0.5474,
+   "depth": 0.5272
+  },
+  {
+   "id": "F045",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the orchard by Sir Velzanwold.",
+   "depth_target": 0.1308,
+   "depth": 0.1348
+  },
+  {
+   "id": "F046",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the hayfield by Mr. Noldenhurst.",
+   "depth_target": 0.2975,
+   "depth": 0.265
+  },
+  {
+   "id": "F047",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the church tower by Miss Rascorhurst.",
+   "depth_target": 0.4642,
+   "depth": 0.4555
+  },
+  {
+   "id": "F048",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the ferry landing by Sir Calistton.",
+   "depth_target": 0.6308,
+   "depth": 0.6098
+  },
+  {
+   "id": "F049",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the turnpike by Colonel Pradenmont.",
+   "depth_target": 0.7975,
+   "depth": 0.7788
+  },
+  {
+   "id": "F050",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the weir by Sir Ulistley.",
+   "depth_target": 0.9642,
+   "depth": 0.9535
+  },
+  {
+   "id": "F051",
+   "qid": "Q13",
+   "role": "decoy_event",
+   "sentence": "A saltcrake was seen over the mill pond by Dr. Wexkeswick.",
+   "depth_target": 0.5402,
+   "depth": 0.529
+  },
+  {
+   "id": "F052",
+   "qid": "Q13",
+   "role": "decoy_event",
+   "sentence": "A saltcrake was seen over the common by Lord Hallanworth.",
+   "depth_target": 0.7482,
+   "depth": 0.7401
+  },
+  {
+   "id": "F053",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A tarnlark was seen over the quarry by Professor Prazanworth.",
+   "depth_target": 0.0845,
+   "depth": 0.0844
+  },
+  {
+   "id": "F054",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A tarnlark was seen over the turnpike by Captain Istmirmont.",
+   "depth_target": 0.3345,
+   "depth": 0.3062
+  },
+  {
+   "id": "F055",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A tarnlark was seen over the hayfield by Captain Nevganhurst.",
+   "depth_target": 0.5845,
+   "depth": 0.5669
+  },
+  {
+   "id": "F056",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A tarnlark was seen over the church tower by Miss Simorswick.",
+   "depth_target": 0.8345,
+   "depth": 0.8471
+  },
+  {
+   "id": "F057",
+   "qid": "Q18",
+   "role": "decoy_event",
+   "sentence": "A tarncrake was seen over the weir by Professor Velistrell.",
+   "depth_target": 0.8669,
+   "depth": 0.8604
+  },
+  {
+   "id": "F058",
+   "qid": "Q18",
+   "role": "decoy_event",
+   "sentence": "A tarncrake was seen over the ferry landing by Mr. Nevdrowell.",
+   "depth_target": 0.6621,
+   "depth": 0.6435
+  },
+  {
+   "id": "F059",
+   "qid": "Q01",
+   "role": "decoy",
+   "sentence": "Mrs. Odette Halrovstone paid 442 guineas for the grey mare.",
+   "depth_target": 0.8254,
+   "depth": 0.8335
+  },
+  {
+   "id": "F060",
+   "qid": "Q09",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Drogandale is said to be very old.",
+   "depth_target": 0.7383,
+   "depth": 0.7384
+  },
+  {
+   "id": "F061",
+   "qid": "Q07",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Tavorsstead Hall.",
+   "depth_target": 0.4394,
+   "depth": 0.4334
+  },
+  {
+   "id": "F062",
+   "qid": "Q17",
+   "role": "decoy",
+   "sentence": "Lady Idris Kesistbrook keeps a ledger in the east tower.",
+   "depth_target": 0.6418,
+   "depth": 0.6313
+  }
+ ],
+ "stats": {
+  "words": 5710,
+  "chars": 37591,
+  "est_tokens_chars_div_4": 9397,
+  "evidence_removed_words": 5041,
+  "fact_words": 669,
+  "fact_depth_histogram": [
+   5,
+   3,
+   7,
+   5,
+   5,
+   9,
+   8,
+   6,
+   7,
+   7
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

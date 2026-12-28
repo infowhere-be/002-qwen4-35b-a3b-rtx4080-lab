@@ -77,6 +77,7 @@ Server side (`remote/bench.sh`, exported in the server's environment if you want
 |---|---|
 | `qwen4-lab.sh` | The one entry point (also `fetch`) |
 | `qwen4-lab-stop.sh` | Stops only the lab's own processes and containers |
+| `tier1.json`, `remote/tier1*.py`, `remote/tier1.sh`, `tier1_report.py` | Tier 1 battery (see the Tier 1 section) |
 | `lib.sh` | Shared settings, colours, time helpers (sourced) |
 | `summarize.py` | Builds `SUMMARY.md` from a run folder (works on any run, old ones included) |
 | `tools/build_page_data.py` | Injects a hard-suite run into the study HTML page (optional, see below) |
@@ -116,6 +117,97 @@ Every benchmark request is recorded with `requested_ctx`, `num_ctx_used`, `expec
 
 `summarize.py` shows the status, not a 0, for `TRUNCATED` and `NA_CONTEXT` cells, and prints the v2 and v1 scores side by side. Old runs without status are classified from their stored numbers.
 
+## Pilot (offloaded MoE against GPU-resident models)
+
+A short, deadline-bounded run that looks for the conditions where an offloaded MoE (Qwen4-35B-A3B, experts in RAM with a GPU cache) loses against models that live entirely on the GPU. It does not replace the lab above; it decides which parts of a bigger battery are worth running. Language: instructions, labels and input text are English.
+
+```bash
+export QWEN4_HOST=user@your-gpu-server
+START_AT=now DEADLINE=06:00 ./qwen4-lab.sh pilot            # pushes scripts, pilot.json and corpus/, starts detached on the server
+PILOT_STAGES="P0 P1" PILOT_MAX_MIN=30 START_AT=now ./qwen4-lab.sh pilot      # a subset, with its own limit
+./qwen4-lab.sh pilot-fetch                                   # copies the run and writes PILOT_REPORT.md
+./qwen4-lab-stop.sh                                          # stops it (same label/process-group rules as the lab)
+```
+
+Files: `remote/pilot.py` (harness, stdlib), `remote/pilot.sh` (server entry: `flock` on the lab lock, own container `qwen4-srv-pilot-<run id>`, cleanup), `pilot.json` (models, flags, stage parameters, thresholds), `pilot_report.py` (decisions), tests in `tests/test_pilot*.py` (mocked llama-server, mocked `nvidia-smi`, no GPU). The corpus documents come from `corpus/out/<doc_id>.json` and the scorer from `corpus/score.py`; without them P5 and P2 are recorded as `NOT_RUN`.
+
+| Stage | What | Requests | Decision (PILOT_REPORT.md) |
+|---|---|---:|---|
+| P0 | per model: load, one request, placement (VRAM per process, `-ngl`, layers offloaded, MoE cache size from the log), evaluated tokens == expected, no truncation; Qwen3-32B: bisect the largest `-ngl` that loads at the needed context | 5 | PASS / FAIL gate |
+| P1 | concurrency 1/2/4 (`-np` = concurrency) x 2 waves, 2K input, fixed 512 output; TTFT, inter-token latency, aggregate tok/s | 70 | a resident model >= 1.15x Qwen4's aggregate tok/s in both waves, or R4/R1 <= 0.75 |
+| P4 | prompts of 128 and 512 tokens, 32 output, 2 reps; TTFT and wall time | 20 | resident >= 1.15x faster on TTFT or wall in both reps |
+| P3 | Qwen4 only: 2 cache sizes (fitted, half) x `--load-mode` mmap/none x homogeneous/diverse long output x 2 reps; decode tok/s, PCIe rx | 16 | >= 15 % decode change, same direction in both reps |
+| P5 | 5 models x 4 new ~8K documents, JSON answers scored by `corpus/score.py` | 20 | >= 5 points paired difference, or a model that fails systematically |
+| P2 | Qwen4, gpt-oss-20b, Qwen3-14B x input (homogeneous A / diverse D) x output (one topic / alternating) x 2 seeds, ~8K in, 1,536 out | 24 | >= 10 % difference in both seeds, same direction |
+
+Priority order when time runs out: P0, P1, P4, P3, P5, P2. The run has a hard total limit (`PILOT_MAX_MIN`, default 120, and `DEADLINE`); past it every unfinished cell is written as `NOT_RUN` (reason `DEADLINE`, `GPU_BUSY`, `LOAD_FAILED`, `MODEL_MISSING`, `FLAG_UNSUPPORTED:<flag>`, `NO_CORPUS_DOC`, ...) and the report says `INSUFFICIENT DATA` for what it cannot judge.
+
+Protocol of every timed request: a unique nonce on the first line and `cache_prompt=false` (no prefix reuse); the first request of a fresh server is a separate `cold` row; then conditioning requests (prefill-only) until two consecutive prefill rates differ by at most 5 % (at least 2, at most 5, else the cell is flagged `UNSTABLE`); an NVML free-GPU gate (fail-closed, `gpu_inventory.sh`) before every model load and an inventory logged before and after every request; telemetry at 1 s (`nvidia-smi` power, utilisation, memory, clocks, temperature; `dmon` PCIe rx/tx; `vmstat`) with a window per request. GPU energy is the integral of `power.draw` over the window and is **GPU-only**, reported as joules per 1,000 generated tokens and per correct answer (P5). Same sampling for all models (temperature 0.7, top_p 0.8, top_k 20, seed 42). Reasoning models (gpt-oss-20b): hidden tokens before the final-channel marker are counted separately (`hidden_tokens`, `visible_tokens`) and stay charged to the wall time.
+
+Output on the server: `~/qwen4-bench/runs/pilot-<run id>/` with `pilot.jsonl` (one line per request, wave, probe or verdict), `manifest.json` (config, image, llama.cpp commit, GPU), `commands.txt` (every `docker run`), `server-*.log`, `telemetry-*`, `gpu-inventory.log`, `state.json` (fitted cache size, `-ngl`, residency, reused by later partial runs through `PILOT_STATE`). Only flags listed in `results/runs/20261227T171811Z/flags.txt` (build b13729) are used; a test checks `pilot.json` against that file.
+
+## Tier 1 (the crossover map, resumable over several nights on a shared server)
+
+The pilot found where the offloaded MoE (Qwen4) loses (many simultaneous requests, very short requests, half the cache) and where it wins (accuracy on new 8K texts, offload against dense offload). Tier 1 measures those findings properly and draws the **map of inversions**: for every condition (input, output, concurrency, cache) which model wins on throughput, time to first token, wall time, accuracy and joules per correct answer. Instructions, labels and input text are English. GPU only: every run is on the server, never on the machine that starts it.
+
+```bash
+export QWEN4_HOST=user@your-gpu-server
+START_AT=01:00 DEADLINE=05:30 ./qwen4-lab.sh tier1       # ONE night; shows the estimate, then runs detached on the server
+START_AT=01:00 DEADLINE=05:30 ./qwen4-lab.sh tier1       # the next night: finished cells are skipped, the same command resumes
+TIER1_STAGES="T1B T1C" ./qwen4-lab.sh tier1              # a subset of stages
+./qwen4-lab.sh tier1-fetch                               # copies every night of the battery, writes TIER1_REPORT.md
+./qwen4-lab-stop.sh                                      # stops the night in progress (label and process group, as always)
+python3 corpus/gen.py tier1                              # regenerates the 90 Tier 1 documents in corpus/out/ (already generated)
+```
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `START_AT`, `DEADLINE`, `LAB_TZ` | 03:00, 07:30, local | Start and hard end of the night (wall clock in `LAB_TZ`) |
+| `TIER1_MAX_MIN` | `270` | Second hard limit: minutes after the start (a 4.5 h window) |
+| `TIER1_STAGES` | `T1B T1C T1E T1D T1A` | Stages and their priority order |
+| `BATTERY_ID` | `tier1` | Names the battery; its state is `~/qwen4-bench/battery/<id>/state.json`; a new id starts a new battery |
+| `MEM_CAP` | auto | Container RAM limit, as for the lab |
+
+### Stages (`tier1.json`)
+
+| Stage | What | Cells | Requests | Est. GPU time |
+|---|---|---:|---:|---:|
+| T1B | Short requests: 5 models x input 128/512/2K/8K x output 32/256 x 5 reps | 200 | 200 | 38 min |
+| T1C | Concurrency 1/2/4/8 (`-np` = concurrency) x homogeneous (same scenario) or mixed (scenarios A-E) x 5 waves; 2K in, 512 out | 200 | 750 | 143 min |
+| T1E | Same-model ablation: gpt-oss-20b fully resident against the same weights with experts forced to the CPU (`-cmoe --moe-cache-fit`) x 2 workloads x 5 reps | 20 | 20 | 6 min |
+| T1D | MoE cache capacity (fitted, 75, 50, 25 %) x load mode (mmap/none) x 2 workloads (1,536 output) x 5 reps, for qwen4-iq4 and qwen3-30b-a3b | 160 | 160 | 55 min |
+| T1A | Accuracy: 9 models x scenarios A-E x 8K/16K/32K x 6 seeds (1001-1006), 24 questions each (original plan; as run on 28 Dec: 6 models x A, B, E, see Part 2 data) | 810 | 810 | 391 min |
+| **Total** | | **1,390** | **1,940** | **633 min = 10.5 GPU-h** |
+
+The models: qwen4-iq4, qwen4-q3 (same flags), qwen3-30b-a3b (`-cmoe --moe-cache-fit`, thinking off), gpt-oss-20b, qwen3-14b-q4, qwen3-14b-q8 (its blob is found through the Ollama manifest `library/qwen3/14b-q8_0` at run time; if the manifest or blob is missing the cells are `MODEL_MISSING`), gemma4 (reasoning off), llama3.1-8b, qwen3-32b-q4. T1B, T1C and the offload models use the five pilot models. The design notes say eight accuracy models but list nine; all nine are in the plan.
+
+**How long it takes.** The estimate is computed by `remote/tier1_plan.py` from the pilot's measured durations (model load, prefill and decode rate, wave time, 5-model measured; the other four are extrapolated and marked as such in `tier1.json`), plus a cold request and 2 to 5 conditioning requests per input length, one `-ngl` search per context for the dense offload models, and one extra load per MoE to read its fitted cache size. Packing whole blocks first-fit into night windows of 270 min with a x1.15 allowance for yielding and reloads gives **4 nights**. Largest blocks: concurrency for qwen3-32b (102 min), each accuracy block of two seeds (126-138 min). The two soft spots are qwen3-32b (its accuracy cells alone are ~150 min, and at 16K and 32K fewer layers fit, so it gets slower with context) and the extrapolated models: if they slow down, expect 12-14 GPU-hours and 5 nights. Every night's wrapper run prints the remaining estimate (it subtracts what the battery already finished). Concurrency uses 5 waves; if its estimate exceeds `budget_min` (240) the plan uses 3 and stores that choice in the battery state.
+
+### Rules for a shared server (all in code, all tested without a GPU)
+
+- **Resumable.** `state.json` records every finished cell (`done[cell_id]`), the random seed of the order, the waves chosen, the `-ngl` found per model and context, each model's maximum context, token counts, the fitted cache sizes and the measured residency. A new night loads it and skips what is done. Every row of `tier1.jsonl` has `run_id`, `night`, `battery`, `cell_id` and `attempt`. Only the rows of an attempt that ended in a `cell_done` row are data; a yielded, cut or failed attempt is not (the report applies this rule). `ERROR`, `TIMEOUT`, `LOAD_FAILED` and `NO_NGL_LOADS` become final only after 2 attempts; `MODEL_MISSING`, `YIELDED`, `DEADLINE` and `NO_CORPUS_DOC` never do (the next night tries again).
+- **Whole blocks.** The plan is a list of blocks (accuracy: two seeds across all models and sizes; the other stages: one model's share). The order of blocks, models, sizes and cells inside a block is shuffled with `order_seed` (recorded in the state). A night starts a block only when its estimate fits the time left; otherwise it takes the next block that fits, so nights end on block boundaries. A block longer than a night would run until the deadline and resume the next night (no block is that long in the current plan).
+- **Yield.** Before every request and every 30 s during a cell, NVML is asked for a foreign compute process (fail-closed) and Ollama `/api/ps` for a loaded model. If either shows up, the cell is recorded `YIELDED` (not a failure), **our** container is removed, and the harness polls every 60 s until the GPU is free, up to the deadline; then the same cell starts again from zero. A load that fails while someone else holds the VRAM is never recorded as a data point (so it cannot poison the `-ngl` search). It never unloads or stops anything it did not start.
+- **Deadline and stop.** `DEADLINE` (wall clock in `LAB_TZ`) and `TIER1_MAX_MIN`; on `SIGTERM` or the deadline the night closes with a `night_end` row. One container at a time (`qwen4-srv-tier1-<run id>`, label `qwen4.run=tier1-<run id>`), the same `flock` as the lab, stop by run id.
+- **Pilot protocol kept.** A unique nonce first line and `cache_prompt=false` on every timed request; a separate cold request and conditioning (>= 2, <= 5, within 5 %) per server and input length for the timing stages; the NVML gate before every load; telemetry at 1 s; GPU-only energy.
+
+### Context, output budgets and statuses
+
+- **Sizes.** The generated documents are about 9K, 18K and 36K tokens (nominal 8K, 16K, 32K); the allocation is `prompt + output + 512` rounded up to 2,048 and clamped to the model's trained maximum. Each model's trained maximum is read at load; a model whose maximum is below the ~37K tokens of a 32K document gets `NA_CONTEXT` for those cells (which models that touches is known only after their first load).
+- **N/A.** After a load the harness reads `n_ctx_train` from `/v1/models` (then `/props`). If `prompt + output budget` exceeds it, the cell is `NA_CONTEXT` with `need_tokens` and `max_ctx` in its row; the token count and the maximum are kept in the state so later cells skip the load. A prompt that does not fit the allocation is `CTX_OVERFLOW`. Nothing is truncated silently (`TRUNCATED` is still checked against the evaluated prompt tokens).
+- **Output budget.** 1,024 tokens for the non-reasoning models (the answers need about 260); gpt-oss-20b gets 8,192 with reasoning effort low, its hidden tokens counted by the final-channel marker, kept in `hidden_tokens` and `visible_tokens`, charged to the wall time, and reported apart; an answer that exhausts the budget has `output_limit_hit` and is `INVALID_FORMAT`.
+- **Dense offload.** For qwen3-32b-q4 and qwen3-14b-q8 (15.7 GB, does not fit with a context) `-ngl` is searched per context size: the largest value that loads, bisecting from the value found at the next smaller context (a larger context never fits more layers). Results are kept in the state; none that loads gives `NO_NGL_LOADS`.
+- **Residency.** Measured, never assumed: the log line `offloaded n/n layers`, else own VRAM >= 90 % of the model file; recorded in a `placement` row at every load.
+
+### Report (`tier1-fetch` writes `TIER1_REPORT.md`)
+
+- **Accuracy table:** per model and size, mean over seeds of the per-seed mean, with the number of scored cells and of `NA_CONTEXT`.
+- **Paired differences** against qwen4-iq4 (percentage points, per size and overall): for each seed the mean of (model minus reference) over the cells both have, then a **bootstrap 95 % CI that resamples the seeds** (10,000 resamples). The seed is the cluster, so more cells per seed do not narrow the interval. The six per-seed differences are printed, and an interval that includes 0 is labelled `inconclusive`. Six seeds are exploratory; a headline claim needs six more independent seeds (`seed_blocks` is extended and the same command resumes), and a comparison still uncertain after twelve is reported as inconclusive.
+- **Crossover map**, one table per stage: for each condition the winner on throughput, TTFT, wall time, accuracy and energy (J per correct answer for T1A, J per 1,000 tokens elsewhere), with its advantage over the reference in bold when the winner is not the offloaded MoE (the ablation table uses gpt-oss-20b resident as the reference).
+- Statuses per stage and model, cells planned/finished/pending, hidden-token summary for gpt-oss-20b, and a table of nights (end reason, cells done, pending, yields, request minutes).
+
+Files: `tier1.json` (models, stages, `perf` for the estimate), `remote/tier1.py` (harness: battery state, yield, blocks, cells), `remote/tier1_plan.py` (plan, order, estimate; `python3 remote/tier1_plan.py estimate --config tier1.json --corpus corpus/out`), `remote/tier1.sh` (server entry: lock, container cleanup), `tier1_report.py`, `corpus/gen.py tier1` (documents), tests in `tests/test_tier1*.py`.
+
 ## Results
 
 On the server: `~/qwen4-bench/runs/<UTC timestamp>/` (the newest is named in `~/qwen4-bench/runs/LAST`). After `fetch`: `~/qwen4-bench-logs/runs/<timestamp>/`, with `SUMMARY.md` (the summary; runs fetched earlier have `RESUMO.md`, and `summarize.py` reads those folders too) and the raw data:
@@ -150,3 +242,21 @@ An independent audit of the 27/12 runs led to these changes. No historical file 
 | Raw data and page generator not published | `results/runs/`, manifest, checksums, `tools/build_page_data.py` |
 
 **v1 to v2 score changes.** Of the 126 scored attempts in the two hard runs, v2 changes exactly one question: Mistral-small 22B at 8K answered U2 as "November 2" in all three repetitions of each run, which v1 rejected. Its median goes from 18 to 19 of 24 in the published run (and from 19 to 20 in the first hard run). Qwen4 B and D score 24 of 24 on all three repetitions at 16K and 32K under both scorers. Two further observations: the Mistral 16K and 32K cells and the Phi-4 32K cell are not 0 but `TRUNCATED` and `NA_CONTEXT` (their prompts were cut or exceeded the model's context), and llama3.1 at 16K omitted five keys, so its status is `INVALID_FORMAT` (its score does not change).
+
+## Part 2 data (28 Dec 2026)
+
+The rows behind Part 2 of the study page are in `data/part2/`: `runs/*/tier1.jsonl` (one row per request: model, stage, cell,
+status, timings, tokens, GPU power, PCIe, and for the accuracy stage the per-question result), `runs/*/answers/` (each
+model's raw answer per document), `TIER1_REPORT.md` and the battery `state.json`. `python3 tools/part2_tables.py` rebuilds
+the tables shown on the page (accuracy with and without invalid-format answers, accuracy per question type, per-model
+medians on long texts, the same-model expert-offload ablation).
+
+The result is exploratory: 6 seeds per comparison (the protocol asks 12 for a headline claim), scenarios A and B only
+(C and D were not run, E exceeded the configured context), GPU-only energy.
+
+### Corpus licence
+
+`corpus/gen.py` builds the test documents from English Wikipedia articles (`corpus/sources/`, list and authors in
+`corpus/ATTRIBUTION.md`) with invented facts planted in them. The source texts and the generated documents in
+`corpus/out/` are licensed **CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/), not MIT; the code of this
+repository stays MIT.

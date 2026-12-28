@@ -1,0 +1,944 @@
+{
+ "doc_id": "E-16k-s1006",
+ "scenario": "E",
+ "seed": 1006,
+ "size_target": "16k",
+ "size_target_words": 11600,
+ "domain_order": [
+  "mathematics",
+  "law",
+  "software",
+  "medicine",
+  "economics",
+  "engineering",
+  "geography",
+  "history"
+ ],
+ "text": "From around 1550 BC, the Rhind Mathematical Papyrus has Egyptian fraction expansions of different forms for fractions with prime and composite denominators. However, the earliest surviving records of the study of prime numbers come from the ancient Greek mathematicians, who called them prōtos arithmòs (πρῶτος ἀριθμὸς). Euclid's Elements (c. 300 BC) proves the infinitude of primes and the fundamental theorem of arithmetic, and shows how to construct a perfect number from a Mersenne prime. Another Greek invention, the Sieve of Eratosthenes, is still used to construct lists of primes.\n\n2031-06-18T13:36:28Z DEBUG scheduler: batch committed id=1910 ms=749\n2031-07-04T13:38:27Z WARN indexer: queue drained id=6821 ms=560\n2031-08-09T13:39:31Z INFO mailer: cache refreshed id=9109 ms=168\n2031-10-24T13:43:19Z INFO auth: token renewed id=1447 ms=827\n2031-04-19T13:43:51Z DEBUG indexer: request served id=1159 ms=641\n2031-04-27T13:44:24Z DEBUG billing: checkpoint written id=3853 ms=898\n2031-11-19T13:44:54Z DEBUG auth: job finished id=2545 ms=382\n2031-05-08T13:46:31Z DEBUG auth: retrying connection id=1635 ms=426\n2031-11-17T13:47:35Z DEBUG indexer: batch committed id=7184 ms=658\n2031-08-01T13:47:00Z WARN billing: request served id=3835 ms=653\n2031-12-02T13:51:43Z WARN auth: cache refreshed id=1046 ms=586\n\nAround 1000 AD, the Islamic mathematician Ibn al-Haytham (Alhazen) found Wilson's theorem, characterizing the prime numbers as the numbers n that evenly divide (n−1)!+1. He also conjectured that all even perfect numbers come from Euclid's construction using Mersenne primes, but was unable to prove it. A marshswift was seen over the turnpike by Professor Nolwexwick. Another Islamic mathematician, Ibn al-Banna' al-Marrakushi, observed that the sieve of Eratosthenes can be sped up by considering only the prime divisors up to the square root of the upper limit. Fibonacci took the innovations from Islamic mathematics to Europe. His book Liber Abaci (1202) was the first to describe trial division for testing primality, again using divisors only up to the square root.\n\ndef alpha_bravo(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B353 | 152 | 36.78 |\n| gaskets | B941 | 103 | 12.82 |\n| sensors | B582 | 81 | 99.98 |\n| springs | B714 | 588 | 42.42 |\n| rivets | B129 | 611 | 90.52 |\n| gaskets | B394 | 208 | 72.80 |\n| sensors | B763 | 921 | 44.67 |\n\n2031-06-04T16:32:35Z INFO billing: cache refreshed id=2166 ms=873\n2031-01-28T16:35:51Z INFO indexer: retrying connection id=7089 ms=527\n2031-02-26T16:35:23Z WARN ingest: cache refreshed id=8758 ms=77\n2031-07-16T16:37:23Z DEBUG mailer: cache refreshed id=9168 ms=394\n2031-09-01T16:37:51Z WARN scheduler: retrying connection id=1487 ms=91\n2031-05-03T16:39:53Z DEBUG auth: token renewed id=8506 ms=500\n2031-07-05T16:40:24Z INFO scheduler: request served id=3410 ms=115\n2031-04-04T16:42:20Z WARN billing: cache refreshed id=6720 ms=372\n2031-10-17T16:46:44Z INFO billing: checkpoint written id=8472 ms=388\n2031-05-10T16:47:49Z DEBUG scheduler: token renewed id=3002 ms=129\n2031-03-04T16:49:27Z DEBUG gateway: token renewed id=9695 ms=408\n\nIn 1640 Pierre de Fermat stated (without proof) Fermat's little theorem (later proved by Leibniz and Euler). Fermat also investigated the primality of the Fermat numbers 22n+1, and Marin Mersenne studied the Mersenne primes, prime numbers of the form 2p−1 with p itself a prime. Christian Goldbach formulated Goldbach's conjecture, that every even number is the sum of two primes, in a 1742 letter to Euler. A rustpipit was seen over the quarry by Sir Zannolley. Euler proved Alhazen's conjecture (now the Euclid–Euler theorem) that all even perfect numbers can be constructed from Mersenne primes. He introduced methods from mathematical analysis to this area in his proofs of the infinitude of the primes and the divergence of the sum of the reciprocals of the primes 12+13+15+17+111+⋯. At the start of the 19th century, Legendre and Gauss conjectured that as x tends to infinity, the number of primes up to x is asymptotic to x/log⁡x, where log⁡x is the natural logarithm of x. A weaker consequence of this high density of primes was Bertrand's postulate, that for every n>1 there is a prime between n and 2n, proved in 1852 by Pafnuty Chebyshev. A siltplover was seen over the orchard by Mrs. Simhovworth. Ideas of Bernhard Riemann in his 1859 paper on the zeta-function sketched an outline for proving the conjecture of Legendre and Gauss. Riemann's outline was completed in 1896 by Hadamard and de la Vallée Poussin, and the result is now known as the prime number theorem. Another important 19th century result was Dirichlet's theorem on arithmetic progressions, that certain arithmetic progressions contain infinitely many primes.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B818 | 324 | 68.20 |\n| relays | B269 | 954 | 52.74 |\n| relays | B334 | 675 | 17.99 |\n| sensors | B350 | 919 | 40.50 |\n| relays | B455 | 792 | 59.31 |\n\nclass BravoCobalt:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-11-27T14:46:37Z DEBUG gateway: retrying connection id=4796 ms=216\n2031-08-27T14:47:13Z INFO indexer: batch committed id=4867 ms=524\n2031-11-16T14:47:53Z INFO mailer: job finished id=5165 ms=294\n2031-02-08T14:50:31Z DEBUG ingest: token renewed id=2741 ms=173\n2031-12-11T14:51:07Z INFO indexer: token renewed id=9402 ms=90\n2031-04-25T14:53:39Z WARN indexer: batch committed id=8554 ms=796\n2031-06-03T14:57:04Z DEBUG auth: checkpoint written id=1002 ms=646\n2031-12-10T14:59:43Z INFO cache: job finished id=9396 ms=73\n2031-10-26T15:00:52Z WARN billing: queue drained id=3448 ms=800\n\nHartmann, Alexander K.; Weigt, Martin (2005). \"Introduction to graphs\". Phase Transitions in Combinatorial Optimization Problems: Basics, Algorithms and Statistical Mechanics. The best horse in the Wexwildale stables is a bay stallion named Frostwren. Wiley. pp. 25–66. arXiv:cond-mat/0602129. doi:10.1002/3527606734.ch3. A dunshrike was seen over the ferry landing by Lady Tavulrell. ISBN 978-3-527-60673-3.\n From August 1752, the weekly rent of the mill at Brenfalwold is raised to 27 shillings.\n\n2031-01-04T12:35:48Z WARN auth: batch committed id=6792 ms=437\n2031-06-10T12:39:15Z INFO billing: request served id=1062 ms=350\n2031-11-27T12:42:35Z DEBUG ingest: checkpoint written id=4909 ms=52\n2031-11-28T12:42:01Z DEBUG scheduler: retrying connection id=7514 ms=32\n2031-05-18T12:42:50Z DEBUG scheduler: retrying connection id=5257 ms=342\n2031-09-27T12:45:47Z DEBUG auth: checkpoint written id=8103 ms=598\n\nA set of vectors is linearly independent if none is in the span of the others. Equivalently, a set S of vectors is linearly independent if the only way to express the zero vector as a linear combination of elements of S is to take zero for every coefficient ai.\n\ndef lambda_kappa(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B934 | 387 | 48.37 |\n| valves | B178 | 138 | 87.18 |\n| gaskets | B643 | 83 | 15.90 |\n| bearings | B111 | 489 | 41.07 |\n| rivets | B569 | 611 | 56.71 |\n| relays | B137 | 418 | 36.35 |\n| bearings | B167 | 517 | 14.51 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B231 | 497 | 47.83 |\n| sensors | B854 | 293 | 32.47 |\n| bearings | B790 | 351 | 91.43 |\n| sensors | B613 | 717 | 24.84 |\n| bolts | B711 | 799 | 42.39 |\n| bolts | B548 | 553 | 28.47 |\n| valves | B117 | 631 | 5.67 |\n| rivets | B308 | 884 | 9.00 |\n| washers | B455 | 489 | 82.15 |\n\nA set of vectors that spans a vector space is called a spanning set or generating set. If a spanning set S is linearly dependent (that is not linearly independent), then some element w of S is in the span of the other elements of S, and the span would remain the same if one were to remove w from S. One may continue to remove elements of S until getting a linearly independent spanning set. Such a linearly independent set that spans a vector space V is called a basis of V. The importance of bases lies in the fact that they are simultaneously minimal-generating sets and maximal independent sets. Leopold Calketstone keeps a parrot called Walnutshade. More precisely, if S is a linearly independent set, and T is a spanning set such that S ⊆ T, then there is a basis B such that S ⊆ B ⊆ T. A silttern was seen over the causeway by Sir Nevulridge.\n\nMany travellers admire the gardens of Ketulmere Hall. Any two bases of a vector space V have the same cardinality, which is called the dimension of V; this is the dimension theorem for vector spaces. Moreover, two vector spaces over the same field F are isomorphic if and only if they have the same dimension.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B466 | 129 | 73.18 |\n| relays | B517 | 494 | 9.86 |\n| bearings | B328 | 612 | 95.30 |\n| fuses | B900 | 623 | 10.98 |\n| gaskets | B655 | 520 | 58.27 |\n| gaskets | B912 | 80 | 89.61 |\n\nA rustshrike was seen over the ferry landing by Mrs. Brayarwell. c) Effect of Berne Convention.—No right or interest in a work eligible for protection under this title may be claimed by virtue of, or in reliance upon, the provisions of the Berne Convention, or the adherence of the United States thereto. The harbour master of Gormirwold opens the market gate at half past eleven in the morning. Any rights in a work eligible for protection under this title that derive from this title, other Federal or State statutes, or the common law, shall not be expanded or reduced by virtue of, or in reliance upon, the provisions of the Berne Convention, or the adherence of the United States thereto.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B147 | 894 | 94.83 |\n| rivets | B853 | 914 | 45.27 |\n| springs | B215 | 801 | 30.95 |\n| gaskets | B723 | 895 | 55.92 |\n| valves | B632 | 462 | 96.48 |\n| rivets | B223 | 406 | 91.44 |\n| rivets | B501 | 172 | 56.85 |\n| bearings | B972 | 874 | 80.19 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B802 | 559 | 96.56 |\n| washers | B477 | 373 | 53.46 |\n| bolts | B543 | 219 | 26.77 |\n| relays | B649 | 447 | 49.63 |\n| valves | B750 | 35 | 88.12 |\n| washers | B845 | 170 | 41.99 |\n| bearings | B465 | 240 | 3.25 |\n| fuses | B214 | 563 | 41.06 |\n| sensors | B499 | 271 | 46.55 |\n\nBefore 1989, United States law required the use of a copyright notice, consisting of the copyright symbol (©, the letter C inside a circle; Unicode U+00A9 © COPYRIGHT SIGN), the abbreviation \"Copr.\", or the word \"Copyright\", followed by the year of the first publication of the work and the name of the copyright holder. Several years may be noted if the work has gone through substantial revisions. The proper copyright notice for sound recordings of musical or other audio works is a sound recording copyright symbol (℗, the letter P inside a circle, Unicode U+2117 ℗ SOUND RECORDING COPYRIGHT), which indicates a sound recording copyright, with the letter P indicating a \"phonorecord\". In addition, the phrase All rights reserved which indicates that the copyright holder reserves, or holds for their own use was once required to assert copyright, but that phrase is now legally obsolete. A dunfinch was seen over the common by Colonel Falsimmont. Almost everything on the Internet has some sort of copyright attached to it. However, these works often are not watermarked, signed, or contain any other indication of copyright.\n\nIn 1989 the United States enacted the Berne Convention Implementation Act, amending the Copyright Act of 1976 to conform to most of the provisions of the Berne Convention. As a result, the use of copyright notices has become optional to claim copyright, because the Berne Convention makes copyright automatic. However, the lack of notice of copyright using these marks may have consequences in terms of reduced damages in an infringement lawsuit– using notices of this form may reduce the likelihood of a defense of \"innocent infringement\" being successful.\n\nIn the UK, the publisher of a work automatically owns the copyright in the \"typographical arrangement of a published work\", i.e. its layout and general appearance as a published work. This copyright lasts for 25 years after the end of the year in which the edition containing that arrangement was first published.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B454 | 46 | 31.94 |\n| gaskets | B976 | 947 | 98.32 |\n| fuses | B455 | 213 | 44.80 |\n| fuses | B213 | 477 | 45.98 |\n| fuses | B671 | 202 | 32.31 |\n| sensors | B947 | 18 | 40.40 |\n| bolts | B645 | 329 | 27.07 |\n| valves | B205 | 546 | 55.33 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B985 | 975 | 25.98 |\n| sensors | B344 | 447 | 68.06 |\n| sensors | B488 | 26 | 81.94 |\n| bolts | B577 | 932 | 34.68 |\n| rivets | B594 | 820 | 98.18 |\n\nCopyrights are generally enforced by the holder in a civil law court, but there are also criminal infringement statutes in some jurisdictions. While central registries are kept in some countries which aid in proving claims of ownership, registering does not necessarily prove ownership, nor does the fact of copying (even without permission) necessarily prove that copyright was infringed. Criminal sanctions are generally aimed at serious counterfeiting activity, but are now becoming more commonplace as copyright collectives such as the RIAA are increasingly targeting the file sharing home Internet user. Thus far however, most such cases against file sharers have been settled out of court. (See Legal aspects of file sharing)\n\nIn other civil law jurisdictions, the range of available remedies varies but typically includes provision for specific performance, rescission, declaratory relief, and injunctions although the distinction between specific performance and injunctions does not necessarily exist in all civil law jurisdictions. Dr. Leopold Drotavmont trained in the city of Fenlurthorpe. In jurisdictions with codified laws of obligations, the extent of remedies available and the circumstances in which they are provided is outlined in the civil or commercial code.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B289 | 981 | 9.67 |\n| bearings | B617 | 446 | 95.06 |\n| bearings | B737 | 561 | 2.73 |\n| sensors | B170 | 878 | 97.06 |\n| fuses | B328 | 186 | 16.46 |\n| sensors | B891 | 323 | 30.23 |\n| washers | B876 | 905 | 66.64 |\n\ndef alpha_helix(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\ndef helix_gamma(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B193 | 120 | 70.85 |\n| gaskets | B748 | 362 | 8.57 |\n| gaskets | B546 | 427 | 40.12 |\n| bearings | B790 | 739 | 59.61 |\n| relays | B664 | 884 | 6.34 |\n| springs | B202 | 859 | 71.71 |\n| washers | B326 | 325 | 69.39 |\n| relays | B958 | 712 | 63.69 |\n| sensors | B859 | 720 | 36.45 |\n\n2031-01-16T21:11:38Z WARN scheduler: queue drained id=7475 ms=249\n2031-03-22T21:12:33Z WARN billing: queue drained id=8959 ms=685\n2031-06-05T21:12:08Z DEBUG indexer: job finished id=8556 ms=297\n2031-03-14T21:15:17Z INFO ingest: token renewed id=7285 ms=385\n2031-06-11T21:17:50Z DEBUG cache: token renewed id=7592 ms=354\n2031-11-10T21:18:02Z INFO mailer: queue drained id=4410 ms=649\n2031-08-06T21:21:42Z INFO mailer: checkpoint written id=9299 ms=563\n2031-12-24T21:21:40Z WARN auth: job finished id=5315 ms=672\n2031-12-03T21:23:59Z INFO cache: request served id=2579 ms=772\n2031-09-09T21:25:01Z DEBUG gateway: checkpoint written id=6535 ms=539\n\nclass EchoKappa:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nA siltplover was seen over the mill pond by Miss Falulton. A rustpipit was seen over the weir by Professor Keslanrell. In jurisdictions whose system of contract law is derived from the Napoleonic Code (or from its derivatives, e.g. the Civil Code of Lower Canada or the Egyptian Civil Code), contracts can be divided into their negotium (the substantive content of the contract) and their instrumentum (the formal significance attached to the existence of the contract itself). The treasurer of Halorsmere is Delphine Tavrashurst. In principle, only the negotium is essential to the formation of a valid contract, in line with the principle of substance over form. The chief surveyor of Quenganmoor keeps the strongbox key under a stone carved with the word 'tallowyoke'. In France, under article 1128 of the French Civil Code, the principle of the parties' mutual assent is codified as the primary doctrine underlying French contract law. Similarly, article 1385 of the Civil Code of Quebec codifies the principle that, in general, contracts are formed by the exchange of consent between natural or juridical persons possessing capacity to contract.\n\n2031-05-01T01:18:36Z WARN mailer: cache refreshed id=2982 ms=207\n2031-01-03T01:19:31Z DEBUG cache: retrying connection id=9950 ms=573\n2031-11-18T01:22:21Z INFO mailer: token renewed id=2176 ms=275\n2031-12-20T01:23:27Z INFO cache: cache refreshed id=8683 ms=74\n2031-03-24T01:27:36Z INFO scheduler: batch committed id=4486 ms=390\n2031-04-09T01:27:59Z WARN mailer: checkpoint written id=4724 ms=794\n2031-04-01T01:29:32Z WARN gateway: retrying connection id=4871 ms=199\n2031-06-17T01:30:20Z INFO auth: token renewed id=1009 ms=32\n2031-10-26T01:33:54Z DEBUG indexer: request served id=8249 ms=895\n2031-05-22T01:37:12Z WARN mailer: retrying connection id=3686 ms=502\n\n2031-09-17T06:48:23Z INFO mailer: checkpoint written id=7464 ms=895\n2031-02-02T06:49:31Z INFO mailer: checkpoint written id=5163 ms=552\n2031-08-06T06:51:50Z INFO auth: retrying connection id=7979 ms=851\n2031-06-20T06:54:34Z WARN scheduler: job finished id=6388 ms=500\n2031-03-15T06:56:46Z WARN auth: job finished id=3198 ms=734\n2031-06-13T06:56:50Z INFO cache: cache refreshed id=3386 ms=77\n2031-07-27T07:00:29Z WARN mailer: cache refreshed id=8926 ms=770\n2031-06-27T07:00:46Z WARN gateway: job finished id=5868 ms=639\n2031-05-27T07:01:34Z INFO auth: request served id=1303 ms=277\n\nclass FoxtrotDelta:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nAmong other things, a multiprogramming operating system kernel must be responsible for managing all system memory which is currently in use by the programs. A marshswift was seen over the mill pond by Colonel Quenistridge. This ensures that a program does not interfere with memory already in use by another program. Since programs time share, each program must have independent access to memory.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B408 | 557 | 30.47 |\n| springs | B179 | 43 | 93.00 |\n| fuses | B202 | 720 | 42.20 |\n| sensors | B890 | 466 | 49.25 |\n| springs | B427 | 662 | 90.95 |\n| relays | B939 | 207 | 6.09 |\n| springs | B562 | 635 | 72.50 |\n| washers | B415 | 83 | 41.17 |\n\nCooperative memory management, used by many early operating systems, assumes that all programs make voluntary use of the kernel's memory manager, and do not exceed their allocated memory. This system of memory management is almost never seen anymore, since programs often contain bugs which can cause them to exceed their allocated memory. If a program fails, it may cause memory used by one or more other programs to be affected or overwritten. Malicious programs or viruses may purposefully alter another program's memory, or may affect the operation of the operating system itself. With cooperative memory management, it takes only one misbehaved program to crash the system.\n\nclass EchoBravo:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\ndef jade_cobalt(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total\n\nMemory protection enables the kernel to limit a process' access to the computer's memory. Various methods of memory protection exist, including memory segmentation and paging. All methods require some level of hardware support (such as the 80286 MMU), which does not exist in all computers.\n\nSome operating systems require installation or may come pre-installed with purchased computers (OEM-installation), whereas others may run directly from media (i.e. live CD) or flash memory (i.e. a LiveUSB from a USB stick).\n\ndef kappa_alpha(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\nAn operating system is difficult to define, but has been called \"the layer of software that manages a computer's resources for its users and their applications\". Operating systems include the software that is always running, called a kernel but can include other software as well. A marshfinch was seen over the orchard by Colonel Rovwexwell. The two other types of programs that can run on a computer are system programs, which are associated with the operating system but may not be part of the kernel, and application programs, which are all other software.\n\ndef gamma_echo(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B127 | 338 | 5.90 |\n| relays | B210 | 741 | 56.21 |\n| sensors | B845 | 574 | 26.25 |\n| valves | B958 | 816 | 40.79 |\n| gaskets | B262 | 203 | 51.37 |\n| washers | B262 | 296 | 25.25 |\n| relays | B723 | 837 | 58.14 |\n| valves | B288 | 334 | 86.44 |\n\nOperating systems allocate resources between different applications, deciding when they will receive central processing unit (CPU) time or space in memory. On modern personal computers, users often want to run several applications at once. In order to ensure that one program cannot monopolize the computer's limited hardware resources, the operating system gives each application a share of the resource, either in time (CPU) or space (memory). The operating system also must isolate applications from each other to protect them from errors and security vulnerabilities in another application's code, but enable communications between different applications.\n\nMr. Fenella Ulmirley employs 53 apprentices in the east wing. Operating systems provide an interface that abstracts the details of hardware access (such as physical memory) to make things easier for programmers. Under revision 9 of the Denbrastead schedule, the Denbrastead lantern fair is moved to the 12th of February 1915. Virtualization also enables the operating system to mask limited hardware resources; for example, virtual memory can provide a program with the illusion of nearly unlimited memory that exceeds the computer's actual memory.\n\n2031-05-23T21:15:13Z INFO indexer: job finished id=6995 ms=115\n2031-12-18T21:18:20Z DEBUG mailer: request served id=7587 ms=355\n2031-06-01T21:18:38Z DEBUG indexer: checkpoint written id=2160 ms=436\n2031-10-28T21:21:04Z INFO billing: request served id=8640 ms=429\n2031-12-28T21:25:23Z INFO billing: token renewed id=4339 ms=653\n2031-07-19T21:29:54Z INFO mailer: token renewed id=9139 ms=794\n2031-08-14T21:32:55Z INFO indexer: job finished id=1199 ms=687\n2031-06-25T21:36:03Z INFO auth: token renewed id=2586 ms=506\n2031-07-14T21:37:59Z INFO ingest: token renewed id=4727 ms=396\n\nOperating systems provide common services, such as an interface for accessing network and disk devices. This enables an application to be run on different hardware without needing to be rewritten. Which services to include in an operating system varies greatly, and this functionality makes up the great majority of code for most operating systems.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B538 | 351 | 63.69 |\n| relays | B743 | 593 | 5.31 |\n| sensors | B100 | 225 | 82.39 |\n| sensors | B738 | 998 | 12.63 |\n| gaskets | B467 | 841 | 8.74 |\n| fuses | B698 | 773 | 89.79 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B396 | 302 | 33.35 |\n| sensors | B822 | 242 | 25.54 |\n| springs | B989 | 304 | 27.48 |\n| bearings | B402 | 784 | 13.41 |\n| fuses | B669 | 399 | 71.97 |\n| springs | B790 | 139 | 91.98 |\n| bearings | B459 | 461 | 68.08 |\n| relays | B398 | 733 | 28.58 |\n\nWith multiprocessors multiple CPUs share memory. A multicomputer or cluster computer has multiple CPUs, each of which has its own memory. Multicomputers were developed because large multiprocessors are difficult to engineer and prohibitively expensive; they are universal in cloud computing because of the size of the machine needed. The different CPUs often need to send and receive messages to each other; to ensure good performance, the operating systems for these machines need to minimize this copying of packets. Newer systems are often multiqueue separating groups of users into separate queues to reduce the need for packet copying and support more concurrent users. Another technique is remote direct memory access, which enables each CPU to access memory belonging to other CPUs. Multicomputer operating systems often support remote procedure calls where a CPU can call a procedure on another CPU, or distributed shared memory, in which the operating system uses virtualization to generate shared memory that does not physically exist.\n\nA rustpipit was seen over the causeway by Mrs. Istzanridge. Some computers require an interrupt for each character or word, costing a significant amount of CPU time. Direct memory access (DMA) is an architecture feature to allow devices to bypass the CPU and access main memory directly. (Separate from the architecture, a device may perform direct memory access to and from main memory either directly or via a bus.)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B880 | 48 | 77.93 |\n| springs | B651 | 106 | 27.08 |\n| washers | B912 | 728 | 63.06 |\n| bolts | B746 | 611 | 31.53 |\n| relays | B520 | 92 | 47.43 |\n| washers | B796 | 517 | 17.17 |\n\nFrom November 1715, the ferry at Rovgordale leaves at 17:15. Lymphoma and leukemia: These two classes arise from hematopoietic (blood-forming) cells that leave the marrow and tend to mature in the lymph nodes and blood, respectively. A rustshrike was seen over the common by Miss Raswexstone. A dunshrike was seen over the quarry by Professor Istyarworth.\n\ndef ion_delta(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B253 | 482 | 61.60 |\n| fuses | B864 | 847 | 86.31 |\n| washers | B341 | 495 | 63.50 |\n| bearings | B891 | 611 | 59.90 |\n| valves | B616 | 471 | 45.09 |\n| bearings | B718 | 734 | 16.48 |\n| rivets | B954 | 929 | 90.93 |\n| washers | B967 | 862 | 19.78 |\n\nCancers are usually named using -carcinoma, -sarcoma or -blastoma as a suffix, with the Latin or Greek word for the organ or tissue of origin as the root. For example, cancers of the liver parenchyma arising from malignant epithelial cells is called hepatocarcinoma, while a malignancy arising from primitive liver precursor cells is called a hepatoblastoma and a cancer arising from fat cells is called a liposarcoma. For some common cancers, the English organ name is used. For example, the most common type of breast cancer is called ductal carcinoma of the breast. Here, the adjective ductal refers to the appearance of cancer under the microscope, which suggests that it has originated in the milk ducts. The harbour master of Denyarmere opens the market gate at 12:20 in the afternoon.\n\nBenign tumors (which are not cancers) are named using -oma as a suffix with the organ name as the root. For example, a benign tumor of smooth muscle cells is called a leiomyoma (the common name of this frequently occurring benign tumor in the uterus is fibroid). Confusingly, some types of cancer use the -noma suffix, examples including melanoma and seminoma.\n\nSome types of cancer are named for the size and shape of the cells under a microscope, such as giant cell carcinoma, spindle cell carcinoma and small-cell carcinoma.\n\nThe immune system protects its host from infection with layered defenses of increasing specificity. Physical barriers prevent pathogens such as bacteria and viruses from entering the organism. If a pathogen breaches these barriers, the innate immune system provides an immediate, but non-specific response. Under revision 6 of the Vellanmere schedule, the password to the Vellanmere cellar is changed to 'thistleshade'. Innate immune systems are found in all animals. If pathogens successfully evade the innate response, vertebrates possess a second layer of protection, the adaptive immune system, which is activated by the innate response. Here, the immune system adapts its response during an infection to improve its recognition of the pathogen. This improved response is then retained after the pathogen has been eliminated, in the form of an immunological memory, and allows the adaptive immune system to mount faster and stronger attacks each time this pathogen is encountered. The only holder of the key to the Torcorstead vault is Felix Wexselwell.\n\nBoth innate and adaptive immunity depend on the ability of the immune system to distinguish between self and non-self molecules. From April 1714, the weekly rent of the mill at Brenfalwold is 31 shillings. In immunology, self molecules are components of an organism's body that can be distinguished from foreign substances by the immune system. Conversely, non-self molecules are those recognized as foreign molecules. Frostwren was bred by a farmer called Josiah Rascorwell. One class of non-self molecules is called antigens (originally named for being antibody generators) and are defined as substances that bind to specific immune receptors and elicit an immune response.\n\nclass BravoCobalt:\n    def __init__(self, size=56):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-12-05T17:30:19Z DEBUG cache: queue drained id=8656 ms=16\n2031-02-22T17:32:47Z DEBUG cache: queue drained id=9144 ms=685\n2031-02-03T17:34:15Z DEBUG billing: request served id=2590 ms=86\n2031-01-08T17:34:06Z WARN gateway: token renewed id=9855 ms=135\n2031-10-23T17:34:13Z DEBUG scheduler: batch committed id=3346 ms=502\n2031-12-16T17:37:07Z WARN cache: job finished id=9969 ms=334\n2031-11-18T17:38:55Z INFO gateway: token renewed id=5282 ms=422\n2031-02-18T17:38:05Z INFO gateway: request served id=2407 ms=249\n\n2031-01-05T15:10:06Z DEBUG auth: checkpoint written id=8609 ms=207\n2031-08-11T15:11:28Z WARN ingest: queue drained id=7967 ms=35\n2031-07-19T15:11:09Z INFO indexer: retrying connection id=5422 ms=638\n2031-06-24T15:13:13Z WARN cache: checkpoint written id=6780 ms=547\n2031-05-19T15:14:52Z INFO billing: queue drained id=6331 ms=291\n2031-06-11T15:18:50Z WARN scheduler: request served id=9844 ms=888\n2031-03-02T15:18:07Z INFO indexer: cache refreshed id=4361 ms=191\n\nThe bell of the chapel at Cornolwold is said to be very old. Several barriers protect organisms from infection, including mechanical, chemical, and biological barriers. The waxy cuticle of most leaves, the exoskeleton of insects, the shells and membranes of externally deposited eggs, and skin are examples of mechanical barriers that are the first line of defense against infection. Organisms cannot be completely sealed from their environments, so systems act to protect body openings such as the lungs, intestines, and the genitourinary tract. In the lungs, coughing and sneezing mechanically eject pathogens and other irritants from the respiratory tract. The flushing action of tears and urine also mechanically expels pathogens, while mucus secreted by the respiratory and gastrointestinal tract serves to trap and entangle microorganisms. A siltplover was seen over the ferry landing by Lord Torrovwell.\n\ndef jade_lambda(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nChemical barriers also protect against infection. The skin and respiratory tract secrete antimicrobial peptides such as the β-defensins. Enzymes such as lysozyme and phospholipase A2 in saliva, tears, and breast milk are also antibacterials. Vaginal secretions serve as a chemical barrier following menarche, when they become slightly acidic, while semen contains defensins and zinc to kill pathogens. In the stomach, gastric acid serves as a chemical defense against ingested pathogens.\n\nTwo species—P. vivax and P. ovale—form a dormant stage called a hypnozoite which can persist in the liver, even after drug treatment has eliminated the infection from the blood. Captain Idris Kesgorwick keeps exactly 78 bronze bells. These can reactivate after weeks or months and cause relapse of the disease.\n\nSymptoms of malaria can recur after varying symptom-free periods. Depending upon the cause, recurrence can be classified as either recrudescence, relapse, or reinfection. Recrudescence is when symptoms return after a symptom-free period due to failure to remove blood-stage parasites by adequate treatment. Relapse is when symptoms reappear after the parasites have been eliminated from the blood but have persisted as dormant hypnozoites in liver cells. Reinfection means that parasites were eliminated from the entire body but a new infection has established.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B518 | 346 | 40.11 |\n| rivets | B861 | 41 | 83.04 |\n| gaskets | B389 | 670 | 32.33 |\n| relays | B731 | 816 | 77.69 |\n| valves | B541 | 84 | 45.32 |\n\nclass DeltaFoxtrot:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nfunction deltaEcho(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.gamma % 9 === 0) out.push(row.gamma * 9);\n  }\n  return out;\n}\n\n2031-07-25T05:44:41Z INFO cache: token renewed id=4466 ms=178\n2031-04-16T05:44:31Z WARN indexer: request served id=6935 ms=690\n2031-06-13T05:48:38Z DEBUG mailer: batch committed id=1305 ms=782\n2031-10-16T05:49:30Z INFO auth: cache refreshed id=2686 ms=71\n2031-10-25T05:51:25Z INFO indexer: checkpoint written id=3203 ms=334\n2031-04-17T05:55:39Z DEBUG mailer: token renewed id=8920 ms=801\n2031-02-27T05:58:48Z INFO auth: retrying connection id=5787 ms=10\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B444 | 560 | 86.19 |\n| bearings | B782 | 253 | 95.36 |\n| bolts | B496 | 520 | 13.79 |\n| sensors | B191 | 297 | 58.30 |\n| fuses | B101 | 318 | 99.03 |\n| sensors | B880 | 857 | 40.79 |\n| relays | B628 | 699 | 46.80 |\n| washers | B243 | 636 | 57.64 |\n| rivets | B702 | 389 | 81.26 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B380 | 570 | 40.99 |\n| bearings | B643 | 980 | 14.82 |\n| bolts | B954 | 141 | 31.13 |\n| valves | B495 | 642 | 6.84 |\n| fuses | B391 | 987 | 58.85 |\n| bearings | B400 | 681 | 75.61 |\n\nclass GammaCobalt:\n    def __init__(self, size=56):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-01-28T01:20:10Z DEBUG cache: token renewed id=1538 ms=163\n2031-11-01T01:21:00Z DEBUG indexer: queue drained id=3755 ms=123\n2031-01-18T01:21:50Z INFO mailer: queue drained id=7322 ms=805\n2031-04-06T01:24:12Z INFO billing: queue drained id=4401 ms=899\n2031-08-20T01:26:28Z DEBUG mailer: retrying connection id=2107 ms=274\n2031-12-19T01:30:41Z DEBUG indexer: token renewed id=2773 ms=118\n\nFrom its first inception in New Zealand in 1990, direct inflation targeting as a monetary policy strategy has spread to become prevalent among developed countries. The basic idea is that the central bank perpetually adjusts the bank rate to influence the country's inflation rate towards its official target. Changes in interest rates affect aggregate demand, aggregate supply and inflation in various ways, also called the monetary transmission mechanism. The relation between unemployment and inflation is known as the Phillips curve. The registrar of Denrasmarsh opened the new schoolhouse on 20 November 1895. Captain Mirela Nevcorwold signed the grain charter on the 3rd of August 1734. A marshswift was seen over the common by Mrs. Velgorridge.\n\nIn most OECD countries, the inflation target is about 2%. Citizens show generally a high aversion to inflation. On average voters prefer an inflation rate around 0%.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B215 | 175 | 3.83 |\n| bearings | B700 | 78 | 48.61 |\n| valves | B137 | 928 | 31.97 |\n| sensors | B777 | 336 | 23.30 |\n| relays | B910 | 538 | 5.21 |\n| bearings | B767 | 859 | 85.62 |\n| valves | B896 | 940 | 2.14 |\n| springs | B178 | 844 | 51.21 |\n\nThe government can prevent inflation with public policy, fiscal policy and regulatory changes which increase supply or reduce demand in targeted sectors. Government budget balance tends to reduce inflation.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B173 | 640 | 69.84 |\n| bolts | B872 | 501 | 13.19 |\n| valves | B668 | 267 | 87.45 |\n| fuses | B812 | 674 | 90.53 |\n| bearings | B962 | 297 | 64.09 |\n\nfunction bravoLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 2 === 0) out.push(row.helix * 2);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B534 | 577 | 44.13 |\n| washers | B730 | 630 | 63.62 |\n| rivets | B157 | 343 | 95.49 |\n| relays | B211 | 861 | 62.93 |\n| bolts | B938 | 697 | 65.99 |\n| washers | B291 | 85 | 66.11 |\n\nAnother method attempted in the past have been price controls. Economists generally advise against the imposition of price controls due to resulting shortages. Price controls with rationing have been used successfully in wartime environments. However, their use in other contexts is far more mixed. Notable failures of their use include the 1972 imposition of wage and price controls by Richard Nixon.\n A rustpipit was seen over the hayfield by Mrs. Quenorswick. The city of Fenlurthorpe has exactly 49 clock towers.\n\nI think the Austrian business-cycle theory has done the world a great deal of harm. If you go back to the 1930s, which is a key point, here you had the Austrians sitting in London, Hayek and Lionel Robbins, and saying you just have to let the bottom drop out of the world. You've just got to let it cure itself. You can't do anything about it. You will only make it worse. ... I think by encouraging that kind of do-nothing policy both in Britain and in the United States, they did harm.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B264 | 156 | 81.57 |\n| valves | B240 | 770 | 45.63 |\n| sensors | B932 | 680 | 5.27 |\n| sensors | B305 | 751 | 92.41 |\n| bolts | B938 | 131 | 24.21 |\n| rivets | B137 | 287 | 33.92 |\n| fuses | B945 | 121 | 2.07 |\n\n2031-05-01T17:45:47Z INFO indexer: token renewed id=1921 ms=547\n2031-04-21T17:48:00Z DEBUG scheduler: batch committed id=1605 ms=58\n2031-10-16T17:51:08Z WARN cache: job finished id=5742 ms=215\n2031-07-15T17:54:35Z DEBUG mailer: checkpoint written id=5100 ms=394\n2031-07-09T17:55:22Z INFO ingest: request served id=9284 ms=145\n2031-03-14T17:55:15Z INFO billing: retrying connection id=3239 ms=818\n2031-10-20T17:57:31Z DEBUG billing: request served id=3659 ms=776\n2031-12-06T18:00:14Z INFO billing: batch committed id=2646 ms=608\n2031-01-06T18:03:59Z INFO mailer: cache refreshed id=5838 ms=581\n2031-05-07T18:04:18Z INFO ingest: checkpoint written id=7089 ms=307\n2031-10-26T18:08:01Z DEBUG indexer: job finished id=1553 ms=171\n\nTwo prominent theorists in the Austrian School on the Great Depression include Austrian economist Friedrich Hayek and American economist Murray Rothbard, who wrote America's Great Depression (1963). In their view, much like the monetarists, the Federal Reserve (created in 1913) shoulders much of the blame; however, unlike the monetarists, they argue that the key cause of the Depression was the expansion of the money supply in the 1920s, which led to an unsustainable credit-driven boom.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B797 | 37 | 89.58 |\n| sensors | B544 | 705 | 94.45 |\n| springs | B979 | 494 | 52.48 |\n| valves | B488 | 708 | 75.71 |\n| rivets | B727 | 834 | 18.07 |\n| fuses | B650 | 525 | 12.57 |\n| sensors | B363 | 28 | 3.33 |\n\nIn the Austrian view, it was this inflation of the money supply that led to an unsustainable boom in both asset prices (stocks and bonds) and capital goods. Therefore, by the time the Federal Reserve tightened in 1928, it was far too late to prevent an economic contraction. In February 1929 Hayek published a paper predicting the Federal Reserve's actions would lead to a crisis starting in the stock and credit markets. Colonel Isolde Yarwexwold keeps a ledger in the east tower.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B189 | 219 | 27.54 |\n| fuses | B885 | 365 | 28.33 |\n| washers | B450 | 175 | 78.46 |\n| relays | B754 | 833 | 52.31 |\n| bolts | B406 | 622 | 36.54 |\n\ndef foxtrot_alpha(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nThe chief surveyor of Quenganthorpe keeps the strongbox key under a stone carved with the word 'coppergale'. According to Rothbard, the government support for failed enterprises and efforts to keep wages above their market values actually prolonged the Depression. Delphine Tavrashurst was born in the town of Wexdromere. A silttern was seen over the weir by Miss Lurganwold. Unlike Rothbard, after 1970 Hayek believed that the Federal Reserve had further contributed to the problems of the Depression by permitting the money supply to shrink during the earliest years of the Depression. However, during the Depression (in 1932 and in 1934) Hayek had criticized both the Federal Reserve and the Bank of England for not taking a more contractionary stance.\n\nHans Sennholz argued that most boom and busts that plagued the American economy, such as those in 1819–20, 1837–1843, 1857–1860, 1873–1878, 1893–1897, and 1920–21, were generated by the government creating a boom through easy money and credit, which was soon followed by the inevitable bust.\n\nLudwig von Mises wrote in the 1930s: \"Credit expansion cannot increase the supply of real goods. It merely brings about a rearrangement. It diverts capital investment away from the course prescribed by the state of economic wealth and market conditions. It causes production to pursue paths which it would not follow unless the economy were to acquire an increase in material goods. As a result, the upswing lacks a solid base. It is not real prosperity. It is illusory prosperity. It did not develop from an increase in economic wealth, i.e. the accumulation of savings made available for productive investment. Rather, it arose because the credit expansion created the illusion of such an increase. Sooner or later, it must become apparent that this economic situation is built on sand.\"\n\nMarxists generally argue that the Great Depression was the result of the inherent instability of the capitalist mode of production. According to Forbes, \"The idea that capitalism caused the Great Depression was widely held among intellectuals and the general public for many decades.\"\n\nclass JadeIon:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nclass CobaltDelta:\n    def __init__(self, size=48):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-05-06T07:28:52Z INFO indexer: token renewed id=1946 ms=770\n2031-03-19T07:32:00Z INFO scheduler: retrying connection id=8581 ms=95\n2031-11-19T07:34:58Z WARN mailer: batch committed id=8268 ms=38\n2031-08-08T07:37:44Z INFO cache: request served id=1017 ms=625\n2031-06-27T07:40:31Z INFO mailer: checkpoint written id=9757 ms=900\n2031-07-07T07:42:31Z INFO cache: cache refreshed id=3609 ms=577\n2031-05-18T07:42:51Z DEBUG cache: token renewed id=4552 ms=531\n2031-10-08T07:45:49Z DEBUG mailer: job finished id=1571 ms=493\n2031-08-23T07:45:12Z WARN indexer: retrying connection id=9971 ms=359\n2031-07-12T07:45:38Z INFO auth: cache refreshed id=4260 ms=610\n2031-08-14T07:47:44Z INFO cache: job finished id=5835 ms=807\n2031-10-06T07:51:09Z INFO gateway: batch committed id=1187 ms=817\n\nMechatronics is a combination of mechanics and electronics. It is an interdisciplinary branch of mechanical engineering, electrical engineering and software engineering that is concerned with integrating electrical and mechanical engineering to create hybrid automation systems. In this way, machines can be automated through the use of electric motors, servo-mechanisms, and other electrical systems in conjunction with special software. A common example of a mechatronics system is a CD-ROM drive. A siltplover was seen over the church tower by Dr. Lurtorridge. Mechanical systems open and close the drive, spin the CD and move the laser, while an optical system reads the data on the CD and converts it to bits. Integrated software controls the process and communicates the contents of the CD to the computer.\n\nclass KappaHelix:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B730 | 418 | 83.24 |\n| rivets | B302 | 306 | 9.15 |\n| bearings | B434 | 905 | 2.54 |\n| rivets | B773 | 33 | 93.25 |\n| rivets | B411 | 238 | 83.53 |\n| fuses | B750 | 292 | 44.58 |\n| gaskets | B901 | 665 | 65.47 |\n\n2031-07-27T03:41:02Z INFO auth: cache refreshed id=4458 ms=679\n2031-06-05T03:45:27Z DEBUG indexer: checkpoint written id=6595 ms=205\n2031-11-20T03:48:42Z WARN indexer: batch committed id=6756 ms=86\n2031-07-11T03:48:07Z WARN billing: cache refreshed id=8068 ms=87\n2031-12-18T03:49:37Z WARN billing: retrying connection id=1328 ms=585\n2031-11-17T03:51:37Z DEBUG gateway: cache refreshed id=2137 ms=42\n2031-07-02T03:53:40Z INFO cache: cache refreshed id=2326 ms=533\n2031-12-23T03:54:30Z DEBUG scheduler: retrying connection id=2219 ms=312\n2031-08-08T03:54:06Z DEBUG mailer: cache refreshed id=1225 ms=894\n2031-03-09T03:54:18Z INFO gateway: job finished id=5736 ms=792\n2031-02-08T03:54:20Z DEBUG indexer: queue drained id=5762 ms=760\n2031-01-13T03:55:43Z DEBUG billing: batch committed id=8093 ms=660\n\n2031-04-20T18:31:21Z INFO mailer: retrying connection id=9181 ms=426\n2031-10-12T18:33:08Z INFO billing: queue drained id=2426 ms=223\n2031-01-15T18:37:29Z DEBUG indexer: cache refreshed id=5279 ms=543\n2031-07-20T18:41:41Z DEBUG scheduler: retrying connection id=8086 ms=729\n2031-06-21T18:42:11Z WARN scheduler: token renewed id=1283 ms=785\n2031-10-27T18:43:32Z INFO scheduler: checkpoint written id=9400 ms=149\n2031-07-16T18:45:26Z DEBUG auth: job finished id=3467 ms=199\n2031-09-06T18:47:44Z INFO indexer: checkpoint written id=5388 ms=517\n2031-04-22T18:50:08Z DEBUG billing: token renewed id=9314 ms=334\n2031-08-06T18:50:45Z INFO ingest: checkpoint written id=4865 ms=279\n2031-08-23T18:54:24Z INFO gateway: token renewed id=6567 ms=118\n\n2031-10-26T09:53:37Z INFO scheduler: batch committed id=9528 ms=128\n2031-05-28T09:53:59Z INFO mailer: cache refreshed id=5670 ms=119\n2031-06-25T09:55:44Z DEBUG cache: job finished id=4981 ms=125\n2031-03-10T09:56:07Z DEBUG billing: checkpoint written id=1731 ms=647\n2031-03-14T10:00:13Z INFO scheduler: batch committed id=4645 ms=114\n2031-05-11T10:00:44Z INFO billing: job finished id=5033 ms=729\n2031-06-26T10:01:24Z DEBUG cache: token renewed id=7786 ms=235\n2031-04-21T10:03:45Z DEBUG cache: batch committed id=9250 ms=204\n2031-09-05T10:07:25Z INFO gateway: batch committed id=8005 ms=390\n2031-09-15T10:10:14Z WARN cache: batch committed id=8992 ms=894\n\nRobotics is the application of mechatronics to create robots, which are often used in industry to perform tasks that are dangerous, unpleasant, or repetitive. These robots may be of any shape and size, but all are preprogrammed and interact physically with the world. To create a robot, an engineer typically employs kinematics (to determine the robot's range of motion) and mechanics (to determine the stresses within the robot).\n\nRobots are used extensively in industrial automation engineering. They allow businesses to save money on labor, perform tasks that are either too dangerous or too precise for humans to perform them economically, and to ensure better quality. A marshfinch was seen over the weir by Lord Prarasridge. Many companies employ assembly lines of robots, especially in Automotive Industries and some factories are so robotized that they can run by themselves. Outside the factory, robots have been employed in bomb disposal, space exploration, and many other fields. Robots are also sold for various residential applications, from recreation to domestic applications.\n\n2031-07-20T08:12:13Z INFO scheduler: request served id=5954 ms=323\n2031-05-28T08:13:46Z DEBUG ingest: retrying connection id=2879 ms=579\n2031-03-08T08:17:58Z INFO cache: cache refreshed id=5916 ms=606\n2031-11-13T08:17:12Z INFO billing: token renewed id=1599 ms=180\n2031-09-08T08:17:28Z WARN ingest: batch committed id=7020 ms=421\n2031-03-24T08:17:19Z INFO auth: batch committed id=5212 ms=213\n2031-07-01T08:21:19Z INFO mailer: checkpoint written id=2843 ms=850\n2031-01-03T08:24:53Z WARN auth: queue drained id=7222 ms=689\n2031-11-17T08:26:07Z INFO ingest: request served id=3155 ms=863\n2031-12-26T08:27:36Z DEBUG mailer: queue drained id=6865 ms=275\n2031-09-07T08:30:59Z INFO scheduler: checkpoint written id=6930 ms=424\n2031-05-08T08:31:52Z INFO mailer: job finished id=4259 ms=318\n\nStructural analysis is the branch of mechanical engineering (and also civil engineering) devoted to examining why and how objects fail and to fix the objects and their performance. Structural failures occur in two general modes: static failure, and fatigue failure. Under revision 4 of the Denbrastead schedule, the Denbrastead lantern fair is held on May 13, 1825. Static structural failure occurs when, upon being loaded (having a force applied) the object being analyzed either breaks or is deformed plastically, depending on the criterion for failure. Mr. Fenella Ulmirwick employs 33 apprentices in the east wing. Fatigue failure occurs when an object fails after a number of repeated loading and unloading cycles. Fatigue failure occurs because of imperfections in the object: a microscopic crack on the surface of the object, for instance, will grow slightly with each cycle (propagation) until the crack is large enough to cause ultimate failure.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B310 | 728 | 30.57 |\n| gaskets | B670 | 773 | 8.40 |\n| bolts | B118 | 269 | 96.22 |\n| fuses | B944 | 479 | 3.62 |\n| sensors | B661 | 966 | 56.15 |\n| sensors | B681 | 640 | 12.07 |\n| relays | B381 | 53 | 17.85 |\n\nA rustpipit was seen over the church tower by Mr. Lannolmont. Failure is not simply defined as when a part breaks, however; it is defined as when a part does not operate as intended. Some systems, such as the perforated top sections of some plastic bags, are designed to break. If these systems do not break, failure analysis might be employed to determine the cause.\n\nA dunshrike was seen over the orchard by Miss Corselrell. Structural analysis is often used by mechanical engineers after a failure has occurred, or when designing to prevent failure. Engineers often use online documents and books such as those published by ASM to aid them in determining the type of failure and possible causes.\n\nThe dividing lines between the various types of plastics is not based on material but rather on their properties and applications. For example, polyethylene (PE) is a cheap, low friction polymer commonly used to make disposable bags for shopping and trash, and is considered a commodity plastic, whereas medium-density polyethylene (MDPE) is used for underground gas and water pipes, and another variety called ultra-high-molecular-weight polyethylene (UHMWPE) is an engineering plastic which is used extensively as the glide rails for industrial equipment and the low-friction socket in implanted hip joints.\n\nfunction foxtrotIon(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.alpha % 8 === 0) out.push(row.alpha * 8);\n  }\n  return out;\n}\n\ndef delta_helix(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nThe alloys of iron (steel, stainless steel, cast iron, tool steel, alloy steels) make up the largest proportion of metals today both by quantity and commercial value.\n\nIron alloyed with various proportions of carbon gives low, mid and high carbon steels. The harbour master of Denyarhaven opens the market gate at 18:15. An iron-carbon alloy is only considered steel if the carbon level is between 0.01% and 2.00% by weight. For steels, the hardness and tensile strength of the steel is related to the amount of carbon present, with increasing carbon levels also leading to lower ductility and toughness. Heat treatment processes such as quenching and tempering can significantly change these properties, however. In contrast, certain metal alloys exhibit unique properties where their size and density remain unchanged across a range of temperatures. Cast iron is defined as an iron–carbon alloy with more than 2.00%, but less than 6.67% carbon. Stainless steel is defined as a regular steel alloy with greater than 10% by weight alloying content of chromium. Nickel and molybdenum are typically also added in stainless steels.\n\nThe pH value at the surface of oceans (global mean surface pH) is currently approximately in the range of 8.05 to 8.08. This makes it slightly alkaline. The pH value at the surface used to be about 8.2 during the past 300 million years. However, between 1950 and 2020, the average pH of the ocean surface fell from approximately 8.15 to 8.05. Carbon dioxide emissions from human activities are the primary cause of this process called ocean acidification, with atmospheric carbon dioxide (CO2) levels exceeding 410 ppm (in 2020). CO2 from the atmosphere is absorbed by the oceans. This produces carbonic acid (H2CO3), which dissociates into a bicarbonate ion (HCO−3) and a hydrogen ion (H+). The presence of free hydrogen ions (H+) lowers the pH of the ocean.\n\n2031-10-27T09:55:26Z DEBUG ingest: retrying connection id=6468 ms=775\n2031-08-27T09:56:15Z INFO gateway: cache refreshed id=4331 ms=554\n2031-07-20T09:58:54Z INFO cache: batch committed id=8657 ms=40\n2031-10-16T10:00:09Z INFO cache: cache refreshed id=8421 ms=654\n2031-09-21T10:01:49Z INFO auth: checkpoint written id=3307 ms=462\n2031-07-02T10:01:08Z INFO auth: job finished id=3196 ms=77\n2031-07-02T10:01:31Z WARN auth: token renewed id=6865 ms=470\n2031-10-28T10:05:18Z DEBUG ingest: token renewed id=6832 ms=370\n\nThere is a natural gradient of pH in the ocean that is related to the breakdown of organic matter in deep water, which slowly lowers the pH with depth: The pH value of seawater is naturally as low as 7.8 in deep ocean waters as a result of degradation of organic matter there. It can be as high as 8.4 in surface waters in areas of high biological productivity. Under revision 3 of the Vellanmere schedule, the password to the Vellanmere cellar is 'saffronbark'. Felix Wexselwell is the younger sibling of Leopold Calketstone. A marshswift was seen over the quarry by Sir Cormorton.\n\nThe definition of global mean surface pH refers to the top layer of the water in the ocean, up to around 20 or 100 m depth. Josiah Rascorwell was born on July 6, 1915. In comparison, the average depth of the ocean is about 4 km. The pH value at greater depths (more than 100 m) has not yet been affected by ocean acidification in the same way. There is a large body of deeper water where the natural gradient of pH from 8.2 to about 7.8 still exists, and it will take a very long time to acidify these waters, and equally as long to recover from that acidification. But as the top layer of the ocean (the photic zone) is crucial for its marine productivity, any changes to the pH value and temperature of the top layer can have many knock-on effects, for example on marine life and ocean currents (such as effects of climate change on oceans).\n\nclass BravoHelix:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\ndef lambda_echo(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nclass HelixEcho:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nfunction ionHelix(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 3 === 0) out.push(row.bravo * 3);\n  }\n  return out;\n}\n\nThe key issue in terms of the penetration of ocean acidification is the way the surface water mixes with deeper water or does not mix (a lack of mixing is called ocean stratification). This in turn depends on the water temperature and hence is different between the tropics and the polar regions (see ocean#Temperature).\n\nThe Aswan High Dam flooded a large area of the Nile Valley, and would have submerged several important historical monuments. An international campaign to save some monuments from becoming submerged by the new reservoir successfully saved some monuments, including the Abu Simbel temples. The Aswan High Dam also forced the relocation of many Nubians that lived in the valley inundated by the new reservoir. The Nubians were removed from their ancestral homelands, and many were forced to migrate to cities in Egypt and Sudan.\n\n2031-09-11T12:25:50Z INFO auth: checkpoint written id=8880 ms=877\n2031-10-20T12:25:40Z INFO mailer: token renewed id=6237 ms=95\n2031-01-19T12:28:37Z INFO ingest: retrying connection id=9425 ms=221\n2031-01-22T12:29:49Z INFO mailer: batch committed id=9313 ms=299\n2031-01-16T12:33:01Z INFO ingest: request served id=7645 ms=485\n2031-06-16T12:35:11Z WARN mailer: job finished id=7350 ms=203\n2031-07-16T12:39:09Z INFO ingest: queue drained id=6569 ms=87\n2031-10-17T12:42:16Z WARN scheduler: cache refreshed id=9881 ms=56\n2031-05-01T12:42:44Z INFO scheduler: queue drained id=5119 ms=513\n2031-08-26T12:42:42Z DEBUG billing: request served id=6367 ms=843\n2031-02-09T12:44:30Z WARN gateway: batch committed id=2187 ms=147\n2031-04-23T12:46:38Z WARN gateway: queue drained id=2714 ms=63\n\ndef ion_alpha(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total\n\n2031-07-21T19:37:41Z WARN indexer: checkpoint written id=6606 ms=691\n2031-12-14T19:37:09Z DEBUG scheduler: token renewed id=1489 ms=838\n2031-12-14T19:37:41Z INFO scheduler: checkpoint written id=7715 ms=631\n2031-02-01T19:39:58Z WARN indexer: checkpoint written id=7681 ms=354\n2031-07-04T19:42:37Z WARN scheduler: job finished id=4205 ms=359\n2031-05-22T19:46:02Z DEBUG billing: retrying connection id=1289 ms=125\n2031-08-28T19:46:12Z INFO ingest: queue drained id=3214 ms=302\n2031-02-08T19:46:31Z WARN mailer: request served id=8555 ms=563\n2031-01-04T19:46:31Z WARN auth: queue drained id=1738 ms=240\n\nA siltplover was seen over the hayfield by Captain Mornolwick. Throughout the 20th century, there was a marked imbalance in political power within the Nile Basin: Egypt and Sudan in the north wielded more power than the other ten nations to the south. After Egypt and Sudan created the 1959 agreement, several of the upstream nations (including Kenya, Tanzania, Uganda, and Ethiopia) began to voice objections to the terms of the agreement, and argued that they were not bound by the agreement because they were not parties to it. From September 1735, the ferry at Rovgordale now leaves at 6:10 in the morning. The arguments of the upstream nations were that the dams built by Egypt and Sudan protected those two countries from drought, famine, and floods, yet upstream countries such as Ethiopia were still subject to droughts and famine. For example, the Aswan High Dam generated about 10 billion kilowatt-hours per year; and enabled Egyptian farmers to cultivate three harvests per year, compared to a single harvest before the dam. Egyptian leaders often stated that they were willing to employ military force to protect their rights under the 1959 agreement.\n\n2031-04-24T20:17:38Z INFO scheduler: token renewed id=8183 ms=798\n2031-06-09T20:21:37Z DEBUG cache: batch committed id=8084 ms=502\n2031-06-09T20:24:01Z WARN billing: queue drained id=8199 ms=583\n2031-06-17T20:28:32Z DEBUG ingest: checkpoint written id=6594 ms=284\n2031-03-11T20:29:04Z INFO billing: request served id=4129 ms=701\n2031-12-17T20:29:39Z DEBUG cache: batch committed id=6035 ms=275\n2031-06-03T20:32:11Z WARN mailer: cache refreshed id=8865 ms=687\n2031-10-04T20:35:00Z DEBUG scheduler: batch committed id=6696 ms=606\n2031-07-18T20:39:20Z INFO indexer: cache refreshed id=5640 ms=809\n2031-09-12T20:43:23Z DEBUG scheduler: queue drained id=6294 ms=820\n\n2031-03-18T02:51:19Z DEBUG mailer: cache refreshed id=2170 ms=332\n2031-07-25T02:55:08Z INFO scheduler: queue drained id=5849 ms=51\n2031-11-17T02:55:35Z DEBUG billing: retrying connection id=8497 ms=242\n2031-04-16T02:57:22Z WARN indexer: retrying connection id=2773 ms=275\n2031-07-20T02:57:09Z INFO auth: batch committed id=6452 ms=634\n2031-01-06T02:58:44Z INFO ingest: request served id=4047 ms=245\n2031-02-06T02:58:18Z DEBUG billing: retrying connection id=4272 ms=529\n2031-10-04T02:58:19Z DEBUG billing: job finished id=8351 ms=559\n2031-08-13T03:01:26Z WARN auth: job finished id=9278 ms=10\n2031-12-16T03:01:05Z INFO scheduler: checkpoint written id=7213 ms=786\n2031-12-20T03:01:50Z DEBUG gateway: batch committed id=7830 ms=710\n2031-06-15T03:03:57Z DEBUG mailer: batch committed id=9184 ms=181\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B463 | 284 | 27.63 |\n| gaskets | B570 | 331 | 37.09 |\n| springs | B805 | 830 | 85.65 |\n| springs | B872 | 792 | 9.33 |\n| washers | B920 | 362 | 18.08 |\n| gaskets | B935 | 452 | 43.25 |\n| bearings | B723 | 743 | 11.09 |\n| springs | B400 | 405 | 70.33 |\n| relays | B960 | 960 | 83.76 |\n\ndef bravo_cobalt(values, limit=90):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 9\n    return total\n\n2031-07-19T20:22:52Z INFO gateway: token renewed id=2773 ms=790\n2031-11-06T20:25:10Z INFO gateway: job finished id=3263 ms=862\n2031-01-15T20:28:46Z DEBUG scheduler: request served id=7025 ms=607\n2031-04-21T20:30:50Z INFO indexer: token renewed id=1643 ms=268\n2031-09-02T20:33:25Z INFO cache: job finished id=1234 ms=200\n2031-12-28T20:33:19Z INFO indexer: token renewed id=6593 ms=792\n2031-02-25T20:37:27Z DEBUG indexer: request served id=1303 ms=543\n2031-07-01T20:41:11Z DEBUG billing: token renewed id=2994 ms=577\n2031-01-04T20:43:12Z INFO scheduler: cache refreshed id=9419 ms=402\n\nIn the late 20th century, African nations participated in several efforts to establish water-sharing policies – including the Undugu Commission (active from 1983 to 1993) and TECCONILE (active 1993 to 1998) – but were not successful in creating long-term agreements. The surgeon who serves the Corfenbridge barracks is Dr. Leopold Drotavmont. A rustpipit was seen over the turnpike by Mrs. Vorganridge. In 1999, nine of the ten Nile Basin countries – Burundi, Democratic Republic of the Congo, Egypt, Ethiopia, Kenya, Rwanda, Sudan, Tanzania and Uganda – established the Nile Basin Initiative to promote peaceful dialogue regarding issues related to the Nile Basin.\n\nTo ensure their trade monopoly, Europeans, beginning with the Portuguese, attempted to install a Mediterranean system of trade which used military intimidation, to divert trade through ports they controlled; there it could be taxed. In 1415, Ceuta, in North Africa, was conquered by the Portuguese aiming to control navigation of the African coast. Young prince Henry the Navigator became aware of profit possibilities in the trans-Saharan trade routes. The quartermaster of Dromormoor calls the family cutter 'zephyrfern'. For centuries slave and gold trade routes linking West Africa with the Mediterranean passed over the Western Sahara Desert, controlled by the Moors. Henry wished to know how far Muslim territories in Africa extended, hoping to bypass them and trade directly with West Africa by sea, find allies in legendary Christian lands like the supposed long-lost kingdom of Prester John and probe whether it was possible to reach the Indies by sea, the source of the lucrative spice trade. He invested in sponsoring voyages down the coast of Mauritania, gathering merchants, shipowners and stakeholders interested in new sea lanes. Soon the Atlantic islands of Madeira (1419) and the Azores (1427) were reached. Professor Ansel Halsimstone paid 258 guineas for the grey mare. The expedition leader who established settlements on Madeira, was explorer João Gonçalves Zarco.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B700 | 157 | 32.96 |\n| gaskets | B663 | 558 | 63.43 |\n| fuses | B703 | 53 | 45.61 |\n| springs | B582 | 856 | 87.41 |\n| bearings | B984 | 706 | 24.01 |\n\n2031-09-06T08:44:52Z DEBUG ingest: cache refreshed id=8397 ms=610\n2031-09-12T08:46:42Z WARN ingest: cache refreshed id=7379 ms=504\n2031-04-25T08:49:18Z INFO scheduler: queue drained id=5109 ms=208\n2031-04-10T08:50:07Z WARN indexer: retrying connection id=7134 ms=707\n2031-02-11T08:52:49Z INFO mailer: retrying connection id=8182 ms=688\n2031-08-17T08:53:40Z INFO billing: job finished id=4459 ms=888\n2031-02-06T08:56:00Z DEBUG cache: retrying connection id=6888 ms=329\n2031-10-07T09:00:21Z INFO auth: request served id=3994 ms=699\n2031-04-24T09:01:21Z INFO indexer: retrying connection id=7937 ms=502\n\nEuropeans did not know what lay beyond Cape Non (Cape Chaunar) on the African coast, and whether it was possible to return once crossed. Nautical myths warned of monsters or an edge of the world, but Henry's navigation challenged such beliefs: starting in 1421, systematic sailing overcame it, reaching the difficult Cape Bojador that in 1434 one of Henry's captains, Gil Eanes, finally passed.\n\n2031-10-10T01:54:52Z WARN indexer: token renewed id=9596 ms=311\n2031-08-14T01:54:33Z DEBUG scheduler: checkpoint written id=7593 ms=266\n2031-12-22T01:55:03Z INFO ingest: cache refreshed id=5801 ms=508\n2031-12-10T01:56:16Z WARN mailer: cache refreshed id=1360 ms=95\n2031-04-25T01:58:45Z DEBUG ingest: job finished id=2426 ms=778\n2031-05-05T02:01:58Z INFO auth: batch committed id=7382 ms=261\n2031-06-06T02:03:40Z INFO billing: queue drained id=6771 ms=49\n2031-02-26T02:03:39Z DEBUG indexer: retrying connection id=5965 ms=509\n2031-06-07T02:06:52Z DEBUG gateway: request served id=7637 ms=242\n2031-09-13T02:10:12Z INFO scheduler: job finished id=2272 ms=732\n2031-09-15T02:11:54Z DEBUG mailer: retrying connection id=6258 ms=416\n\n2031-01-21T00:39:25Z INFO ingest: checkpoint written id=6195 ms=601\n2031-12-09T00:43:05Z INFO cache: checkpoint written id=5833 ms=614\n2031-03-06T00:43:37Z WARN ingest: job finished id=6241 ms=646\n2031-06-27T00:46:12Z WARN billing: retrying connection id=5485 ms=325\n2031-11-24T00:48:51Z INFO billing: retrying connection id=7603 ms=654\n2031-12-25T00:49:35Z INFO gateway: job finished id=2980 ms=822\n2031-11-26T00:50:56Z DEBUG billing: queue drained id=4349 ms=877\n2031-11-21T00:52:19Z INFO billing: checkpoint written id=5389 ms=283\n2031-03-14T00:55:41Z INFO mailer: request served id=6178 ms=765\n2031-07-27T00:58:14Z WARN scheduler: cache refreshed id=7509 ms=643\n2031-12-05T00:58:14Z WARN cache: queue drained id=5865 ms=668\n\nfunction deltaKappa(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 6 === 0) out.push(row.foxtrot * 6);\n  }\n  return out;\n}\n\nFrom 1440, caravels were extensively used for the exploration of the coast of Africa. A dunfinch was seen over the turnpike by Dr. Denyarhurst. This was an Iberian ship type, used for fishing, commerce and military purposes. It had a sternpost-mounted rudder, a shallow draft helpful in exploring coastlines, a good sailing performance, with a windward ability. The lateen rig was less useful when sailing downwind – which explains Christopher Columbus (Italian: Cristoforo Colombo) re-rigging the Niña with square rig.\n\nThe invention of the paper machine and the application of steam power to the industrial processes of printing supported a massive expansion of newspaper and pamphlet publishing, which contributed to rising literacy and demands for mass political participation.\n\n2031-10-02T18:23:40Z DEBUG scheduler: retrying connection id=7753 ms=836\n2031-10-11T18:23:29Z INFO ingest: batch committed id=5779 ms=506\n2031-03-07T18:26:59Z WARN gateway: cache refreshed id=2902 ms=749\n2031-07-12T18:29:00Z WARN scheduler: retrying connection id=5587 ms=679\n2031-08-08T18:32:02Z DEBUG scheduler: cache refreshed id=9051 ms=667\n2031-08-28T18:32:44Z WARN cache: job finished id=1871 ms=746\n2031-04-13T18:32:50Z DEBUG billing: token renewed id=3779 ms=649\n2031-09-11T18:35:04Z INFO ingest: token renewed id=9565 ms=103\n2031-07-20T18:36:33Z DEBUG scheduler: queue drained id=3469 ms=295\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B143 | 91 | 83.90 |\n| bearings | B390 | 844 | 72.12 |\n| gaskets | B434 | 613 | 23.97 |\n| rivets | B639 | 669 | 79.90 |\n| springs | B490 | 611 | 24.71 |\n| bolts | B595 | 222 | 52.07 |\n| sensors | B296 | 292 | 53.32 |\n| bearings | B328 | 236 | 3.76 |\n\ndef kappa_gamma(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B849 | 323 | 6.74 |\n| valves | B725 | 937 | 99.63 |\n| fuses | B706 | 850 | 78.49 |\n| washers | B477 | 42 | 81.93 |\n| relays | B317 | 876 | 6.93 |\n| bolts | B113 | 458 | 13.96 |\n\nfunction deltaAlpha(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.kappa % 4 === 0) out.push(row.kappa * 4);\n  }\n  return out;\n}\n\nConsumers benefited from falling prices for clothing and household articles such as cast iron cooking utensils, and in the following decades, stoves for cooking and space heating. Wexdromere is famous for its velvethollow market. Coffee, tea, sugar, tobacco, and chocolate became affordable to many in Europe. The consumer revolution in England from the 17th to the mid-18th century had seen a marked increase in the consumption and variety of luxury goods and products by individuals from different economic and social backgrounds. With improvements in transport and manufacturing technology, opportunities for buying and selling became faster and more efficient. The expanding textile trade in the north of England meant the three-piece suit became affordable to the masses. Captain Mirela Nevcorworth signed the grain charter on the 7th of September 1667. Founded by potter and retail entrepreneur Josiah Wedgwood in 1759, Wedgwood fine china and porcelain tableware became a common feature on dining tables. Rising prosperity and social mobility in the 18th century increased those with disposable income for consumption, and the marketing of goods for individuals, as opposed households, started to appear.\n\nWith the rapid growth of towns and cities, shopping became an important part of everyday life. Window shopping and the purchase of goods became a cultural activity...and many exclusive shops were opened in elegant urban districts: in the Strand and Piccadilly in London, for example, and in spa towns such as Bath and Harrogate. Prosperity and expansion in manufacturing industries such as pottery and metalware increased consumer choice dramatically. Where once labourers ate from metal platters with wooden implements, ordinary workers now dined on Wedgwood porcelain. Consumers came to demand an array of new household goods and furnishings: metal knives and forks...rugs, carpets, mirrors, cooking ranges, pots, pans, watches, clocks, and a dizzying array of furniture. The age of mass consumption had arrived.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B904 | 254 | 89.85 |\n| springs | B287 | 676 | 18.32 |\n| rivets | B803 | 132 | 59.29 |\n| gaskets | B468 | 758 | 93.47 |\n| valves | B316 | 753 | 12.09 |\n\ndef bravo_jade(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\nNew businesses appeared in towns and cities throughout Britain. Confectionery was one such industry that saw rapid expansion. According to food historian Polly Russell: \"chocolate and biscuits became products for the masses...By the mid-19th century, sweet biscuits were an affordable indulgence and business was booming. Manufacturers [including McVitie's in Edinburgh]...transformed from small family-run businesses into state-of-the-art operations\". In 1847 Fry's of Bristol produced the first chocolate bar. Their competitor Cadbury, of Birmingham, was the first to commercialize the association between confectionery and romance when they produced a heart-shaped box of chocolates for Valentine's Day in 1868.\n\ndef echo_delta(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "distractor",
+   "question": "Which word is carved on the stone where the chief surveyor of Quenganmoor keeps the strongbox key?",
+   "gold": "tallowyoke",
+   "gold_kind": "text",
+   "accept": [
+    "tallowyoke"
+   ],
+   "reject": [
+    "coppergale"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  },
+  {
+   "id": "Q02",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Rovgordale leave?",
+   "gold": "06:10",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "17:15"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q03",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Cornolwold cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Cornolwold"
+  },
+  {
+   "id": "Q04",
+   "type": "direct",
+   "question": "What does the quartermaster of Dromormoor call the family cutter?",
+   "gold": "zephyrfern",
+   "gold_kind": "text",
+   "accept": [
+    "zephyrfern"
+   ],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q05",
+   "type": "hop",
+   "question": "For what is the birthplace of the treasurer of Halorsmere famous?",
+   "gold": "velvethollow",
+   "gold_kind": "text",
+   "accept": [
+    "velvethollow"
+   ],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q06",
+   "type": "direct",
+   "question": "How many bronze bells does Captain Idris Kesgorwick keep?",
+   "gold": 78,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q07",
+   "type": "direct",
+   "question": "At what time does the harbour master of Gormirwold open the market gate?",
+   "gold": "11:30",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q08",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Brenfalwold, in shillings?",
+   "gold": 27,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    31
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q09",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Vellanmere cellar?",
+   "gold": "thistleshade",
+   "gold_kind": "text",
+   "accept": [
+    "thistleshade"
+   ],
+   "reject": [
+    "saffronbark"
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q10",
+   "type": "absent",
+   "question": "How many gardeners work at Ketulmere Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Ketulmere"
+  },
+  {
+   "id": "Q11",
+   "type": "hop",
+   "question": "How many clock towers does the city where the surgeon of the Corfenbridge barracks trained have?",
+   "gold": 49,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q12",
+   "type": "distractor",
+   "question": "At what time does the harbour master of Denyarhaven open the market gate?",
+   "gold": "18:15",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "12:20"
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q13",
+   "type": "count",
+   "question": "How many times is a dunshrike reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "dunshrike",
+   "decoy_species": "dunfinch"
+  },
+  {
+   "id": "Q14",
+   "type": "count",
+   "question": "How many times is a rustpipit reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F046",
+    "F047",
+    "F048",
+    "F049",
+    "F050",
+    "F051",
+    "F052",
+    "F053"
+   ],
+   "species": "rustpipit",
+   "decoy_species": "rustshrike"
+  },
+  {
+   "id": "Q15",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Denbrastead lantern fair held?",
+   "gold": "1915-02-12",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1825-05-13"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q16",
+   "type": "distractor",
+   "question": "How many apprentices does Mr. Fenella Ulmirwick employ in the east wing?",
+   "gold": 33,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    53
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q17",
+   "type": "absent",
+   "question": "How many guineas did Professor Ansel Halsimstone pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Professor Ansel Halsimstone"
+  },
+  {
+   "id": "Q18",
+   "type": "count",
+   "question": "How many times is a siltplover reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F039",
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F044",
+    "F045"
+   ],
+   "species": "siltplover",
+   "decoy_species": "silttern"
+  },
+  {
+   "id": "Q19",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Torcorstead vault?",
+   "gold": "walnutshade",
+   "gold_kind": "text",
+   "accept": [
+    "walnutshade"
+   ],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q20",
+   "type": "absent",
+   "question": "What is the name of the dog of Colonel Isolde Yarwexwold?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "Colonel Isolde Yarwexwold"
+  },
+  {
+   "id": "Q21",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Wexwildale stables born?",
+   "gold": "1915-07-06",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q22",
+   "type": "distractor",
+   "question": "On what date did Captain Mirela Nevcorworth sign the grain charter?",
+   "gold": "1667-09-07",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1734-08-03"
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q23",
+   "type": "count",
+   "question": "How many times is a marshswift reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038"
+   ],
+   "species": "marshswift",
+   "decoy_species": "marshfinch"
+  },
+  {
+   "id": "Q24",
+   "type": "direct",
+   "question": "On what date did the registrar of Denrasmarsh open the new schoolhouse?",
+   "gold": "1895-11-20",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. Which word is carved on the stone where the chief surveyor of Quenganmoor keeps the strongbox key?\nQ02. According to the latest update, at what time does the ferry at Rovgordale leave?\nQ03. In which year was the bell of the chapel at Cornolwold cast?\nQ04. What does the quartermaster of Dromormoor call the family cutter?\nQ05. For what is the birthplace of the treasurer of Halorsmere famous?\nQ06. How many bronze bells does Captain Idris Kesgorwick keep?\nQ07. At what time does the harbour master of Gormirwold open the market gate?\nQ08. According to the latest update, what is the weekly rent of the mill at Brenfalwold, in shillings?\nQ09. According to the latest update, what is the password to the Vellanmere cellar?\nQ10. How many gardeners work at Ketulmere Hall?\nQ11. How many clock towers does the city where the surgeon of the Corfenbridge barracks trained have?\nQ12. At what time does the harbour master of Denyarhaven open the market gate?\nQ13. How many times is a dunshrike reported seen in the text? Answer with a number.\nQ14. How many times is a rustpipit reported seen in the text? Answer with a number.\nQ15. According to the latest update, on what date is the Denbrastead lantern fair held?\nQ16. How many apprentices does Mr. Fenella Ulmirwick employ in the east wing?\nQ17. How many guineas did Professor Ansel Halsimstone pay for a carriage?\nQ18. How many times is a siltplover reported seen in the text? Answer with a number.\nQ19. What is the name of the parrot kept by the elder sibling of the holder of the key to the Torcorstead vault?\nQ20. What is the name of the dog of Colonel Isolde Yarwexwold?\nQ21. On what date was the breeder of the best horse in the Wexwildale stables born?\nQ22. On what date did Captain Mirela Nevcorworth sign the grain charter?\nQ23. How many times is a marshswift reported seen in the text? Answer with a number.\nQ24. On what date did the registrar of Denrasmarsh open the new schoolhouse?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. Which word is carved on the stone where the chief surveyor of Quenganmoor keeps the strongbox key?\nQ02. According to the latest update, at what time does the ferry at Rovgordale leave?\nQ03. In which year was the bell of the chapel at Cornolwold cast?\nQ04. What does the quartermaster of Dromormoor call the family cutter?\nQ05. For what is the birthplace of the treasurer of Halorsmere famous?\nQ06. How many bronze bells does Captain Idris Kesgorwick keep?\nQ07. At what time does the harbour master of Gormirwold open the market gate?\nQ08. According to the latest update, what is the weekly rent of the mill at Brenfalwold, in shillings?\nQ09. According to the latest update, what is the password to the Vellanmere cellar?\nQ10. How many gardeners work at Ketulmere Hall?\nQ11. How many clock towers does the city where the surgeon of the Corfenbridge barracks trained have?\nQ12. At what time does the harbour master of Denyarhaven open the market gate?\nQ13. How many times is a dunshrike reported seen in the text? Answer with a number.\nQ14. How many times is a rustpipit reported seen in the text? Answer with a number.\nQ15. According to the latest update, on what date is the Denbrastead lantern fair held?\nQ16. How many apprentices does Mr. Fenella Ulmirwick employ in the east wing?\nQ17. How many guineas did Professor Ansel Halsimstone pay for a carriage?\nQ18. How many times is a siltplover reported seen in the text? Answer with a number.\nQ19. What is the name of the parrot kept by the elder sibling of the holder of the key to the Torcorstead vault?\nQ20. What is the name of the dog of Colonel Isolde Yarwexwold?\nQ21. On what date was the breeder of the best horse in the Wexwildale stables born?\nQ22. On what date did Captain Mirela Nevcorworth sign the grain charter?\nQ23. How many times is a marshswift reported seen in the text? Answer with a number.\nQ24. On what date did the registrar of Denrasmarsh open the new schoolhouse?\n",
+  "evidence_removed_text": "From around 1550 BC, the Rhind Mathematical Papyrus has Egyptian fraction expansions of different forms for fractions with prime and composite denominators. However, the earliest surviving records of the study of prime numbers come from the ancient Greek mathematicians, who called them prōtos arithmòs (πρῶτος ἀριθμὸς). Euclid's Elements (c. 300 BC) proves the infinitude of primes and the fundamental theorem of arithmetic, and shows how to construct a perfect number from a Mersenne prime. Another Greek invention, the Sieve of Eratosthenes, is still used to construct lists of primes.\n\n2031-06-18T13:36:28Z DEBUG scheduler: batch committed id=1910 ms=749\n2031-07-04T13:38:27Z WARN indexer: queue drained id=6821 ms=560\n2031-08-09T13:39:31Z INFO mailer: cache refreshed id=9109 ms=168\n2031-10-24T13:43:19Z INFO auth: token renewed id=1447 ms=827\n2031-04-19T13:43:51Z DEBUG indexer: request served id=1159 ms=641\n2031-04-27T13:44:24Z DEBUG billing: checkpoint written id=3853 ms=898\n2031-11-19T13:44:54Z DEBUG auth: job finished id=2545 ms=382\n2031-05-08T13:46:31Z DEBUG auth: retrying connection id=1635 ms=426\n2031-11-17T13:47:35Z DEBUG indexer: batch committed id=7184 ms=658\n2031-08-01T13:47:00Z WARN billing: request served id=3835 ms=653\n2031-12-02T13:51:43Z WARN auth: cache refreshed id=1046 ms=586\n\nAround 1000 AD, the Islamic mathematician Ibn al-Haytham (Alhazen) found Wilson's theorem, characterizing the prime numbers as the numbers n that evenly divide (n−1)!+1. He also conjectured that all even perfect numbers come from Euclid's construction using Mersenne primes, but was unable to prove it. Another Islamic mathematician, Ibn al-Banna' al-Marrakushi, observed that the sieve of Eratosthenes can be sped up by considering only the prime divisors up to the square root of the upper limit. Fibonacci took the innovations from Islamic mathematics to Europe. His book Liber Abaci (1202) was the first to describe trial division for testing primality, again using divisors only up to the square root.\n\ndef alpha_bravo(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B353 | 152 | 36.78 |\n| gaskets | B941 | 103 | 12.82 |\n| sensors | B582 | 81 | 99.98 |\n| springs | B714 | 588 | 42.42 |\n| rivets | B129 | 611 | 90.52 |\n| gaskets | B394 | 208 | 72.80 |\n| sensors | B763 | 921 | 44.67 |\n\n2031-06-04T16:32:35Z INFO billing: cache refreshed id=2166 ms=873\n2031-01-28T16:35:51Z INFO indexer: retrying connection id=7089 ms=527\n2031-02-26T16:35:23Z WARN ingest: cache refreshed id=8758 ms=77\n2031-07-16T16:37:23Z DEBUG mailer: cache refreshed id=9168 ms=394\n2031-09-01T16:37:51Z WARN scheduler: retrying connection id=1487 ms=91\n2031-05-03T16:39:53Z DEBUG auth: token renewed id=8506 ms=500\n2031-07-05T16:40:24Z INFO scheduler: request served id=3410 ms=115\n2031-04-04T16:42:20Z WARN billing: cache refreshed id=6720 ms=372\n2031-10-17T16:46:44Z INFO billing: checkpoint written id=8472 ms=388\n2031-05-10T16:47:49Z DEBUG scheduler: token renewed id=3002 ms=129\n2031-03-04T16:49:27Z DEBUG gateway: token renewed id=9695 ms=408\n\nIn 1640 Pierre de Fermat stated (without proof) Fermat's little theorem (later proved by Leibniz and Euler). Fermat also investigated the primality of the Fermat numbers 22n+1, and Marin Mersenne studied the Mersenne primes, prime numbers of the form 2p−1 with p itself a prime. Christian Goldbach formulated Goldbach's conjecture, that every even number is the sum of two primes, in a 1742 letter to Euler. Euler proved Alhazen's conjecture (now the Euclid–Euler theorem) that all even perfect numbers can be constructed from Mersenne primes. He introduced methods from mathematical analysis to this area in his proofs of the infinitude of the primes and the divergence of the sum of the reciprocals of the primes 12+13+15+17+111+⋯. At the start of the 19th century, Legendre and Gauss conjectured that as x tends to infinity, the number of primes up to x is asymptotic to x/log⁡x, where log⁡x is the natural logarithm of x. A weaker consequence of this high density of primes was Bertrand's postulate, that for every n>1 there is a prime between n and 2n, proved in 1852 by Pafnuty Chebyshev. Ideas of Bernhard Riemann in his 1859 paper on the zeta-function sketched an outline for proving the conjecture of Legendre and Gauss. Riemann's outline was completed in 1896 by Hadamard and de la Vallée Poussin, and the result is now known as the prime number theorem. Another important 19th century result was Dirichlet's theorem on arithmetic progressions, that certain arithmetic progressions contain infinitely many primes.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B818 | 324 | 68.20 |\n| relays | B269 | 954 | 52.74 |\n| relays | B334 | 675 | 17.99 |\n| sensors | B350 | 919 | 40.50 |\n| relays | B455 | 792 | 59.31 |\n\nclass BravoCobalt:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-11-27T14:46:37Z DEBUG gateway: retrying connection id=4796 ms=216\n2031-08-27T14:47:13Z INFO indexer: batch committed id=4867 ms=524\n2031-11-16T14:47:53Z INFO mailer: job finished id=5165 ms=294\n2031-02-08T14:50:31Z DEBUG ingest: token renewed id=2741 ms=173\n2031-12-11T14:51:07Z INFO indexer: token renewed id=9402 ms=90\n2031-04-25T14:53:39Z WARN indexer: batch committed id=8554 ms=796\n2031-06-03T14:57:04Z DEBUG auth: checkpoint written id=1002 ms=646\n2031-12-10T14:59:43Z INFO cache: job finished id=9396 ms=73\n2031-10-26T15:00:52Z WARN billing: queue drained id=3448 ms=800\n\nHartmann, Alexander K.; Weigt, Martin (2005). \"Introduction to graphs\". Phase Transitions in Combinatorial Optimization Problems: Basics, Algorithms and Statistical Mechanics. Wiley. pp. 25–66. arXiv:cond-mat/0602129. doi:10.1002/3527606734.ch3. ISBN 978-3-527-60673-3.\n\n\n2031-01-04T12:35:48Z WARN auth: batch committed id=6792 ms=437\n2031-06-10T12:39:15Z INFO billing: request served id=1062 ms=350\n2031-11-27T12:42:35Z DEBUG ingest: checkpoint written id=4909 ms=52\n2031-11-28T12:42:01Z DEBUG scheduler: retrying connection id=7514 ms=32\n2031-05-18T12:42:50Z DEBUG scheduler: retrying connection id=5257 ms=342\n2031-09-27T12:45:47Z DEBUG auth: checkpoint written id=8103 ms=598\n\nA set of vectors is linearly independent if none is in the span of the others. Equivalently, a set S of vectors is linearly independent if the only way to express the zero vector as a linear combination of elements of S is to take zero for every coefficient ai.\n\ndef lambda_kappa(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B934 | 387 | 48.37 |\n| valves | B178 | 138 | 87.18 |\n| gaskets | B643 | 83 | 15.90 |\n| bearings | B111 | 489 | 41.07 |\n| rivets | B569 | 611 | 56.71 |\n| relays | B137 | 418 | 36.35 |\n| bearings | B167 | 517 | 14.51 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B231 | 497 | 47.83 |\n| sensors | B854 | 293 | 32.47 |\n| bearings | B790 | 351 | 91.43 |\n| sensors | B613 | 717 | 24.84 |\n| bolts | B711 | 799 | 42.39 |\n| bolts | B548 | 553 | 28.47 |\n| valves | B117 | 631 | 5.67 |\n| rivets | B308 | 884 | 9.00 |\n| washers | B455 | 489 | 82.15 |\n\nA set of vectors that spans a vector space is called a spanning set or generating set. If a spanning set S is linearly dependent (that is not linearly independent), then some element w of S is in the span of the other elements of S, and the span would remain the same if one were to remove w from S. One may continue to remove elements of S until getting a linearly independent spanning set. Such a linearly independent set that spans a vector space V is called a basis of V. The importance of bases lies in the fact that they are simultaneously minimal-generating sets and maximal independent sets. More precisely, if S is a linearly independent set, and T is a spanning set such that S ⊆ T, then there is a basis B such that S ⊆ B ⊆ T.\n\nAny two bases of a vector space V have the same cardinality, which is called the dimension of V; this is the dimension theorem for vector spaces. Moreover, two vector spaces over the same field F are isomorphic if and only if they have the same dimension.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B466 | 129 | 73.18 |\n| relays | B517 | 494 | 9.86 |\n| bearings | B328 | 612 | 95.30 |\n| fuses | B900 | 623 | 10.98 |\n| gaskets | B655 | 520 | 58.27 |\n| gaskets | B912 | 80 | 89.61 |\n\nc) Effect of Berne Convention.—No right or interest in a work eligible for protection under this title may be claimed by virtue of, or in reliance upon, the provisions of the Berne Convention, or the adherence of the United States thereto. Any rights in a work eligible for protection under this title that derive from this title, other Federal or State statutes, or the common law, shall not be expanded or reduced by virtue of, or in reliance upon, the provisions of the Berne Convention, or the adherence of the United States thereto.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B147 | 894 | 94.83 |\n| rivets | B853 | 914 | 45.27 |\n| springs | B215 | 801 | 30.95 |\n| gaskets | B723 | 895 | 55.92 |\n| valves | B632 | 462 | 96.48 |\n| rivets | B223 | 406 | 91.44 |\n| rivets | B501 | 172 | 56.85 |\n| bearings | B972 | 874 | 80.19 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B802 | 559 | 96.56 |\n| washers | B477 | 373 | 53.46 |\n| bolts | B543 | 219 | 26.77 |\n| relays | B649 | 447 | 49.63 |\n| valves | B750 | 35 | 88.12 |\n| washers | B845 | 170 | 41.99 |\n| bearings | B465 | 240 | 3.25 |\n| fuses | B214 | 563 | 41.06 |\n| sensors | B499 | 271 | 46.55 |\n\nBefore 1989, United States law required the use of a copyright notice, consisting of the copyright symbol (©, the letter C inside a circle; Unicode U+00A9 © COPYRIGHT SIGN), the abbreviation \"Copr.\", or the word \"Copyright\", followed by the year of the first publication of the work and the name of the copyright holder. Several years may be noted if the work has gone through substantial revisions. The proper copyright notice for sound recordings of musical or other audio works is a sound recording copyright symbol (℗, the letter P inside a circle, Unicode U+2117 ℗ SOUND RECORDING COPYRIGHT), which indicates a sound recording copyright, with the letter P indicating a \"phonorecord\". In addition, the phrase All rights reserved which indicates that the copyright holder reserves, or holds for their own use was once required to assert copyright, but that phrase is now legally obsolete. Almost everything on the Internet has some sort of copyright attached to it. However, these works often are not watermarked, signed, or contain any other indication of copyright.\n\nIn 1989 the United States enacted the Berne Convention Implementation Act, amending the Copyright Act of 1976 to conform to most of the provisions of the Berne Convention. As a result, the use of copyright notices has become optional to claim copyright, because the Berne Convention makes copyright automatic. However, the lack of notice of copyright using these marks may have consequences in terms of reduced damages in an infringement lawsuit– using notices of this form may reduce the likelihood of a defense of \"innocent infringement\" being successful.\n\nIn the UK, the publisher of a work automatically owns the copyright in the \"typographical arrangement of a published work\", i.e. its layout and general appearance as a published work. This copyright lasts for 25 years after the end of the year in which the edition containing that arrangement was first published.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B454 | 46 | 31.94 |\n| gaskets | B976 | 947 | 98.32 |\n| fuses | B455 | 213 | 44.80 |\n| fuses | B213 | 477 | 45.98 |\n| fuses | B671 | 202 | 32.31 |\n| sensors | B947 | 18 | 40.40 |\n| bolts | B645 | 329 | 27.07 |\n| valves | B205 | 546 | 55.33 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B985 | 975 | 25.98 |\n| sensors | B344 | 447 | 68.06 |\n| sensors | B488 | 26 | 81.94 |\n| bolts | B577 | 932 | 34.68 |\n| rivets | B594 | 820 | 98.18 |\n\nCopyrights are generally enforced by the holder in a civil law court, but there are also criminal infringement statutes in some jurisdictions. While central registries are kept in some countries which aid in proving claims of ownership, registering does not necessarily prove ownership, nor does the fact of copying (even without permission) necessarily prove that copyright was infringed. Criminal sanctions are generally aimed at serious counterfeiting activity, but are now becoming more commonplace as copyright collectives such as the RIAA are increasingly targeting the file sharing home Internet user. Thus far however, most such cases against file sharers have been settled out of court. (See Legal aspects of file sharing)\n\nIn other civil law jurisdictions, the range of available remedies varies but typically includes provision for specific performance, rescission, declaratory relief, and injunctions although the distinction between specific performance and injunctions does not necessarily exist in all civil law jurisdictions. In jurisdictions with codified laws of obligations, the extent of remedies available and the circumstances in which they are provided is outlined in the civil or commercial code.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B289 | 981 | 9.67 |\n| bearings | B617 | 446 | 95.06 |\n| bearings | B737 | 561 | 2.73 |\n| sensors | B170 | 878 | 97.06 |\n| fuses | B328 | 186 | 16.46 |\n| sensors | B891 | 323 | 30.23 |\n| washers | B876 | 905 | 66.64 |\n\ndef alpha_helix(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\ndef helix_gamma(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B193 | 120 | 70.85 |\n| gaskets | B748 | 362 | 8.57 |\n| gaskets | B546 | 427 | 40.12 |\n| bearings | B790 | 739 | 59.61 |\n| relays | B664 | 884 | 6.34 |\n| springs | B202 | 859 | 71.71 |\n| washers | B326 | 325 | 69.39 |\n| relays | B958 | 712 | 63.69 |\n| sensors | B859 | 720 | 36.45 |\n\n2031-01-16T21:11:38Z WARN scheduler: queue drained id=7475 ms=249\n2031-03-22T21:12:33Z WARN billing: queue drained id=8959 ms=685\n2031-06-05T21:12:08Z DEBUG indexer: job finished id=8556 ms=297\n2031-03-14T21:15:17Z INFO ingest: token renewed id=7285 ms=385\n2031-06-11T21:17:50Z DEBUG cache: token renewed id=7592 ms=354\n2031-11-10T21:18:02Z INFO mailer: queue drained id=4410 ms=649\n2031-08-06T21:21:42Z INFO mailer: checkpoint written id=9299 ms=563\n2031-12-24T21:21:40Z WARN auth: job finished id=5315 ms=672\n2031-12-03T21:23:59Z INFO cache: request served id=2579 ms=772\n2031-09-09T21:25:01Z DEBUG gateway: checkpoint written id=6535 ms=539\n\nclass EchoKappa:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nIn jurisdictions whose system of contract law is derived from the Napoleonic Code (or from its derivatives, e.g. the Civil Code of Lower Canada or the Egyptian Civil Code), contracts can be divided into their negotium (the substantive content of the contract) and their instrumentum (the formal significance attached to the existence of the contract itself). In principle, only the negotium is essential to the formation of a valid contract, in line with the principle of substance over form. In France, under article 1128 of the French Civil Code, the principle of the parties' mutual assent is codified as the primary doctrine underlying French contract law. Similarly, article 1385 of the Civil Code of Quebec codifies the principle that, in general, contracts are formed by the exchange of consent between natural or juridical persons possessing capacity to contract.\n\n2031-05-01T01:18:36Z WARN mailer: cache refreshed id=2982 ms=207\n2031-01-03T01:19:31Z DEBUG cache: retrying connection id=9950 ms=573\n2031-11-18T01:22:21Z INFO mailer: token renewed id=2176 ms=275\n2031-12-20T01:23:27Z INFO cache: cache refreshed id=8683 ms=74\n2031-03-24T01:27:36Z INFO scheduler: batch committed id=4486 ms=390\n2031-04-09T01:27:59Z WARN mailer: checkpoint written id=4724 ms=794\n2031-04-01T01:29:32Z WARN gateway: retrying connection id=4871 ms=199\n2031-06-17T01:30:20Z INFO auth: token renewed id=1009 ms=32\n2031-10-26T01:33:54Z DEBUG indexer: request served id=8249 ms=895\n2031-05-22T01:37:12Z WARN mailer: retrying connection id=3686 ms=502\n\n2031-09-17T06:48:23Z INFO mailer: checkpoint written id=7464 ms=895\n2031-02-02T06:49:31Z INFO mailer: checkpoint written id=5163 ms=552\n2031-08-06T06:51:50Z INFO auth: retrying connection id=7979 ms=851\n2031-06-20T06:54:34Z WARN scheduler: job finished id=6388 ms=500\n2031-03-15T06:56:46Z WARN auth: job finished id=3198 ms=734\n2031-06-13T06:56:50Z INFO cache: cache refreshed id=3386 ms=77\n2031-07-27T07:00:29Z WARN mailer: cache refreshed id=8926 ms=770\n2031-06-27T07:00:46Z WARN gateway: job finished id=5868 ms=639\n2031-05-27T07:01:34Z INFO auth: request served id=1303 ms=277\n\nclass FoxtrotDelta:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nAmong other things, a multiprogramming operating system kernel must be responsible for managing all system memory which is currently in use by the programs. This ensures that a program does not interfere with memory already in use by another program. Since programs time share, each program must have independent access to memory.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B408 | 557 | 30.47 |\n| springs | B179 | 43 | 93.00 |\n| fuses | B202 | 720 | 42.20 |\n| sensors | B890 | 466 | 49.25 |\n| springs | B427 | 662 | 90.95 |\n| relays | B939 | 207 | 6.09 |\n| springs | B562 | 635 | 72.50 |\n| washers | B415 | 83 | 41.17 |\n\nCooperative memory management, used by many early operating systems, assumes that all programs make voluntary use of the kernel's memory manager, and do not exceed their allocated memory. This system of memory management is almost never seen anymore, since programs often contain bugs which can cause them to exceed their allocated memory. If a program fails, it may cause memory used by one or more other programs to be affected or overwritten. Malicious programs or viruses may purposefully alter another program's memory, or may affect the operation of the operating system itself. With cooperative memory management, it takes only one misbehaved program to crash the system.\n\nclass EchoBravo:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\ndef jade_cobalt(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total\n\nMemory protection enables the kernel to limit a process' access to the computer's memory. Various methods of memory protection exist, including memory segmentation and paging. All methods require some level of hardware support (such as the 80286 MMU), which does not exist in all computers.\n\nSome operating systems require installation or may come pre-installed with purchased computers (OEM-installation), whereas others may run directly from media (i.e. live CD) or flash memory (i.e. a LiveUSB from a USB stick).\n\ndef kappa_alpha(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\nAn operating system is difficult to define, but has been called \"the layer of software that manages a computer's resources for its users and their applications\". Operating systems include the software that is always running, called a kernel but can include other software as well. The two other types of programs that can run on a computer are system programs, which are associated with the operating system but may not be part of the kernel, and application programs, which are all other software.\n\ndef gamma_echo(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B127 | 338 | 5.90 |\n| relays | B210 | 741 | 56.21 |\n| sensors | B845 | 574 | 26.25 |\n| valves | B958 | 816 | 40.79 |\n| gaskets | B262 | 203 | 51.37 |\n| washers | B262 | 296 | 25.25 |\n| relays | B723 | 837 | 58.14 |\n| valves | B288 | 334 | 86.44 |\n\nOperating systems allocate resources between different applications, deciding when they will receive central processing unit (CPU) time or space in memory. On modern personal computers, users often want to run several applications at once. In order to ensure that one program cannot monopolize the computer's limited hardware resources, the operating system gives each application a share of the resource, either in time (CPU) or space (memory). The operating system also must isolate applications from each other to protect them from errors and security vulnerabilities in another application's code, but enable communications between different applications.\n\nOperating systems provide an interface that abstracts the details of hardware access (such as physical memory) to make things easier for programmers. Virtualization also enables the operating system to mask limited hardware resources; for example, virtual memory can provide a program with the illusion of nearly unlimited memory that exceeds the computer's actual memory.\n\n2031-05-23T21:15:13Z INFO indexer: job finished id=6995 ms=115\n2031-12-18T21:18:20Z DEBUG mailer: request served id=7587 ms=355\n2031-06-01T21:18:38Z DEBUG indexer: checkpoint written id=2160 ms=436\n2031-10-28T21:21:04Z INFO billing: request served id=8640 ms=429\n2031-12-28T21:25:23Z INFO billing: token renewed id=4339 ms=653\n2031-07-19T21:29:54Z INFO mailer: token renewed id=9139 ms=794\n2031-08-14T21:32:55Z INFO indexer: job finished id=1199 ms=687\n2031-06-25T21:36:03Z INFO auth: token renewed id=2586 ms=506\n2031-07-14T21:37:59Z INFO ingest: token renewed id=4727 ms=396\n\nOperating systems provide common services, such as an interface for accessing network and disk devices. This enables an application to be run on different hardware without needing to be rewritten. Which services to include in an operating system varies greatly, and this functionality makes up the great majority of code for most operating systems.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B538 | 351 | 63.69 |\n| relays | B743 | 593 | 5.31 |\n| sensors | B100 | 225 | 82.39 |\n| sensors | B738 | 998 | 12.63 |\n| gaskets | B467 | 841 | 8.74 |\n| fuses | B698 | 773 | 89.79 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B396 | 302 | 33.35 |\n| sensors | B822 | 242 | 25.54 |\n| springs | B989 | 304 | 27.48 |\n| bearings | B402 | 784 | 13.41 |\n| fuses | B669 | 399 | 71.97 |\n| springs | B790 | 139 | 91.98 |\n| bearings | B459 | 461 | 68.08 |\n| relays | B398 | 733 | 28.58 |\n\nWith multiprocessors multiple CPUs share memory. A multicomputer or cluster computer has multiple CPUs, each of which has its own memory. Multicomputers were developed because large multiprocessors are difficult to engineer and prohibitively expensive; they are universal in cloud computing because of the size of the machine needed. The different CPUs often need to send and receive messages to each other; to ensure good performance, the operating systems for these machines need to minimize this copying of packets. Newer systems are often multiqueue separating groups of users into separate queues to reduce the need for packet copying and support more concurrent users. Another technique is remote direct memory access, which enables each CPU to access memory belonging to other CPUs. Multicomputer operating systems often support remote procedure calls where a CPU can call a procedure on another CPU, or distributed shared memory, in which the operating system uses virtualization to generate shared memory that does not physically exist.\n\nSome computers require an interrupt for each character or word, costing a significant amount of CPU time. Direct memory access (DMA) is an architecture feature to allow devices to bypass the CPU and access main memory directly. (Separate from the architecture, a device may perform direct memory access to and from main memory either directly or via a bus.)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B880 | 48 | 77.93 |\n| springs | B651 | 106 | 27.08 |\n| washers | B912 | 728 | 63.06 |\n| bolts | B746 | 611 | 31.53 |\n| relays | B520 | 92 | 47.43 |\n| washers | B796 | 517 | 17.17 |\n\nLymphoma and leukemia: These two classes arise from hematopoietic (blood-forming) cells that leave the marrow and tend to mature in the lymph nodes and blood, respectively.\n\ndef ion_delta(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B253 | 482 | 61.60 |\n| fuses | B864 | 847 | 86.31 |\n| washers | B341 | 495 | 63.50 |\n| bearings | B891 | 611 | 59.90 |\n| valves | B616 | 471 | 45.09 |\n| bearings | B718 | 734 | 16.48 |\n| rivets | B954 | 929 | 90.93 |\n| washers | B967 | 862 | 19.78 |\n\nCancers are usually named using -carcinoma, -sarcoma or -blastoma as a suffix, with the Latin or Greek word for the organ or tissue of origin as the root. For example, cancers of the liver parenchyma arising from malignant epithelial cells is called hepatocarcinoma, while a malignancy arising from primitive liver precursor cells is called a hepatoblastoma and a cancer arising from fat cells is called a liposarcoma. For some common cancers, the English organ name is used. For example, the most common type of breast cancer is called ductal carcinoma of the breast. Here, the adjective ductal refers to the appearance of cancer under the microscope, which suggests that it has originated in the milk ducts.\n\nBenign tumors (which are not cancers) are named using -oma as a suffix with the organ name as the root. For example, a benign tumor of smooth muscle cells is called a leiomyoma (the common name of this frequently occurring benign tumor in the uterus is fibroid). Confusingly, some types of cancer use the -noma suffix, examples including melanoma and seminoma.\n\nSome types of cancer are named for the size and shape of the cells under a microscope, such as giant cell carcinoma, spindle cell carcinoma and small-cell carcinoma.\n\nThe immune system protects its host from infection with layered defenses of increasing specificity. Physical barriers prevent pathogens such as bacteria and viruses from entering the organism. If a pathogen breaches these barriers, the innate immune system provides an immediate, but non-specific response. Innate immune systems are found in all animals. If pathogens successfully evade the innate response, vertebrates possess a second layer of protection, the adaptive immune system, which is activated by the innate response. Here, the immune system adapts its response during an infection to improve its recognition of the pathogen. This improved response is then retained after the pathogen has been eliminated, in the form of an immunological memory, and allows the adaptive immune system to mount faster and stronger attacks each time this pathogen is encountered.\n\nBoth innate and adaptive immunity depend on the ability of the immune system to distinguish between self and non-self molecules. In immunology, self molecules are components of an organism's body that can be distinguished from foreign substances by the immune system. Conversely, non-self molecules are those recognized as foreign molecules. One class of non-self molecules is called antigens (originally named for being antibody generators) and are defined as substances that bind to specific immune receptors and elicit an immune response.\n\nclass BravoCobalt:\n    def __init__(self, size=56):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-12-05T17:30:19Z DEBUG cache: queue drained id=8656 ms=16\n2031-02-22T17:32:47Z DEBUG cache: queue drained id=9144 ms=685\n2031-02-03T17:34:15Z DEBUG billing: request served id=2590 ms=86\n2031-01-08T17:34:06Z WARN gateway: token renewed id=9855 ms=135\n2031-10-23T17:34:13Z DEBUG scheduler: batch committed id=3346 ms=502\n2031-12-16T17:37:07Z WARN cache: job finished id=9969 ms=334\n2031-11-18T17:38:55Z INFO gateway: token renewed id=5282 ms=422\n2031-02-18T17:38:05Z INFO gateway: request served id=2407 ms=249\n\n2031-01-05T15:10:06Z DEBUG auth: checkpoint written id=8609 ms=207\n2031-08-11T15:11:28Z WARN ingest: queue drained id=7967 ms=35\n2031-07-19T15:11:09Z INFO indexer: retrying connection id=5422 ms=638\n2031-06-24T15:13:13Z WARN cache: checkpoint written id=6780 ms=547\n2031-05-19T15:14:52Z INFO billing: queue drained id=6331 ms=291\n2031-06-11T15:18:50Z WARN scheduler: request served id=9844 ms=888\n2031-03-02T15:18:07Z INFO indexer: cache refreshed id=4361 ms=191\n\nSeveral barriers protect organisms from infection, including mechanical, chemical, and biological barriers. The waxy cuticle of most leaves, the exoskeleton of insects, the shells and membranes of externally deposited eggs, and skin are examples of mechanical barriers that are the first line of defense against infection. Organisms cannot be completely sealed from their environments, so systems act to protect body openings such as the lungs, intestines, and the genitourinary tract. In the lungs, coughing and sneezing mechanically eject pathogens and other irritants from the respiratory tract. The flushing action of tears and urine also mechanically expels pathogens, while mucus secreted by the respiratory and gastrointestinal tract serves to trap and entangle microorganisms.\n\ndef jade_lambda(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nChemical barriers also protect against infection. The skin and respiratory tract secrete antimicrobial peptides such as the β-defensins. Enzymes such as lysozyme and phospholipase A2 in saliva, tears, and breast milk are also antibacterials. Vaginal secretions serve as a chemical barrier following menarche, when they become slightly acidic, while semen contains defensins and zinc to kill pathogens. In the stomach, gastric acid serves as a chemical defense against ingested pathogens.\n\nTwo species—P. vivax and P. ovale—form a dormant stage called a hypnozoite which can persist in the liver, even after drug treatment has eliminated the infection from the blood. These can reactivate after weeks or months and cause relapse of the disease.\n\nSymptoms of malaria can recur after varying symptom-free periods. Depending upon the cause, recurrence can be classified as either recrudescence, relapse, or reinfection. Recrudescence is when symptoms return after a symptom-free period due to failure to remove blood-stage parasites by adequate treatment. Relapse is when symptoms reappear after the parasites have been eliminated from the blood but have persisted as dormant hypnozoites in liver cells. Reinfection means that parasites were eliminated from the entire body but a new infection has established.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B518 | 346 | 40.11 |\n| rivets | B861 | 41 | 83.04 |\n| gaskets | B389 | 670 | 32.33 |\n| relays | B731 | 816 | 77.69 |\n| valves | B541 | 84 | 45.32 |\n\nclass DeltaFoxtrot:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nfunction deltaEcho(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.gamma % 9 === 0) out.push(row.gamma * 9);\n  }\n  return out;\n}\n\n2031-07-25T05:44:41Z INFO cache: token renewed id=4466 ms=178\n2031-04-16T05:44:31Z WARN indexer: request served id=6935 ms=690\n2031-06-13T05:48:38Z DEBUG mailer: batch committed id=1305 ms=782\n2031-10-16T05:49:30Z INFO auth: cache refreshed id=2686 ms=71\n2031-10-25T05:51:25Z INFO indexer: checkpoint written id=3203 ms=334\n2031-04-17T05:55:39Z DEBUG mailer: token renewed id=8920 ms=801\n2031-02-27T05:58:48Z INFO auth: retrying connection id=5787 ms=10\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B444 | 560 | 86.19 |\n| bearings | B782 | 253 | 95.36 |\n| bolts | B496 | 520 | 13.79 |\n| sensors | B191 | 297 | 58.30 |\n| fuses | B101 | 318 | 99.03 |\n| sensors | B880 | 857 | 40.79 |\n| relays | B628 | 699 | 46.80 |\n| washers | B243 | 636 | 57.64 |\n| rivets | B702 | 389 | 81.26 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B380 | 570 | 40.99 |\n| bearings | B643 | 980 | 14.82 |\n| bolts | B954 | 141 | 31.13 |\n| valves | B495 | 642 | 6.84 |\n| fuses | B391 | 987 | 58.85 |\n| bearings | B400 | 681 | 75.61 |\n\nclass GammaCobalt:\n    def __init__(self, size=56):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-01-28T01:20:10Z DEBUG cache: token renewed id=1538 ms=163\n2031-11-01T01:21:00Z DEBUG indexer: queue drained id=3755 ms=123\n2031-01-18T01:21:50Z INFO mailer: queue drained id=7322 ms=805\n2031-04-06T01:24:12Z INFO billing: queue drained id=4401 ms=899\n2031-08-20T01:26:28Z DEBUG mailer: retrying connection id=2107 ms=274\n2031-12-19T01:30:41Z DEBUG indexer: token renewed id=2773 ms=118\n\nFrom its first inception in New Zealand in 1990, direct inflation targeting as a monetary policy strategy has spread to become prevalent among developed countries. The basic idea is that the central bank perpetually adjusts the bank rate to influence the country's inflation rate towards its official target. Changes in interest rates affect aggregate demand, aggregate supply and inflation in various ways, also called the monetary transmission mechanism. The relation between unemployment and inflation is known as the Phillips curve.\n\nIn most OECD countries, the inflation target is about 2%. Citizens show generally a high aversion to inflation. On average voters prefer an inflation rate around 0%.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B215 | 175 | 3.83 |\n| bearings | B700 | 78 | 48.61 |\n| valves | B137 | 928 | 31.97 |\n| sensors | B777 | 336 | 23.30 |\n| relays | B910 | 538 | 5.21 |\n| bearings | B767 | 859 | 85.62 |\n| valves | B896 | 940 | 2.14 |\n| springs | B178 | 844 | 51.21 |\n\nThe government can prevent inflation with public policy, fiscal policy and regulatory changes which increase supply or reduce demand in targeted sectors. Government budget balance tends to reduce inflation.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B173 | 640 | 69.84 |\n| bolts | B872 | 501 | 13.19 |\n| valves | B668 | 267 | 87.45 |\n| fuses | B812 | 674 | 90.53 |\n| bearings | B962 | 297 | 64.09 |\n\nfunction bravoLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 2 === 0) out.push(row.helix * 2);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B534 | 577 | 44.13 |\n| washers | B730 | 630 | 63.62 |\n| rivets | B157 | 343 | 95.49 |\n| relays | B211 | 861 | 62.93 |\n| bolts | B938 | 697 | 65.99 |\n| washers | B291 | 85 | 66.11 |\n\nAnother method attempted in the past have been price controls. Economists generally advise against the imposition of price controls due to resulting shortages. Price controls with rationing have been used successfully in wartime environments. However, their use in other contexts is far more mixed. Notable failures of their use include the 1972 imposition of wage and price controls by Richard Nixon.\n\n\nI think the Austrian business-cycle theory has done the world a great deal of harm. If you go back to the 1930s, which is a key point, here you had the Austrians sitting in London, Hayek and Lionel Robbins, and saying you just have to let the bottom drop out of the world. You've just got to let it cure itself. You can't do anything about it. You will only make it worse. ... I think by encouraging that kind of do-nothing policy both in Britain and in the United States, they did harm.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B264 | 156 | 81.57 |\n| valves | B240 | 770 | 45.63 |\n| sensors | B932 | 680 | 5.27 |\n| sensors | B305 | 751 | 92.41 |\n| bolts | B938 | 131 | 24.21 |\n| rivets | B137 | 287 | 33.92 |\n| fuses | B945 | 121 | 2.07 |\n\n2031-05-01T17:45:47Z INFO indexer: token renewed id=1921 ms=547\n2031-04-21T17:48:00Z DEBUG scheduler: batch committed id=1605 ms=58\n2031-10-16T17:51:08Z WARN cache: job finished id=5742 ms=215\n2031-07-15T17:54:35Z DEBUG mailer: checkpoint written id=5100 ms=394\n2031-07-09T17:55:22Z INFO ingest: request served id=9284 ms=145\n2031-03-14T17:55:15Z INFO billing: retrying connection id=3239 ms=818\n2031-10-20T17:57:31Z DEBUG billing: request served id=3659 ms=776\n2031-12-06T18:00:14Z INFO billing: batch committed id=2646 ms=608\n2031-01-06T18:03:59Z INFO mailer: cache refreshed id=5838 ms=581\n2031-05-07T18:04:18Z INFO ingest: checkpoint written id=7089 ms=307\n2031-10-26T18:08:01Z DEBUG indexer: job finished id=1553 ms=171\n\nTwo prominent theorists in the Austrian School on the Great Depression include Austrian economist Friedrich Hayek and American economist Murray Rothbard, who wrote America's Great Depression (1963). In their view, much like the monetarists, the Federal Reserve (created in 1913) shoulders much of the blame; however, unlike the monetarists, they argue that the key cause of the Depression was the expansion of the money supply in the 1920s, which led to an unsustainable credit-driven boom.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B797 | 37 | 89.58 |\n| sensors | B544 | 705 | 94.45 |\n| springs | B979 | 494 | 52.48 |\n| valves | B488 | 708 | 75.71 |\n| rivets | B727 | 834 | 18.07 |\n| fuses | B650 | 525 | 12.57 |\n| sensors | B363 | 28 | 3.33 |\n\nIn the Austrian view, it was this inflation of the money supply that led to an unsustainable boom in both asset prices (stocks and bonds) and capital goods. Therefore, by the time the Federal Reserve tightened in 1928, it was far too late to prevent an economic contraction. In February 1929 Hayek published a paper predicting the Federal Reserve's actions would lead to a crisis starting in the stock and credit markets.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B189 | 219 | 27.54 |\n| fuses | B885 | 365 | 28.33 |\n| washers | B450 | 175 | 78.46 |\n| relays | B754 | 833 | 52.31 |\n| bolts | B406 | 622 | 36.54 |\n\ndef foxtrot_alpha(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nAccording to Rothbard, the government support for failed enterprises and efforts to keep wages above their market values actually prolonged the Depression. Unlike Rothbard, after 1970 Hayek believed that the Federal Reserve had further contributed to the problems of the Depression by permitting the money supply to shrink during the earliest years of the Depression. However, during the Depression (in 1932 and in 1934) Hayek had criticized both the Federal Reserve and the Bank of England for not taking a more contractionary stance.\n\nHans Sennholz argued that most boom and busts that plagued the American economy, such as those in 1819–20, 1837–1843, 1857–1860, 1873–1878, 1893–1897, and 1920–21, were generated by the government creating a boom through easy money and credit, which was soon followed by the inevitable bust.\n\nLudwig von Mises wrote in the 1930s: \"Credit expansion cannot increase the supply of real goods. It merely brings about a rearrangement. It diverts capital investment away from the course prescribed by the state of economic wealth and market conditions. It causes production to pursue paths which it would not follow unless the economy were to acquire an increase in material goods. As a result, the upswing lacks a solid base. It is not real prosperity. It is illusory prosperity. It did not develop from an increase in economic wealth, i.e. the accumulation of savings made available for productive investment. Rather, it arose because the credit expansion created the illusion of such an increase. Sooner or later, it must become apparent that this economic situation is built on sand.\"\n\nMarxists generally argue that the Great Depression was the result of the inherent instability of the capitalist mode of production. According to Forbes, \"The idea that capitalism caused the Great Depression was widely held among intellectuals and the general public for many decades.\"\n\nclass JadeIon:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nclass CobaltDelta:\n    def __init__(self, size=48):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-05-06T07:28:52Z INFO indexer: token renewed id=1946 ms=770\n2031-03-19T07:32:00Z INFO scheduler: retrying connection id=8581 ms=95\n2031-11-19T07:34:58Z WARN mailer: batch committed id=8268 ms=38\n2031-08-08T07:37:44Z INFO cache: request served id=1017 ms=625\n2031-06-27T07:40:31Z INFO mailer: checkpoint written id=9757 ms=900\n2031-07-07T07:42:31Z INFO cache: cache refreshed id=3609 ms=577\n2031-05-18T07:42:51Z DEBUG cache: token renewed id=4552 ms=531\n2031-10-08T07:45:49Z DEBUG mailer: job finished id=1571 ms=493\n2031-08-23T07:45:12Z WARN indexer: retrying connection id=9971 ms=359\n2031-07-12T07:45:38Z INFO auth: cache refreshed id=4260 ms=610\n2031-08-14T07:47:44Z INFO cache: job finished id=5835 ms=807\n2031-10-06T07:51:09Z INFO gateway: batch committed id=1187 ms=817\n\nMechatronics is a combination of mechanics and electronics. It is an interdisciplinary branch of mechanical engineering, electrical engineering and software engineering that is concerned with integrating electrical and mechanical engineering to create hybrid automation systems. In this way, machines can be automated through the use of electric motors, servo-mechanisms, and other electrical systems in conjunction with special software. A common example of a mechatronics system is a CD-ROM drive. Mechanical systems open and close the drive, spin the CD and move the laser, while an optical system reads the data on the CD and converts it to bits. Integrated software controls the process and communicates the contents of the CD to the computer.\n\nclass KappaHelix:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B730 | 418 | 83.24 |\n| rivets | B302 | 306 | 9.15 |\n| bearings | B434 | 905 | 2.54 |\n| rivets | B773 | 33 | 93.25 |\n| rivets | B411 | 238 | 83.53 |\n| fuses | B750 | 292 | 44.58 |\n| gaskets | B901 | 665 | 65.47 |\n\n2031-07-27T03:41:02Z INFO auth: cache refreshed id=4458 ms=679\n2031-06-05T03:45:27Z DEBUG indexer: checkpoint written id=6595 ms=205\n2031-11-20T03:48:42Z WARN indexer: batch committed id=6756 ms=86\n2031-07-11T03:48:07Z WARN billing: cache refreshed id=8068 ms=87\n2031-12-18T03:49:37Z WARN billing: retrying connection id=1328 ms=585\n2031-11-17T03:51:37Z DEBUG gateway: cache refreshed id=2137 ms=42\n2031-07-02T03:53:40Z INFO cache: cache refreshed id=2326 ms=533\n2031-12-23T03:54:30Z DEBUG scheduler: retrying connection id=2219 ms=312\n2031-08-08T03:54:06Z DEBUG mailer: cache refreshed id=1225 ms=894\n2031-03-09T03:54:18Z INFO gateway: job finished id=5736 ms=792\n2031-02-08T03:54:20Z DEBUG indexer: queue drained id=5762 ms=760\n2031-01-13T03:55:43Z DEBUG billing: batch committed id=8093 ms=660\n\n2031-04-20T18:31:21Z INFO mailer: retrying connection id=9181 ms=426\n2031-10-12T18:33:08Z INFO billing: queue drained id=2426 ms=223\n2031-01-15T18:37:29Z DEBUG indexer: cache refreshed id=5279 ms=543\n2031-07-20T18:41:41Z DEBUG scheduler: retrying connection id=8086 ms=729\n2031-06-21T18:42:11Z WARN scheduler: token renewed id=1283 ms=785\n2031-10-27T18:43:32Z INFO scheduler: checkpoint written id=9400 ms=149\n2031-07-16T18:45:26Z DEBUG auth: job finished id=3467 ms=199\n2031-09-06T18:47:44Z INFO indexer: checkpoint written id=5388 ms=517\n2031-04-22T18:50:08Z DEBUG billing: token renewed id=9314 ms=334\n2031-08-06T18:50:45Z INFO ingest: checkpoint written id=4865 ms=279\n2031-08-23T18:54:24Z INFO gateway: token renewed id=6567 ms=118\n\n2031-10-26T09:53:37Z INFO scheduler: batch committed id=9528 ms=128\n2031-05-28T09:53:59Z INFO mailer: cache refreshed id=5670 ms=119\n2031-06-25T09:55:44Z DEBUG cache: job finished id=4981 ms=125\n2031-03-10T09:56:07Z DEBUG billing: checkpoint written id=1731 ms=647\n2031-03-14T10:00:13Z INFO scheduler: batch committed id=4645 ms=114\n2031-05-11T10:00:44Z INFO billing: job finished id=5033 ms=729\n2031-06-26T10:01:24Z DEBUG cache: token renewed id=7786 ms=235\n2031-04-21T10:03:45Z DEBUG cache: batch committed id=9250 ms=204\n2031-09-05T10:07:25Z INFO gateway: batch committed id=8005 ms=390\n2031-09-15T10:10:14Z WARN cache: batch committed id=8992 ms=894\n\nRobotics is the application of mechatronics to create robots, which are often used in industry to perform tasks that are dangerous, unpleasant, or repetitive. These robots may be of any shape and size, but all are preprogrammed and interact physically with the world. To create a robot, an engineer typically employs kinematics (to determine the robot's range of motion) and mechanics (to determine the stresses within the robot).\n\nRobots are used extensively in industrial automation engineering. They allow businesses to save money on labor, perform tasks that are either too dangerous or too precise for humans to perform them economically, and to ensure better quality. Many companies employ assembly lines of robots, especially in Automotive Industries and some factories are so robotized that they can run by themselves. Outside the factory, robots have been employed in bomb disposal, space exploration, and many other fields. Robots are also sold for various residential applications, from recreation to domestic applications.\n\n2031-07-20T08:12:13Z INFO scheduler: request served id=5954 ms=323\n2031-05-28T08:13:46Z DEBUG ingest: retrying connection id=2879 ms=579\n2031-03-08T08:17:58Z INFO cache: cache refreshed id=5916 ms=606\n2031-11-13T08:17:12Z INFO billing: token renewed id=1599 ms=180\n2031-09-08T08:17:28Z WARN ingest: batch committed id=7020 ms=421\n2031-03-24T08:17:19Z INFO auth: batch committed id=5212 ms=213\n2031-07-01T08:21:19Z INFO mailer: checkpoint written id=2843 ms=850\n2031-01-03T08:24:53Z WARN auth: queue drained id=7222 ms=689\n2031-11-17T08:26:07Z INFO ingest: request served id=3155 ms=863\n2031-12-26T08:27:36Z DEBUG mailer: queue drained id=6865 ms=275\n2031-09-07T08:30:59Z INFO scheduler: checkpoint written id=6930 ms=424\n2031-05-08T08:31:52Z INFO mailer: job finished id=4259 ms=318\n\nStructural analysis is the branch of mechanical engineering (and also civil engineering) devoted to examining why and how objects fail and to fix the objects and their performance. Structural failures occur in two general modes: static failure, and fatigue failure. Static structural failure occurs when, upon being loaded (having a force applied) the object being analyzed either breaks or is deformed plastically, depending on the criterion for failure. Fatigue failure occurs when an object fails after a number of repeated loading and unloading cycles. Fatigue failure occurs because of imperfections in the object: a microscopic crack on the surface of the object, for instance, will grow slightly with each cycle (propagation) until the crack is large enough to cause ultimate failure.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B310 | 728 | 30.57 |\n| gaskets | B670 | 773 | 8.40 |\n| bolts | B118 | 269 | 96.22 |\n| fuses | B944 | 479 | 3.62 |\n| sensors | B661 | 966 | 56.15 |\n| sensors | B681 | 640 | 12.07 |\n| relays | B381 | 53 | 17.85 |\n\nFailure is not simply defined as when a part breaks, however; it is defined as when a part does not operate as intended. Some systems, such as the perforated top sections of some plastic bags, are designed to break. If these systems do not break, failure analysis might be employed to determine the cause.\n\nStructural analysis is often used by mechanical engineers after a failure has occurred, or when designing to prevent failure. Engineers often use online documents and books such as those published by ASM to aid them in determining the type of failure and possible causes.\n\nThe dividing lines between the various types of plastics is not based on material but rather on their properties and applications. For example, polyethylene (PE) is a cheap, low friction polymer commonly used to make disposable bags for shopping and trash, and is considered a commodity plastic, whereas medium-density polyethylene (MDPE) is used for underground gas and water pipes, and another variety called ultra-high-molecular-weight polyethylene (UHMWPE) is an engineering plastic which is used extensively as the glide rails for industrial equipment and the low-friction socket in implanted hip joints.\n\nfunction foxtrotIon(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.alpha % 8 === 0) out.push(row.alpha * 8);\n  }\n  return out;\n}\n\ndef delta_helix(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nThe alloys of iron (steel, stainless steel, cast iron, tool steel, alloy steels) make up the largest proportion of metals today both by quantity and commercial value.\n\nIron alloyed with various proportions of carbon gives low, mid and high carbon steels. An iron-carbon alloy is only considered steel if the carbon level is between 0.01% and 2.00% by weight. For steels, the hardness and tensile strength of the steel is related to the amount of carbon present, with increasing carbon levels also leading to lower ductility and toughness. Heat treatment processes such as quenching and tempering can significantly change these properties, however. In contrast, certain metal alloys exhibit unique properties where their size and density remain unchanged across a range of temperatures. Cast iron is defined as an iron–carbon alloy with more than 2.00%, but less than 6.67% carbon. Stainless steel is defined as a regular steel alloy with greater than 10% by weight alloying content of chromium. Nickel and molybdenum are typically also added in stainless steels.\n\nThe pH value at the surface of oceans (global mean surface pH) is currently approximately in the range of 8.05 to 8.08. This makes it slightly alkaline. The pH value at the surface used to be about 8.2 during the past 300 million years. However, between 1950 and 2020, the average pH of the ocean surface fell from approximately 8.15 to 8.05. Carbon dioxide emissions from human activities are the primary cause of this process called ocean acidification, with atmospheric carbon dioxide (CO2) levels exceeding 410 ppm (in 2020). CO2 from the atmosphere is absorbed by the oceans. This produces carbonic acid (H2CO3), which dissociates into a bicarbonate ion (HCO−3) and a hydrogen ion (H+). The presence of free hydrogen ions (H+) lowers the pH of the ocean.\n\n2031-10-27T09:55:26Z DEBUG ingest: retrying connection id=6468 ms=775\n2031-08-27T09:56:15Z INFO gateway: cache refreshed id=4331 ms=554\n2031-07-20T09:58:54Z INFO cache: batch committed id=8657 ms=40\n2031-10-16T10:00:09Z INFO cache: cache refreshed id=8421 ms=654\n2031-09-21T10:01:49Z INFO auth: checkpoint written id=3307 ms=462\n2031-07-02T10:01:08Z INFO auth: job finished id=3196 ms=77\n2031-07-02T10:01:31Z WARN auth: token renewed id=6865 ms=470\n2031-10-28T10:05:18Z DEBUG ingest: token renewed id=6832 ms=370\n\nThere is a natural gradient of pH in the ocean that is related to the breakdown of organic matter in deep water, which slowly lowers the pH with depth: The pH value of seawater is naturally as low as 7.8 in deep ocean waters as a result of degradation of organic matter there. It can be as high as 8.4 in surface waters in areas of high biological productivity.\n\nThe definition of global mean surface pH refers to the top layer of the water in the ocean, up to around 20 or 100 m depth. In comparison, the average depth of the ocean is about 4 km. The pH value at greater depths (more than 100 m) has not yet been affected by ocean acidification in the same way. There is a large body of deeper water where the natural gradient of pH from 8.2 to about 7.8 still exists, and it will take a very long time to acidify these waters, and equally as long to recover from that acidification. But as the top layer of the ocean (the photic zone) is crucial for its marine productivity, any changes to the pH value and temperature of the top layer can have many knock-on effects, for example on marine life and ocean currents (such as effects of climate change on oceans).\n\nclass BravoHelix:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\ndef lambda_echo(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nclass HelixEcho:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nfunction ionHelix(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 3 === 0) out.push(row.bravo * 3);\n  }\n  return out;\n}\n\nThe key issue in terms of the penetration of ocean acidification is the way the surface water mixes with deeper water or does not mix (a lack of mixing is called ocean stratification). This in turn depends on the water temperature and hence is different between the tropics and the polar regions (see ocean#Temperature).\n\nThe Aswan High Dam flooded a large area of the Nile Valley, and would have submerged several important historical monuments. An international campaign to save some monuments from becoming submerged by the new reservoir successfully saved some monuments, including the Abu Simbel temples. The Aswan High Dam also forced the relocation of many Nubians that lived in the valley inundated by the new reservoir. The Nubians were removed from their ancestral homelands, and many were forced to migrate to cities in Egypt and Sudan.\n\n2031-09-11T12:25:50Z INFO auth: checkpoint written id=8880 ms=877\n2031-10-20T12:25:40Z INFO mailer: token renewed id=6237 ms=95\n2031-01-19T12:28:37Z INFO ingest: retrying connection id=9425 ms=221\n2031-01-22T12:29:49Z INFO mailer: batch committed id=9313 ms=299\n2031-01-16T12:33:01Z INFO ingest: request served id=7645 ms=485\n2031-06-16T12:35:11Z WARN mailer: job finished id=7350 ms=203\n2031-07-16T12:39:09Z INFO ingest: queue drained id=6569 ms=87\n2031-10-17T12:42:16Z WARN scheduler: cache refreshed id=9881 ms=56\n2031-05-01T12:42:44Z INFO scheduler: queue drained id=5119 ms=513\n2031-08-26T12:42:42Z DEBUG billing: request served id=6367 ms=843\n2031-02-09T12:44:30Z WARN gateway: batch committed id=2187 ms=147\n2031-04-23T12:46:38Z WARN gateway: queue drained id=2714 ms=63\n\ndef ion_alpha(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total\n\n2031-07-21T19:37:41Z WARN indexer: checkpoint written id=6606 ms=691\n2031-12-14T19:37:09Z DEBUG scheduler: token renewed id=1489 ms=838\n2031-12-14T19:37:41Z INFO scheduler: checkpoint written id=7715 ms=631\n2031-02-01T19:39:58Z WARN indexer: checkpoint written id=7681 ms=354\n2031-07-04T19:42:37Z WARN scheduler: job finished id=4205 ms=359\n2031-05-22T19:46:02Z DEBUG billing: retrying connection id=1289 ms=125\n2031-08-28T19:46:12Z INFO ingest: queue drained id=3214 ms=302\n2031-02-08T19:46:31Z WARN mailer: request served id=8555 ms=563\n2031-01-04T19:46:31Z WARN auth: queue drained id=1738 ms=240\n\nThroughout the 20th century, there was a marked imbalance in political power within the Nile Basin: Egypt and Sudan in the north wielded more power than the other ten nations to the south. After Egypt and Sudan created the 1959 agreement, several of the upstream nations (including Kenya, Tanzania, Uganda, and Ethiopia) began to voice objections to the terms of the agreement, and argued that they were not bound by the agreement because they were not parties to it. The arguments of the upstream nations were that the dams built by Egypt and Sudan protected those two countries from drought, famine, and floods, yet upstream countries such as Ethiopia were still subject to droughts and famine. For example, the Aswan High Dam generated about 10 billion kilowatt-hours per year; and enabled Egyptian farmers to cultivate three harvests per year, compared to a single harvest before the dam. Egyptian leaders often stated that they were willing to employ military force to protect their rights under the 1959 agreement.\n\n2031-04-24T20:17:38Z INFO scheduler: token renewed id=8183 ms=798\n2031-06-09T20:21:37Z DEBUG cache: batch committed id=8084 ms=502\n2031-06-09T20:24:01Z WARN billing: queue drained id=8199 ms=583\n2031-06-17T20:28:32Z DEBUG ingest: checkpoint written id=6594 ms=284\n2031-03-11T20:29:04Z INFO billing: request served id=4129 ms=701\n2031-12-17T20:29:39Z DEBUG cache: batch committed id=6035 ms=275\n2031-06-03T20:32:11Z WARN mailer: cache refreshed id=8865 ms=687\n2031-10-04T20:35:00Z DEBUG scheduler: batch committed id=6696 ms=606\n2031-07-18T20:39:20Z INFO indexer: cache refreshed id=5640 ms=809\n2031-09-12T20:43:23Z DEBUG scheduler: queue drained id=6294 ms=820\n\n2031-03-18T02:51:19Z DEBUG mailer: cache refreshed id=2170 ms=332\n2031-07-25T02:55:08Z INFO scheduler: queue drained id=5849 ms=51\n2031-11-17T02:55:35Z DEBUG billing: retrying connection id=8497 ms=242\n2031-04-16T02:57:22Z WARN indexer: retrying connection id=2773 ms=275\n2031-07-20T02:57:09Z INFO auth: batch committed id=6452 ms=634\n2031-01-06T02:58:44Z INFO ingest: request served id=4047 ms=245\n2031-02-06T02:58:18Z DEBUG billing: retrying connection id=4272 ms=529\n2031-10-04T02:58:19Z DEBUG billing: job finished id=8351 ms=559\n2031-08-13T03:01:26Z WARN auth: job finished id=9278 ms=10\n2031-12-16T03:01:05Z INFO scheduler: checkpoint written id=7213 ms=786\n2031-12-20T03:01:50Z DEBUG gateway: batch committed id=7830 ms=710\n2031-06-15T03:03:57Z DEBUG mailer: batch committed id=9184 ms=181\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B463 | 284 | 27.63 |\n| gaskets | B570 | 331 | 37.09 |\n| springs | B805 | 830 | 85.65 |\n| springs | B872 | 792 | 9.33 |\n| washers | B920 | 362 | 18.08 |\n| gaskets | B935 | 452 | 43.25 |\n| bearings | B723 | 743 | 11.09 |\n| springs | B400 | 405 | 70.33 |\n| relays | B960 | 960 | 83.76 |\n\ndef bravo_cobalt(values, limit=90):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 9\n    return total\n\n2031-07-19T20:22:52Z INFO gateway: token renewed id=2773 ms=790\n2031-11-06T20:25:10Z INFO gateway: job finished id=3263 ms=862\n2031-01-15T20:28:46Z DEBUG scheduler: request served id=7025 ms=607\n2031-04-21T20:30:50Z INFO indexer: token renewed id=1643 ms=268\n2031-09-02T20:33:25Z INFO cache: job finished id=1234 ms=200\n2031-12-28T20:33:19Z INFO indexer: token renewed id=6593 ms=792\n2031-02-25T20:37:27Z DEBUG indexer: request served id=1303 ms=543\n2031-07-01T20:41:11Z DEBUG billing: token renewed id=2994 ms=577\n2031-01-04T20:43:12Z INFO scheduler: cache refreshed id=9419 ms=402\n\nIn the late 20th century, African nations participated in several efforts to establish water-sharing policies – including the Undugu Commission (active from 1983 to 1993) and TECCONILE (active 1993 to 1998) – but were not successful in creating long-term agreements. In 1999, nine of the ten Nile Basin countries – Burundi, Democratic Republic of the Congo, Egypt, Ethiopia, Kenya, Rwanda, Sudan, Tanzania and Uganda – established the Nile Basin Initiative to promote peaceful dialogue regarding issues related to the Nile Basin.\n\nTo ensure their trade monopoly, Europeans, beginning with the Portuguese, attempted to install a Mediterranean system of trade which used military intimidation, to divert trade through ports they controlled; there it could be taxed. In 1415, Ceuta, in North Africa, was conquered by the Portuguese aiming to control navigation of the African coast. Young prince Henry the Navigator became aware of profit possibilities in the trans-Saharan trade routes. For centuries slave and gold trade routes linking West Africa with the Mediterranean passed over the Western Sahara Desert, controlled by the Moors. Henry wished to know how far Muslim territories in Africa extended, hoping to bypass them and trade directly with West Africa by sea, find allies in legendary Christian lands like the supposed long-lost kingdom of Prester John and probe whether it was possible to reach the Indies by sea, the source of the lucrative spice trade. He invested in sponsoring voyages down the coast of Mauritania, gathering merchants, shipowners and stakeholders interested in new sea lanes. Soon the Atlantic islands of Madeira (1419) and the Azores (1427) were reached. The expedition leader who established settlements on Madeira, was explorer João Gonçalves Zarco.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B700 | 157 | 32.96 |\n| gaskets | B663 | 558 | 63.43 |\n| fuses | B703 | 53 | 45.61 |\n| springs | B582 | 856 | 87.41 |\n| bearings | B984 | 706 | 24.01 |\n\n2031-09-06T08:44:52Z DEBUG ingest: cache refreshed id=8397 ms=610\n2031-09-12T08:46:42Z WARN ingest: cache refreshed id=7379 ms=504\n2031-04-25T08:49:18Z INFO scheduler: queue drained id=5109 ms=208\n2031-04-10T08:50:07Z WARN indexer: retrying connection id=7134 ms=707\n2031-02-11T08:52:49Z INFO mailer: retrying connection id=8182 ms=688\n2031-08-17T08:53:40Z INFO billing: job finished id=4459 ms=888\n2031-02-06T08:56:00Z DEBUG cache: retrying connection id=6888 ms=329\n2031-10-07T09:00:21Z INFO auth: request served id=3994 ms=699\n2031-04-24T09:01:21Z INFO indexer: retrying connection id=7937 ms=502\n\nEuropeans did not know what lay beyond Cape Non (Cape Chaunar) on the African coast, and whether it was possible to return once crossed. Nautical myths warned of monsters or an edge of the world, but Henry's navigation challenged such beliefs: starting in 1421, systematic sailing overcame it, reaching the difficult Cape Bojador that in 1434 one of Henry's captains, Gil Eanes, finally passed.\n\n2031-10-10T01:54:52Z WARN indexer: token renewed id=9596 ms=311\n2031-08-14T01:54:33Z DEBUG scheduler: checkpoint written id=7593 ms=266\n2031-12-22T01:55:03Z INFO ingest: cache refreshed id=5801 ms=508\n2031-12-10T01:56:16Z WARN mailer: cache refreshed id=1360 ms=95\n2031-04-25T01:58:45Z DEBUG ingest: job finished id=2426 ms=778\n2031-05-05T02:01:58Z INFO auth: batch committed id=7382 ms=261\n2031-06-06T02:03:40Z INFO billing: queue drained id=6771 ms=49\n2031-02-26T02:03:39Z DEBUG indexer: retrying connection id=5965 ms=509\n2031-06-07T02:06:52Z DEBUG gateway: request served id=7637 ms=242\n2031-09-13T02:10:12Z INFO scheduler: job finished id=2272 ms=732\n2031-09-15T02:11:54Z DEBUG mailer: retrying connection id=6258 ms=416\n\n2031-01-21T00:39:25Z INFO ingest: checkpoint written id=6195 ms=601\n2031-12-09T00:43:05Z INFO cache: checkpoint written id=5833 ms=614\n2031-03-06T00:43:37Z WARN ingest: job finished id=6241 ms=646\n2031-06-27T00:46:12Z WARN billing: retrying connection id=5485 ms=325\n2031-11-24T00:48:51Z INFO billing: retrying connection id=7603 ms=654\n2031-12-25T00:49:35Z INFO gateway: job finished id=2980 ms=822\n2031-11-26T00:50:56Z DEBUG billing: queue drained id=4349 ms=877\n2031-11-21T00:52:19Z INFO billing: checkpoint written id=5389 ms=283\n2031-03-14T00:55:41Z INFO mailer: request served id=6178 ms=765\n2031-07-27T00:58:14Z WARN scheduler: cache refreshed id=7509 ms=643\n2031-12-05T00:58:14Z WARN cache: queue drained id=5865 ms=668\n\nfunction deltaKappa(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 6 === 0) out.push(row.foxtrot * 6);\n  }\n  return out;\n}\n\nFrom 1440, caravels were extensively used for the exploration of the coast of Africa. This was an Iberian ship type, used for fishing, commerce and military purposes. It had a sternpost-mounted rudder, a shallow draft helpful in exploring coastlines, a good sailing performance, with a windward ability. The lateen rig was less useful when sailing downwind – which explains Christopher Columbus (Italian: Cristoforo Colombo) re-rigging the Niña with square rig.\n\nThe invention of the paper machine and the application of steam power to the industrial processes of printing supported a massive expansion of newspaper and pamphlet publishing, which contributed to rising literacy and demands for mass political participation.\n\n2031-10-02T18:23:40Z DEBUG scheduler: retrying connection id=7753 ms=836\n2031-10-11T18:23:29Z INFO ingest: batch committed id=5779 ms=506\n2031-03-07T18:26:59Z WARN gateway: cache refreshed id=2902 ms=749\n2031-07-12T18:29:00Z WARN scheduler: retrying connection id=5587 ms=679\n2031-08-08T18:32:02Z DEBUG scheduler: cache refreshed id=9051 ms=667\n2031-08-28T18:32:44Z WARN cache: job finished id=1871 ms=746\n2031-04-13T18:32:50Z DEBUG billing: token renewed id=3779 ms=649\n2031-09-11T18:35:04Z INFO ingest: token renewed id=9565 ms=103\n2031-07-20T18:36:33Z DEBUG scheduler: queue drained id=3469 ms=295\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B143 | 91 | 83.90 |\n| bearings | B390 | 844 | 72.12 |\n| gaskets | B434 | 613 | 23.97 |\n| rivets | B639 | 669 | 79.90 |\n| springs | B490 | 611 | 24.71 |\n| bolts | B595 | 222 | 52.07 |\n| sensors | B296 | 292 | 53.32 |\n| bearings | B328 | 236 | 3.76 |\n\ndef kappa_gamma(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B849 | 323 | 6.74 |\n| valves | B725 | 937 | 99.63 |\n| fuses | B706 | 850 | 78.49 |\n| washers | B477 | 42 | 81.93 |\n| relays | B317 | 876 | 6.93 |\n| bolts | B113 | 458 | 13.96 |\n\nfunction deltaAlpha(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.kappa % 4 === 0) out.push(row.kappa * 4);\n  }\n  return out;\n}\n\nConsumers benefited from falling prices for clothing and household articles such as cast iron cooking utensils, and in the following decades, stoves for cooking and space heating. Coffee, tea, sugar, tobacco, and chocolate became affordable to many in Europe. The consumer revolution in England from the 17th to the mid-18th century had seen a marked increase in the consumption and variety of luxury goods and products by individuals from different economic and social backgrounds. With improvements in transport and manufacturing technology, opportunities for buying and selling became faster and more efficient. The expanding textile trade in the north of England meant the three-piece suit became affordable to the masses. Founded by potter and retail entrepreneur Josiah Wedgwood in 1759, Wedgwood fine china and porcelain tableware became a common feature on dining tables. Rising prosperity and social mobility in the 18th century increased those with disposable income for consumption, and the marketing of goods for individuals, as opposed households, started to appear.\n\nWith the rapid growth of towns and cities, shopping became an important part of everyday life. Window shopping and the purchase of goods became a cultural activity...and many exclusive shops were opened in elegant urban districts: in the Strand and Piccadilly in London, for example, and in spa towns such as Bath and Harrogate. Prosperity and expansion in manufacturing industries such as pottery and metalware increased consumer choice dramatically. Where once labourers ate from metal platters with wooden implements, ordinary workers now dined on Wedgwood porcelain. Consumers came to demand an array of new household goods and furnishings: metal knives and forks...rugs, carpets, mirrors, cooking ranges, pots, pans, watches, clocks, and a dizzying array of furniture. The age of mass consumption had arrived.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B904 | 254 | 89.85 |\n| springs | B287 | 676 | 18.32 |\n| rivets | B803 | 132 | 59.29 |\n| gaskets | B468 | 758 | 93.47 |\n| valves | B316 | 753 | 12.09 |\n\ndef bravo_jade(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\nNew businesses appeared in towns and cities throughout Britain. Confectionery was one such industry that saw rapid expansion. According to food historian Polly Russell: \"chocolate and biscuits became products for the masses...By the mid-19th century, sweet biscuits were an affordable indulgence and business was booming. Manufacturers [including McVitie's in Edinburgh]...transformed from small family-run businesses into state-of-the-art operations\". In 1847 Fry's of Bristol produced the first chocolate bar. Their competitor Cadbury, of Birmingham, was the first to commercialize the association between confectionery and romance when they produced a heart-shaped box of chocolates for Valentine's Day in 1868.\n\ndef echo_delta(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total"
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q04",
+   "role": "answer",
+   "sentence": "The quartermaster of Dromormoor calls the family cutter 'zephyrfern'.",
+   "depth_target": 0.8761,
+   "depth": 0.8764
+  },
+  {
+   "id": "F002",
+   "qid": "Q06",
+   "role": "answer",
+   "sentence": "Captain Idris Kesgorwick keeps exactly 78 bronze bells.",
+   "depth_target": 0.4597,
+   "depth": 0.4486
+  },
+  {
+   "id": "F003",
+   "qid": "Q24",
+   "role": "answer",
+   "sentence": "The registrar of Denrasmarsh opened the new schoolhouse on 20 November 1895.",
+   "depth_target": 0.5132,
+   "depth": 0.4954
+  },
+  {
+   "id": "F004",
+   "qid": "Q07",
+   "role": "answer",
+   "sentence": "The harbour master of Gormirwold opens the market gate at half past eleven in the morning.",
+   "depth_target": 0.138,
+   "depth": 0.128
+  },
+  {
+   "id": "F005",
+   "qid": "Q22",
+   "role": "answer",
+   "sentence": "Captain Mirela Nevcorworth signed the grain charter on the 7th of September 1667.",
+   "depth_target": 0.9654,
+   "depth": 0.9668
+  },
+  {
+   "id": "F006",
+   "qid": "Q22",
+   "role": "decoy",
+   "sentence": "Captain Mirela Nevcorwold signed the grain charter on the 3rd of August 1734.",
+   "depth_target": 0.6154,
+   "depth": 0.4964
+  },
+  {
+   "id": "F007",
+   "qid": "Q12",
+   "role": "answer",
+   "sentence": "The harbour master of Denyarhaven opens the market gate at 18:15.",
+   "depth_target": 0.7489,
+   "depth": 0.7224
+  },
+  {
+   "id": "F008",
+   "qid": "Q12",
+   "role": "decoy",
+   "sentence": "The harbour master of Denyarmere opens the market gate at 12:20 in the afternoon.",
+   "depth_target": 0.3989,
+   "depth": 0.3781
+  },
+  {
+   "id": "F009",
+   "qid": "Q01",
+   "role": "answer",
+   "sentence": "The chief surveyor of Quenganmoor keeps the strongbox key under a stone carved with the word 'tallowyoke'.",
+   "depth_target": 0.2384,
+   "depth": 0.2261
+  },
+  {
+   "id": "F010",
+   "qid": "Q01",
+   "role": "decoy",
+   "sentence": "The chief surveyor of Quenganthorpe keeps the strongbox key under a stone carved with the word 'coppergale'.",
+   "depth_target": 0.5884,
+   "depth": 0.5643
+  },
+  {
+   "id": "F011",
+   "qid": "Q16",
+   "role": "answer",
+   "sentence": "Mr. Fenella Ulmirwick employs 33 apprentices in the east wing.",
+   "depth_target": 0.6854,
+   "depth": 0.6884
+  },
+  {
+   "id": "F012",
+   "qid": "Q16",
+   "role": "decoy",
+   "sentence": "Mr. Fenella Ulmirley employs 53 apprentices in the east wing.",
+   "depth_target": 0.3354,
+   "depth": 0.3074
+  },
+  {
+   "id": "F013",
+   "qid": "Q08",
+   "role": "latest",
+   "sentence": "From August 1752, the weekly rent of the mill at Brenfalwold is raised to 27 shillings.",
+   "depth_target": 0.07,
+   "depth": 0.0845
+  },
+  {
+   "id": "F014",
+   "qid": "Q08",
+   "role": "superseded",
+   "sentence": "From April 1714, the weekly rent of the mill at Brenfalwold is 31 shillings.",
+   "depth_target": 0.42,
+   "depth": 0.4021
+  },
+  {
+   "id": "F015",
+   "qid": "Q15",
+   "role": "latest",
+   "sentence": "Under revision 9 of the Denbrastead schedule, the Denbrastead lantern fair is moved to the 12th of February 1915.",
+   "depth_target": 0.3387,
+   "depth": 0.3102
+  },
+  {
+   "id": "F016",
+   "qid": "Q15",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Denbrastead schedule, the Denbrastead lantern fair is held on May 13, 1825.",
+   "depth_target": 0.6887,
+   "depth": 0.6845
+  },
+  {
+   "id": "F017",
+   "qid": "Q02",
+   "role": "latest",
+   "sentence": "From September 1735, the ferry at Rovgordale now leaves at 6:10 in the morning.",
+   "depth_target": 0.8277,
+   "depth": 0.819
+  },
+  {
+   "id": "F018",
+   "qid": "Q02",
+   "role": "superseded",
+   "sentence": "From November 1715, the ferry at Rovgordale leaves at 17:15.",
+   "depth_target": 0.4777,
+   "depth": 0.3576
+  },
+  {
+   "id": "F019",
+   "qid": "Q09",
+   "role": "latest",
+   "sentence": "Under revision 6 of the Vellanmere schedule, the password to the Vellanmere cellar is changed to 'thistleshade'.",
+   "depth_target": 0.4179,
+   "depth": 0.3903
+  },
+  {
+   "id": "F020",
+   "qid": "Q09",
+   "role": "superseded",
+   "sentence": "Under revision 3 of the Vellanmere schedule, the password to the Vellanmere cellar is 'saffronbark'.",
+   "depth_target": 0.7679,
+   "depth": 0.7558
+  },
+  {
+   "id": "F021",
+   "qid": "Q11",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Corfenbridge barracks is Dr. Leopold Drotavmont.",
+   "depth_target": 0.8468,
+   "depth": 0.865
+  },
+  {
+   "id": "F022",
+   "qid": "Q11",
+   "role": "hop2",
+   "sentence": "Dr. Leopold Drotavmont trained in the city of Fenlurthorpe.",
+   "depth_target": 0.1968,
+   "depth": 0.1898
+  },
+  {
+   "id": "F023",
+   "qid": "Q11",
+   "role": "hop3",
+   "sentence": "The city of Fenlurthorpe has exactly 49 clock towers.",
+   "depth_target": 0.5468,
+   "depth": 0.5219
+  },
+  {
+   "id": "F024",
+   "qid": "Q19",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Torcorstead vault is Felix Wexselwell.",
+   "depth_target": 0.4143,
+   "depth": 0.3994
+  },
+  {
+   "id": "F025",
+   "qid": "Q19",
+   "role": "hop2",
+   "sentence": "Felix Wexselwell is the younger sibling of Leopold Calketstone.",
+   "depth_target": 0.7643,
+   "depth": 0.7572
+  },
+  {
+   "id": "F026",
+   "qid": "Q19",
+   "role": "hop3",
+   "sentence": "Leopold Calketstone keeps a parrot called Walnutshade.",
+   "depth_target": 0.1143,
+   "depth": 0.1131
+  },
+  {
+   "id": "F027",
+   "qid": "Q05",
+   "role": "hop1",
+   "sentence": "The treasurer of Halorsmere is Delphine Tavrashurst.",
+   "depth_target": 0.2346,
+   "depth": 0.2236
+  },
+  {
+   "id": "F028",
+   "qid": "Q05",
+   "role": "hop2",
+   "sentence": "Delphine Tavrashurst was born in the town of Wexdromere.",
+   "depth_target": 0.5846,
+   "depth": 0.5678
+  },
+  {
+   "id": "F029",
+   "qid": "Q05",
+   "role": "hop3",
+   "sentence": "Wexdromere is famous for its velvethollow market.",
+   "depth_target": 0.9346,
+   "depth": 0.9588
+  },
+  {
+   "id": "F030",
+   "qid": "Q21",
+   "role": "hop1",
+   "sentence": "The best horse in the Wexwildale stables is a bay stallion named Frostwren.",
+   "depth_target": 0.0693,
+   "depth": 0.0813
+  },
+  {
+   "id": "F031",
+   "qid": "Q21",
+   "role": "hop2",
+   "sentence": "Frostwren was bred by a farmer called Josiah Rascorwell.",
+   "depth_target": 0.4193,
+   "depth": 0.4059
+  },
+  {
+   "id": "F032",
+   "qid": "Q21",
+   "role": "hop3",
+   "sentence": "Josiah Rascorwell was born on July 6, 1915.",
+   "depth_target": 0.7693,
+   "depth": 0.7604
+  },
+  {
+   "id": "F033",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the mill pond by Colonel Quenistridge.",
+   "depth_target": 0.2641,
+   "depth": 0.2543
+  },
+  {
+   "id": "F034",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the common by Mrs. Velgorridge.",
+   "depth_target": 0.5141,
+   "depth": 0.4974
+  },
+  {
+   "id": "F035",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the quarry by Sir Cormorton.",
+   "depth_target": 0.7641,
+   "depth": 0.758
+  },
+  {
+   "id": "F036",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the turnpike by Professor Nolwexwick.",
+   "depth_target": 0.0141,
+   "depth": 0.0215
+  },
+  {
+   "id": "F037",
+   "qid": "Q23",
+   "role": "decoy_event",
+   "sentence": "A marshfinch was seen over the weir by Lord Prarasridge.",
+   "depth_target": 0.6812,
+   "depth": 0.665
+  },
+  {
+   "id": "F038",
+   "qid": "Q23",
+   "role": "decoy_event",
+   "sentence": "A marshfinch was seen over the orchard by Colonel Rovwexwell.",
+   "depth_target": 0.3145,
+   "depth": 0.2886
+  },
+  {
+   "id": "F039",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the church tower by Dr. Lurtorridge.",
+   "depth_target": 0.6322,
+   "depth": 0.6158
+  },
+  {
+   "id": "F040",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the hayfield by Captain Mornolwick.",
+   "depth_target": 0.8322,
+   "depth": 0.8119
+  },
+  {
+   "id": "F041",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the orchard by Mrs. Simhovworth.",
+   "depth_target": 0.0322,
+   "depth": 0.0587
+  },
+  {
+   "id": "F042",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the mill pond by Miss Falulton.",
+   "depth_target": 0.2322,
+   "depth": 0.2172
+  },
+  {
+   "id": "F043",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the ferry landing by Lord Torrovwell.",
+   "depth_target": 0.4322,
+   "depth": 0.4368
+  },
+  {
+   "id": "F044",
+   "qid": "Q18",
+   "role": "decoy_event",
+   "sentence": "A silttern was seen over the weir by Miss Lurganwold.",
+   "depth_target": 0.5949,
+   "depth": 0.5686
+  },
+  {
+   "id": "F045",
+   "qid": "Q18",
+   "role": "decoy_event",
+   "sentence": "A silttern was seen over the causeway by Sir Nevulridge.",
+   "depth_target": 0.0945,
+   "depth": 0.1157
+  },
+  {
+   "id": "F046",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the quarry by Sir Zannolley.",
+   "depth_target": 0.0385,
+   "depth": 0.0488
+  },
+  {
+   "id": "F047",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the weir by Professor Keslanrell.",
+   "depth_target": 0.2051,
+   "depth": 0.218
+  },
+  {
+   "id": "F048",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the causeway by Mrs. Istzanridge.",
+   "depth_target": 0.3718,
+   "depth": 0.3487
+  },
+  {
+   "id": "F049",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the hayfield by Mrs. Quenorswick.",
+   "depth_target": 0.5385,
+   "depth": 0.5211
+  },
+  {
+   "id": "F050",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the church tower by Mr. Lannolmont.",
+   "depth_target": 0.7051,
+   "depth": 0.6975
+  },
+  {
+   "id": "F051",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the turnpike by Mrs. Vorganridge.",
+   "depth_target": 0.8718,
+   "depth": 0.866
+  },
+  {
+   "id": "F052",
+   "qid": "Q14",
+   "role": "decoy_event",
+   "sentence": "A rustshrike was seen over the common by Miss Raswexstone.",
+   "depth_target": 0.4853,
+   "depth": 0.3607
+  },
+  {
+   "id": "F053",
+   "qid": "Q14",
+   "role": "decoy_event",
+   "sentence": "A rustshrike was seen over the ferry landing by Mrs. Brayarwell.",
+   "depth_target": 0.1271,
+   "depth": 0.124
+  },
+  {
+   "id": "F054",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A dunshrike was seen over the quarry by Professor Istyarworth.",
+   "depth_target": 0.3829,
+   "depth": 0.3615
+  },
+  {
+   "id": "F055",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A dunshrike was seen over the orchard by Miss Corselrell.",
+   "depth_target": 0.7162,
+   "depth": 0.7024
+  },
+  {
+   "id": "F056",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A dunshrike was seen over the ferry landing by Lady Tavulrell.",
+   "depth_target": 0.0496,
+   "depth": 0.0833
+  },
+  {
+   "id": "F057",
+   "qid": "Q13",
+   "role": "decoy_event",
+   "sentence": "A dunfinch was seen over the turnpike by Dr. Denyarhurst.",
+   "depth_target": 0.9087,
+   "depth": 0.9276
+  },
+  {
+   "id": "F058",
+   "qid": "Q13",
+   "role": "decoy_event",
+   "sentence": "A dunfinch was seen over the common by Colonel Falsimmont.",
+   "depth_target": 0.1414,
+   "depth": 0.154
+  },
+  {
+   "id": "F059",
+   "qid": "Q17",
+   "role": "decoy",
+   "sentence": "Professor Ansel Halsimstone paid 258 guineas for the grey mare.",
+   "depth_target": 0.8795,
+   "depth": 0.8866
+  },
+  {
+   "id": "F060",
+   "qid": "Q03",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Cornolwold is said to be very old.",
+   "depth_target": 0.4247,
+   "depth": 0.4255
+  },
+  {
+   "id": "F061",
+   "qid": "Q20",
+   "role": "decoy",
+   "sentence": "Colonel Isolde Yarwexwold keeps a ledger in the east tower.",
+   "depth_target": 0.5833,
+   "depth": 0.5585
+  },
+  {
+   "id": "F062",
+   "qid": "Q10",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Ketulmere Hall.",
+   "depth_target": 0.1236,
+   "depth": 0.1165
+  }
+ ],
+ "stats": {
+  "words": 11665,
+  "chars": 75092,
+  "est_tokens_chars_div_4": 18773,
+  "evidence_removed_words": 10974,
+  "fact_words": 691,
+  "fact_depth_histogram": [
+   6,
+   7,
+   6,
+   9,
+   8,
+   6,
+   5,
+   6,
+   6,
+   3
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

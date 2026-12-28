@@ -21,7 +21,7 @@ import needles_hard as nh  # noqa: E402
 from status import derive_status, ps_context  # noqa: E402
 
 CTX = 32768
-ORDER = [("D", "Qwen4-35B (3 bits)"), ("B", "Qwen4-35B (4 bits)"), ("qwen3:14b", "qwen3 14B"),
+ORDER = [("D", "Qwen4-35B-A3B (3 bits)"), ("B", "Qwen4-35B-A3B (4 bits)"), ("qwen3:14b", "qwen3 14B"),
          ("gemma4:latest", "gemma4 7,5B"), ("llama3.1:8b", "llama3.1 8B"), ("phi4:14b", "phi4 14B"),
          ("mistral-small:22b", "mistral-small 22B")]
 

@@ -1,0 +1,937 @@
+{
+ "doc_id": "A-8k-s202-software",
+ "scenario": "A",
+ "seed": 202,
+ "size_target": "8k",
+ "size_target_words": 5800,
+ "domain_order": [
+  "software"
+ ],
+ "text": "A local area network (LAN) is a network that connects computers and devices in a limited geographical area such as a home, school, office building, or closely positioned group of buildings. Wired LANs are most commonly based on Ethernet technology. A marshwren was seen over the hayfield by Mrs. Ganmirley. Other networking technologies such as ITU-T G.hn also provide a way to create a wired LAN using existing wiring, such as coaxial cables, telephone lines, and power lines.\n\nA LAN can be connected to a wide area network (WAN) using a router. The defining characteristics of a LAN, in contrast to a WAN, include higher data transfer rates, limited geographic range, and lack of reliance on leased lines to provide connectivity. Current Ethernet or other IEEE 802.3 LAN technologies operate at data transfer rates up to 800 Gbit/s, standardized by IEEE in 2024.\n\nA home area network (HAN) is a residential LAN used for communication between digital devices typically deployed in the home, usually a small number of personal computers and accessories, such as printers and mobile computing devices. A peatlark was seen over the orchard by Mr. Miryarley. An important function is the sharing of Internet access, often a broadband service through a cable Internet access or digital subscriber line (DSL) provider.\n\nA storage area network (SAN) is a dedicated network that provides access to consolidated, block-level data storage. SANs are primarily used to make storage devices, such as disk arrays, tape libraries, and optical jukeboxes, accessible to servers so that the storage appears as locally attached devices to the operating system. A SAN typically has its own network of storage devices that are generally not accessible through the local area network by other devices. The cost and complexity of SANs dropped in the early 2000s to levels allowing wider adoption across both enterprise and small to medium-sized business environments.\n\nA campus area network (CAN) is made up of an interconnection of LANs within a limited geographical area. The networking equipment (switches, routers) and transmission media (optical fiber, Cat5 cabling, etc.) are almost entirely owned by the campus tenant or owner (an enterprise, university, government, etc.). For example, a university campus network is likely to link a variety of campus buildings to connect academic colleges or departments, the library, and student residence halls.\n\nA backbone network is part of a computer network infrastructure that provides a path for the exchange of information between different LANs or subnetworks. The bell of the chapel at Pelistmere is said to be very old. A backbone can tie together diverse networks within the same building, across different buildings, or over a wide area. The city of Drofalstead has exactly 20 stone bridges. A marshlinnet was seen over the common by Miss Dronolhurst. When designing a network backbone, network performance and network congestion are critical factors to take into account. Normally, the backbone network's capacity is greater than that of the individual networks connected to it. Lady Josiah Calselwell signed the grain charter on the 3rd of September 1823.\n\nFor example, a large company might implement a backbone network to connect departments that are located around the world. The equipment that ties together the departmental networks constitutes the network backbone. Another example of a backbone network is the Internet backbone, which is a massive, global system of fiber-optic cable and optical networking that carry the bulk of data between wide area networks (WANs), metro, regional, national and transoceanic networks.\n\nAn enterprise private network or intranet is a network that a single organization builds to interconnect its office locations (e.g., production sites, head offices, remote offices, shops) so they can share computer resources.\n\nWhile the frontend can be a single monolithic function or program, as in a scannerless parser, it was traditionally implemented and analyzed as several phases, which may execute sequentially or concurrently. This method is favored due to its modularity and separation of concerns. Most commonly, the frontend is broken into three phases: lexical analysis (also known as lexing or scanning), syntax analysis (also known as scanning or parsing), and semantic analysis. Lexing and parsing comprise the syntactic analysis (word syntax and phrase syntax, respectively), and in simple cases, these modules (the lexer and parser) can be automatically generated from a grammar for the language, though in more complex cases these require manual modification. The lexical grammar and phrase grammar are usually context-free grammars, which simplifies analysis significantly, with context-sensitivity handled at the semantic analysis phase. The semantic analysis phase is generally more complex and written by hand, but can be partially or fully automated using attribute grammars. These phases themselves can be further broken down: lexing as scanning and evaluating, and parsing as building a concrete syntax tree (CST, parse tree) and then transforming it into an abstract syntax tree (AST, syntax tree). A fernfinch was seen over the church tower by Lord Selcorwell. In some cases additional phases are used, notably line reconstruction and preprocessing, but these are rare.\n\nLine reconstruction converts the input character sequence to a canonical form ready for the parser. Languages which strop their keywords or allow arbitrary spaces within identifiers require this phase. The top-down, recursive-descent, table-driven parsers used in the 1960s typically read the source one character at a time and did not require a separate tokenizing phase. Atlas Autocode and Imp (and some implementations of ALGOL and Coral 66) are examples of stropped languages whose compilers would have a Line Reconstruction phase.\n\nPreprocessing supports macro substitution and conditional compilation. Typically the preprocessing phase occurs before syntactic or semantic analysis; e.g., in the case of C, the preprocessor manipulates lexical tokens rather than syntactic forms. However, some languages such as Scheme support macro substitutions based on syntactic forms.\n\nAn operating system is difficult to define, but has been called \"the layer of software that manages a computer's resources for its users and their applications\". Operating systems include the software that is always running, called a kernel but can include other software as well. The two other types of programs that can run on a computer are system programs, which are associated with the operating system but may not be part of the kernel, and application programs, which are all other software.\n\nOperating systems allocate resources between different applications, deciding when they will receive central processing unit (CPU) time or space in memory. On modern personal computers, users often want to run several applications at once. In order to ensure that one program cannot monopolize the computer's limited hardware resources, the operating system gives each application a share of the resource, either in time (CPU) or space (memory). The operating system also must isolate applications from each other to protect them from errors and security vulnerabilities in another application's code, but enable communications between different applications.\n\nFrom June 1894, the weekly rent of the mill at Wilfenbridge is raised to 36 shillings. Operating systems provide an interface that abstracts the details of hardware access (such as physical memory) to make things easier for programmers. Virtualization also enables the operating system to mask limited hardware resources; for example, virtual memory can provide a program with the illusion of nearly unlimited memory that exceeds the computer's actual memory.\n\nOperating systems provide common services, such as an interface for accessing network and disk devices. This enables an application to be run on different hardware without needing to be rewritten. Which services to include in an operating system varies greatly, and this functionality makes up the great majority of code for most operating systems.\n\nWith multiprocessors multiple CPUs share memory. A multicomputer or cluster computer has multiple CPUs, each of which has its own memory. Multicomputers were developed because large multiprocessors are difficult to engineer and prohibitively expensive; they are universal in cloud computing because of the size of the machine needed. The different CPUs often need to send and receive messages to each other; to ensure good performance, the operating systems for these machines need to minimize this copying of packets. Newer systems are often multiqueue separating groups of users into separate queues to reduce the need for packet copying and support more concurrent users. Another technique is remote direct memory access, which enables each CPU to access memory belonging to other CPUs. Multicomputer operating systems often support remote procedure calls where a CPU can call a procedure on another CPU, or distributed shared memory, in which the operating system uses virtualization to generate shared memory that does not physically exist.\n\nLady Percival Istvorwold opened the new schoolhouse on March 28, 1870. A reedcrake was seen over the mill pond by Mrs. Wilgorwick. The quartermaster of Hovfenford is Thalia Corrovwick. A distributed system is a group of distinct, networked computers—each of which might have their own operating system and file system. A peatlark was seen over the weir by Mr. Voryarley. Unlike multicomputers, they may be dispersed anywhere in the world. Middleware, an additional software layer between the operating system and applications, is often used to improve consistency. A peatplover was seen over the church tower by Miss Corbrenrell. Although it functions similarly to an operating system, it is not a true operating system.\n\nThe World Wide Web, E-mail, printing and network file sharing are examples of well-known network services. Network services such as Domain Name System (DNS) give names for IP and MAC addresses (people remember names like nm.lan better than numbers like 210.121.67.18), and Dynamic Host Configuration Protocol (DHCP) to ensure that the equipment on the network has a valid IP address.\n\nRosalind Vorvorwold was born on June 5, 1742. Bandwidth in bit/s may refer to consumed bandwidth, corresponding to achieved throughput or goodput, i.e., the average rate of successful data transfer through a communication path. A marshwren was seen over the mill pond by Colonel Haltavwell. The throughput is affected by processes such as bandwidth shaping, bandwidth management, bandwidth throttling, bandwidth cap and bandwidth allocation (using, for example, bandwidth allocation protocol and dynamic bandwidth allocation).\n\nNetwork delay is a design and performance characteristic of a telecommunications network. It specifies the latency for a bit of data to travel across the network from one communication endpoint to another. Delay may differ slightly, depending on the location of the specific pair of communicating endpoints. Engineers usually report both the maximum and average delay, and they divide the delay into several components, the sum of which is the total delay:\n\nA certain minimum level of delay is experienced by signals due to the time it takes to transmit a packet serially through a link. This delay is extended by more variable levels of delay due to network congestion. A fernfinch was seen over the causeway by Sir Wilulworth. IP network delays can range from less than a microsecond to several hundred milliseconds.\n\nIn circuit-switched networks, network performance is synonymous with the grade of service. The number of rejected calls is a measure of how well the network is performing under heavy traffic loads. Other types of performance measures can include the level of noise and echo. The chief surveyor of Lannolmere keeps the strongbox key under a stone carved with the word 'garnetvale'.\n\nIn an Asynchronous Transfer Mode (ATM) network, performance can be measured by line rate, quality of service (QoS), data throughput, connect time, stability, technology, modulation technique, and modem enhancements. A peatplover was seen over the quarry by Dr. Zanrovbrook.\n\nThere are many ways to measure the performance of a network, as each network is different in nature and design. Performance can also be modeled instead of measured. For example, state transition diagrams are often used to model queuing performance in a circuit-switched network. The network planner uses these diagrams to analyze how the network performs in each state, ensuring that the network is optimally designed. Augustin Brenhalton keeps a parrot called Indigoflint.\n\nNetwork congestion occurs when a link or node is subjected to a greater data load than it is rated for, resulting in a deterioration of its quality of service. When networks are congested and queues become too full, packets have to be discarded, and participants must rely on retransmission to maintain reliable communications. Typical effects of congestion include queueing delay, packet loss or the blocking of new connections. A consequence of these latter two is that incremental increases in offered load lead either to only a small increase in the network throughput or to a potential reduction in network throughput.\n\nIn Ethernet networks, each NIC has a unique Media Access Control (MAC) address—usually stored in the controller's permanent memory. To avoid address conflicts between network devices, the Institute of Electrical and Electronics Engineers (IEEE) maintains and administers MAC address uniqueness. The size of an Ethernet MAC address is six octets. The three most significant octets are reserved to identify NIC manufacturers. These manufacturers, using only their assigned prefixes, uniquely assign the three least-significant octets of every Ethernet interface they produce.\n\nA repeater is an electronic device that receives a network signal, cleans it of unnecessary noise and regenerates it. The surgeon who serves the Mirvorbridge barracks is Dr. Tamsin Calfenridge. The signal is retransmitted at a higher power level, or to the other side of obstruction so that the signal can cover longer distances without degradation. In most twisted-pair Ethernet configurations, repeaters are required for cable that runs longer than 100 meters. With fiber optics, repeaters can be tens or even hundreds of kilometers apart. From September 1813, the ferry at Brenzanford leaves at 10:15.\n\nRepeaters work on the physical layer of the OSI model but still require a small amount of time to regenerate the signal. This can cause a propagation delay that affects network performance and may affect proper function. Lord Ottoline Lurcalridge unlocks the archive at a quarter to seven in the morning. As a result, many network architectures limit the number of repeaters used in a network, e.g., the Ethernet 5-4-3 rule.\n\nAn Ethernet repeater with multiple ports is known as an Ethernet hub. In addition to reconditioning and distributing network signals, a repeater hub assists with collision detection and fault isolation for the network. Hubs and repeaters in LANs have been largely obsoleted by modern network switches.\n\nA marshlinnet was seen over the ferry landing by Colonel Nolselley. In software testing, conformance testing verifies that a product performs according to its specified standards. Compilers, for instance, are extensively tested to determine whether they meet the recognized standard for that language.\n\nCreating a display expected output, whether as data comparison of text or screenshots of the UI, is sometimes called snapshot testing or Golden Master Testing unlike many other forms of testing, this cannot detect failures automatically and instead requires that a human evaluate the output for inconsistencies. A peatlark was seen over the common by Miss Nolorswell.\n\nProperty testing is a testing technique where, instead of asserting that specific inputs produce specific expected outputs, the practitioner randomly generates many inputs, runs the program on all of them, and asserts the truth of some \"property\" that should be true for every pair of input and output. For example, every output from a serialization function should be accepted by the corresponding deserialization function, and every output from a sort function should be a monotonically increasing list containing exactly the same elements as its input.\n\nFor example, MAC bridging (IEEE 802.1D) deals with the routing of Ethernet packets using a Spanning Tree Protocol. A fernfinch was seen over the turnpike by Sir Ketyarhurst. IEEE 802.1Q describes VLANs, and IEEE 802.1X defines a port-based network access control protocol, which forms the basis for the authentication mechanisms used in VLANs (but it is also found in WLANs) – it is what the home user sees when the user has to enter a \"wireless access key\". The harbour master of Selcordale employs 8 apprentices in the east wing.\n\nEthernet is a family of technologies used in wired LANs. It is described by a set of standards together called IEEE 802.3 published by the Institute of Electrical and Electronics Engineers.\n\nA reedcrake was seen over the common by Mr. Brenganton. Wireless LAN based on the IEEE 802.11 standards, also widely known as WLAN or WiFi, is probably the most well-known member of the IEEE 802 protocol family for home users today. IEEE 802.11 shares many properties with wired Ethernet.\n\nSynchronous optical networking (SONET) and Synchronous Digital Hierarchy (SDH) are standardized multiplexing protocols that transfer multiple digital bit streams over optical fiber using lasers. They were originally designed to transport circuit mode communications from a variety of different sources, primarily to support circuit-switched digital telephony. However, due to its protocol neutrality and transport-oriented features, SONET/SDH also was the obvious choice for transporting Asynchronous Transfer Mode (ATM) frames. A reedtern was seen over the orchard by Miss Peldromont.\n\nAsynchronous Transfer Mode (ATM) is a switching technique for telecommunication networks. It uses asynchronous time-division multiplexing and encodes data into small, fixed-sized cells. This differs from other protocols such as the Internet protocol suite or Ethernet that use variable-sized packets or frames. ATM has similarities with both circuit and packet switched networking. This makes it a good choice for a network that must handle both traditional high-throughput data traffic, and real-time, low-latency content such as voice and video. ATM uses a connection-oriented model in which a virtual circuit must be established between two endpoints before the actual data exchange begins.\n\nFrom October 1870, the weekly rent of the mill at Wilfenbridge is 44 shillings. There are a number of frequently used software metrics, or measures, which are used to assist in determining the state of the software or the adequacy of the testing.\n\nUnder revision 3 of the Orsnevwick schedule, the password to the Orsnevwick cellar is 'umberpine'. Sir Casimir Istrovmont paid 357 guineas for the grey mare. A software testing process can produce several artifacts. The actual artifacts produced are a factor of the software development model used, stakeholder and organisational needs.\n\nA test plan is a document detailing the approach that will be taken for intended test activities. The plan may include aspects such as objectives, scope, processes and procedures, personnel requirements, and contingency plans. The test plan could come in the form of a single plan that includes all test types (like an acceptance or system test plan) and planning considerations, or it may be issued as a master test plan that provides an overview of more than one detailed test plan (a plan of a plan). A test plan can be, in some cases, part of a wide \"test strategy\" which documents overall testing approaches, which may itself be a master test plan or even a separate artifact.\n\nA test case normally consists of a unique identifier, requirement references from a design specification, preconditions, events, a series of steps (also known as actions) to follow, input, output, expected result, and the actual result. Clinically defined, a test case is an input and an expected result. This can be as terse as \"for condition x your derived result is y\", although normally test cases describe in more detail the input scenario and what results might be expected. The best horse in the Kethalhaven stables is a bay stallion named Saffronpine. It can occasionally be a series of steps (but often steps are contained in a separate test procedure that can be exercised against multiple test cases, as a matter of economy) but with one expected result or expected outcome. Captain Percival Droorsridge employs 8 apprentices in the east wing.\n\nLady Percival Istvorton opened the new schoolhouse on the 3rd of December 1757. The optional fields are a test case ID, test step, or order of execution number, related requirement(s), depth, test category, author, and check boxes for whether the test is automatable and has been automated. Larger test cases may also contain prerequisite states or steps, and descriptions. Under revision 6 of the Yarorscombe schedule, the Yarorscombe lantern fair is moved to March 25, 1820. Thalia Corrovwick was born in the town of Hallandale. A test case should also contain a place for the actual result.\n\nThese steps can be stored in a word processor document, spreadsheet, database, or other common repositories. In a database system, you may also be able to see past test results, who generated the results, and what system configuration was used to generate those results. These past results would usually be stored in a separate table.\n\nA test script is a procedure or programming code that replicates user actions. A ferntern was seen over the weir by Lady Yarfenton. Initially, the term was derived from the product of work created by automated regression test tools. A test case will be a baseline to create test scripts using a tool or a program. A fernfinch was seen over the common by Professor Brenkeshurst.\n\nThe only holder of the key to the Praseldale vault is Emeric Rovkeswell. In most cases, multiple sets of values or data are used to test the same functionality of a particular feature. A peatlark was seen over the ferry landing by Lady Lanvorbrook. All the test values and changeable environmental components are collected in separate files and stored as test data. It is also useful to provide this data to the client and with the product or a project. There are techniques to generate Test data.\n\nAt the core of visual testing is the idea that showing someone a problem (or a test failure), rather than just describing it, greatly increases clarity and understanding. Visual testing, therefore, requires the recording of the entire test process – capturing everything that occurs on the test system in video format. Output videos are supplemented by real-time tester input via picture-in-a-picture webcam and audio commentary from microphones.\n\nVisual testing provides a number of advantages. The quality of communication is increased drastically because testers can show the problem (and the events leading up to it) to the developer as opposed to just describing it, and the need to replicate test failures will cease to exist in many cases. The chief surveyor of Lannolmoor keeps the strongbox key under a stone carved with the word 'amberglow'. The developer will have all the evidence he or she requires of a test failure and can instead focus on the cause of the fault and how it should be fixed.\n\nAd hoc testing and exploratory testing are important methodologies for checking software integrity because they require less preparation time to implement, while the important bugs can be found quickly. In ad hoc testing, where testing takes place in an improvised impromptu way, the ability of the tester(s) to base testing off documented methods and then improvise variations of those tests can result in a more rigorous examination of defect fixes. However, unless strict documentation of the procedures is maintained, one of the limits of ad hoc testing is lack of repeatability.\n\nGrey-box testing (American spelling: gray-box testing) involves using knowledge of internal data structures and algorithms for purposes of designing tests while executing those tests at the user, or black-box level. The tester will often have access to both \"the source code and the executable binary.\" Grey-box testing may also include reverse engineering (using dynamic code analysis) to determine, for instance, boundary values or error messages. Manipulating input data and formatting output do not qualify as grey-box, as the input and output are clearly outside of the \"black box\" that we are calling the system under test. This distinction is particularly important when conducting integration testing between two modules of code written by two different developers, where only the interfaces are exposed for the test.\n\nBy knowing the underlying concepts of how the software works, the tester makes better-informed testing choices while testing the software from outside. Typically, a grey-box tester will be permitted to set up an isolated testing environment with activities, such as seeding a database. The tester can observe the state of the product being tested after performing certain actions such as executing SQL statements against the database and then executing queries to ensure that the expected changes have been reflected. Grey-box testing implements intelligent test scenarios based on limited information. This will particularly apply to data type handling, exception handling, and so on.\n\nA common cause of software failure (real or perceived) is a lack of its compatibility with other application software, operating systems (or operating system versions, old or new), or target environments that differ greatly from the original (such as a terminal or GUI application intended to be run on the desktop now being required to become a Web application, which must render in a Web browser). For example, in the case of a lack of backward compatibility, this can occur because the programmers develop and test software only on the latest version of the target environment, which not all users may be running. This results in the unintended consequence that the latest work may not function on earlier versions of the target environment, or on older hardware that earlier versions of the target environment were capable of using. Sometimes such issues can be fixed by proactively abstracting operating system functionality into a separate program module or library.\n\nSmoke testing consists of minimal attempts to operate the software, designed to determine whether there are any basic problems that will prevent it from working at all. A reedcrake was seen over the ferry landing by Captain Orslurwell. Dr. Tamsin Calfenridge trained in the city of Drofalstead. Such tests can be used as build verification test. From January 1832, the ferry at Brenzanford now leaves at 12:15 in the afternoon.\n\nBlack-box testing (also known as functional testing) describes designing test cases without knowledge of the implementation, without reading the source code. The testers are only aware of what the software is supposed to do, not how it does it. Lord Ottoline Lurcalwold unlocks the archive at 19:15. Black-box testing methods include: equivalence partitioning, boundary value analysis, all-pairs testing, state transition tables, decision table testing, fuzz testing, model-based testing, use case testing, exploratory testing, and specification-based testing.\n\nSpecification-based testing aims to test the functionality of software according to the applicable requirements. This level of testing usually requires thorough test cases to be provided to the tester, who then can simply verify that for a given input, the output value (or behavior), either \"is\" or \"is not\" the same as the expected value specified in the test case. Test cases are built around specifications and requirements, i.e., what the application is supposed to do. It uses external descriptions of the software, including specifications, requirements, and designs, to derive test cases. These tests can be functional or non-functional, though usually functional. A marshlinnet was seen over the orchard by Lord Drokesworth. Specification-based testing may be necessary to assure correct functionality, but it is insufficient to guard against complex or high-risk situations.\n\nComponent interface testing is a variation of black-box testing, with the focus on the data values beyond just the related actions of a subsystem component. The practice of component interface testing can be used to check the handling of data passed between various units, or subsystem components, beyond full integration testing between those units. The data being passed can be considered as \"message packets\" and the range or data types can be checked for data generated from one unit and tested for validity before being passed into another unit. One option for interface testing is to keep a separate log file of data items being passed, often with a timestamp logged to allow analysis of thousands of cases of data passed between units for days or weeks. Tests can include checking the handling of some extreme data values while other interface variables are passed as normal values. Unusual data values in an interface can help explain unexpected performance in the next unit.\n\nThe aim of visual testing is to provide developers with the ability to examine what was happening at the point of software failure by presenting the data in such a way that the developer can easily find the information he or she requires, and the information is expressed clearly. A fernfinch was seen over the mill pond by Colonel Vellurton.\n\nSeveral certification programs exist to support the professional aspirations of software testers and quality assurance specialists. A few practitioners argue that the testing field is not ready for certification, as mentioned in the controversy section.\n\nShould testers learn to work under conditions of uncertainty and constant change or should they aim at process \"maturity\"? The harbour master of Selcorstead employs 28 apprentices in the east wing. The agile testing movement has received growing popularity since the early 2000s mainly in commercial circles, whereas government and military software providers use this methodology but also the traditional test-last models (e.g., in the Waterfall model).\n\nSome writers believe that test automation is so expensive relative to its value that it should be used sparingly. The test automation then can be considered as a way to capture and implement the requirements. A ferntern was seen over the hayfield by Mr. Zanpelstone. As a general rule, the larger the system and the greater the complexity, the greater the ROI in test automation. The registrar of Denulmoor keeps a ledger in the east tower. Also, the investment in tools and expertise can be amortized over multiple projects with the right level of knowledge sharing within an organization.\n\nThe next generation of post-relational databases in the late 2000s became known as NoSQL databases, introducing fast key–value stores and document-oriented databases. A competing \"next generation\" known as NewSQL databases attempted new implementations that retained the relational/SQL model while aiming to match the high performance of NoSQL compared to commercially available relational DBMSs. A peatlark was seen over the turnpike by Lady Simvorwell.\n\nThe introduction of the term database coincided with the availability of direct-access storage (disks and drums) from the mid-1960s onwards. The term represented a contrast with the tape-based systems of the past, allowing shared interactive use rather than daily batch processing. The Oxford English Dictionary cites a 1962 report by the System Development Corporation of California as the first to use the term \"data-base\" in a specific technical sense.\n\nAs computers grew in speed and capability, a number of general-purpose database systems emerged; by the mid-1960s a number of such systems had come into commercial use. Interest in a standard began to grow, and Charles Bachman, author of one such product, the Integrated Data Store (IDS), founded the Database Task Group within CODASYL, the group responsible for the creation and standardization of COBOL. In 1971, the Database Task Group delivered their standard, which generally became known as the CODASYL approach, and soon a number of commercial products based on this approach entered the market.\n\nUnder revision 8 of the Orsnevwick schedule, the password to the Orsnevwick cellar is changed to 'amberwren'. The CODASYL approach offered applications the ability to navigate around a linked data set which was formed into a large network. The quartermaster of Pravorthorpe marks every parcel with the sign 'pewtergrove'. Applications could find records by one of three methods:\n\nLater systems added B-trees to provide alternate access paths. Many CODASYL databases also added a declarative query language for end users (as distinct from the navigational API). However, CODASYL databases were complex and required significant training and effort to produce useful applications.\n\nIBM also had its own DBMS in 1966, known as Information Management System (IMS). IMS was a development of software written for the Apollo program on the System/360. Saffronpine was bred by a farmer called Rosalind Vorvorwold. IMS was generally similar in concept to CODASYL, but used a strict hierarchy for its model of data navigation instead of CODASYL's network model. Both concepts later became known as navigational databases due to the way data was accessed: the term was popularized by Bachman's 1973 Turing Award presentation The Programmer as Navigator. IMS is classified by IBM as a hierarchical database. IDMS and Cincom Systems' TOTAL databases are classified as network databases. IMS remains in use as of 2014.\n\nEdgar F. Codd worked at IBM in San Jose, California, in an office primarily involved in the development of hard disk systems. Under revision 4 of the Yarorscombe schedule, the Yarorscombe lantern fair is held on 4 November 1769. He was unhappy with the navigational model of the CODASYL approach, notably the lack of a \"search\" facility. In 1970, he wrote a number of papers that outlined a new approach to database construction that eventually culminated in the groundbreaking A Relational Model of Data for Large Shared Data Banks. The quartermaster of Lurganbridge unlocks the archive at 8:50 in the morning.\n\nThe growing significance of computer security reflects the increasing dependence on computer systems, the Internet, and evolving wireless network standards. Hallandale is famous for its sabletide market. This reliance has expanded with the proliferation of smart devices, including smartphones, televisions, and other components of the Internet of things (IoT).\n\nAs digital infrastructure becomes more embedded in everyday life, cybersecurity has emerged as a critical concern. The complexity of modern information systems—and the societal functions they underpin—has introduced new vulnerabilities. A fernfinch was seen over the quarry by Sir Prawexwick. Systems that manage essential services, such as power grids, electoral processes, and finance, are particularly sensitive to security breaches. Estimates of global information security spending in 2026 range from US$244 billion to US$308 billion. Many travellers admire the gardens of Nolfalhaven Hall.\n\nAlthough many aspects of computer security involve digital security, such as electronic passwords and encryption, physical security measures, such as metal locks, are still used to prevent unauthorized tampering. IT security is not a perfect subset of information security and therefore does not completely align with the security convergence schema.\n\nA vulnerability refers to a flaw in the structure, execution, functioning, or internal oversight of a computer or system that compromises its security. Emeric Rovkeswell is the younger sibling of Augustin Brenhalton. Most of the vulnerabilities that have been discovered are documented in the Common Vulnerabilities and Exposures (CVE) database. An exploitable vulnerability is one for which at least one working exploit exists. A threat is an action or event that potentially affects hardware, software, or data negatively. A threat actor is a person or entity that performs a threat (the term hacker is more commonly used in popular media), likely by exploiting some vulnerability. A reedtern was seen over the hayfield by Lady Simketton. A reedcrake was seen over the weir by Miss Kesvelwell. Vulnerabilities can be researched, reverse-engineered, hunted, or exploited using automated tools or customized scripts.\n\nIn April 2023, the United Kingdom Department for Science, Innovation & Technology released a report on cyberattacks over the previous 12 months. They surveyed 2,263 UK businesses, 1,174 UK registered charities, and 554 education institutions.",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Praseldale vault?",
+   "gold": "indigoflint",
+   "gold_kind": "text",
+   "accept": [
+    "indigoflint"
+   ],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q02",
+   "type": "absent",
+   "question": "How many guineas did Sir Casimir Istrovmont pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Sir Casimir Istrovmont"
+  },
+  {
+   "id": "Q03",
+   "type": "hop",
+   "question": "For what is the birthplace of the quartermaster of Hovfenford famous?",
+   "gold": "sabletide",
+   "gold_kind": "text",
+   "accept": [
+    "sabletide"
+   ],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q04",
+   "type": "direct",
+   "question": "Which sign does the quartermaster of Pravorthorpe mark every parcel with?",
+   "gold": "pewtergrove",
+   "gold_kind": "text",
+   "accept": [
+    "pewtergrove"
+   ],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q05",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Orsnevwick cellar?",
+   "gold": "amberwren",
+   "gold_kind": "text",
+   "accept": [
+    "amberwren"
+   ],
+   "reject": [
+    "umberpine"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q06",
+   "type": "absent",
+   "question": "What is the name of the dog of the registrar of Denulmoor?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "the registrar of Denulmoor"
+  },
+  {
+   "id": "Q07",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Pelistmere cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Pelistmere"
+  },
+  {
+   "id": "Q08",
+   "type": "hop",
+   "question": "How many stone bridges does the city where the surgeon of the Mirvorbridge barracks trained have?",
+   "gold": 20,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q09",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Kethalhaven stables born?",
+   "gold": "1742-06-05",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q10",
+   "type": "direct",
+   "question": "At what time does the quartermaster of Lurganbridge unlock the archive?",
+   "gold": "08:50",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q11",
+   "type": "distractor",
+   "question": "How many apprentices does the harbour master of Selcordale employ in the east wing?",
+   "gold": 8,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    28
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q12",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Wilfenbridge, in shillings?",
+   "gold": 36,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    44
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q13",
+   "type": "count",
+   "question": "How many times is a reedcrake reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F044",
+    "F045"
+   ],
+   "species": "reedcrake",
+   "decoy_species": "reedtern"
+  },
+  {
+   "id": "Q14",
+   "type": "absent",
+   "question": "How many gardeners work at Nolfalhaven Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Nolfalhaven"
+  },
+  {
+   "id": "Q15",
+   "type": "distractor",
+   "question": "Which word is carved on the stone where the chief surveyor of Lannolmoor keeps the strongbox key?",
+   "gold": "amberglow",
+   "gold_kind": "text",
+   "accept": [
+    "amberglow"
+   ],
+   "reject": [
+    "garnetvale"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  },
+  {
+   "id": "Q16",
+   "type": "distractor",
+   "question": "On what date did Lady Percival Istvorwold open the new schoolhouse?",
+   "gold": "1870-03-28",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1757-12-03"
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q17",
+   "type": "direct",
+   "question": "How many apprentices does Captain Percival Droorsridge employ in the east wing?",
+   "gold": 8,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q18",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Yarorscombe lantern fair held?",
+   "gold": "1820-03-25",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1769-11-04"
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q19",
+   "type": "direct",
+   "question": "On what date did Lady Josiah Calselwell sign the grain charter?",
+   "gold": "1823-09-03",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  },
+  {
+   "id": "Q20",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Brenzanford leave?",
+   "gold": "12:15",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "10:15"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q21",
+   "type": "count",
+   "question": "How many times is a fernfinch reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F046",
+    "F047",
+    "F048",
+    "F049",
+    "F050",
+    "F051",
+    "F052",
+    "F053"
+   ],
+   "species": "fernfinch",
+   "decoy_species": "ferntern"
+  },
+  {
+   "id": "Q22",
+   "type": "count",
+   "question": "How many times is a marshlinnet reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "marshlinnet",
+   "decoy_species": "marshwren"
+  },
+  {
+   "id": "Q23",
+   "type": "count",
+   "question": "How many times is a peatlark reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038",
+    "F039"
+   ],
+   "species": "peatlark",
+   "decoy_species": "peatplover"
+  },
+  {
+   "id": "Q24",
+   "type": "distractor",
+   "question": "At what time does Lord Ottoline Lurcalridge unlock the archive?",
+   "gold": "06:45",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "19:15"
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. What is the name of the parrot kept by the elder sibling of the holder of the key to the Praseldale vault?\nQ02. How many guineas did Sir Casimir Istrovmont pay for a carriage?\nQ03. For what is the birthplace of the quartermaster of Hovfenford famous?\nQ04. Which sign does the quartermaster of Pravorthorpe mark every parcel with?\nQ05. According to the latest update, what is the password to the Orsnevwick cellar?\nQ06. What is the name of the dog of the registrar of Denulmoor?\nQ07. In which year was the bell of the chapel at Pelistmere cast?\nQ08. How many stone bridges does the city where the surgeon of the Mirvorbridge barracks trained have?\nQ09. On what date was the breeder of the best horse in the Kethalhaven stables born?\nQ10. At what time does the quartermaster of Lurganbridge unlock the archive?\nQ11. How many apprentices does the harbour master of Selcordale employ in the east wing?\nQ12. According to the latest update, what is the weekly rent of the mill at Wilfenbridge, in shillings?\nQ13. How many times is a reedcrake reported seen in the text? Answer with a number.\nQ14. How many gardeners work at Nolfalhaven Hall?\nQ15. Which word is carved on the stone where the chief surveyor of Lannolmoor keeps the strongbox key?\nQ16. On what date did Lady Percival Istvorwold open the new schoolhouse?\nQ17. How many apprentices does Captain Percival Droorsridge employ in the east wing?\nQ18. According to the latest update, on what date is the Yarorscombe lantern fair held?\nQ19. On what date did Lady Josiah Calselwell sign the grain charter?\nQ20. According to the latest update, at what time does the ferry at Brenzanford leave?\nQ21. How many times is a fernfinch reported seen in the text? Answer with a number.\nQ22. How many times is a marshlinnet reported seen in the text? Answer with a number.\nQ23. How many times is a peatlark reported seen in the text? Answer with a number.\nQ24. At what time does Lord Ottoline Lurcalridge unlock the archive?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. What is the name of the parrot kept by the elder sibling of the holder of the key to the Praseldale vault?\nQ02. How many guineas did Sir Casimir Istrovmont pay for a carriage?\nQ03. For what is the birthplace of the quartermaster of Hovfenford famous?\nQ04. Which sign does the quartermaster of Pravorthorpe mark every parcel with?\nQ05. According to the latest update, what is the password to the Orsnevwick cellar?\nQ06. What is the name of the dog of the registrar of Denulmoor?\nQ07. In which year was the bell of the chapel at Pelistmere cast?\nQ08. How many stone bridges does the city where the surgeon of the Mirvorbridge barracks trained have?\nQ09. On what date was the breeder of the best horse in the Kethalhaven stables born?\nQ10. At what time does the quartermaster of Lurganbridge unlock the archive?\nQ11. How many apprentices does the harbour master of Selcordale employ in the east wing?\nQ12. According to the latest update, what is the weekly rent of the mill at Wilfenbridge, in shillings?\nQ13. How many times is a reedcrake reported seen in the text? Answer with a number.\nQ14. How many gardeners work at Nolfalhaven Hall?\nQ15. Which word is carved on the stone where the chief surveyor of Lannolmoor keeps the strongbox key?\nQ16. On what date did Lady Percival Istvorwold open the new schoolhouse?\nQ17. How many apprentices does Captain Percival Droorsridge employ in the east wing?\nQ18. According to the latest update, on what date is the Yarorscombe lantern fair held?\nQ19. On what date did Lady Josiah Calselwell sign the grain charter?\nQ20. According to the latest update, at what time does the ferry at Brenzanford leave?\nQ21. How many times is a fernfinch reported seen in the text? Answer with a number.\nQ22. How many times is a marshlinnet reported seen in the text? Answer with a number.\nQ23. How many times is a peatlark reported seen in the text? Answer with a number.\nQ24. At what time does Lord Ottoline Lurcalridge unlock the archive?\n",
+  "evidence_removed_text": "A local area network (LAN) is a network that connects computers and devices in a limited geographical area such as a home, school, office building, or closely positioned group of buildings. Wired LANs are most commonly based on Ethernet technology. Other networking technologies such as ITU-T G.hn also provide a way to create a wired LAN using existing wiring, such as coaxial cables, telephone lines, and power lines.\n\nA LAN can be connected to a wide area network (WAN) using a router. The defining characteristics of a LAN, in contrast to a WAN, include higher data transfer rates, limited geographic range, and lack of reliance on leased lines to provide connectivity. Current Ethernet or other IEEE 802.3 LAN technologies operate at data transfer rates up to 800 Gbit/s, standardized by IEEE in 2024.\n\nA home area network (HAN) is a residential LAN used for communication between digital devices typically deployed in the home, usually a small number of personal computers and accessories, such as printers and mobile computing devices. An important function is the sharing of Internet access, often a broadband service through a cable Internet access or digital subscriber line (DSL) provider.\n\nA storage area network (SAN) is a dedicated network that provides access to consolidated, block-level data storage. SANs are primarily used to make storage devices, such as disk arrays, tape libraries, and optical jukeboxes, accessible to servers so that the storage appears as locally attached devices to the operating system. A SAN typically has its own network of storage devices that are generally not accessible through the local area network by other devices. The cost and complexity of SANs dropped in the early 2000s to levels allowing wider adoption across both enterprise and small to medium-sized business environments.\n\nA campus area network (CAN) is made up of an interconnection of LANs within a limited geographical area. The networking equipment (switches, routers) and transmission media (optical fiber, Cat5 cabling, etc.) are almost entirely owned by the campus tenant or owner (an enterprise, university, government, etc.). For example, a university campus network is likely to link a variety of campus buildings to connect academic colleges or departments, the library, and student residence halls.\n\nA backbone network is part of a computer network infrastructure that provides a path for the exchange of information between different LANs or subnetworks. A backbone can tie together diverse networks within the same building, across different buildings, or over a wide area. When designing a network backbone, network performance and network congestion are critical factors to take into account. Normally, the backbone network's capacity is greater than that of the individual networks connected to it.\n\nFor example, a large company might implement a backbone network to connect departments that are located around the world. The equipment that ties together the departmental networks constitutes the network backbone. Another example of a backbone network is the Internet backbone, which is a massive, global system of fiber-optic cable and optical networking that carry the bulk of data between wide area networks (WANs), metro, regional, national and transoceanic networks.\n\nAn enterprise private network or intranet is a network that a single organization builds to interconnect its office locations (e.g., production sites, head offices, remote offices, shops) so they can share computer resources.\n\nWhile the frontend can be a single monolithic function or program, as in a scannerless parser, it was traditionally implemented and analyzed as several phases, which may execute sequentially or concurrently. This method is favored due to its modularity and separation of concerns. Most commonly, the frontend is broken into three phases: lexical analysis (also known as lexing or scanning), syntax analysis (also known as scanning or parsing), and semantic analysis. Lexing and parsing comprise the syntactic analysis (word syntax and phrase syntax, respectively), and in simple cases, these modules (the lexer and parser) can be automatically generated from a grammar for the language, though in more complex cases these require manual modification. The lexical grammar and phrase grammar are usually context-free grammars, which simplifies analysis significantly, with context-sensitivity handled at the semantic analysis phase. The semantic analysis phase is generally more complex and written by hand, but can be partially or fully automated using attribute grammars. These phases themselves can be further broken down: lexing as scanning and evaluating, and parsing as building a concrete syntax tree (CST, parse tree) and then transforming it into an abstract syntax tree (AST, syntax tree). In some cases additional phases are used, notably line reconstruction and preprocessing, but these are rare.\n\nLine reconstruction converts the input character sequence to a canonical form ready for the parser. Languages which strop their keywords or allow arbitrary spaces within identifiers require this phase. The top-down, recursive-descent, table-driven parsers used in the 1960s typically read the source one character at a time and did not require a separate tokenizing phase. Atlas Autocode and Imp (and some implementations of ALGOL and Coral 66) are examples of stropped languages whose compilers would have a Line Reconstruction phase.\n\nPreprocessing supports macro substitution and conditional compilation. Typically the preprocessing phase occurs before syntactic or semantic analysis; e.g., in the case of C, the preprocessor manipulates lexical tokens rather than syntactic forms. However, some languages such as Scheme support macro substitutions based on syntactic forms.\n\nAn operating system is difficult to define, but has been called \"the layer of software that manages a computer's resources for its users and their applications\". Operating systems include the software that is always running, called a kernel but can include other software as well. The two other types of programs that can run on a computer are system programs, which are associated with the operating system but may not be part of the kernel, and application programs, which are all other software.\n\nOperating systems allocate resources between different applications, deciding when they will receive central processing unit (CPU) time or space in memory. On modern personal computers, users often want to run several applications at once. In order to ensure that one program cannot monopolize the computer's limited hardware resources, the operating system gives each application a share of the resource, either in time (CPU) or space (memory). The operating system also must isolate applications from each other to protect them from errors and security vulnerabilities in another application's code, but enable communications between different applications.\n\nOperating systems provide an interface that abstracts the details of hardware access (such as physical memory) to make things easier for programmers. Virtualization also enables the operating system to mask limited hardware resources; for example, virtual memory can provide a program with the illusion of nearly unlimited memory that exceeds the computer's actual memory.\n\nOperating systems provide common services, such as an interface for accessing network and disk devices. This enables an application to be run on different hardware without needing to be rewritten. Which services to include in an operating system varies greatly, and this functionality makes up the great majority of code for most operating systems.\n\nWith multiprocessors multiple CPUs share memory. A multicomputer or cluster computer has multiple CPUs, each of which has its own memory. Multicomputers were developed because large multiprocessors are difficult to engineer and prohibitively expensive; they are universal in cloud computing because of the size of the machine needed. The different CPUs often need to send and receive messages to each other; to ensure good performance, the operating systems for these machines need to minimize this copying of packets. Newer systems are often multiqueue separating groups of users into separate queues to reduce the need for packet copying and support more concurrent users. Another technique is remote direct memory access, which enables each CPU to access memory belonging to other CPUs. Multicomputer operating systems often support remote procedure calls where a CPU can call a procedure on another CPU, or distributed shared memory, in which the operating system uses virtualization to generate shared memory that does not physically exist.\n\nA distributed system is a group of distinct, networked computers—each of which might have their own operating system and file system. Unlike multicomputers, they may be dispersed anywhere in the world. Middleware, an additional software layer between the operating system and applications, is often used to improve consistency. Although it functions similarly to an operating system, it is not a true operating system.\n\nThe World Wide Web, E-mail, printing and network file sharing are examples of well-known network services. Network services such as Domain Name System (DNS) give names for IP and MAC addresses (people remember names like nm.lan better than numbers like 210.121.67.18), and Dynamic Host Configuration Protocol (DHCP) to ensure that the equipment on the network has a valid IP address.\n\nBandwidth in bit/s may refer to consumed bandwidth, corresponding to achieved throughput or goodput, i.e., the average rate of successful data transfer through a communication path. The throughput is affected by processes such as bandwidth shaping, bandwidth management, bandwidth throttling, bandwidth cap and bandwidth allocation (using, for example, bandwidth allocation protocol and dynamic bandwidth allocation).\n\nNetwork delay is a design and performance characteristic of a telecommunications network. It specifies the latency for a bit of data to travel across the network from one communication endpoint to another. Delay may differ slightly, depending on the location of the specific pair of communicating endpoints. Engineers usually report both the maximum and average delay, and they divide the delay into several components, the sum of which is the total delay:\n\nA certain minimum level of delay is experienced by signals due to the time it takes to transmit a packet serially through a link. This delay is extended by more variable levels of delay due to network congestion. IP network delays can range from less than a microsecond to several hundred milliseconds.\n\nIn circuit-switched networks, network performance is synonymous with the grade of service. The number of rejected calls is a measure of how well the network is performing under heavy traffic loads. Other types of performance measures can include the level of noise and echo.\n\nIn an Asynchronous Transfer Mode (ATM) network, performance can be measured by line rate, quality of service (QoS), data throughput, connect time, stability, technology, modulation technique, and modem enhancements.\n\nThere are many ways to measure the performance of a network, as each network is different in nature and design. Performance can also be modeled instead of measured. For example, state transition diagrams are often used to model queuing performance in a circuit-switched network. The network planner uses these diagrams to analyze how the network performs in each state, ensuring that the network is optimally designed.\n\nNetwork congestion occurs when a link or node is subjected to a greater data load than it is rated for, resulting in a deterioration of its quality of service. When networks are congested and queues become too full, packets have to be discarded, and participants must rely on retransmission to maintain reliable communications. Typical effects of congestion include queueing delay, packet loss or the blocking of new connections. A consequence of these latter two is that incremental increases in offered load lead either to only a small increase in the network throughput or to a potential reduction in network throughput.\n\nIn Ethernet networks, each NIC has a unique Media Access Control (MAC) address—usually stored in the controller's permanent memory. To avoid address conflicts between network devices, the Institute of Electrical and Electronics Engineers (IEEE) maintains and administers MAC address uniqueness. The size of an Ethernet MAC address is six octets. The three most significant octets are reserved to identify NIC manufacturers. These manufacturers, using only their assigned prefixes, uniquely assign the three least-significant octets of every Ethernet interface they produce.\n\nA repeater is an electronic device that receives a network signal, cleans it of unnecessary noise and regenerates it. The signal is retransmitted at a higher power level, or to the other side of obstruction so that the signal can cover longer distances without degradation. In most twisted-pair Ethernet configurations, repeaters are required for cable that runs longer than 100 meters. With fiber optics, repeaters can be tens or even hundreds of kilometers apart.\n\nRepeaters work on the physical layer of the OSI model but still require a small amount of time to regenerate the signal. This can cause a propagation delay that affects network performance and may affect proper function. As a result, many network architectures limit the number of repeaters used in a network, e.g., the Ethernet 5-4-3 rule.\n\nAn Ethernet repeater with multiple ports is known as an Ethernet hub. In addition to reconditioning and distributing network signals, a repeater hub assists with collision detection and fault isolation for the network. Hubs and repeaters in LANs have been largely obsoleted by modern network switches.\n\nIn software testing, conformance testing verifies that a product performs according to its specified standards. Compilers, for instance, are extensively tested to determine whether they meet the recognized standard for that language.\n\nCreating a display expected output, whether as data comparison of text or screenshots of the UI, is sometimes called snapshot testing or Golden Master Testing unlike many other forms of testing, this cannot detect failures automatically and instead requires that a human evaluate the output for inconsistencies.\n\nProperty testing is a testing technique where, instead of asserting that specific inputs produce specific expected outputs, the practitioner randomly generates many inputs, runs the program on all of them, and asserts the truth of some \"property\" that should be true for every pair of input and output. For example, every output from a serialization function should be accepted by the corresponding deserialization function, and every output from a sort function should be a monotonically increasing list containing exactly the same elements as its input.\n\nFor example, MAC bridging (IEEE 802.1D) deals with the routing of Ethernet packets using a Spanning Tree Protocol. IEEE 802.1Q describes VLANs, and IEEE 802.1X defines a port-based network access control protocol, which forms the basis for the authentication mechanisms used in VLANs (but it is also found in WLANs) – it is what the home user sees when the user has to enter a \"wireless access key\".\n\nEthernet is a family of technologies used in wired LANs. It is described by a set of standards together called IEEE 802.3 published by the Institute of Electrical and Electronics Engineers.\n\nWireless LAN based on the IEEE 802.11 standards, also widely known as WLAN or WiFi, is probably the most well-known member of the IEEE 802 protocol family for home users today. IEEE 802.11 shares many properties with wired Ethernet.\n\nSynchronous optical networking (SONET) and Synchronous Digital Hierarchy (SDH) are standardized multiplexing protocols that transfer multiple digital bit streams over optical fiber using lasers. They were originally designed to transport circuit mode communications from a variety of different sources, primarily to support circuit-switched digital telephony. However, due to its protocol neutrality and transport-oriented features, SONET/SDH also was the obvious choice for transporting Asynchronous Transfer Mode (ATM) frames.\n\nAsynchronous Transfer Mode (ATM) is a switching technique for telecommunication networks. It uses asynchronous time-division multiplexing and encodes data into small, fixed-sized cells. This differs from other protocols such as the Internet protocol suite or Ethernet that use variable-sized packets or frames. ATM has similarities with both circuit and packet switched networking. This makes it a good choice for a network that must handle both traditional high-throughput data traffic, and real-time, low-latency content such as voice and video. ATM uses a connection-oriented model in which a virtual circuit must be established between two endpoints before the actual data exchange begins.\n\nThere are a number of frequently used software metrics, or measures, which are used to assist in determining the state of the software or the adequacy of the testing.\n\nA software testing process can produce several artifacts. The actual artifacts produced are a factor of the software development model used, stakeholder and organisational needs.\n\nA test plan is a document detailing the approach that will be taken for intended test activities. The plan may include aspects such as objectives, scope, processes and procedures, personnel requirements, and contingency plans. The test plan could come in the form of a single plan that includes all test types (like an acceptance or system test plan) and planning considerations, or it may be issued as a master test plan that provides an overview of more than one detailed test plan (a plan of a plan). A test plan can be, in some cases, part of a wide \"test strategy\" which documents overall testing approaches, which may itself be a master test plan or even a separate artifact.\n\nA test case normally consists of a unique identifier, requirement references from a design specification, preconditions, events, a series of steps (also known as actions) to follow, input, output, expected result, and the actual result. Clinically defined, a test case is an input and an expected result. This can be as terse as \"for condition x your derived result is y\", although normally test cases describe in more detail the input scenario and what results might be expected. It can occasionally be a series of steps (but often steps are contained in a separate test procedure that can be exercised against multiple test cases, as a matter of economy) but with one expected result or expected outcome.\n\nThe optional fields are a test case ID, test step, or order of execution number, related requirement(s), depth, test category, author, and check boxes for whether the test is automatable and has been automated. Larger test cases may also contain prerequisite states or steps, and descriptions. A test case should also contain a place for the actual result.\n\nThese steps can be stored in a word processor document, spreadsheet, database, or other common repositories. In a database system, you may also be able to see past test results, who generated the results, and what system configuration was used to generate those results. These past results would usually be stored in a separate table.\n\nA test script is a procedure or programming code that replicates user actions. Initially, the term was derived from the product of work created by automated regression test tools. A test case will be a baseline to create test scripts using a tool or a program.\n\nIn most cases, multiple sets of values or data are used to test the same functionality of a particular feature. All the test values and changeable environmental components are collected in separate files and stored as test data. It is also useful to provide this data to the client and with the product or a project. There are techniques to generate Test data.\n\nAt the core of visual testing is the idea that showing someone a problem (or a test failure), rather than just describing it, greatly increases clarity and understanding. Visual testing, therefore, requires the recording of the entire test process – capturing everything that occurs on the test system in video format. Output videos are supplemented by real-time tester input via picture-in-a-picture webcam and audio commentary from microphones.\n\nVisual testing provides a number of advantages. The quality of communication is increased drastically because testers can show the problem (and the events leading up to it) to the developer as opposed to just describing it, and the need to replicate test failures will cease to exist in many cases. The developer will have all the evidence he or she requires of a test failure and can instead focus on the cause of the fault and how it should be fixed.\n\nAd hoc testing and exploratory testing are important methodologies for checking software integrity because they require less preparation time to implement, while the important bugs can be found quickly. In ad hoc testing, where testing takes place in an improvised impromptu way, the ability of the tester(s) to base testing off documented methods and then improvise variations of those tests can result in a more rigorous examination of defect fixes. However, unless strict documentation of the procedures is maintained, one of the limits of ad hoc testing is lack of repeatability.\n\nGrey-box testing (American spelling: gray-box testing) involves using knowledge of internal data structures and algorithms for purposes of designing tests while executing those tests at the user, or black-box level. The tester will often have access to both \"the source code and the executable binary.\" Grey-box testing may also include reverse engineering (using dynamic code analysis) to determine, for instance, boundary values or error messages. Manipulating input data and formatting output do not qualify as grey-box, as the input and output are clearly outside of the \"black box\" that we are calling the system under test. This distinction is particularly important when conducting integration testing between two modules of code written by two different developers, where only the interfaces are exposed for the test.\n\nBy knowing the underlying concepts of how the software works, the tester makes better-informed testing choices while testing the software from outside. Typically, a grey-box tester will be permitted to set up an isolated testing environment with activities, such as seeding a database. The tester can observe the state of the product being tested after performing certain actions such as executing SQL statements against the database and then executing queries to ensure that the expected changes have been reflected. Grey-box testing implements intelligent test scenarios based on limited information. This will particularly apply to data type handling, exception handling, and so on.\n\nA common cause of software failure (real or perceived) is a lack of its compatibility with other application software, operating systems (or operating system versions, old or new), or target environments that differ greatly from the original (such as a terminal or GUI application intended to be run on the desktop now being required to become a Web application, which must render in a Web browser). For example, in the case of a lack of backward compatibility, this can occur because the programmers develop and test software only on the latest version of the target environment, which not all users may be running. This results in the unintended consequence that the latest work may not function on earlier versions of the target environment, or on older hardware that earlier versions of the target environment were capable of using. Sometimes such issues can be fixed by proactively abstracting operating system functionality into a separate program module or library.\n\nSmoke testing consists of minimal attempts to operate the software, designed to determine whether there are any basic problems that will prevent it from working at all. Such tests can be used as build verification test.\n\nBlack-box testing (also known as functional testing) describes designing test cases without knowledge of the implementation, without reading the source code. The testers are only aware of what the software is supposed to do, not how it does it. Black-box testing methods include: equivalence partitioning, boundary value analysis, all-pairs testing, state transition tables, decision table testing, fuzz testing, model-based testing, use case testing, exploratory testing, and specification-based testing.\n\nSpecification-based testing aims to test the functionality of software according to the applicable requirements. This level of testing usually requires thorough test cases to be provided to the tester, who then can simply verify that for a given input, the output value (or behavior), either \"is\" or \"is not\" the same as the expected value specified in the test case. Test cases are built around specifications and requirements, i.e., what the application is supposed to do. It uses external descriptions of the software, including specifications, requirements, and designs, to derive test cases. These tests can be functional or non-functional, though usually functional. Specification-based testing may be necessary to assure correct functionality, but it is insufficient to guard against complex or high-risk situations.\n\nComponent interface testing is a variation of black-box testing, with the focus on the data values beyond just the related actions of a subsystem component. The practice of component interface testing can be used to check the handling of data passed between various units, or subsystem components, beyond full integration testing between those units. The data being passed can be considered as \"message packets\" and the range or data types can be checked for data generated from one unit and tested for validity before being passed into another unit. One option for interface testing is to keep a separate log file of data items being passed, often with a timestamp logged to allow analysis of thousands of cases of data passed between units for days or weeks. Tests can include checking the handling of some extreme data values while other interface variables are passed as normal values. Unusual data values in an interface can help explain unexpected performance in the next unit.\n\nThe aim of visual testing is to provide developers with the ability to examine what was happening at the point of software failure by presenting the data in such a way that the developer can easily find the information he or she requires, and the information is expressed clearly.\n\nSeveral certification programs exist to support the professional aspirations of software testers and quality assurance specialists. A few practitioners argue that the testing field is not ready for certification, as mentioned in the controversy section.\n\nShould testers learn to work under conditions of uncertainty and constant change or should they aim at process \"maturity\"? The agile testing movement has received growing popularity since the early 2000s mainly in commercial circles, whereas government and military software providers use this methodology but also the traditional test-last models (e.g., in the Waterfall model).\n\nSome writers believe that test automation is so expensive relative to its value that it should be used sparingly. The test automation then can be considered as a way to capture and implement the requirements. As a general rule, the larger the system and the greater the complexity, the greater the ROI in test automation. Also, the investment in tools and expertise can be amortized over multiple projects with the right level of knowledge sharing within an organization.\n\nThe next generation of post-relational databases in the late 2000s became known as NoSQL databases, introducing fast key–value stores and document-oriented databases. A competing \"next generation\" known as NewSQL databases attempted new implementations that retained the relational/SQL model while aiming to match the high performance of NoSQL compared to commercially available relational DBMSs.\n\nThe introduction of the term database coincided with the availability of direct-access storage (disks and drums) from the mid-1960s onwards. The term represented a contrast with the tape-based systems of the past, allowing shared interactive use rather than daily batch processing. The Oxford English Dictionary cites a 1962 report by the System Development Corporation of California as the first to use the term \"data-base\" in a specific technical sense.\n\nAs computers grew in speed and capability, a number of general-purpose database systems emerged; by the mid-1960s a number of such systems had come into commercial use. Interest in a standard began to grow, and Charles Bachman, author of one such product, the Integrated Data Store (IDS), founded the Database Task Group within CODASYL, the group responsible for the creation and standardization of COBOL. In 1971, the Database Task Group delivered their standard, which generally became known as the CODASYL approach, and soon a number of commercial products based on this approach entered the market.\n\nThe CODASYL approach offered applications the ability to navigate around a linked data set which was formed into a large network. Applications could find records by one of three methods:\n\nLater systems added B-trees to provide alternate access paths. Many CODASYL databases also added a declarative query language for end users (as distinct from the navigational API). However, CODASYL databases were complex and required significant training and effort to produce useful applications.\n\nIBM also had its own DBMS in 1966, known as Information Management System (IMS). IMS was a development of software written for the Apollo program on the System/360. IMS was generally similar in concept to CODASYL, but used a strict hierarchy for its model of data navigation instead of CODASYL's network model. Both concepts later became known as navigational databases due to the way data was accessed: the term was popularized by Bachman's 1973 Turing Award presentation The Programmer as Navigator. IMS is classified by IBM as a hierarchical database. IDMS and Cincom Systems' TOTAL databases are classified as network databases. IMS remains in use as of 2014.\n\nEdgar F. Codd worked at IBM in San Jose, California, in an office primarily involved in the development of hard disk systems. He was unhappy with the navigational model of the CODASYL approach, notably the lack of a \"search\" facility. In 1970, he wrote a number of papers that outlined a new approach to database construction that eventually culminated in the groundbreaking A Relational Model of Data for Large Shared Data Banks.\n\nThe growing significance of computer security reflects the increasing dependence on computer systems, the Internet, and evolving wireless network standards. This reliance has expanded with the proliferation of smart devices, including smartphones, televisions, and other components of the Internet of things (IoT).\n\nAs digital infrastructure becomes more embedded in everyday life, cybersecurity has emerged as a critical concern. The complexity of modern information systems—and the societal functions they underpin—has introduced new vulnerabilities. Systems that manage essential services, such as power grids, electoral processes, and finance, are particularly sensitive to security breaches. Estimates of global information security spending in 2026 range from US$244 billion to US$308 billion.\n\nAlthough many aspects of computer security involve digital security, such as electronic passwords and encryption, physical security measures, such as metal locks, are still used to prevent unauthorized tampering. IT security is not a perfect subset of information security and therefore does not completely align with the security convergence schema.\n\nA vulnerability refers to a flaw in the structure, execution, functioning, or internal oversight of a computer or system that compromises its security. Most of the vulnerabilities that have been discovered are documented in the Common Vulnerabilities and Exposures (CVE) database. An exploitable vulnerability is one for which at least one working exploit exists. A threat is an action or event that potentially affects hardware, software, or data negatively. A threat actor is a person or entity that performs a threat (the term hacker is more commonly used in popular media), likely by exploiting some vulnerability. Vulnerabilities can be researched, reverse-engineered, hunted, or exploited using automated tools or customized scripts.\n\nIn April 2023, the United Kingdom Department for Science, Innovation & Technology released a report on cyberattacks over the previous 12 months. They surveyed 2,263 UK businesses, 1,174 UK registered charities, and 554 education institutions."
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q04",
+   "role": "answer",
+   "sentence": "The quartermaster of Pravorthorpe marks every parcel with the sign 'pewtergrove'.",
+   "depth_target": 0.8776,
+   "depth": 0.8865
+  },
+  {
+   "id": "F002",
+   "qid": "Q17",
+   "role": "answer",
+   "sentence": "Captain Percival Droorsridge employs 8 apprentices in the east wing.",
+   "depth_target": 0.565,
+   "depth": 0.56
+  },
+  {
+   "id": "F003",
+   "qid": "Q19",
+   "role": "answer",
+   "sentence": "Lady Josiah Calselwell signed the grain charter on the 3rd of September 1823.",
+   "depth_target": 0.079,
+   "depth": 0.0832
+  },
+  {
+   "id": "F004",
+   "qid": "Q10",
+   "role": "answer",
+   "sentence": "The quartermaster of Lurganbridge unlocks the archive at 8:50 in the morning.",
+   "depth_target": 0.9268,
+   "depth": 0.9319
+  },
+  {
+   "id": "F005",
+   "qid": "Q16",
+   "role": "answer",
+   "sentence": "Lady Percival Istvorwold opened the new schoolhouse on March 28, 1870.",
+   "depth_target": 0.2295,
+   "depth": 0.2474
+  },
+  {
+   "id": "F006",
+   "qid": "Q16",
+   "role": "decoy",
+   "sentence": "Lady Percival Istvorton opened the new schoolhouse on the 3rd of December 1757.",
+   "depth_target": 0.5795,
+   "depth": 0.5618
+  },
+  {
+   "id": "F007",
+   "qid": "Q24",
+   "role": "answer",
+   "sentence": "Lord Ottoline Lurcalridge unlocks the archive at a quarter to seven in the morning.",
+   "depth_target": 0.3831,
+   "depth": 0.3974
+  },
+  {
+   "id": "F008",
+   "qid": "Q24",
+   "role": "decoy",
+   "sentence": "Lord Ottoline Lurcalwold unlocks the archive at 19:15.",
+   "depth_target": 0.7331,
+   "depth": 0.7371
+  },
+  {
+   "id": "F009",
+   "qid": "Q15",
+   "role": "answer",
+   "sentence": "The chief surveyor of Lannolmoor keeps the strongbox key under a stone carved with the word 'amberglow'.",
+   "depth_target": 0.658,
+   "depth": 0.6301
+  },
+  {
+   "id": "F010",
+   "qid": "Q15",
+   "role": "decoy",
+   "sentence": "The chief surveyor of Lannolmere keeps the strongbox key under a stone carved with the word 'garnetvale'.",
+   "depth_target": 0.308,
+   "depth": 0.3203
+  },
+  {
+   "id": "F011",
+   "qid": "Q11",
+   "role": "answer",
+   "sentence": "The harbour master of Selcordale employs 8 apprentices in the east wing.",
+   "depth_target": 0.4616,
+   "depth": 0.456
+  },
+  {
+   "id": "F012",
+   "qid": "Q11",
+   "role": "decoy",
+   "sentence": "The harbour master of Selcorstead employs 28 apprentices in the east wing.",
+   "depth_target": 0.8116,
+   "depth": 0.8149
+  },
+  {
+   "id": "F013",
+   "qid": "Q12",
+   "role": "latest",
+   "sentence": "From June 1894, the weekly rent of the mill at Wilfenbridge is raised to 36 shillings.",
+   "depth_target": 0.1837,
+   "depth": 0.1978
+  },
+  {
+   "id": "F014",
+   "qid": "Q12",
+   "role": "superseded",
+   "sentence": "From October 1870, the weekly rent of the mill at Wilfenbridge is 44 shillings.",
+   "depth_target": 0.5337,
+   "depth": 0.5051
+  },
+  {
+   "id": "F015",
+   "qid": "Q20",
+   "role": "latest",
+   "sentence": "From January 1832, the ferry at Brenzanford now leaves at 12:15 in the afternoon.",
+   "depth_target": 0.7282,
+   "depth": 0.7284
+  },
+  {
+   "id": "F016",
+   "qid": "Q20",
+   "role": "superseded",
+   "sentence": "From September 1813, the ferry at Brenzanford leaves at 10:15.",
+   "depth_target": 0.3782,
+   "depth": 0.3898
+  },
+  {
+   "id": "F017",
+   "qid": "Q05",
+   "role": "latest",
+   "sentence": "Under revision 8 of the Orsnevwick schedule, the password to the Orsnevwick cellar is changed to 'amberwren'.",
+   "depth_target": 0.8853,
+   "depth": 0.8801
+  },
+  {
+   "id": "F018",
+   "qid": "Q05",
+   "role": "superseded",
+   "sentence": "Under revision 3 of the Orsnevwick schedule, the password to the Orsnevwick cellar is 'umberpine'.",
+   "depth_target": 0.5353,
+   "depth": 0.5117
+  },
+  {
+   "id": "F019",
+   "qid": "Q18",
+   "role": "latest",
+   "sentence": "Under revision 6 of the Yarorscombe schedule, the Yarorscombe lantern fair is moved to March 25, 1820.",
+   "depth_target": 0.5778,
+   "depth": 0.5718
+  },
+  {
+   "id": "F020",
+   "qid": "Q18",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Yarorscombe schedule, the Yarorscombe lantern fair is held on 4 November 1769.",
+   "depth_target": 0.9278,
+   "depth": 0.921
+  },
+  {
+   "id": "F021",
+   "qid": "Q08",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Mirvorbridge barracks is Dr. Tamsin Calfenridge.",
+   "depth_target": 0.3731,
+   "depth": 0.3784
+  },
+  {
+   "id": "F022",
+   "qid": "Q08",
+   "role": "hop2",
+   "sentence": "Dr. Tamsin Calfenridge trained in the city of Drofalstead.",
+   "depth_target": 0.7231,
+   "depth": 0.7254
+  },
+  {
+   "id": "F023",
+   "qid": "Q08",
+   "role": "hop3",
+   "sentence": "The city of Drofalstead has exactly 20 stone bridges.",
+   "depth_target": 0.0731,
+   "depth": 0.0741
+  },
+  {
+   "id": "F024",
+   "qid": "Q03",
+   "role": "hop1",
+   "sentence": "The quartermaster of Hovfenford is Thalia Corrovwick.",
+   "depth_target": 0.2298,
+   "depth": 0.2509
+  },
+  {
+   "id": "F025",
+   "qid": "Q03",
+   "role": "hop2",
+   "sentence": "Thalia Corrovwick was born in the town of Hallandale.",
+   "depth_target": 0.5798,
+   "depth": 0.5746
+  },
+  {
+   "id": "F026",
+   "qid": "Q03",
+   "role": "hop3",
+   "sentence": "Hallandale is famous for its sabletide market.",
+   "depth_target": 0.9298,
+   "depth": 0.9382
+  },
+  {
+   "id": "F027",
+   "qid": "Q09",
+   "role": "hop1",
+   "sentence": "The best horse in the Kethalhaven stables is a bay stallion named Saffronpine.",
+   "depth_target": 0.5645,
+   "depth": 0.5518
+  },
+  {
+   "id": "F028",
+   "qid": "Q09",
+   "role": "hop2",
+   "sentence": "Saffronpine was bred by a farmer called Rosalind Vorvorwold.",
+   "depth_target": 0.9145,
+   "depth": 0.9026
+  },
+  {
+   "id": "F029",
+   "qid": "Q09",
+   "role": "hop3",
+   "sentence": "Rosalind Vorvorwold was born on June 5, 1742.",
+   "depth_target": 0.2645,
+   "depth": 0.277
+  },
+  {
+   "id": "F030",
+   "qid": "Q01",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Praseldale vault is Emeric Rovkeswell.",
+   "depth_target": 0.6247,
+   "depth": 0.5968
+  },
+  {
+   "id": "F031",
+   "qid": "Q01",
+   "role": "hop2",
+   "sentence": "Emeric Rovkeswell is the younger sibling of Augustin Brenhalton.",
+   "depth_target": 0.9747,
+   "depth": 0.9731
+  },
+  {
+   "id": "F032",
+   "qid": "Q01",
+   "role": "hop3",
+   "sentence": "Augustin Brenhalton keeps a parrot called Indigoflint.",
+   "depth_target": 0.3247,
+   "depth": 0.3417
+  },
+  {
+   "id": "F033",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A peatlark was seen over the ferry landing by Lady Lanvorbrook.",
+   "depth_target": 0.6334,
+   "depth": 0.6018
+  },
+  {
+   "id": "F034",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A peatlark was seen over the turnpike by Lady Simvorwell.",
+   "depth_target": 0.8334,
+   "depth": 0.8502
+  },
+  {
+   "id": "F035",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A peatlark was seen over the orchard by Mr. Miryarley.",
+   "depth_target": 0.0334,
+   "depth": 0.0294
+  },
+  {
+   "id": "F036",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A peatlark was seen over the weir by Mr. Voryarley.",
+   "depth_target": 0.2334,
+   "depth": 0.2559
+  },
+  {
+   "id": "F037",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A peatlark was seen over the common by Miss Nolorswell.",
+   "depth_target": 0.4334,
+   "depth": 0.4274
+  },
+  {
+   "id": "F038",
+   "qid": "Q23",
+   "role": "decoy_event",
+   "sentence": "A peatplover was seen over the quarry by Dr. Zanrovbrook.",
+   "depth_target": 0.3198,
+   "depth": 0.329
+  },
+  {
+   "id": "F039",
+   "qid": "Q23",
+   "role": "decoy_event",
+   "sentence": "A peatplover was seen over the church tower by Miss Corbrenrell.",
+   "depth_target": 0.2274,
+   "depth": 0.2625
+  },
+  {
+   "id": "F040",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A reedcrake was seen over the common by Mr. Brenganton.",
+   "depth_target": 0.4819,
+   "depth": 0.4631
+  },
+  {
+   "id": "F041",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A reedcrake was seen over the ferry landing by Captain Orslurwell.",
+   "depth_target": 0.7319,
+   "depth": 0.7236
+  },
+  {
+   "id": "F042",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A reedcrake was seen over the weir by Miss Kesvelwell.",
+   "depth_target": 0.9819,
+   "depth": 0.9888
+  },
+  {
+   "id": "F043",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A reedcrake was seen over the mill pond by Mrs. Wilgorwick.",
+   "depth_target": 0.2319,
+   "depth": 0.2493
+  },
+  {
+   "id": "F044",
+   "qid": "Q13",
+   "role": "decoy_event",
+   "sentence": "A reedtern was seen over the hayfield by Lady Simketton.",
+   "depth_target": 0.9783,
+   "depth": 0.9873
+  },
+  {
+   "id": "F045",
+   "qid": "Q13",
+   "role": "decoy_event",
+   "sentence": "A reedtern was seen over the orchard by Miss Peldromont.",
+   "depth_target": 0.4987,
+   "depth": 0.485
+  },
+  {
+   "id": "F046",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A fernfinch was seen over the church tower by Lord Selcorwell.",
+   "depth_target": 0.1191,
+   "depth": 0.1387
+  },
+  {
+   "id": "F047",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A fernfinch was seen over the causeway by Sir Wilulworth.",
+   "depth_target": 0.2858,
+   "depth": 0.309
+  },
+  {
+   "id": "F048",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A fernfinch was seen over the turnpike by Sir Ketyarhurst.",
+   "depth_target": 0.4524,
+   "depth": 0.4468
+  },
+  {
+   "id": "F049",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A fernfinch was seen over the common by Professor Brenkeshurst.",
+   "depth_target": 0.6191,
+   "depth": 0.5951
+  },
+  {
+   "id": "F050",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A fernfinch was seen over the mill pond by Colonel Vellurton.",
+   "depth_target": 0.7858,
+   "depth": 0.8031
+  },
+  {
+   "id": "F051",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A fernfinch was seen over the quarry by Sir Prawexwick.",
+   "depth_target": 0.9524,
+   "depth": 0.95
+  },
+  {
+   "id": "F052",
+   "qid": "Q21",
+   "role": "decoy_event",
+   "sentence": "A ferntern was seen over the hayfield by Mr. Zanpelstone.",
+   "depth_target": 0.8238,
+   "depth": 0.8293
+  },
+  {
+   "id": "F053",
+   "qid": "Q21",
+   "role": "decoy_event",
+   "sentence": "A ferntern was seen over the weir by Lady Yarfenton.",
+   "depth_target": 0.6137,
+   "depth": 0.5888
+  },
+  {
+   "id": "F054",
+   "qid": "Q22",
+   "role": "event",
+   "sentence": "A marshlinnet was seen over the orchard by Lord Drokesworth.",
+   "depth_target": 0.7487,
+   "depth": 0.7636
+  },
+  {
+   "id": "F055",
+   "qid": "Q22",
+   "role": "event",
+   "sentence": "A marshlinnet was seen over the common by Miss Dronolhurst.",
+   "depth_target": 0.082,
+   "depth": 0.0755
+  },
+  {
+   "id": "F056",
+   "qid": "Q22",
+   "role": "event",
+   "sentence": "A marshlinnet was seen over the ferry landing by Colonel Nolselley.",
+   "depth_target": 0.4154,
+   "depth": 0.4109
+  },
+  {
+   "id": "F057",
+   "qid": "Q22",
+   "role": "decoy_event",
+   "sentence": "A marshwren was seen over the hayfield by Mrs. Ganmirley.",
+   "depth_target": 0.01,
+   "depth": 0.0067
+  },
+  {
+   "id": "F058",
+   "qid": "Q22",
+   "role": "decoy_event",
+   "sentence": "A marshwren was seen over the mill pond by Colonel Haltavwell.",
+   "depth_target": 0.2546,
+   "depth": 0.2831
+  },
+  {
+   "id": "F059",
+   "qid": "Q06",
+   "role": "decoy",
+   "sentence": "The registrar of Denulmoor keeps a ledger in the east tower.",
+   "depth_target": 0.8267,
+   "depth": 0.8339
+  },
+  {
+   "id": "F060",
+   "qid": "Q02",
+   "role": "decoy",
+   "sentence": "Sir Casimir Istrovmont paid 357 guineas for the grey mare.",
+   "depth_target": 0.5355,
+   "depth": 0.5144
+  },
+  {
+   "id": "F061",
+   "qid": "Q07",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Pelistmere is said to be very old.",
+   "depth_target": 0.084,
+   "depth": 0.0692
+  },
+  {
+   "id": "F062",
+   "qid": "Q14",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Nolfalhaven Hall.",
+   "depth_target": 0.947,
+   "depth": 0.9581
+  }
+ ],
+ "stats": {
+  "words": 5787,
+  "chars": 37441,
+  "est_tokens_chars_div_4": 9360,
+  "evidence_removed_words": 5096,
+  "fact_words": 691,
+  "fact_depth_histogram": [
+   6,
+   2,
+   7,
+   7,
+   6,
+   11,
+   2,
+   5,
+   7,
+   9
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

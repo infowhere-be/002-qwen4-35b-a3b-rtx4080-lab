@@ -1,0 +1,944 @@
+{
+ "doc_id": "E-8k-s1002",
+ "scenario": "E",
+ "seed": 1002,
+ "size_target": "8k",
+ "size_target_words": 5800,
+ "domain_order": [
+  "law",
+  "mathematics",
+  "engineering",
+  "software",
+  "geography",
+  "economics",
+  "medicine",
+  "history"
+ ],
+ "text": "The treasurer of Velelmere is Odette Velmirley. Hardship is defined by Article 6.2.2 of the UNIDROIT Principles as \"where the occurrence of events fundamentally alters the equilibrium of the contract either because the cost of a party's performance has increased or because the value of the performance a party receives has diminished\" provided that either the risk of the events occurring was not assumed by the party alleging hardship or that the events' occurrence was \"beyond the control of the disadvantaged party\", unknown until after the conclusion of the contract, or \"could not reasonably have been taken into account\" by the party. Article 6.2.3 of the Principles provides that a party facing hardship is entitled to request renegotiation of the contract and, if negotiations are unsuccessful, may apply to the appropriate court to terminate or modify the contract or provision thereof. A reedlinnet was seen over the causeway by Mrs. Morrasridge.\n\nIn England and Wales, Benjamin's Sale of Goods sets a high threshold for the use of claim to be \"prevented\" from complying with a contractual liability, stating that to show that a party is \"unable\" to perform the contract, they must show that performance is physically or legally impossible. Difficulty and unprofitability are not treated as making performance impossible.\n\nUnder revision 4 of the Gortordale schedule, the password to the Gortordale cellar is changed to 'russetgrove'. The best horse in the Droprawold stables is a bay stallion named Frostgale. A partial defence available in a variety of civil-, common-, and mixed-law jurisdictions is that of set-off or the netting of obligations. This entails forfeiting one or obligations owed by the other party in exchange for being excused for the performance of a party's own obligations toward the other party. It permits the rights to be used to discharge the liabilities where cross claims exist between a plaintiff and a respondent, the result being that the gross claims of mutual debt produce a single net claim. The net claim is known as a net position. In other words, a set-off is the right of a debtor to balance mutual debts with a creditor. Any balance remaining due either of the parties is still owed, but the mutual debts have been set off. An ashlinnet was seen over the quarry by Professor Ganganwell. The power of net positions lies in reducing credit exposure, and also offers regulatory capital requirement and settlement advantages, which contribute to market stability.\n\ndef jade_echo(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B705 | 586 | 68.85 |\n| rivets | B247 | 512 | 51.11 |\n| washers | B284 | 257 | 43.05 |\n| valves | B269 | 25 | 56.62 |\n| washers | B349 | 767 | 80.87 |\n| valves | B539 | 942 | 27.37 |\n| bolts | B185 | 18 | 77.95 |\n| bolts | B545 | 746 | 43.11 |\n| valves | B437 | 20 | 58.74 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B546 | 657 | 10.69 |\n| rivets | B967 | 550 | 67.44 |\n| sensors | B556 | 462 | 13.22 |\n| relays | B405 | 115 | 81.23 |\n| bolts | B682 | 197 | 54.65 |\n| rivets | B230 | 315 | 70.35 |\n| valves | B660 | 707 | 36.58 |\n| fuses | B296 | 340 | 54.55 |\n| bolts | B346 | 189 | 64.58 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B500 | 398 | 24.98 |\n| relays | B562 | 333 | 69.01 |\n| fuses | B855 | 655 | 23.10 |\n| washers | B405 | 538 | 38.38 |\n| rivets | B899 | 300 | 72.90 |\n| relays | B439 | 306 | 78.06 |\n| fuses | B132 | 466 | 99.02 |\n| fuses | B641 | 682 | 94.26 |\n\nGraph-theoretic methods, in various forms, have proven particularly useful in linguistics, since natural language often lends itself well to discrete structure. Lord Keziah Elsimwell employs 12 apprentices in the east wing. Traditionally, syntax and compositional semantics follow tree-based structures, whose expressive power lies in the principle of compositionality, modeled in a hierarchical graph. An ashlinnet was seen over the common by Lord Wilistton. Silas Brengormont keeps a parrot called Thistlegale. More contemporary approaches such as head-driven phrase structure grammar model the syntax of natural language using typed feature structures, which are directed acyclic graphs. The bell of the chapel at Lurhalmere is said to be very old. A peatlark was seen over the orchard by Mr. Cortavwold. A peatplover was seen over the common by Mr. Jorkeswick.\n\nWithin lexical semantics, especially as applied to computers, modeling word meaning is easier when a given word is understood in terms of related words; semantic networks are therefore important in computational linguistics. Still, other methods in phonology (e.g. optimality theory, which uses lattice graphs) and morphology (e.g. finite-state morphology, using finite-state transducers) are common in the analysis of language as a graph. Indeed, the usefulness of this area of mathematics to linguistics has borne organizations such as TextGraphs, as well as various 'Net' projects, such as WordNet, VerbNet, and others.\n\nGraph theory is also used to study molecules in chemistry and physics. In condensed matter physics, the three-dimensional structure of complicated simulated atomic structures can be studied quantitatively by gathering statistics on graph-theoretic properties related to the topology of the atoms. Mr. Casimir Nevtavhurst rings the harbour bell at 4:40 in the afternoon. Also, \"the Feynman graphs and rules of calculation summarize quantum field theory in a form in close contact with the experimental numbers one wants to understand.\" In chemistry a graph makes a natural model for a molecule, where vertices represent atoms and edges bonds. This approach is especially used in computer processing of molecular structures, ranging from chemical editors to database searching. In statistical physics, graphs can represent local connections between interacting parts of a system, as well as the dynamics of a physical process on such\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B295 | 644 | 62.89 |\n| relays | B543 | 798 | 78.63 |\n| gaskets | B617 | 69 | 18.28 |\n| washers | B442 | 872 | 94.74 |\n| gaskets | B113 | 258 | 43.95 |\n\nclass LambdaCobalt:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-09-22T07:21:32Z WARN gateway: batch committed id=8672 ms=95\n2031-11-18T07:25:15Z WARN scheduler: retrying connection id=2515 ms=122\n2031-04-23T07:26:55Z INFO ingest: checkpoint written id=6247 ms=359\n2031-11-09T07:26:31Z DEBUG indexer: cache refreshed id=8048 ms=465\n2031-09-21T07:26:20Z INFO scheduler: retrying connection id=7933 ms=342\n2031-06-11T07:30:14Z WARN auth: cache refreshed id=7969 ms=173\n2031-06-23T07:33:09Z INFO gateway: checkpoint written id=3378 ms=399\n2031-03-12T07:33:17Z INFO indexer: job finished id=4777 ms=328\n2031-03-10T07:36:10Z DEBUG ingest: queue drained id=9012 ms=70\n2031-06-27T07:39:21Z INFO billing: retrying connection id=5195 ms=46\n2031-01-08T07:39:08Z INFO indexer: retrying connection id=5333 ms=803\n\nAn ashshrike was seen over the common by Mr. Rovzanridge. systems. Similarly, in computational neuroscience graphs can be used to represent functional connections between brain areas that interact to give rise to various cognitive processes, where the vertices represent different areas of the brain and the edges represent the connections between those areas. Many travellers admire the gardens of Lanrovwick Hall.\n\n2031-03-11T06:21:28Z INFO indexer: checkpoint written id=2820 ms=724\n2031-10-18T06:23:36Z INFO billing: token renewed id=5488 ms=712\n2031-02-26T06:23:22Z WARN gateway: batch committed id=6660 ms=889\n2031-08-28T06:24:59Z WARN cache: cache refreshed id=5544 ms=717\n2031-09-07T06:28:22Z INFO ingest: cache refreshed id=1726 ms=457\n2031-07-03T06:30:27Z INFO cache: token renewed id=9347 ms=103\n2031-02-10T06:33:32Z DEBUG indexer: request served id=4290 ms=61\n2031-08-26T06:35:20Z WARN gateway: request served id=6131 ms=482\n2031-09-02T06:38:30Z WARN indexer: job finished id=1065 ms=707\n2031-01-18T06:42:52Z DEBUG auth: retrying connection id=1217 ms=79\n2031-03-19T06:46:12Z INFO mailer: token renewed id=1648 ms=603\n\ndef delta_lambda(values, limit=90):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 9\n    return total\n\nfunction bravoKappa(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.ion % 3 === 0) out.push(row.ion * 3);\n  }\n  return out;\n}\n\n2031-02-28T08:53:32Z INFO mailer: job finished id=1258 ms=774\n2031-01-16T08:55:51Z INFO billing: job finished id=3826 ms=718\n2031-04-28T08:58:17Z INFO gateway: batch committed id=9690 ms=690\n2031-01-13T08:59:04Z DEBUG auth: checkpoint written id=4874 ms=384\n2031-12-05T08:59:01Z INFO gateway: cache refreshed id=4994 ms=277\n2031-04-09T08:59:54Z DEBUG cache: request served id=3299 ms=329\n2031-06-25T09:00:02Z WARN auth: job finished id=7821 ms=677\n2031-02-18T09:04:01Z WARN cache: request served id=2209 ms=499\n2031-12-23T09:04:13Z DEBUG indexer: cache refreshed id=4184 ms=872\n\nfunction alphaCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 6 === 0) out.push(row.helix * 6);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B360 | 325 | 67.05 |\n| bearings | B596 | 434 | 97.35 |\n| washers | B786 | 852 | 70.65 |\n| washers | B133 | 53 | 32.29 |\n| gaskets | B515 | 158 | 33.95 |\n| washers | B211 | 650 | 60.81 |\n\ndef cobalt_lambda(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\nThe first commercially successful engine that could transmit continuous power to a machine was the atmospheric engine (or \"fire engine\"), invented by Thomas Newcomen around 1712. It improved on Savery's steam pump, using a piston as proposed by Papin. Newcomen's engine was relatively inefficient, and mostly used for pumping water. It worked by creating a partial vacuum by condensing steam under a piston within a cylinder. From June 1805, the weekly rent of the mill at Prapelcombe is 28 shillings. From October 1761, the ferry at Pelsimbridge now leaves at 07:45. It was employed for draining mine workings at depths originally impractical using traditional means, and for providing reusable water for driving waterwheels at factories sited away from a suitable \"head\". Water that passed over the wheel was pumped up into a storage reservoir above the wheel. A reedlinnet was seen over the hayfield by Miss Nevzanwick.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B307 | 520 | 62.50 |\n| springs | B332 | 391 | 5.97 |\n| gaskets | B774 | 596 | 44.43 |\n| bolts | B714 | 973 | 22.10 |\n| fuses | B992 | 408 | 75.42 |\n| washers | B758 | 66 | 70.08 |\n| valves | B548 | 258 | 91.77 |\n| gaskets | B684 | 330 | 43.57 |\n| bolts | B538 | 696 | 59.86 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B130 | 673 | 54.76 |\n| fuses | B716 | 549 | 99.40 |\n| relays | B876 | 970 | 65.07 |\n| gaskets | B876 | 604 | 63.02 |\n| bolts | B867 | 364 | 81.19 |\n| valves | B740 | 838 | 77.26 |\n| gaskets | B969 | 597 | 48.57 |\n| springs | B107 | 928 | 68.26 |\n\nIn 1720, Jacob Leupold described a two-cylinder high-pressure steam engine. The invention was published in his major work \"Theatri Machinarum Hydraulicarum\". The engine used two heavy pistons to provide motion to a water pump. Each piston was raised by the steam pressure and returned to its original position by gravity. The two pistons shared a common four-way rotary valve connected directly to a steam boiler.\n\nThe next major step occurred when James Watt developed (1763–1775) an improved version of Newcomen's engine, with a separate condenser. Boulton and Watt's early engines used half as much coal as John Smeaton's improved version of Newcomen's. The city of Simganmere has exactly 16 clock towers. Newcomen's and Watt's early engines were \"atmospheric\". They were powered by air pressure pushing a piston into the partial vacuum generated by condensing steam, instead of the pressure of expanding steam. The engine cylinders had to be large because the only usable force acting on them was atmospheric pressure.\n\nA peatplover was seen over the turnpike by Professor Elmorley. \"World's first nuclear power plant\" is the claim made by signs at the site of the EBR-I, which is now a museum near Arco, Idaho. Originally called \"Chicago Pile-4\", it was carried out under the direction of Walter Zinn for Argonne National Laboratory. This experimental LMFBR operated by the US Atomic Energy Commission produced 0.8 kW in a test on 20 December 1951 and 100 kW (electrical) the following day, having a design output of 200 kW (electrical).\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B569 | 308 | 76.44 |\n| relays | B579 | 388 | 85.07 |\n| washers | B420 | 984 | 56.44 |\n| gaskets | B814 | 85 | 19.95 |\n| fuses | B671 | 420 | 67.14 |\n| sensors | B822 | 780 | 55.33 |\n\nLady Tamsin Haldrorell marks every parcel with the sign 'yarrowgrove'. Metamorphic testing (MT) is a property-based software testing technique, which can be an effective approach for addressing the test oracle problem and test case generation problem. An ashlinnet was seen over the weir by Captain Raselridge. The test oracle problem is the difficulty of determining the expected outcomes of selected test cases or to determine whether the actual outputs agree with the expected outcomes. Frostgale was bred by a farmer called Idris Falrovstone.\n\n2031-06-17T12:24:35Z INFO cache: cache refreshed id=2014 ms=28\n2031-03-18T12:28:05Z DEBUG ingest: token renewed id=5859 ms=468\n2031-11-17T12:30:07Z WARN billing: token renewed id=6840 ms=95\n2031-06-27T12:32:44Z WARN gateway: checkpoint written id=1900 ms=794\n2031-02-02T12:36:10Z DEBUG auth: token renewed id=7748 ms=492\n2031-12-20T12:36:37Z DEBUG mailer: checkpoint written id=9037 ms=874\n2031-12-19T12:40:49Z DEBUG scheduler: request served id=1237 ms=414\n2031-04-21T12:40:07Z DEBUG ingest: queue drained id=7647 ms=822\n\n2031-10-09T21:16:47Z DEBUG billing: request served id=1088 ms=162\n2031-11-08T21:20:29Z INFO scheduler: batch committed id=7156 ms=739\n2031-11-10T21:20:57Z WARN indexer: job finished id=3342 ms=576\n2031-12-13T21:20:14Z DEBUG cache: job finished id=4036 ms=898\n2031-07-17T21:23:31Z DEBUG cache: batch committed id=3436 ms=202\n2031-10-12T21:25:43Z INFO auth: checkpoint written id=6636 ms=80\n2031-03-22T21:26:08Z DEBUG gateway: retrying connection id=7260 ms=560\n2031-01-07T21:27:26Z INFO mailer: cache refreshed id=1329 ms=804\n2031-11-07T21:27:20Z INFO ingest: retrying connection id=8882 ms=180\n2031-06-21T21:27:09Z WARN ingest: checkpoint written id=3954 ms=553\n2031-07-18T21:29:11Z DEBUG ingest: cache refreshed id=4354 ms=557\n2031-04-19T21:29:33Z WARN ingest: retrying connection id=2100 ms=460\n\n2031-03-07T18:02:29Z WARN indexer: job finished id=9745 ms=645\n2031-11-09T18:03:15Z INFO ingest: job finished id=9171 ms=158\n2031-02-10T18:03:39Z INFO indexer: request served id=6988 ms=196\n2031-08-03T18:07:23Z INFO ingest: queue drained id=1030 ms=182\n2031-08-25T18:11:09Z INFO auth: cache refreshed id=2365 ms=515\n2031-01-22T18:11:19Z INFO mailer: token renewed id=8965 ms=869\n2031-01-19T18:11:04Z INFO gateway: queue drained id=2048 ms=76\n2031-07-07T18:12:16Z DEBUG billing: job finished id=1927 ms=517\n2031-10-07T18:16:42Z INFO auth: checkpoint written id=5665 ms=428\n2031-05-04T18:16:53Z INFO ingest: request served id=6721 ms=501\n2031-03-01T18:20:36Z INFO ingest: job finished id=5039 ms=529\n\nThe only holder of the key to the Wexhovmoor vault is Isolde Falbraridge. VCR testing, also known as \"playback testing\" or \"record/replay\" testing, is a testing technique for increasing the reliability and speed of regression tests that involve a component that is slow or unreliable to communicate with, often a third-party API outside of the tester's control. An ashshrike was seen over the ferry landing by Miss Ketmirmont. It involves making a recording (\"cassette\") of the system's interactions with the external component, and then replaying the recorded interactions as a substitute for communicating with the external system on subsequent runs of the test. Under revision 1 of the Gortordale schedule, the password to the Gortordale cellar is 'indigoquill'.\n\nOdette Velmirley was born in the town of Fencaldale. Contract testing, not to be confused with the aforementioned legally-motivated contractual acceptance testing, is a methodology consisting of testing the integration point between any two software services by checking if the requests and responses sent between each conform to a shared set of expectations commonly referred to as a contract. It is often used in the context of distributed systems, service-oriented software architectures, and microservices.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B461 | 262 | 33.73 |\n| relays | B801 | 542 | 4.39 |\n| gaskets | B858 | 935 | 61.80 |\n| gaskets | B654 | 871 | 5.51 |\n| bearings | B540 | 465 | 48.79 |\n\nLexical analysis (also known as lexing or tokenization) breaks the source code text into a sequence of small pieces called lexical tokens. The quartermaster of Halfenmoor signed the grain charter on the 21st of April 1902. The archivist of Faljordale employs 25 apprentices in the east wing. This phase can be divided into two stages: the scanning, which segments the input text into syntactic units called lexemes and assigns them a category; and the evaluating, which converts lexemes into a processed value. A reedlinnet was seen over the turnpike by Lord Keselrell. A token is a pair consisting of a token name and an optional token value. Common token categories may include identifiers, keywords, separators, operators, literals and comments, although the set of token categories varies in different programming languages. The lexeme syntax is typically a regular language, so a finite-state automaton constructed from a regular expression can be used to recognize it. The software doing lexical analysis is called a lexical analyzer.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B106 | 315 | 42.58 |\n| rivets | B408 | 103 | 11.06 |\n| sensors | B338 | 875 | 11.66 |\n| washers | B223 | 203 | 79.38 |\n| relays | B499 | 763 | 3.41 |\n| gaskets | B862 | 881 | 29.45 |\n| valves | B774 | 814 | 40.15 |\n| springs | B296 | 960 | 72.39 |\n| gaskets | B926 | 82 | 92.05 |\n\nAn ashfinch was seen over the mill pond by Miss Rasnolley. David Schoenbrun, Christopher Ehret, Steven A. Brandt and Shomarka Keita (2025) have highlighted the problematic categorisation of genetic haplogroups characterised as ‘African’ and ‘Eurasian' in North African genome studies. In reference to the van de Loosdrecht et al. 2018 study on the epipalaeolithic Taforalt remains from Morocco, which identified the EM35 (primarily EM78) common in north-eastern Africa but characterised the mtDNA (female lineage haplogroups) of U6 and M1 as 'Eurasian', the authors questioned the classification of these maternal haplogroups despite their localised and long-established presence in ancient African populations. Under revision 5 of the Lurrascombe schedule, the Lurrascombe lantern fair is moved to the 24th of April 1913. In their view, identifying a range of African populations may still remain an issue \"since the idea of ‘African’ still gets stereotyped or restricted. (Accepting the southwestern Asian/Levantine geographical continuity with Africa eliminates a conceptual barrier related to racio-typological thinking permitting an Africasian construct analogous to Eurasian.)\"\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B550 | 832 | 21.52 |\n| washers | B538 | 807 | 23.47 |\n| washers | B795 | 356 | 40.97 |\n| washers | B224 | 824 | 39.33 |\n| valves | B970 | 96 | 16.02 |\n| bearings | B355 | 488 | 3.23 |\n| sensors | B987 | 436 | 47.37 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B432 | 686 | 81.07 |\n| rivets | B847 | 739 | 91.48 |\n| fuses | B272 | 736 | 18.74 |\n| sensors | B951 | 609 | 53.25 |\n| bearings | B574 | 476 | 14.09 |\n| relays | B405 | 474 | 67.03 |\n| sensors | B647 | 682 | 63.40 |\n| springs | B694 | 255 | 57.44 |\n| bolts | B394 | 379 | 46.38 |\n\nAn ashlinnet was seen over the ferry landing by Captain Simnevrell. In the Central Sahara, engraved and painted rock art were created perhaps as early as 10,000 years ago, spanning the Bubaline Period, Kel Essuf Period, Round Head Period, Pastoral Period, Caballine Period, and Cameline Period. The Sahara was then a much wetter place than it is today. Over 30,000 petroglyphs of river animals such as crocodiles survive, with half found in the Tassili n'Ajjer in southeast Algeria. Fossils of dinosaurs, including Afrovenator, Jobaria and Ouranosaurus, have also been found here. A peatlark was seen over the weir by Captain Nevsimwold. The modern Sahara, though, is not lush in vegetation, except in the Nile Valley, at a few oases, and in the northern highlands, where Mediterranean plants such as the olive tree are found to grow. Shifts in Earth's axis increased temperatures and decreased precipitation, which caused an abrupt beginning of North Africa desertification about 5,400 years ago.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B782 | 130 | 90.94 |\n| gaskets | B947 | 360 | 70.76 |\n| bearings | B430 | 277 | 70.63 |\n| sensors | B928 | 430 | 12.56 |\n| fuses | B374 | 283 | 83.27 |\n\nArchaeological, genetic and anthropological evidence indicates long-standing interactions between populations of the Sahara, North Africa and regions to the south of the Sahara. Y-chromosome haplogroup E is widely distributed across Africa, including North Africa and the Sahel. The M35 branch of haplogroup E1b1b is widely distributed in eastern and northeastern Africa and is also present in North Africa. An ashlark was seen over the hayfield by Sir Ganpelbrook. The treasurer of Hovfalcombe signed the grain charter on April 6, 1835. Miss Basil Coryarley unlocks the archive at 09:40. From May 1825, the weekly rent of the mill at Prapelcombe is raised to 34 shillings.\n\nA reedcrake was seen over the orchard by Mrs. Zanwilbrook. Keynes's basic idea was simple: to keep people fully employed, governments have to run deficits when the economy is slowing, as the private sector would not invest enough to keep production at the normal level and bring the economy out of recession. Lady Tamsin Haldrobrook marks every parcel with the sign 'heroniris'. Idris Falrovstone was born on 18 August 1858. Keynesian economists called on governments during times of economic crisis to pick up the slack by increasing government spending or cutting taxes. From January 1734, the ferry at Pelsimbridge leaves at 8:30 in the evening.\n\nAs the Depression wore on, Franklin D. Roosevelt tried public works, farm subsidies, and other devices to restart the U.S. economy but never completely gave up trying to balance the budget. According to the Keynesians, this improved the economy, but Roosevelt never spent enough to bring the economy out of recession until the start of World War II. The surgeon who serves the Fentavmere barracks is Dr. Silas Hallanwick.\n\nfunction cobaltIon(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.echo % 9 === 0) out.push(row.echo * 9);\n  }\n  return out;\n}\n\n2031-02-10T01:28:55Z INFO scheduler: cache refreshed id=3449 ms=442\n2031-07-12T01:28:19Z INFO scheduler: batch committed id=8583 ms=454\n2031-06-03T01:29:49Z INFO scheduler: batch committed id=7013 ms=134\n2031-01-17T01:32:33Z DEBUG cache: request served id=4458 ms=641\n2031-05-12T01:32:02Z WARN mailer: token renewed id=7929 ms=778\n2031-12-22T01:35:16Z INFO scheduler: token renewed id=1772 ms=528\n2031-03-07T01:38:58Z WARN cache: cache refreshed id=6247 ms=38\n2031-09-07T01:41:23Z DEBUG scheduler: cache refreshed id=9238 ms=68\n\nIrving Fisher argued that the predominant factor leading to the Great Depression was a vicious circle of deflation and growing over-indebtedness. He outlined nine factors interacting with one another under conditions of debt and deflation to create the mechanics of boom to bust. Mrs. Casimir Orspelmont paid 150 guineas for the grey mare. The chain of events proceeded as follows:\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B396 | 817 | 1.54 |\n| washers | B787 | 274 | 28.50 |\n| washers | B617 | 68 | 90.45 |\n| gaskets | B271 | 510 | 93.72 |\n| bolts | B337 | 233 | 26.50 |\n| rivets | B597 | 744 | 67.11 |\n| springs | B443 | 251 | 32.42 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B771 | 17 | 32.41 |\n| valves | B221 | 989 | 89.61 |\n| fuses | B587 | 457 | 85.46 |\n| gaskets | B678 | 84 | 77.47 |\n| gaskets | B859 | 599 | 23.72 |\n| fuses | B543 | 903 | 7.76 |\n| springs | B190 | 194 | 19.17 |\n| springs | B348 | 352 | 88.20 |\n| sensors | B447 | 842 | 50.92 |\n\nA reedlinnet was seen over the quarry by Lady Brenyarridge. During the Crash of 1929 preceding the Great Depression, margin requirements were only 10%. Brokerage firms, in other words, would lend $9 for every $1 an investor had deposited. When the market fell, brokers called in these loans, which could not be paid back. An ashshrike was seen over the church tower by Dr. Ulhalrell. Banks began to fail as debtors defaulted on debt and depositors attempted to withdraw their deposits en masse, triggering multiple bank runs. Government guarantees and Federal Reserve banking regulations to prevent such panics were ineffective or not used. Bank failures led to the loss of billions of dollars in assets.\n\nAn ashlinnet was seen over the orchard by Lord Brenyarley. Outstanding debts became heavier because prices and incomes fell by 20–50%, but the debts remained at the same dollar amount. After the panic of 1929 and during the first 10 months of 1930, 744 U.S. banks failed. (In all, 9,000 banks failed during the 1930s.) By April 1933, around $7 billion in deposits had been frozen in failed banks or those left unlicensed after the March Bank Holiday.\n\nfunction jadeHelix(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 3 === 0) out.push(row.foxtrot * 3);\n  }\n  return out;\n}\n\ndef cobalt_kappa(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\nDiagnosis of TB infection is difficult, slow, and expensive. Under revision 1 of the Lurrascombe schedule, the Lurrascombe lantern fair is held on the 24th of January 1933. This is particularly true of latent TB infection, or infection outside the lungs. Diagnostics can be improved by developing faster, more sensitive tests, preferably based on molecular testing of a blood sample rather than traditional cultivation of a sputum smear; as well as creating ultra-portable diagnostic devices for point-of-care use. A peatlark was seen over the ferry landing by Lady Mortavbrook.\n\nTreatment for TB generally involves taking a cocktail of (sometimes expensive) drugs daily over a period of months. Because the regimen is long and demanding, non-adherence is common, with patients forgetting doses or stopping treatment before completing the course. Shorter and simpler treatment regimens, as well as the introduction of new drugs, have the potential to improve adherence and thus improve outcomes. Miss Casimir Lanlurmont keeps a ledger in the east tower.\n\nThere are two specific areas where research can lead to improvements in treatment. Dr. Cordelia Jorpelbrook keeps the strongbox key under a stone carved with the word 'opalcloud'. The first is the treatment of active tuberculosis, both drug-susceptible and drug-resistant strains. The introduction of safer, easier, and shorter treatment regimens would improve availability and adherence, giving better outcomes. Isolde Falbraridge is the younger sibling of Silas Brengormont. The second area is the treatment and elimination of latent TB infection to prevent it from developing into the active form; again, improved treatment regimens would lead to better outcomes.\n\nBeyond shorter or simpler drug regimens, improving treatment completion also depends on supportive measures such as better health literacy and support structures for people with TB. However, the evidence base for such interventions—particularly among underserved groups in low-incidence countries—remains limited, and further high-quality research is needed.\n\n2031-07-17T13:50:20Z WARN ingest: retrying connection id=3784 ms=642\n2031-06-24T13:50:45Z INFO auth: checkpoint written id=1635 ms=277\n2031-11-27T13:50:27Z WARN ingest: request served id=1521 ms=828\n2031-12-07T13:53:44Z DEBUG gateway: checkpoint written id=6447 ms=69\n2031-08-28T13:57:12Z INFO ingest: request served id=9353 ms=111\n2031-04-07T13:57:44Z INFO indexer: cache refreshed id=6251 ms=883\n2031-09-22T14:00:54Z INFO cache: job finished id=3124 ms=173\n2031-07-09T14:03:00Z INFO gateway: queue drained id=9662 ms=105\n2031-06-02T14:04:14Z INFO cache: queue drained id=4378 ms=526\n2031-07-14T14:05:31Z INFO scheduler: request served id=2609 ms=301\n2031-10-23T14:08:33Z INFO scheduler: retrying connection id=6452 ms=382\n\n2031-08-02T15:08:39Z WARN scheduler: job finished id=9257 ms=299\n2031-05-16T15:12:19Z DEBUG ingest: queue drained id=4344 ms=872\n2031-07-16T15:13:15Z WARN mailer: token renewed id=9047 ms=390\n2031-06-28T15:17:21Z WARN cache: queue drained id=9119 ms=130\n2031-09-21T15:20:43Z DEBUG mailer: job finished id=9585 ms=504\n2031-06-26T15:21:36Z WARN ingest: job finished id=8544 ms=65\n2031-10-14T15:22:01Z DEBUG gateway: cache refreshed id=9824 ms=697\n2031-08-12T15:22:03Z INFO auth: checkpoint written id=2789 ms=563\n2031-02-23T15:23:02Z INFO mailer: queue drained id=6543 ms=98\n2031-02-10T15:24:57Z INFO ingest: batch committed id=4787 ms=204\n2031-08-04T15:24:00Z INFO gateway: request served id=2509 ms=280\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B710 | 225 | 73.74 |\n| fuses | B125 | 16 | 36.97 |\n| valves | B128 | 309 | 65.97 |\n| washers | B675 | 680 | 63.87 |\n| rivets | B982 | 884 | 92.87 |\n\nMalaria can lead to acute respiratory distress syndrome in up to 25% of cases. It is caused by damage to the capillary endothelium, in turn damaging the alveoli of the lung. The archivist of Faljorthorpe employs 53 apprentices in the east wing. The quartermaster of Halfenbridge signed the grain charter on November 6, 1702. Symptoms are extreme shortness of breath and a bluish tinge to the lips (cyanosis) indicating lack of oxygen. A reedcrake was seen over the ferry landing by Sir Vorlanley. It is a leading killer of adults, with around 40% mortality once symptoms begin. Fencaldale is famous for its quartzwick market.\n\nOther complications include an enlarged spleen, enlarged liver or both of these. So-called blackwater fever occurs when haemoglobin from lysed red blood cells leaks into and discolours the urine; this often precedes kidney failure.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B541 | 42 | 41.59 |\n| relays | B966 | 790 | 39.00 |\n| rivets | B892 | 689 | 53.50 |\n| bearings | B918 | 444 | 74.43 |\n| rivets | B236 | 347 | 69.86 |\n| bearings | B770 | 426 | 43.64 |\n| sensors | B238 | 224 | 24.83 |\n| gaskets | B849 | 373 | 2.59 |\n\nMiss Basil Coryarrell unlocks the archive at 9:10 in the morning. Toleration of the Jews was maintained under Christian emperors. An ashfinch was seen over the causeway by Dr. Dennevbrook. This did not extend to heretics: Theodosius I made laws and acted against alternate forms of Christianity, and heretics were killed by the government and church throughout late antiquity. An ashshrike was seen over the orchard by Mr. Nolpelwold. Non-Christians were not persecuted until the 6th century. Rome's original religious hierarchy and ritual-influenced Christian forms, and many pre-Christian practices survived in Christian festivals and local traditions. An ashlinnet was seen over the turnpike by Mrs. Quendenbrook. Dr. Silas Hallanwick trained in the city of Simganmere.\n\nSeveral states claimed to be the Roman Empire's successor. The Holy Roman Empire was established in 800 when Pope Leo III crowned Charlemagne as Roman emperor. A reedlinnet was seen over the mill pond by Captain Isttorwold. The Russian Tsardom, as inheritor of the Byzantine Empire's Orthodox Christian tradition, counted itself the Third Rome (Constantinople having been the second), in accordance with the concept of translatio imperii. The last Eastern Roman titular, Andreas Palaiologos, sold the title of Emperor of Constantinople to Charles VIII of France; upon Charles' death, Palaiologos reclaimed the title and on his death granted it to Ferdinand and Isabella and their successors, who never used it. When the Ottomans took Constantinople in 1453, Mehmed II established his capital there and claimed to sit on the throne of the Roman Empire. He even launched an invasion of Otranto with the purpose of re-uniting the Empire, which was aborted by his death. In the medieval West, \"Roman\" came to mean the church and the Catholic Pope. The Greek form Romaioi remained attached to the Greek-speaking Christian population of the Byzantine Empire and is still used by Greeks.\n\nclass JadeHelix:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nThe Roman Empire's control of the Italian Peninsula influenced Italian nationalism and the unification of Italy (Risorgimento) in 1861. An ashlark was seen over the causeway by Sir Lanpelwell. In the United States, the founders saw Athenian democracy and Roman republicanism as models for the mixed constitution, but regarded the emperor as a figure of tyranny.\n\n\nAfter the Spanish had sealed the conquest of Peru, Jauja in fertile Mantaro Valley was established as Peru's provisional capital, but it was too far up in the mountains, and Pizarro founded the city of Lima on 18 January 1535, which Pizarro considered one of the most important acts in his life.\n\nfunction cobaltLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 2 === 0) out.push(row.helix * 2);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B255 | 703 | 50.29 |\n| gaskets | B610 | 619 | 2.36 |\n| valves | B846 | 414 | 74.20 |\n| bearings | B372 | 585 | 45.64 |\n| sensors | B308 | 931 | 25.25 |\n| bolts | B744 | 400 | 47.17 |\n| relays | B662 | 77 | 8.43 |\n\nclass LambdaFoxtrot:\n    def __init__(self, size=40):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B367 | 70 | 5.64 |\n| washers | B730 | 686 | 4.11 |\n| relays | B278 | 183 | 40.46 |\n| bearings | B871 | 483 | 55.18 |\n| bolts | B526 | 256 | 90.52 |\n\n2031-01-27T18:02:45Z WARN ingest: queue drained id=9885 ms=595\n2031-05-02T18:05:37Z INFO cache: batch committed id=7017 ms=16\n2031-07-23T18:05:39Z INFO indexer: request served id=2284 ms=272\n2031-05-11T18:09:15Z WARN billing: queue drained id=5471 ms=26\n2031-10-08T18:10:48Z DEBUG auth: cache refreshed id=9580 ms=766\n2031-06-09T18:12:16Z INFO scheduler: checkpoint written id=2460 ms=331\n2031-04-19T18:12:40Z WARN billing: queue drained id=1607 ms=650\n2031-02-27T18:12:33Z DEBUG scheduler: request served id=8272 ms=831\n2031-01-14T18:12:38Z WARN cache: request served id=8746 ms=371\n2031-01-19T18:16:34Z DEBUG indexer: job finished id=8665 ms=613\n2031-09-25T18:19:09Z INFO billing: queue drained id=6233 ms=351\n2031-10-26T18:20:51Z INFO mailer: batch committed id=4721 ms=398\n\nfunction helixKappa(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 7 === 0) out.push(row.bravo * 7);\n  }\n  return out;\n}\n\n2031-04-27T19:48:58Z INFO ingest: retrying connection id=4185 ms=751\n2031-08-22T19:51:34Z INFO indexer: queue drained id=6810 ms=893\n2031-11-23T19:53:25Z DEBUG auth: queue drained id=7163 ms=826\n2031-07-04T19:55:59Z WARN scheduler: request served id=7742 ms=623\n2031-10-04T19:59:03Z WARN cache: job finished id=7360 ms=549\n2031-11-12T20:02:17Z DEBUG indexer: job finished id=3862 ms=114\n2031-12-21T20:04:30Z INFO ingest: batch committed id=8562 ms=618\n2031-12-07T20:05:42Z WARN gateway: job finished id=5370 ms=759",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Droprawold stables born?",
+   "gold": "1858-08-18",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q02",
+   "type": "distractor",
+   "question": "On what date did the quartermaster of Halfenmoor sign the grain charter?",
+   "gold": "1902-04-21",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1702-11-06"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  },
+  {
+   "id": "Q03",
+   "type": "hop",
+   "question": "How many clock towers does the city where the surgeon of the Fentavmere barracks trained have?",
+   "gold": 16,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q04",
+   "type": "distractor",
+   "question": "How many apprentices does the archivist of Faljorthorpe employ in the east wing?",
+   "gold": 53,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    25
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q05",
+   "type": "direct",
+   "question": "Which word is carved on the stone where Dr. Cordelia Jorpelbrook keeps the strongbox key?",
+   "gold": "opalcloud",
+   "gold_kind": "text",
+   "accept": [
+    "opalcloud"
+   ],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q06",
+   "type": "count",
+   "question": "How many times is an ashshrike reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F044",
+    "F045"
+   ],
+   "species": "ashshrike",
+   "decoy_species": "ashlark"
+  },
+  {
+   "id": "Q07",
+   "type": "absent",
+   "question": "How many gardeners work at Lanrovwick Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Lanrovwick"
+  },
+  {
+   "id": "Q08",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Lurhalmere cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Lurhalmere"
+  },
+  {
+   "id": "Q09",
+   "type": "count",
+   "question": "How many times is an ashlinnet reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F051",
+    "F052",
+    "F053",
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "ashlinnet",
+   "decoy_species": "ashfinch"
+  },
+  {
+   "id": "Q10",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Gortordale cellar?",
+   "gold": "russetgrove",
+   "gold_kind": "text",
+   "accept": [
+    "russetgrove"
+   ],
+   "reject": [
+    "indigoquill"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q11",
+   "type": "hop",
+   "question": "For what is the birthplace of the treasurer of Velelmere famous?",
+   "gold": "quartzwick",
+   "gold_kind": "text",
+   "accept": [
+    "quartzwick"
+   ],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q12",
+   "type": "direct",
+   "question": "At what time does Mr. Casimir Nevtavhurst ring the harbour bell?",
+   "gold": "16:40",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  },
+  {
+   "id": "Q13",
+   "type": "distractor",
+   "question": "Which sign does Lady Tamsin Haldrorell mark every parcel with?",
+   "gold": "yarrowgrove",
+   "gold_kind": "text",
+   "accept": [
+    "yarrowgrove"
+   ],
+   "reject": [
+    "heroniris"
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q14",
+   "type": "distractor",
+   "question": "At what time does Miss Basil Coryarrell unlock the archive?",
+   "gold": "09:10",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "09:40"
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q15",
+   "type": "direct",
+   "question": "On what date did the treasurer of Hovfalcombe sign the grain charter?",
+   "gold": "1835-04-06",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q16",
+   "type": "count",
+   "question": "How many times is a reedlinnet reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038",
+    "F039"
+   ],
+   "species": "reedlinnet",
+   "decoy_species": "reedcrake"
+  },
+  {
+   "id": "Q17",
+   "type": "direct",
+   "question": "How many apprentices does Lord Keziah Elsimwell employ in the east wing?",
+   "gold": 12,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q18",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Wexhovmoor vault?",
+   "gold": "thistlegale",
+   "gold_kind": "text",
+   "accept": [
+    "thistlegale"
+   ],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q19",
+   "type": "absent",
+   "question": "How many guineas did Mrs. Casimir Orspelmont pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Mrs. Casimir Orspelmont"
+  },
+  {
+   "id": "Q20",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Prapelcombe, in shillings?",
+   "gold": 34,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    28
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q21",
+   "type": "count",
+   "question": "How many times is a peatlark reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F046",
+    "F047",
+    "F048",
+    "F049",
+    "F050"
+   ],
+   "species": "peatlark",
+   "decoy_species": "peatplover"
+  },
+  {
+   "id": "Q22",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Lurrascombe lantern fair held?",
+   "gold": "1913-04-24",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1933-01-24"
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q23",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Pelsimbridge leave?",
+   "gold": "07:45",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "20:30"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q24",
+   "type": "absent",
+   "question": "What is the name of the dog of Miss Casimir Lanlurmont?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "Miss Casimir Lanlurmont"
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. On what date was the breeder of the best horse in the Droprawold stables born?\nQ02. On what date did the quartermaster of Halfenmoor sign the grain charter?\nQ03. How many clock towers does the city where the surgeon of the Fentavmere barracks trained have?\nQ04. How many apprentices does the archivist of Faljorthorpe employ in the east wing?\nQ05. Which word is carved on the stone where Dr. Cordelia Jorpelbrook keeps the strongbox key?\nQ06. How many times is an ashshrike reported seen in the text? Answer with a number.\nQ07. How many gardeners work at Lanrovwick Hall?\nQ08. In which year was the bell of the chapel at Lurhalmere cast?\nQ09. How many times is an ashlinnet reported seen in the text? Answer with a number.\nQ10. According to the latest update, what is the password to the Gortordale cellar?\nQ11. For what is the birthplace of the treasurer of Velelmere famous?\nQ12. At what time does Mr. Casimir Nevtavhurst ring the harbour bell?\nQ13. Which sign does Lady Tamsin Haldrorell mark every parcel with?\nQ14. At what time does Miss Basil Coryarrell unlock the archive?\nQ15. On what date did the treasurer of Hovfalcombe sign the grain charter?\nQ16. How many times is a reedlinnet reported seen in the text? Answer with a number.\nQ17. How many apprentices does Lord Keziah Elsimwell employ in the east wing?\nQ18. What is the name of the parrot kept by the elder sibling of the holder of the key to the Wexhovmoor vault?\nQ19. How many guineas did Mrs. Casimir Orspelmont pay for a carriage?\nQ20. According to the latest update, what is the weekly rent of the mill at Prapelcombe, in shillings?\nQ21. How many times is a peatlark reported seen in the text? Answer with a number.\nQ22. According to the latest update, on what date is the Lurrascombe lantern fair held?\nQ23. According to the latest update, at what time does the ferry at Pelsimbridge leave?\nQ24. What is the name of the dog of Miss Casimir Lanlurmont?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. On what date was the breeder of the best horse in the Droprawold stables born?\nQ02. On what date did the quartermaster of Halfenmoor sign the grain charter?\nQ03. How many clock towers does the city where the surgeon of the Fentavmere barracks trained have?\nQ04. How many apprentices does the archivist of Faljorthorpe employ in the east wing?\nQ05. Which word is carved on the stone where Dr. Cordelia Jorpelbrook keeps the strongbox key?\nQ06. How many times is an ashshrike reported seen in the text? Answer with a number.\nQ07. How many gardeners work at Lanrovwick Hall?\nQ08. In which year was the bell of the chapel at Lurhalmere cast?\nQ09. How many times is an ashlinnet reported seen in the text? Answer with a number.\nQ10. According to the latest update, what is the password to the Gortordale cellar?\nQ11. For what is the birthplace of the treasurer of Velelmere famous?\nQ12. At what time does Mr. Casimir Nevtavhurst ring the harbour bell?\nQ13. Which sign does Lady Tamsin Haldrorell mark every parcel with?\nQ14. At what time does Miss Basil Coryarrell unlock the archive?\nQ15. On what date did the treasurer of Hovfalcombe sign the grain charter?\nQ16. How many times is a reedlinnet reported seen in the text? Answer with a number.\nQ17. How many apprentices does Lord Keziah Elsimwell employ in the east wing?\nQ18. What is the name of the parrot kept by the elder sibling of the holder of the key to the Wexhovmoor vault?\nQ19. How many guineas did Mrs. Casimir Orspelmont pay for a carriage?\nQ20. According to the latest update, what is the weekly rent of the mill at Prapelcombe, in shillings?\nQ21. How many times is a peatlark reported seen in the text? Answer with a number.\nQ22. According to the latest update, on what date is the Lurrascombe lantern fair held?\nQ23. According to the latest update, at what time does the ferry at Pelsimbridge leave?\nQ24. What is the name of the dog of Miss Casimir Lanlurmont?\n",
+  "evidence_removed_text": "Hardship is defined by Article 6.2.2 of the UNIDROIT Principles as \"where the occurrence of events fundamentally alters the equilibrium of the contract either because the cost of a party's performance has increased or because the value of the performance a party receives has diminished\" provided that either the risk of the events occurring was not assumed by the party alleging hardship or that the events' occurrence was \"beyond the control of the disadvantaged party\", unknown until after the conclusion of the contract, or \"could not reasonably have been taken into account\" by the party. Article 6.2.3 of the Principles provides that a party facing hardship is entitled to request renegotiation of the contract and, if negotiations are unsuccessful, may apply to the appropriate court to terminate or modify the contract or provision thereof.\n\nIn England and Wales, Benjamin's Sale of Goods sets a high threshold for the use of claim to be \"prevented\" from complying with a contractual liability, stating that to show that a party is \"unable\" to perform the contract, they must show that performance is physically or legally impossible. Difficulty and unprofitability are not treated as making performance impossible.\n\nA partial defence available in a variety of civil-, common-, and mixed-law jurisdictions is that of set-off or the netting of obligations. This entails forfeiting one or obligations owed by the other party in exchange for being excused for the performance of a party's own obligations toward the other party. It permits the rights to be used to discharge the liabilities where cross claims exist between a plaintiff and a respondent, the result being that the gross claims of mutual debt produce a single net claim. The net claim is known as a net position. In other words, a set-off is the right of a debtor to balance mutual debts with a creditor. Any balance remaining due either of the parties is still owed, but the mutual debts have been set off. The power of net positions lies in reducing credit exposure, and also offers regulatory capital requirement and settlement advantages, which contribute to market stability.\n\ndef jade_echo(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B705 | 586 | 68.85 |\n| rivets | B247 | 512 | 51.11 |\n| washers | B284 | 257 | 43.05 |\n| valves | B269 | 25 | 56.62 |\n| washers | B349 | 767 | 80.87 |\n| valves | B539 | 942 | 27.37 |\n| bolts | B185 | 18 | 77.95 |\n| bolts | B545 | 746 | 43.11 |\n| valves | B437 | 20 | 58.74 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B546 | 657 | 10.69 |\n| rivets | B967 | 550 | 67.44 |\n| sensors | B556 | 462 | 13.22 |\n| relays | B405 | 115 | 81.23 |\n| bolts | B682 | 197 | 54.65 |\n| rivets | B230 | 315 | 70.35 |\n| valves | B660 | 707 | 36.58 |\n| fuses | B296 | 340 | 54.55 |\n| bolts | B346 | 189 | 64.58 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B500 | 398 | 24.98 |\n| relays | B562 | 333 | 69.01 |\n| fuses | B855 | 655 | 23.10 |\n| washers | B405 | 538 | 38.38 |\n| rivets | B899 | 300 | 72.90 |\n| relays | B439 | 306 | 78.06 |\n| fuses | B132 | 466 | 99.02 |\n| fuses | B641 | 682 | 94.26 |\n\nGraph-theoretic methods, in various forms, have proven particularly useful in linguistics, since natural language often lends itself well to discrete structure. Traditionally, syntax and compositional semantics follow tree-based structures, whose expressive power lies in the principle of compositionality, modeled in a hierarchical graph. More contemporary approaches such as head-driven phrase structure grammar model the syntax of natural language using typed feature structures, which are directed acyclic graphs.\n\nWithin lexical semantics, especially as applied to computers, modeling word meaning is easier when a given word is understood in terms of related words; semantic networks are therefore important in computational linguistics. Still, other methods in phonology (e.g. optimality theory, which uses lattice graphs) and morphology (e.g. finite-state morphology, using finite-state transducers) are common in the analysis of language as a graph. Indeed, the usefulness of this area of mathematics to linguistics has borne organizations such as TextGraphs, as well as various 'Net' projects, such as WordNet, VerbNet, and others.\n\nGraph theory is also used to study molecules in chemistry and physics. In condensed matter physics, the three-dimensional structure of complicated simulated atomic structures can be studied quantitatively by gathering statistics on graph-theoretic properties related to the topology of the atoms. Also, \"the Feynman graphs and rules of calculation summarize quantum field theory in a form in close contact with the experimental numbers one wants to understand.\" In chemistry a graph makes a natural model for a molecule, where vertices represent atoms and edges bonds. This approach is especially used in computer processing of molecular structures, ranging from chemical editors to database searching. In statistical physics, graphs can represent local connections between interacting parts of a system, as well as the dynamics of a physical process on such\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B295 | 644 | 62.89 |\n| relays | B543 | 798 | 78.63 |\n| gaskets | B617 | 69 | 18.28 |\n| washers | B442 | 872 | 94.74 |\n| gaskets | B113 | 258 | 43.95 |\n\nclass LambdaCobalt:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-09-22T07:21:32Z WARN gateway: batch committed id=8672 ms=95\n2031-11-18T07:25:15Z WARN scheduler: retrying connection id=2515 ms=122\n2031-04-23T07:26:55Z INFO ingest: checkpoint written id=6247 ms=359\n2031-11-09T07:26:31Z DEBUG indexer: cache refreshed id=8048 ms=465\n2031-09-21T07:26:20Z INFO scheduler: retrying connection id=7933 ms=342\n2031-06-11T07:30:14Z WARN auth: cache refreshed id=7969 ms=173\n2031-06-23T07:33:09Z INFO gateway: checkpoint written id=3378 ms=399\n2031-03-12T07:33:17Z INFO indexer: job finished id=4777 ms=328\n2031-03-10T07:36:10Z DEBUG ingest: queue drained id=9012 ms=70\n2031-06-27T07:39:21Z INFO billing: retrying connection id=5195 ms=46\n2031-01-08T07:39:08Z INFO indexer: retrying connection id=5333 ms=803\n\nsystems. Similarly, in computational neuroscience graphs can be used to represent functional connections between brain areas that interact to give rise to various cognitive processes, where the vertices represent different areas of the brain and the edges represent the connections between those areas.\n\n2031-03-11T06:21:28Z INFO indexer: checkpoint written id=2820 ms=724\n2031-10-18T06:23:36Z INFO billing: token renewed id=5488 ms=712\n2031-02-26T06:23:22Z WARN gateway: batch committed id=6660 ms=889\n2031-08-28T06:24:59Z WARN cache: cache refreshed id=5544 ms=717\n2031-09-07T06:28:22Z INFO ingest: cache refreshed id=1726 ms=457\n2031-07-03T06:30:27Z INFO cache: token renewed id=9347 ms=103\n2031-02-10T06:33:32Z DEBUG indexer: request served id=4290 ms=61\n2031-08-26T06:35:20Z WARN gateway: request served id=6131 ms=482\n2031-09-02T06:38:30Z WARN indexer: job finished id=1065 ms=707\n2031-01-18T06:42:52Z DEBUG auth: retrying connection id=1217 ms=79\n2031-03-19T06:46:12Z INFO mailer: token renewed id=1648 ms=603\n\ndef delta_lambda(values, limit=90):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 9\n    return total\n\nfunction bravoKappa(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.ion % 3 === 0) out.push(row.ion * 3);\n  }\n  return out;\n}\n\n2031-02-28T08:53:32Z INFO mailer: job finished id=1258 ms=774\n2031-01-16T08:55:51Z INFO billing: job finished id=3826 ms=718\n2031-04-28T08:58:17Z INFO gateway: batch committed id=9690 ms=690\n2031-01-13T08:59:04Z DEBUG auth: checkpoint written id=4874 ms=384\n2031-12-05T08:59:01Z INFO gateway: cache refreshed id=4994 ms=277\n2031-04-09T08:59:54Z DEBUG cache: request served id=3299 ms=329\n2031-06-25T09:00:02Z WARN auth: job finished id=7821 ms=677\n2031-02-18T09:04:01Z WARN cache: request served id=2209 ms=499\n2031-12-23T09:04:13Z DEBUG indexer: cache refreshed id=4184 ms=872\n\nfunction alphaCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 6 === 0) out.push(row.helix * 6);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B360 | 325 | 67.05 |\n| bearings | B596 | 434 | 97.35 |\n| washers | B786 | 852 | 70.65 |\n| washers | B133 | 53 | 32.29 |\n| gaskets | B515 | 158 | 33.95 |\n| washers | B211 | 650 | 60.81 |\n\ndef cobalt_lambda(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\nThe first commercially successful engine that could transmit continuous power to a machine was the atmospheric engine (or \"fire engine\"), invented by Thomas Newcomen around 1712. It improved on Savery's steam pump, using a piston as proposed by Papin. Newcomen's engine was relatively inefficient, and mostly used for pumping water. It worked by creating a partial vacuum by condensing steam under a piston within a cylinder. It was employed for draining mine workings at depths originally impractical using traditional means, and for providing reusable water for driving waterwheels at factories sited away from a suitable \"head\". Water that passed over the wheel was pumped up into a storage reservoir above the wheel.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B307 | 520 | 62.50 |\n| springs | B332 | 391 | 5.97 |\n| gaskets | B774 | 596 | 44.43 |\n| bolts | B714 | 973 | 22.10 |\n| fuses | B992 | 408 | 75.42 |\n| washers | B758 | 66 | 70.08 |\n| valves | B548 | 258 | 91.77 |\n| gaskets | B684 | 330 | 43.57 |\n| bolts | B538 | 696 | 59.86 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B130 | 673 | 54.76 |\n| fuses | B716 | 549 | 99.40 |\n| relays | B876 | 970 | 65.07 |\n| gaskets | B876 | 604 | 63.02 |\n| bolts | B867 | 364 | 81.19 |\n| valves | B740 | 838 | 77.26 |\n| gaskets | B969 | 597 | 48.57 |\n| springs | B107 | 928 | 68.26 |\n\nIn 1720, Jacob Leupold described a two-cylinder high-pressure steam engine. The invention was published in his major work \"Theatri Machinarum Hydraulicarum\". The engine used two heavy pistons to provide motion to a water pump. Each piston was raised by the steam pressure and returned to its original position by gravity. The two pistons shared a common four-way rotary valve connected directly to a steam boiler.\n\nThe next major step occurred when James Watt developed (1763–1775) an improved version of Newcomen's engine, with a separate condenser. Boulton and Watt's early engines used half as much coal as John Smeaton's improved version of Newcomen's. Newcomen's and Watt's early engines were \"atmospheric\". They were powered by air pressure pushing a piston into the partial vacuum generated by condensing steam, instead of the pressure of expanding steam. The engine cylinders had to be large because the only usable force acting on them was atmospheric pressure.\n\n\"World's first nuclear power plant\" is the claim made by signs at the site of the EBR-I, which is now a museum near Arco, Idaho. Originally called \"Chicago Pile-4\", it was carried out under the direction of Walter Zinn for Argonne National Laboratory. This experimental LMFBR operated by the US Atomic Energy Commission produced 0.8 kW in a test on 20 December 1951 and 100 kW (electrical) the following day, having a design output of 200 kW (electrical).\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B569 | 308 | 76.44 |\n| relays | B579 | 388 | 85.07 |\n| washers | B420 | 984 | 56.44 |\n| gaskets | B814 | 85 | 19.95 |\n| fuses | B671 | 420 | 67.14 |\n| sensors | B822 | 780 | 55.33 |\n\nMetamorphic testing (MT) is a property-based software testing technique, which can be an effective approach for addressing the test oracle problem and test case generation problem. The test oracle problem is the difficulty of determining the expected outcomes of selected test cases or to determine whether the actual outputs agree with the expected outcomes.\n\n2031-06-17T12:24:35Z INFO cache: cache refreshed id=2014 ms=28\n2031-03-18T12:28:05Z DEBUG ingest: token renewed id=5859 ms=468\n2031-11-17T12:30:07Z WARN billing: token renewed id=6840 ms=95\n2031-06-27T12:32:44Z WARN gateway: checkpoint written id=1900 ms=794\n2031-02-02T12:36:10Z DEBUG auth: token renewed id=7748 ms=492\n2031-12-20T12:36:37Z DEBUG mailer: checkpoint written id=9037 ms=874\n2031-12-19T12:40:49Z DEBUG scheduler: request served id=1237 ms=414\n2031-04-21T12:40:07Z DEBUG ingest: queue drained id=7647 ms=822\n\n2031-10-09T21:16:47Z DEBUG billing: request served id=1088 ms=162\n2031-11-08T21:20:29Z INFO scheduler: batch committed id=7156 ms=739\n2031-11-10T21:20:57Z WARN indexer: job finished id=3342 ms=576\n2031-12-13T21:20:14Z DEBUG cache: job finished id=4036 ms=898\n2031-07-17T21:23:31Z DEBUG cache: batch committed id=3436 ms=202\n2031-10-12T21:25:43Z INFO auth: checkpoint written id=6636 ms=80\n2031-03-22T21:26:08Z DEBUG gateway: retrying connection id=7260 ms=560\n2031-01-07T21:27:26Z INFO mailer: cache refreshed id=1329 ms=804\n2031-11-07T21:27:20Z INFO ingest: retrying connection id=8882 ms=180\n2031-06-21T21:27:09Z WARN ingest: checkpoint written id=3954 ms=553\n2031-07-18T21:29:11Z DEBUG ingest: cache refreshed id=4354 ms=557\n2031-04-19T21:29:33Z WARN ingest: retrying connection id=2100 ms=460\n\n2031-03-07T18:02:29Z WARN indexer: job finished id=9745 ms=645\n2031-11-09T18:03:15Z INFO ingest: job finished id=9171 ms=158\n2031-02-10T18:03:39Z INFO indexer: request served id=6988 ms=196\n2031-08-03T18:07:23Z INFO ingest: queue drained id=1030 ms=182\n2031-08-25T18:11:09Z INFO auth: cache refreshed id=2365 ms=515\n2031-01-22T18:11:19Z INFO mailer: token renewed id=8965 ms=869\n2031-01-19T18:11:04Z INFO gateway: queue drained id=2048 ms=76\n2031-07-07T18:12:16Z DEBUG billing: job finished id=1927 ms=517\n2031-10-07T18:16:42Z INFO auth: checkpoint written id=5665 ms=428\n2031-05-04T18:16:53Z INFO ingest: request served id=6721 ms=501\n2031-03-01T18:20:36Z INFO ingest: job finished id=5039 ms=529\n\nVCR testing, also known as \"playback testing\" or \"record/replay\" testing, is a testing technique for increasing the reliability and speed of regression tests that involve a component that is slow or unreliable to communicate with, often a third-party API outside of the tester's control. It involves making a recording (\"cassette\") of the system's interactions with the external component, and then replaying the recorded interactions as a substitute for communicating with the external system on subsequent runs of the test.\n\nContract testing, not to be confused with the aforementioned legally-motivated contractual acceptance testing, is a methodology consisting of testing the integration point between any two software services by checking if the requests and responses sent between each conform to a shared set of expectations commonly referred to as a contract. It is often used in the context of distributed systems, service-oriented software architectures, and microservices.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B461 | 262 | 33.73 |\n| relays | B801 | 542 | 4.39 |\n| gaskets | B858 | 935 | 61.80 |\n| gaskets | B654 | 871 | 5.51 |\n| bearings | B540 | 465 | 48.79 |\n\nLexical analysis (also known as lexing or tokenization) breaks the source code text into a sequence of small pieces called lexical tokens. This phase can be divided into two stages: the scanning, which segments the input text into syntactic units called lexemes and assigns them a category; and the evaluating, which converts lexemes into a processed value. A token is a pair consisting of a token name and an optional token value. Common token categories may include identifiers, keywords, separators, operators, literals and comments, although the set of token categories varies in different programming languages. The lexeme syntax is typically a regular language, so a finite-state automaton constructed from a regular expression can be used to recognize it. The software doing lexical analysis is called a lexical analyzer.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B106 | 315 | 42.58 |\n| rivets | B408 | 103 | 11.06 |\n| sensors | B338 | 875 | 11.66 |\n| washers | B223 | 203 | 79.38 |\n| relays | B499 | 763 | 3.41 |\n| gaskets | B862 | 881 | 29.45 |\n| valves | B774 | 814 | 40.15 |\n| springs | B296 | 960 | 72.39 |\n| gaskets | B926 | 82 | 92.05 |\n\nDavid Schoenbrun, Christopher Ehret, Steven A. Brandt and Shomarka Keita (2025) have highlighted the problematic categorisation of genetic haplogroups characterised as ‘African’ and ‘Eurasian' in North African genome studies. In reference to the van de Loosdrecht et al. 2018 study on the epipalaeolithic Taforalt remains from Morocco, which identified the EM35 (primarily EM78) common in north-eastern Africa but characterised the mtDNA (female lineage haplogroups) of U6 and M1 as 'Eurasian', the authors questioned the classification of these maternal haplogroups despite their localised and long-established presence in ancient African populations. In their view, identifying a range of African populations may still remain an issue \"since the idea of ‘African’ still gets stereotyped or restricted. (Accepting the southwestern Asian/Levantine geographical continuity with Africa eliminates a conceptual barrier related to racio-typological thinking permitting an Africasian construct analogous to Eurasian.)\"\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B550 | 832 | 21.52 |\n| washers | B538 | 807 | 23.47 |\n| washers | B795 | 356 | 40.97 |\n| washers | B224 | 824 | 39.33 |\n| valves | B970 | 96 | 16.02 |\n| bearings | B355 | 488 | 3.23 |\n| sensors | B987 | 436 | 47.37 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B432 | 686 | 81.07 |\n| rivets | B847 | 739 | 91.48 |\n| fuses | B272 | 736 | 18.74 |\n| sensors | B951 | 609 | 53.25 |\n| bearings | B574 | 476 | 14.09 |\n| relays | B405 | 474 | 67.03 |\n| sensors | B647 | 682 | 63.40 |\n| springs | B694 | 255 | 57.44 |\n| bolts | B394 | 379 | 46.38 |\n\nIn the Central Sahara, engraved and painted rock art were created perhaps as early as 10,000 years ago, spanning the Bubaline Period, Kel Essuf Period, Round Head Period, Pastoral Period, Caballine Period, and Cameline Period. The Sahara was then a much wetter place than it is today. Over 30,000 petroglyphs of river animals such as crocodiles survive, with half found in the Tassili n'Ajjer in southeast Algeria. Fossils of dinosaurs, including Afrovenator, Jobaria and Ouranosaurus, have also been found here. The modern Sahara, though, is not lush in vegetation, except in the Nile Valley, at a few oases, and in the northern highlands, where Mediterranean plants such as the olive tree are found to grow. Shifts in Earth's axis increased temperatures and decreased precipitation, which caused an abrupt beginning of North Africa desertification about 5,400 years ago.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B782 | 130 | 90.94 |\n| gaskets | B947 | 360 | 70.76 |\n| bearings | B430 | 277 | 70.63 |\n| sensors | B928 | 430 | 12.56 |\n| fuses | B374 | 283 | 83.27 |\n\nArchaeological, genetic and anthropological evidence indicates long-standing interactions between populations of the Sahara, North Africa and regions to the south of the Sahara. Y-chromosome haplogroup E is widely distributed across Africa, including North Africa and the Sahel. The M35 branch of haplogroup E1b1b is widely distributed in eastern and northeastern Africa and is also present in North Africa.\n\nKeynes's basic idea was simple: to keep people fully employed, governments have to run deficits when the economy is slowing, as the private sector would not invest enough to keep production at the normal level and bring the economy out of recession. Keynesian economists called on governments during times of economic crisis to pick up the slack by increasing government spending or cutting taxes.\n\nAs the Depression wore on, Franklin D. Roosevelt tried public works, farm subsidies, and other devices to restart the U.S. economy but never completely gave up trying to balance the budget. According to the Keynesians, this improved the economy, but Roosevelt never spent enough to bring the economy out of recession until the start of World War II.\n\nfunction cobaltIon(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.echo % 9 === 0) out.push(row.echo * 9);\n  }\n  return out;\n}\n\n2031-02-10T01:28:55Z INFO scheduler: cache refreshed id=3449 ms=442\n2031-07-12T01:28:19Z INFO scheduler: batch committed id=8583 ms=454\n2031-06-03T01:29:49Z INFO scheduler: batch committed id=7013 ms=134\n2031-01-17T01:32:33Z DEBUG cache: request served id=4458 ms=641\n2031-05-12T01:32:02Z WARN mailer: token renewed id=7929 ms=778\n2031-12-22T01:35:16Z INFO scheduler: token renewed id=1772 ms=528\n2031-03-07T01:38:58Z WARN cache: cache refreshed id=6247 ms=38\n2031-09-07T01:41:23Z DEBUG scheduler: cache refreshed id=9238 ms=68\n\nIrving Fisher argued that the predominant factor leading to the Great Depression was a vicious circle of deflation and growing over-indebtedness. He outlined nine factors interacting with one another under conditions of debt and deflation to create the mechanics of boom to bust. The chain of events proceeded as follows:\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B396 | 817 | 1.54 |\n| washers | B787 | 274 | 28.50 |\n| washers | B617 | 68 | 90.45 |\n| gaskets | B271 | 510 | 93.72 |\n| bolts | B337 | 233 | 26.50 |\n| rivets | B597 | 744 | 67.11 |\n| springs | B443 | 251 | 32.42 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B771 | 17 | 32.41 |\n| valves | B221 | 989 | 89.61 |\n| fuses | B587 | 457 | 85.46 |\n| gaskets | B678 | 84 | 77.47 |\n| gaskets | B859 | 599 | 23.72 |\n| fuses | B543 | 903 | 7.76 |\n| springs | B190 | 194 | 19.17 |\n| springs | B348 | 352 | 88.20 |\n| sensors | B447 | 842 | 50.92 |\n\nDuring the Crash of 1929 preceding the Great Depression, margin requirements were only 10%. Brokerage firms, in other words, would lend $9 for every $1 an investor had deposited. When the market fell, brokers called in these loans, which could not be paid back. Banks began to fail as debtors defaulted on debt and depositors attempted to withdraw their deposits en masse, triggering multiple bank runs. Government guarantees and Federal Reserve banking regulations to prevent such panics were ineffective or not used. Bank failures led to the loss of billions of dollars in assets.\n\nOutstanding debts became heavier because prices and incomes fell by 20–50%, but the debts remained at the same dollar amount. After the panic of 1929 and during the first 10 months of 1930, 744 U.S. banks failed. (In all, 9,000 banks failed during the 1930s.) By April 1933, around $7 billion in deposits had been frozen in failed banks or those left unlicensed after the March Bank Holiday.\n\nfunction jadeHelix(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 3 === 0) out.push(row.foxtrot * 3);\n  }\n  return out;\n}\n\ndef cobalt_kappa(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\nDiagnosis of TB infection is difficult, slow, and expensive. This is particularly true of latent TB infection, or infection outside the lungs. Diagnostics can be improved by developing faster, more sensitive tests, preferably based on molecular testing of a blood sample rather than traditional cultivation of a sputum smear; as well as creating ultra-portable diagnostic devices for point-of-care use.\n\nTreatment for TB generally involves taking a cocktail of (sometimes expensive) drugs daily over a period of months. Because the regimen is long and demanding, non-adherence is common, with patients forgetting doses or stopping treatment before completing the course. Shorter and simpler treatment regimens, as well as the introduction of new drugs, have the potential to improve adherence and thus improve outcomes.\n\nThere are two specific areas where research can lead to improvements in treatment. The first is the treatment of active tuberculosis, both drug-susceptible and drug-resistant strains. The introduction of safer, easier, and shorter treatment regimens would improve availability and adherence, giving better outcomes. The second area is the treatment and elimination of latent TB infection to prevent it from developing into the active form; again, improved treatment regimens would lead to better outcomes.\n\nBeyond shorter or simpler drug regimens, improving treatment completion also depends on supportive measures such as better health literacy and support structures for people with TB. However, the evidence base for such interventions—particularly among underserved groups in low-incidence countries—remains limited, and further high-quality research is needed.\n\n2031-07-17T13:50:20Z WARN ingest: retrying connection id=3784 ms=642\n2031-06-24T13:50:45Z INFO auth: checkpoint written id=1635 ms=277\n2031-11-27T13:50:27Z WARN ingest: request served id=1521 ms=828\n2031-12-07T13:53:44Z DEBUG gateway: checkpoint written id=6447 ms=69\n2031-08-28T13:57:12Z INFO ingest: request served id=9353 ms=111\n2031-04-07T13:57:44Z INFO indexer: cache refreshed id=6251 ms=883\n2031-09-22T14:00:54Z INFO cache: job finished id=3124 ms=173\n2031-07-09T14:03:00Z INFO gateway: queue drained id=9662 ms=105\n2031-06-02T14:04:14Z INFO cache: queue drained id=4378 ms=526\n2031-07-14T14:05:31Z INFO scheduler: request served id=2609 ms=301\n2031-10-23T14:08:33Z INFO scheduler: retrying connection id=6452 ms=382\n\n2031-08-02T15:08:39Z WARN scheduler: job finished id=9257 ms=299\n2031-05-16T15:12:19Z DEBUG ingest: queue drained id=4344 ms=872\n2031-07-16T15:13:15Z WARN mailer: token renewed id=9047 ms=390\n2031-06-28T15:17:21Z WARN cache: queue drained id=9119 ms=130\n2031-09-21T15:20:43Z DEBUG mailer: job finished id=9585 ms=504\n2031-06-26T15:21:36Z WARN ingest: job finished id=8544 ms=65\n2031-10-14T15:22:01Z DEBUG gateway: cache refreshed id=9824 ms=697\n2031-08-12T15:22:03Z INFO auth: checkpoint written id=2789 ms=563\n2031-02-23T15:23:02Z INFO mailer: queue drained id=6543 ms=98\n2031-02-10T15:24:57Z INFO ingest: batch committed id=4787 ms=204\n2031-08-04T15:24:00Z INFO gateway: request served id=2509 ms=280\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B710 | 225 | 73.74 |\n| fuses | B125 | 16 | 36.97 |\n| valves | B128 | 309 | 65.97 |\n| washers | B675 | 680 | 63.87 |\n| rivets | B982 | 884 | 92.87 |\n\nMalaria can lead to acute respiratory distress syndrome in up to 25% of cases. It is caused by damage to the capillary endothelium, in turn damaging the alveoli of the lung. Symptoms are extreme shortness of breath and a bluish tinge to the lips (cyanosis) indicating lack of oxygen. It is a leading killer of adults, with around 40% mortality once symptoms begin.\n\nOther complications include an enlarged spleen, enlarged liver or both of these. So-called blackwater fever occurs when haemoglobin from lysed red blood cells leaks into and discolours the urine; this often precedes kidney failure.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B541 | 42 | 41.59 |\n| relays | B966 | 790 | 39.00 |\n| rivets | B892 | 689 | 53.50 |\n| bearings | B918 | 444 | 74.43 |\n| rivets | B236 | 347 | 69.86 |\n| bearings | B770 | 426 | 43.64 |\n| sensors | B238 | 224 | 24.83 |\n| gaskets | B849 | 373 | 2.59 |\n\nToleration of the Jews was maintained under Christian emperors. This did not extend to heretics: Theodosius I made laws and acted against alternate forms of Christianity, and heretics were killed by the government and church throughout late antiquity. Non-Christians were not persecuted until the 6th century. Rome's original religious hierarchy and ritual-influenced Christian forms, and many pre-Christian practices survived in Christian festivals and local traditions.\n\nSeveral states claimed to be the Roman Empire's successor. The Holy Roman Empire was established in 800 when Pope Leo III crowned Charlemagne as Roman emperor. The Russian Tsardom, as inheritor of the Byzantine Empire's Orthodox Christian tradition, counted itself the Third Rome (Constantinople having been the second), in accordance with the concept of translatio imperii. The last Eastern Roman titular, Andreas Palaiologos, sold the title of Emperor of Constantinople to Charles VIII of France; upon Charles' death, Palaiologos reclaimed the title and on his death granted it to Ferdinand and Isabella and their successors, who never used it. When the Ottomans took Constantinople in 1453, Mehmed II established his capital there and claimed to sit on the throne of the Roman Empire. He even launched an invasion of Otranto with the purpose of re-uniting the Empire, which was aborted by his death. In the medieval West, \"Roman\" came to mean the church and the Catholic Pope. The Greek form Romaioi remained attached to the Greek-speaking Christian population of the Byzantine Empire and is still used by Greeks.\n\nclass JadeHelix:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nThe Roman Empire's control of the Italian Peninsula influenced Italian nationalism and the unification of Italy (Risorgimento) in 1861. In the United States, the founders saw Athenian democracy and Roman republicanism as models for the mixed constitution, but regarded the emperor as a figure of tyranny.\n\n\nAfter the Spanish had sealed the conquest of Peru, Jauja in fertile Mantaro Valley was established as Peru's provisional capital, but it was too far up in the mountains, and Pizarro founded the city of Lima on 18 January 1535, which Pizarro considered one of the most important acts in his life.\n\nfunction cobaltLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 2 === 0) out.push(row.helix * 2);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B255 | 703 | 50.29 |\n| gaskets | B610 | 619 | 2.36 |\n| valves | B846 | 414 | 74.20 |\n| bearings | B372 | 585 | 45.64 |\n| sensors | B308 | 931 | 25.25 |\n| bolts | B744 | 400 | 47.17 |\n| relays | B662 | 77 | 8.43 |\n\nclass LambdaFoxtrot:\n    def __init__(self, size=40):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B367 | 70 | 5.64 |\n| washers | B730 | 686 | 4.11 |\n| relays | B278 | 183 | 40.46 |\n| bearings | B871 | 483 | 55.18 |\n| bolts | B526 | 256 | 90.52 |\n\n2031-01-27T18:02:45Z WARN ingest: queue drained id=9885 ms=595\n2031-05-02T18:05:37Z INFO cache: batch committed id=7017 ms=16\n2031-07-23T18:05:39Z INFO indexer: request served id=2284 ms=272\n2031-05-11T18:09:15Z WARN billing: queue drained id=5471 ms=26\n2031-10-08T18:10:48Z DEBUG auth: cache refreshed id=9580 ms=766\n2031-06-09T18:12:16Z INFO scheduler: checkpoint written id=2460 ms=331\n2031-04-19T18:12:40Z WARN billing: queue drained id=1607 ms=650\n2031-02-27T18:12:33Z DEBUG scheduler: request served id=8272 ms=831\n2031-01-14T18:12:38Z WARN cache: request served id=8746 ms=371\n2031-01-19T18:16:34Z DEBUG indexer: job finished id=8665 ms=613\n2031-09-25T18:19:09Z INFO billing: queue drained id=6233 ms=351\n2031-10-26T18:20:51Z INFO mailer: batch committed id=4721 ms=398\n\nfunction helixKappa(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 7 === 0) out.push(row.bravo * 7);\n  }\n  return out;\n}\n\n2031-04-27T19:48:58Z INFO ingest: retrying connection id=4185 ms=751\n2031-08-22T19:51:34Z INFO indexer: queue drained id=6810 ms=893\n2031-11-23T19:53:25Z DEBUG auth: queue drained id=7163 ms=826\n2031-07-04T19:55:59Z WARN scheduler: request served id=7742 ms=623\n2031-10-04T19:59:03Z WARN cache: job finished id=7360 ms=549\n2031-11-12T20:02:17Z DEBUG indexer: job finished id=3862 ms=114\n2031-12-21T20:04:30Z INFO ingest: batch committed id=8562 ms=618\n2031-12-07T20:05:42Z WARN gateway: job finished id=5370 ms=759"
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q17",
+   "role": "answer",
+   "sentence": "Lord Keziah Elsimwell employs 12 apprentices in the east wing.",
+   "depth_target": 0.2332,
+   "depth": 0.1042
+  },
+  {
+   "id": "F002",
+   "qid": "Q15",
+   "role": "answer",
+   "sentence": "The treasurer of Hovfalcombe signed the grain charter on April 6, 1835.",
+   "depth_target": 0.6226,
+   "depth": 0.6047
+  },
+  {
+   "id": "F003",
+   "qid": "Q12",
+   "role": "answer",
+   "sentence": "Mr. Casimir Nevtavhurst rings the harbour bell at 4:40 in the afternoon.",
+   "depth_target": 0.157,
+   "depth": 0.1485
+  },
+  {
+   "id": "F004",
+   "qid": "Q05",
+   "role": "answer",
+   "sentence": "Dr. Cordelia Jorpelbrook keeps the strongbox key under a stone carved with the word 'opalcloud'.",
+   "depth_target": 0.7856,
+   "depth": 0.7564
+  },
+  {
+   "id": "F005",
+   "qid": "Q04",
+   "role": "answer",
+   "sentence": "The archivist of Faljorthorpe employs 53 apprentices in the east wing.",
+   "depth_target": 0.8303,
+   "depth": 0.8318
+  },
+  {
+   "id": "F006",
+   "qid": "Q04",
+   "role": "decoy",
+   "sentence": "The archivist of Faljordale employs 25 apprentices in the east wing.",
+   "depth_target": 0.4803,
+   "depth": 0.4773
+  },
+  {
+   "id": "F007",
+   "qid": "Q13",
+   "role": "answer",
+   "sentence": "Lady Tamsin Haldrorell marks every parcel with the sign 'yarrowgrove'.",
+   "depth_target": 0.3804,
+   "depth": 0.3605
+  },
+  {
+   "id": "F008",
+   "qid": "Q13",
+   "role": "decoy",
+   "sentence": "Lady Tamsin Haldrobrook marks every parcel with the sign 'heroniris'.",
+   "depth_target": 0.7304,
+   "depth": 0.6188
+  },
+  {
+   "id": "F009",
+   "qid": "Q02",
+   "role": "answer",
+   "sentence": "The quartermaster of Halfenmoor signed the grain charter on the 21st of April 1902.",
+   "depth_target": 0.4861,
+   "depth": 0.4751
+  },
+  {
+   "id": "F010",
+   "qid": "Q02",
+   "role": "decoy",
+   "sentence": "The quartermaster of Halfenbridge signed the grain charter on November 6, 1702.",
+   "depth_target": 0.8361,
+   "depth": 0.8337
+  },
+  {
+   "id": "F011",
+   "qid": "Q14",
+   "role": "answer",
+   "sentence": "Miss Basil Coryarrell unlocks the archive at 9:10 in the morning.",
+   "depth_target": 0.9542,
+   "depth": 0.8591
+  },
+  {
+   "id": "F012",
+   "qid": "Q14",
+   "role": "decoy",
+   "sentence": "Miss Basil Coryarley unlocks the archive at 09:40.",
+   "depth_target": 0.6042,
+   "depth": 0.6066
+  },
+  {
+   "id": "F013",
+   "qid": "Q22",
+   "role": "latest",
+   "sentence": "Under revision 5 of the Lurrascombe schedule, the Lurrascombe lantern fair is moved to the 24th of April 1913.",
+   "depth_target": 0.5146,
+   "depth": 0.5285
+  },
+  {
+   "id": "F014",
+   "qid": "Q22",
+   "role": "superseded",
+   "sentence": "Under revision 1 of the Lurrascombe schedule, the Lurrascombe lantern fair is held on the 24th of January 1933.",
+   "depth_target": 0.8646,
+   "depth": 0.7271
+  },
+  {
+   "id": "F015",
+   "qid": "Q10",
+   "role": "latest",
+   "sentence": "Under revision 4 of the Gortordale schedule, the password to the Gortordale cellar is changed to 'russetgrove'.",
+   "depth_target": 0.0535,
+   "depth": 0.0363
+  },
+  {
+   "id": "F016",
+   "qid": "Q10",
+   "role": "superseded",
+   "sentence": "Under revision 1 of the Gortordale schedule, the password to the Gortordale cellar is 'indigoquill'.",
+   "depth_target": 0.4035,
+   "depth": 0.4485
+  },
+  {
+   "id": "F017",
+   "qid": "Q23",
+   "role": "latest",
+   "sentence": "From October 1761, the ferry at Pelsimbridge now leaves at 07:45.",
+   "depth_target": 0.2826,
+   "depth": 0.282
+  },
+  {
+   "id": "F018",
+   "qid": "Q23",
+   "role": "superseded",
+   "sentence": "From January 1734, the ferry at Pelsimbridge leaves at 8:30 in the evening.",
+   "depth_target": 0.6326,
+   "depth": 0.626
+  },
+  {
+   "id": "F019",
+   "qid": "Q20",
+   "role": "latest",
+   "sentence": "From May 1825, the weekly rent of the mill at Prapelcombe is raised to 34 shillings.",
+   "depth_target": 0.615,
+   "depth": 0.608
+  },
+  {
+   "id": "F020",
+   "qid": "Q20",
+   "role": "superseded",
+   "sentence": "From June 1805, the weekly rent of the mill at Prapelcombe is 28 shillings.",
+   "depth_target": 0.265,
+   "depth": 0.28
+  },
+  {
+   "id": "F021",
+   "qid": "Q18",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Wexhovmoor vault is Isolde Falbraridge.",
+   "depth_target": 0.436,
+   "depth": 0.4304
+  },
+  {
+   "id": "F022",
+   "qid": "Q18",
+   "role": "hop2",
+   "sentence": "Isolde Falbraridge is the younger sibling of Silas Brengormont.",
+   "depth_target": 0.786,
+   "depth": 0.7654
+  },
+  {
+   "id": "F023",
+   "qid": "Q18",
+   "role": "hop3",
+   "sentence": "Silas Brengormont keeps a parrot called Thistlegale.",
+   "depth_target": 0.136,
+   "depth": 0.1124
+  },
+  {
+   "id": "F024",
+   "qid": "Q01",
+   "role": "hop1",
+   "sentence": "The best horse in the Droprawold stables is a bay stallion named Frostgale.",
+   "depth_target": 0.0426,
+   "depth": 0.0394
+  },
+  {
+   "id": "F025",
+   "qid": "Q01",
+   "role": "hop2",
+   "sentence": "Frostgale was bred by a farmer called Idris Falrovstone.",
+   "depth_target": 0.3926,
+   "depth": 0.3738
+  },
+  {
+   "id": "F026",
+   "qid": "Q01",
+   "role": "hop3",
+   "sentence": "Idris Falrovstone was born on 18 August 1858.",
+   "depth_target": 0.7426,
+   "depth": 0.6207
+  },
+  {
+   "id": "F027",
+   "qid": "Q11",
+   "role": "hop1",
+   "sentence": "The treasurer of Velelmere is Odette Velmirley.",
+   "depth_target": 0.1188,
+   "depth": 0.0
+  },
+  {
+   "id": "F028",
+   "qid": "Q11",
+   "role": "hop2",
+   "sentence": "Odette Velmirley was born in the town of Fencaldale.",
+   "depth_target": 0.4688,
+   "depth": 0.4513
+  },
+  {
+   "id": "F029",
+   "qid": "Q11",
+   "role": "hop3",
+   "sentence": "Fencaldale is famous for its quartzwick market.",
+   "depth_target": 0.8188,
+   "depth": 0.8428
+  },
+  {
+   "id": "F030",
+   "qid": "Q03",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Fentavmere barracks is Dr. Silas Hallanwick.",
+   "depth_target": 0.6476,
+   "depth": 0.6376
+  },
+  {
+   "id": "F031",
+   "qid": "Q03",
+   "role": "hop2",
+   "sentence": "Dr. Silas Hallanwick trained in the city of Simganmere.",
+   "depth_target": 0.99,
+   "depth": 0.8786
+  },
+  {
+   "id": "F032",
+   "qid": "Q03",
+   "role": "hop3",
+   "sentence": "The city of Simganmere has exactly 16 clock towers.",
+   "depth_target": 0.3476,
+   "depth": 0.3294
+  },
+  {
+   "id": "F033",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "A reedlinnet was seen over the turnpike by Lord Keselrell.",
+   "depth_target": 0.4892,
+   "depth": 0.4852
+  },
+  {
+   "id": "F034",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "A reedlinnet was seen over the quarry by Lady Brenyarridge.",
+   "depth_target": 0.6892,
+   "depth": 0.6856
+  },
+  {
+   "id": "F035",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "A reedlinnet was seen over the mill pond by Captain Isttorwold.",
+   "depth_target": 0.8892,
+   "depth": 0.8846
+  },
+  {
+   "id": "F036",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "A reedlinnet was seen over the causeway by Mrs. Morrasridge.",
+   "depth_target": 0.0892,
+   "depth": 0.0244
+  },
+  {
+   "id": "F037",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "A reedlinnet was seen over the hayfield by Miss Nevzanwick.",
+   "depth_target": 0.2892,
+   "depth": 0.2919
+  },
+  {
+   "id": "F038",
+   "qid": "Q16",
+   "role": "decoy_event",
+   "sentence": "A reedcrake was seen over the ferry landing by Sir Vorlanley.",
+   "depth_target": 0.8101,
+   "depth": 0.8389
+  },
+  {
+   "id": "F039",
+   "qid": "Q16",
+   "role": "decoy_event",
+   "sentence": "A reedcrake was seen over the orchard by Mrs. Zanwilbrook.",
+   "depth_target": 0.629,
+   "depth": 0.6104
+  },
+  {
+   "id": "F040",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "An ashshrike was seen over the orchard by Mr. Nolpelwold.",
+   "depth_target": 0.9528,
+   "depth": 0.8694
+  },
+  {
+   "id": "F041",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "An ashshrike was seen over the common by Mr. Rovzanridge.",
+   "depth_target": 0.2028,
+   "depth": 0.1984
+  },
+  {
+   "id": "F042",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "An ashshrike was seen over the ferry landing by Miss Ketmirmont.",
+   "depth_target": 0.4528,
+   "depth": 0.4403
+  },
+  {
+   "id": "F043",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "An ashshrike was seen over the church tower by Dr. Ulhalrell.",
+   "depth_target": 0.7028,
+   "depth": 0.6943
+  },
+  {
+   "id": "F044",
+   "qid": "Q06",
+   "role": "decoy_event",
+   "sentence": "An ashlark was seen over the hayfield by Sir Ganpelbrook.",
+   "depth_target": 0.6104,
+   "depth": 0.6031
+  },
+  {
+   "id": "F045",
+   "qid": "Q06",
+   "role": "decoy_event",
+   "sentence": "An ashlark was seen over the causeway by Sir Lanpelwell.",
+   "depth_target": 0.9036,
+   "depth": 0.9223
+  },
+  {
+   "id": "F046",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A peatlark was seen over the weir by Captain Nevsimwold.",
+   "depth_target": 0.5399,
+   "depth": 0.5745
+  },
+  {
+   "id": "F047",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A peatlark was seen over the ferry landing by Lady Mortavbrook.",
+   "depth_target": 0.8732,
+   "depth": 0.7395
+  },
+  {
+   "id": "F048",
+   "qid": "Q21",
+   "role": "event",
+   "sentence": "A peatlark was seen over the orchard by Mr. Cortavwold.",
+   "depth_target": 0.2066,
+   "depth": 0.1203
+  },
+  {
+   "id": "F049",
+   "qid": "Q21",
+   "role": "decoy_event",
+   "sentence": "A peatplover was seen over the turnpike by Professor Elmorley.",
+   "depth_target": 0.373,
+   "depth": 0.3394
+  },
+  {
+   "id": "F050",
+   "qid": "Q21",
+   "role": "decoy_event",
+   "sentence": "A peatplover was seen over the common by Mr. Jorkeswick.",
+   "depth_target": 0.2377,
+   "depth": 0.1218
+  },
+  {
+   "id": "F051",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "An ashlinnet was seen over the quarry by Professor Ganganwell.",
+   "depth_target": 0.0495,
+   "depth": 0.0619
+  },
+  {
+   "id": "F052",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "An ashlinnet was seen over the common by Lord Wilistton.",
+   "depth_target": 0.2161,
+   "depth": 0.1108
+  },
+  {
+   "id": "F053",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "An ashlinnet was seen over the weir by Captain Raselridge.",
+   "depth_target": 0.3828,
+   "depth": 0.3674
+  },
+  {
+   "id": "F054",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "An ashlinnet was seen over the ferry landing by Captain Simnevrell.",
+   "depth_target": 0.5495,
+   "depth": 0.5587
+  },
+  {
+   "id": "F055",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "An ashlinnet was seen over the orchard by Lord Brenyarley.",
+   "depth_target": 0.7161,
+   "depth": 0.7048
+  },
+  {
+   "id": "F056",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "An ashlinnet was seen over the turnpike by Mrs. Quendenbrook.",
+   "depth_target": 0.8828,
+   "depth": 0.877
+  },
+  {
+   "id": "F057",
+   "qid": "Q09",
+   "role": "decoy_event",
+   "sentence": "An ashfinch was seen over the mill pond by Miss Rasnolley.",
+   "depth_target": 0.5177,
+   "depth": 0.5091
+  },
+  {
+   "id": "F058",
+   "qid": "Q09",
+   "role": "decoy_event",
+   "sentence": "An ashfinch was seen over the causeway by Dr. Dennevbrook.",
+   "depth_target": 0.99,
+   "depth": 0.8627
+  },
+  {
+   "id": "F059",
+   "qid": "Q08",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Lurhalmere is said to be very old.",
+   "depth_target": 0.2156,
+   "depth": 0.1187
+  },
+  {
+   "id": "F060",
+   "qid": "Q19",
+   "role": "decoy",
+   "sentence": "Mrs. Casimir Orspelmont paid 150 guineas for the grey mare.",
+   "depth_target": 0.6501,
+   "depth": 0.6656
+  },
+  {
+   "id": "F061",
+   "qid": "Q07",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Lanrovwick Hall.",
+   "depth_target": 0.1624,
+   "depth": 0.2082
+  },
+  {
+   "id": "F062",
+   "qid": "Q24",
+   "role": "decoy",
+   "sentence": "Miss Casimir Lanlurmont keeps a ledger in the east tower.",
+   "depth_target": 0.7635,
+   "depth": 0.7526
+  }
+ ],
+ "stats": {
+  "words": 5887,
+  "chars": 36735,
+  "est_tokens_chars_div_4": 9183,
+  "evidence_removed_words": 5208,
+  "fact_words": 679,
+  "fact_depth_histogram": [
+   5,
+   8,
+   4,
+   5,
+   7,
+   4,
+   12,
+   6,
+   10,
+   1
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

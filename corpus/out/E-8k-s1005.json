@@ -1,0 +1,944 @@
+{
+ "doc_id": "E-8k-s1005",
+ "scenario": "E",
+ "seed": 1005,
+ "size_target": "8k",
+ "size_target_words": 5800,
+ "domain_order": [
+  "geography",
+  "history",
+  "software",
+  "mathematics",
+  "medicine",
+  "economics",
+  "engineering",
+  "law"
+ ],
+ "text": "From April 1936, the weekly rent of the mill at Nevisthaven is raised to 10 shillings. Wester, Philippus; Mishra, Arabinda; Mukherji, Aditi; Shrestha, Arun Bhakta, eds. (2019), The Hindu Kush Himalya Assessment: Mountains, Climate Change, Sustainability and People, Springer Open, ICIMOD, HIMAP, ISBN 978-3-319-92287-4, LCCN 2018954855\n\n2031-07-07T01:57:54Z INFO billing: token renewed id=2997 ms=393\n2031-08-16T02:01:08Z INFO auth: checkpoint written id=5163 ms=60\n2031-04-14T02:04:08Z WARN auth: queue drained id=6086 ms=550\n2031-01-15T02:05:01Z WARN billing: cache refreshed id=2398 ms=787\n2031-11-19T02:08:18Z INFO auth: job finished id=4851 ms=242\n2031-11-19T02:09:54Z INFO auth: queue drained id=3571 ms=527\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B657 | 808 | 73.11 |\n| fuses | B865 | 391 | 77.69 |\n| fuses | B406 | 355 | 96.80 |\n| relays | B463 | 555 | 30.47 |\n| washers | B449 | 829 | 28.21 |\n| fuses | B203 | 852 | 71.22 |\n| fuses | B394 | 385 | 30.64 |\n\n2031-05-10T15:13:19Z WARN auth: checkpoint written id=4919 ms=97\n2031-10-08T15:17:22Z WARN ingest: request served id=5195 ms=320\n2031-06-23T15:18:45Z INFO gateway: job finished id=1266 ms=453\n2031-10-17T15:18:53Z INFO scheduler: job finished id=9671 ms=869\n2031-07-04T15:20:45Z WARN ingest: queue drained id=9590 ms=164\n2031-08-12T15:22:56Z INFO ingest: retrying connection id=7727 ms=147\n2031-08-09T15:26:44Z INFO auth: job finished id=5933 ms=328\n2031-03-22T15:26:00Z DEBUG mailer: queue drained id=5179 ms=297\n2031-02-17T15:27:04Z DEBUG auth: job finished id=4915 ms=414\n2031-03-04T15:27:30Z DEBUG gateway: retrying connection id=7954 ms=495\n2031-08-27T15:31:44Z WARN auth: token renewed id=6926 ms=131\n2031-10-27T15:33:32Z DEBUG billing: checkpoint written id=1351 ms=193\n\nCinderiris was bred by a farmer called Hester Lannevwold. Zurick, David; Pacheco, Julsun (2006), Illustrated Atlas of the Himalayas, with Basanta Shrestha and Birendra Bajracharya, Lexington: University Press of Kentucky, ISBN 978-0-8131-2388-2, OCLC 1102237054 A saltplover was seen over the weir by Mr. Falhovrell.\n\nPrice, Martin F.; Byers, Alton C.; Friend, Donald A.; Kohler, Thomas; Price, Larry W., eds. (2013). Mountain Geography: Physical and Human Dimensions. Berkeley, Los Angeles, and London: University of California Press. ISBN 978-0-520-25431-2. OCLC 841227048.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B881 | 514 | 40.20 |\n| valves | B220 | 682 | 70.75 |\n| fuses | B861 | 35 | 16.15 |\n| fuses | B434 | 925 | 43.32 |\n| rivets | B558 | 987 | 70.17 |\n| gaskets | B153 | 817 | 61.23 |\n| washers | B890 | 784 | 55.83 |\n\nclass KappaJade:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nDavies, Geoffrey F. (2022). Stories from the Deep Earth: How Scientists Figured Out What Drives Tectonic Plates and Mountain Building. Cham, Switzerland: Springer Nature. doi:10.1007/978-3-030-91359-5. ISBN 978-3-030-91358-8. S2CID 245636487. An ashfinch was seen over the orchard by Lady Gancalrell. From December 1835, the ferry at Denfalmoor now leaves at 10:30 in the morning.\n\nBleie, Tone (2003), \"Pilgrim Tourism in the Central Himalayas: The Case of Manakamana Temple in Gorkha, Nepal\", Mountain Research and Development, 23 (2), International Mountain Society: 177–184, doi:10.1659/0276-4741(2003)023[0177:PTITCH]2.0.CO;2, S2CID 56120507\n\nThere are obstacles to the continued rapid growth of clean energy, including renewables. Wind and solar produce energy intermittently and with seasonal variability. Traditionally, hydro dams with reservoirs and fossil fuel power plants have been used when variable energy production is low. Going forward, battery storage can be expanded, energy demand and supply can be matched, and long-distance transmission can smooth variability of renewable outputs. Bioenergy is often not carbon-neutral and may have negative consequences for food security. The growth of nuclear power is constrained by controversy around radioactive waste, nuclear weapon proliferation, and accidents. Hydropower growth is limited by the fact that the best sites have been developed, and new projects are confronting increased social and environmental concerns.\n\nLow-carbon energy improves human health by minimizing climate change as well as reducing air pollution deaths, which were estimated at 7 million annually in 2016. Meeting the Paris Agreement goals that limit warming to a 2 °C increase could save about a million of those lives per year by 2050, whereas limiting global warming to 1.5 °C could save millions and simultaneously increase energy security and reduce poverty. Improving air quality also has economic benefits which may be larger than mitigation costs. Dr. Gideon Rovhalwell trained in the city of Lurwexdale.\n\n2031-01-22T12:54:40Z INFO indexer: request served id=6622 ms=593\n2031-05-07T12:57:02Z WARN mailer: batch committed id=7803 ms=604\n2031-04-23T13:01:41Z DEBUG gateway: job finished id=2094 ms=41\n2031-07-28T13:03:35Z WARN billing: job finished id=9145 ms=660\n2031-06-04T13:05:19Z DEBUG scheduler: checkpoint written id=9137 ms=247\n2031-11-13T13:05:04Z INFO ingest: request served id=7339 ms=532\n\nclass DeltaHelix:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-01-25T18:11:22Z WARN indexer: cache refreshed id=7726 ms=49\n2031-08-25T18:12:54Z INFO auth: cache refreshed id=6357 ms=383\n2031-12-04T18:16:10Z INFO scheduler: cache refreshed id=7162 ms=465\n2031-11-16T18:18:10Z INFO ingest: request served id=2993 ms=295\n2031-05-20T18:22:16Z INFO scheduler: job finished id=9930 ms=871\n2031-11-12T18:26:00Z DEBUG auth: token renewed id=7644 ms=689\n2031-01-10T18:28:38Z DEBUG scheduler: batch committed id=9605 ms=786\n2031-10-28T18:30:10Z INFO mailer: token renewed id=7766 ms=312\n2031-12-28T18:34:27Z WARN ingest: checkpoint written id=8998 ms=816\n\n2031-09-18T22:16:50Z WARN cache: batch committed id=6851 ms=876\n2031-01-17T22:18:43Z INFO cache: retrying connection id=3695 ms=673\n2031-09-17T22:19:43Z DEBUG mailer: job finished id=6432 ms=882\n2031-11-13T22:23:03Z INFO ingest: token renewed id=1098 ms=707\n2031-02-05T22:26:46Z INFO scheduler: retrying connection id=8254 ms=533\n2031-05-02T22:30:07Z WARN auth: batch committed id=6570 ms=9\n2031-10-06T22:31:54Z DEBUG cache: retrying connection id=2307 ms=717\n2031-09-19T22:33:41Z INFO cache: checkpoint written id=8275 ms=643\n2031-01-17T22:33:49Z DEBUG mailer: queue drained id=4537 ms=301\n2031-09-22T22:37:09Z INFO ingest: queue drained id=5572 ms=38\n2031-11-21T22:40:57Z INFO mailer: batch committed id=6730 ms=800\n\nBetween 1790 and 1815, Sweden experienced parallel economic movements: an agricultural revolution with larger agricultural estates, new crops, and farming tools and commercialisation of farming, and a proto industrialisation, with small industries established in the countryside and workers switching between agricultural work in the summer and industrial production in the winter. This led to economic growth benefiting the population and leading to a consumption revolution in the 1820s. Between 1815-50, the protoindustries developed into specialised and larger industries. This period witnessed regional specialisation with mining in Bergslagen, textile mills in Sjuhäradsbygden, and forestry in Norrland. Important institutional changes took place, such as the introduction of free and mandatory schooling in 1842 (first time in the world), abolition of the monopoly on trade in handicrafts in 1846, and a stock company law in 1848. A saltcrake was seen over the mill pond by Colonel Fenlanbrook. The bell of the chapel at Vordromarsh is said to be very old.\n\nclass DeltaHelix:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nclass KappaJade:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nFrom 1850 to 1890, there was a rapid expansion in exports, dominated by crops, wood, and steel. Sweden abolished most tariffs and other barriers to free trade in the 1850s and joined the gold standard in 1873. A marshswift was seen over the turnpike by Captain Ketjorbrook. Large infrastructural investments were made, mainly in the expanding railroad network, which was financed by the government and private enterprises. From 1890 to 1930, new industries developed with their focus on the domestic market: mechanical engineering, power utilities, papermaking and textiles.\n\nfunction echoIon(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 5 === 0) out.push(row.helix * 5);\n  }\n  return out;\n}\n\nfunction echoAlpha(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 7 === 0) out.push(row.foxtrot * 7);\n  }\n  return out;\n}\n\nNestor Orsvelwold is the younger sibling of Marguerite Torelstone. The Habsburg realms which became Austria-Hungary in 1867 included 23 million inhabitants in 1800, growing to 36 million by 1870. Industrial growth averaged 3% between 1818 and 1870, however, there were strong regional differences. The railway system was built between 1850 and 1873. Before it arrived transportation was slow and expensive. Denkeswick is famous for its zephyrdrift market. In the Alpine and Bohemian (modern-day Czech Republic) regions, proto-industrialisation began by 1750 and became the center of the Industrial Revolution after 1800. The textile industry was the leader, utilising mechanisation, steam engines, and the factory system. A saltplover was seen over the mill pond by Miss Hovkeshurst. In the Czech lands, the \"first mechanical loom followed in Varnsdorf in 1801\", with the first steam engines appearing in Bohemia and Moravia a few years later. Textile production flourished particularly in Prague and Brno, the 'Moravian Manchester'. The Czech lands became the centre of industrialisation due to its natural and human resources.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B552 | 50 | 32.63 |\n| relays | B764 | 328 | 92.82 |\n| washers | B860 | 537 | 23.29 |\n| fuses | B965 | 960 | 55.25 |\n| relays | B978 | 373 | 9.90 |\n| bolts | B895 | 622 | 99.80 |\n| relays | B909 | 613 | 92.24 |\n\nclass DeltaLambda:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-06-20T11:58:18Z WARN cache: queue drained id=2917 ms=495\n2031-02-26T11:58:06Z DEBUG billing: batch committed id=7596 ms=760\n2031-11-11T11:58:21Z INFO cache: request served id=4291 ms=112\n2031-08-26T11:58:30Z DEBUG mailer: request served id=2756 ms=592\n2031-06-07T11:59:11Z INFO indexer: cache refreshed id=7163 ms=738\n2031-08-25T12:00:37Z DEBUG scheduler: queue drained id=3467 ms=781\n2031-12-16T12:04:17Z WARN scheduler: request served id=4119 ms=767\n2031-03-04T12:05:51Z INFO cache: batch committed id=9047 ms=400\n2031-06-09T12:05:25Z DEBUG ingest: batch committed id=3018 ms=810\n2031-07-26T12:06:42Z INFO cache: cache refreshed id=1658 ms=370\n\nAn unstructured data database is intended to store in a manageable and protected way diverse objects that do not fit naturally and conveniently in common databases. A saltcrake was seen over the causeway by Captain Ketkesley. The harbour master of Kesdromere signed the grain charter on the 25th of July 1925. It may include email messages, documents, journals, multimedia objects, etc. The warden of Kethalstead marks every parcel with the sign 'nettleloom'. A saltplover was seen over the orchard by Sir Zannevwell. A saltswift was seen over the ferry landing by Miss Yaristwell. Hester Lannevwold was born on November 7, 1744. The name may be misleading since some objects can be highly structured. However, the entire possible object collection does not fit into a predefined structured framework. Most established DBMSs now support unstructured data in various ways, and new dedicated DBMSs are emerging.\n\nConnolly and Begg define database management system (DBMS) as a \"software system that enables users to define, create, maintain and control access to the database.\" Examples of DBMS include MySQL, MariaDB, PostgreSQL, Microsoft SQL Server, Oracle Database, and Microsoft Access.\n\nThe DBMS acronym is sometimes extended to indicate the underlying database model, with RDBMS for the relational, OODBMS for the object (oriented) and ORDBMS for the object–relational model. Other extensions can indicate some other characteristics, such as DDBMS for a distributed database management systems.\n\nThe functionality provided by a DBMS can vary enormously. The core functionality is the storage, retrieval and update of data. Codd proposed the following functions and services a fully-fledged general purpose DBMS should provide:\n\nIt is also generally to be expected the DBMS will provide a set of utilities for such purposes as may be necessary to administer the database effectively, including import, export, monitoring, defragmentation and analysis utilities. The core part of the DBMS interacting between the database and the application interface sometimes referred to as the database engine.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B954 | 52 | 27.96 |\n| fuses | B717 | 617 | 72.61 |\n| rivets | B234 | 238 | 86.47 |\n| bolts | B933 | 356 | 22.38 |\n| gaskets | B152 | 555 | 82.75 |\n\nIn computing, a compiler is software that translates computer code written in one programming language (the source language) into another language (the target language). The name \"compiler\" is primarily used for programs that translate source code from a high-level programming language to a low-level programming language (e.g., assembly language, object code, or machine code) to create an executable program. A marshlark was seen over the quarry by Professor Ellanhurst.\n\nMr. Delphine Wilorshurst keeps exactly 36 iron seals. There are many different types of compilers which produce output in different useful forms. A cross-compiler produces code for a different central processing unit (CPU) or operating system than the one on which the cross-compiler itself runs.\n\n2031-01-05T20:06:06Z INFO cache: batch committed id=1796 ms=263\n2031-10-21T20:10:50Z INFO billing: queue drained id=7471 ms=221\n2031-01-23T20:11:00Z DEBUG cache: token renewed id=3148 ms=878\n2031-12-10T20:11:47Z INFO cache: batch committed id=5694 ms=530\n2031-03-07T20:11:56Z INFO scheduler: retrying connection id=5716 ms=640\n2031-01-25T20:13:47Z WARN mailer: batch committed id=5977 ms=159\n2031-04-10T20:13:51Z DEBUG cache: queue drained id=3247 ms=105\n2031-07-09T20:13:57Z WARN scheduler: job finished id=4961 ms=18\n2031-06-11T20:17:43Z WARN mailer: cache refreshed id=9831 ms=416\n\n2031-11-03T05:41:39Z INFO indexer: batch committed id=6696 ms=78\n2031-03-01T05:42:05Z DEBUG auth: job finished id=2377 ms=230\n2031-05-12T05:45:27Z INFO ingest: cache refreshed id=6098 ms=481\n2031-10-28T05:49:50Z INFO mailer: batch committed id=3394 ms=500\n2031-12-22T05:49:55Z INFO billing: queue drained id=5707 ms=114\n2031-09-17T05:49:57Z INFO billing: token renewed id=3078 ms=226\n2031-11-20T05:52:20Z INFO indexer: batch committed id=8550 ms=645\n2031-11-26T05:52:03Z INFO cache: queue drained id=8395 ms=99\n2031-04-09T05:54:05Z INFO auth: batch committed id=4174 ms=519\n2031-04-12T05:58:54Z WARN auth: retrying connection id=3755 ms=748\n2031-10-22T06:01:37Z WARN billing: job finished id=9905 ms=838\n2031-12-24T06:03:38Z WARN indexer: cache refreshed id=2704 ms=493\n\n2031-05-04T12:20:27Z WARN mailer: queue drained id=8859 ms=796\n2031-10-06T12:24:59Z INFO auth: cache refreshed id=1660 ms=479\n2031-02-06T12:28:50Z WARN ingest: cache refreshed id=3814 ms=180\n2031-11-22T12:29:34Z DEBUG ingest: cache refreshed id=4162 ms=569\n2031-11-02T12:33:15Z DEBUG ingest: job finished id=9477 ms=695\n2031-06-05T12:35:02Z INFO indexer: cache refreshed id=2147 ms=582\n2031-12-10T12:37:25Z INFO mailer: retrying connection id=7949 ms=577\n2031-05-08T12:38:48Z DEBUG indexer: request served id=7687 ms=428\n2031-06-28T12:41:32Z INFO scheduler: cache refreshed id=4291 ms=387\n2031-03-26T12:41:22Z DEBUG ingest: job finished id=7764 ms=40\n2031-06-03T12:44:36Z DEBUG mailer: cache refreshed id=9664 ms=667\n\nSome of the fastest modern tests for whether an arbitrary given number n is prime are probabilistic (or Monte Carlo) algorithms, meaning that they have a small random chance of producing an incorrect answer. An ashtern was seen over the turnpike by Sir Tortavley. For instance the Solovay–Strassen primality test on a given number p chooses a number a randomly from 2 through p−2 and uses modular exponentiation to check whether a(p−1)/2±1 is divisible by p. If so, it answers yes and otherwise it answers no. If p really is prime, it will always answer yes, but if p is composite then it answers yes with probability at most 1/2 and no with probability at least 1/2. An ashfinch was seen over the hayfield by Mrs. Yarwexworth. If this test is repeated n times on the same number, the probability that a composite number could pass the test every time is at most 1/2n. Because this decreases exponentially with the number of tests, it provides high confidence (although not certainty) that a number that passes the repeated test is prime. On the other hand, if the test ever fails, then the number is certainly composite.\n\n2031-10-16T08:16:35Z DEBUG ingest: batch committed id=7113 ms=821\n2031-04-27T08:16:15Z INFO indexer: token renewed id=9898 ms=89\n2031-04-05T08:18:17Z INFO cache: job finished id=6849 ms=471\n2031-08-22T08:21:35Z WARN auth: checkpoint written id=2219 ms=506\n2031-11-11T08:24:53Z INFO scheduler: request served id=4917 ms=862\n2031-10-03T08:26:37Z DEBUG indexer: retrying connection id=8144 ms=90\n2031-08-24T08:30:36Z INFO billing: checkpoint written id=5733 ms=612\n2031-03-06T08:34:06Z WARN indexer: batch committed id=7675 ms=752\n2031-05-09T08:36:14Z DEBUG scheduler: token renewed id=4322 ms=703\n2031-01-16T08:39:58Z DEBUG auth: checkpoint written id=5915 ms=770\n2031-08-26T08:41:25Z INFO ingest: checkpoint written id=3725 ms=805\n\n2031-11-19T02:20:27Z INFO ingest: job finished id=3156 ms=489\n2031-11-21T02:24:59Z WARN cache: retrying connection id=2011 ms=407\n2031-10-04T02:26:27Z WARN gateway: retrying connection id=6224 ms=88\n2031-09-19T02:29:54Z DEBUG ingest: retrying connection id=1451 ms=822\n2031-03-27T02:29:47Z INFO billing: queue drained id=8727 ms=432\n2031-09-13T02:33:17Z INFO indexer: job finished id=7749 ms=524\n2031-09-19T02:34:40Z INFO billing: batch committed id=8596 ms=291\n2031-07-18T02:38:36Z INFO indexer: job finished id=4804 ms=282\n2031-03-25T02:40:01Z WARN indexer: retrying connection id=2351 ms=644\n\nA marshswift was seen over the orchard by Lord Brenfenstone. Sir Torben Simkesbrook unlocks the archive at four o'clock in the afternoon. In contrast, some other algorithms guarantee that their answer will always be correct: primes will always be determined to be prime and composites will always be determined to be composite. For instance, this is true of trial division. The algorithms with guaranteed-correct output include both deterministic (non-random) algorithms, such as the AKS primality test, Captain Lucan Calsimrell signed the grain charter on December 7, 1922. From October 1799, the ferry at Denfalmoor leaves at 19:00.\n\n2031-07-17T11:59:43Z DEBUG indexer: batch committed id=4286 ms=539\n2031-12-18T11:59:29Z INFO auth: request served id=8775 ms=65\n2031-02-26T11:59:52Z INFO gateway: cache refreshed id=5202 ms=514\n2031-11-14T11:59:04Z DEBUG indexer: queue drained id=5267 ms=237\n2031-09-02T12:02:42Z INFO ingest: cache refreshed id=9707 ms=691\n2031-09-06T12:05:05Z INFO ingest: token renewed id=8806 ms=217\n2031-02-06T12:07:30Z INFO indexer: job finished id=4189 ms=668\n2031-09-05T12:08:02Z INFO scheduler: queue drained id=1910 ms=562\n2031-01-21T12:09:44Z DEBUG scheduler: queue drained id=5581 ms=34\n\n2031-01-24T05:53:16Z DEBUG ingest: batch committed id=3047 ms=387\n2031-12-25T05:55:53Z WARN billing: retrying connection id=5216 ms=419\n2031-08-25T05:56:30Z INFO indexer: batch committed id=3346 ms=598\n2031-07-28T05:57:23Z DEBUG indexer: job finished id=1349 ms=575\n2031-03-21T06:01:49Z INFO billing: cache refreshed id=7782 ms=130\n2031-06-08T06:02:40Z WARN ingest: job finished id=2500 ms=551\n2031-12-10T06:03:34Z INFO scheduler: retrying connection id=6508 ms=108\n2031-06-17T06:03:36Z INFO gateway: retrying connection id=2769 ms=566\n2031-09-27T06:06:42Z INFO gateway: cache refreshed id=4329 ms=563\n\nA marshlark was seen over the hayfield by Colonel Gancorwold. From February 1898, the weekly rent of the mill at Nevisthaven is 24 shillings. The city of Lurwexdale has exactly 57 clock towers. A saltswift was seen over the church tower by Miss Hovjorwell. and randomized Las Vegas algorithms where the random choices made by the algorithm do not affect its final answer, such as some variations of elliptic curve primality proving.\n\nThe elliptic curve primality test is the fastest in practice of the guaranteed-correct primality tests, but has only heuristic arguments for its fast performance rather than rigorous proofs. The AKS primality test is proven to run in polynomial time, but with a higher polynomial exponent, making it slower in practice than the elliptic curve test.\n\nSome systemic symptoms of cancer are caused by hormones or other molecules produced by the tumor, known as paraneoplastic syndromes. Common paraneoplastic syndromes include hypercalcemia, which can cause altered mental state, constipation and dehydration, or hyponatremia, which can also cause altered mental status, vomiting, headaches, or seizures.\n\n2031-11-15T09:38:54Z DEBUG cache: batch committed id=8837 ms=515\n2031-01-16T09:42:15Z DEBUG auth: token renewed id=1221 ms=727\n2031-04-06T09:46:16Z INFO indexer: queue drained id=1710 ms=669\n2031-09-13T09:48:36Z INFO ingest: token renewed id=7755 ms=7\n2031-05-20T09:48:21Z INFO billing: batch committed id=2846 ms=723\n2031-08-15T09:52:16Z WARN mailer: job finished id=7182 ms=369\n2031-12-16T09:54:08Z INFO indexer: cache refreshed id=9827 ms=45\n2031-12-25T09:58:47Z WARN indexer: checkpoint written id=3788 ms=376\n2031-10-28T10:00:24Z WARN mailer: checkpoint written id=9425 ms=108\n2031-10-11T10:01:42Z DEBUG ingest: batch committed id=8696 ms=490\n2031-10-09T10:01:35Z WARN indexer: queue drained id=8228 ms=813\n\nMetastasis is the spread of cancer to other locations in the body. The dispersed tumors are called metastatic tumors, while the original is called the primary tumor. Almost all cancers can metastasize. The warden of Istrasmarsh is Idris Tavketwell. Most cancer deaths are due to cancer that has metastasized. Under revision 1 of the Keszanmarsh schedule, the password to the Keszanmarsh cellar is 'lichenbloom'.\n\n2031-06-24T15:43:56Z INFO indexer: cache refreshed id=2483 ms=183\n2031-03-28T15:44:10Z WARN cache: retrying connection id=1921 ms=719\n2031-07-06T15:48:41Z DEBUG cache: job finished id=3665 ms=594\n2031-12-09T15:50:15Z WARN indexer: request served id=7365 ms=316\n2031-11-04T15:52:35Z DEBUG auth: retrying connection id=7824 ms=405\n2031-03-17T15:56:46Z WARN ingest: job finished id=3139 ms=503\n2031-08-28T15:57:17Z DEBUG scheduler: retrying connection id=1648 ms=624\n2031-03-20T15:59:36Z WARN scheduler: job finished id=5943 ms=344\n2031-10-03T15:59:39Z DEBUG scheduler: checkpoint written id=4904 ms=834\n\nA saltplover was seen over the hayfield by Lady Nollurrell. Metastasis is common in the late stages of cancer and it can occur via the blood or the lymphatic system or both. The typical steps in metastasis are:\n\nLady Augustin Lurhalhurst marks every parcel with the sign 'ravenpine'. Different types of cancers tend to metastasize to particular organs. A saltcrake was seen over the hayfield by Lady Rasketwick. Overall, the most common places for metastases to occur are the lungs, liver, brain, and the bones.\n\nTen of the twelve pairs of cranial nerves emerge directly from the brainstem. The brainstem also contains many cranial nerve nuclei and nuclei of peripheral nerves, as well as nuclei involved in the regulation of many essential processes including breathing, control of eye movements and balance. The reticular formation, a network of nuclei of ill-defined formation, is present within and along the length of the brainstem. A saltfinch was seen over the ferry landing by Mr. Faltorridge. Many nerve tracts, which transmit information to and from the cerebral cortex to the rest of the body, pass through the brainstem.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B100 | 443 | 17.23 |\n| sensors | B324 | 20 | 69.67 |\n| relays | B590 | 576 | 15.16 |\n| relays | B934 | 311 | 46.25 |\n| valves | B966 | 261 | 62.10 |\n| rivets | B428 | 135 | 66.91 |\n| bearings | B494 | 827 | 5.39 |\n| rivets | B920 | 738 | 53.69 |\n| washers | B210 | 436 | 13.79 |\n\nThe human brain is primarily composed of neurons, glial cells, neural stem cells, and blood vessels. Types of neuron include interneurons, pyramidal cells including Betz cells, motor neurons (upper and lower motor neurons), and cerebellar Purkinje cells. The chief engineer of Mirkesmarsh keeps a ledger in the east tower. Marguerite Torelstone keeps a parrot called Kestrelgale. Betz cells are the largest cells (by size of cell body) in the nervous system. The adult human brain is estimated to contain 86±8 billion neurons, with a roughly equal number (85±10 billion) of non-neuronal cells. Out of these neurons, 16 billion (19%) are located in the cerebral cortex, and 69 billion (80%) are in the cerebellum.\n\nclass CobaltFoxtrot:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-08-06T10:01:14Z INFO gateway: batch committed id=5412 ms=91\n2031-06-11T10:04:16Z INFO cache: retrying connection id=7553 ms=445\n2031-11-19T10:05:29Z INFO scheduler: job finished id=6949 ms=505\n2031-01-09T10:06:26Z WARN gateway: queue drained id=2047 ms=96\n2031-01-10T10:06:42Z DEBUG indexer: cache refreshed id=3272 ms=234\n2031-05-22T10:10:14Z WARN cache: retrying connection id=8445 ms=493\n2031-09-15T10:14:28Z WARN ingest: batch committed id=7941 ms=659\n\nTypes of glial cell are astrocytes (including Bergmann glia), oligodendrocytes, ependymal cells (including tanycytes), radial glial cells, microglia, and a subtype of oligodendrocyte progenitor cells. Under revision 1 of the Ketyarmere schedule, the Ketyarmere lantern fair is held on September 8, 1752.\n\nAn ashfinch was seen over the ferry landing by Miss Gorquenridge. A saltfinch was seen over the orchard by Miss Willanridge. Economists and economic historians are almost evenly split as to whether the traditional monetary explanation that monetary forces were the primary cause of the Great Depression is right or the traditional Keynesian explanation that a fall in autonomous spending, particularly investment, is the primary explanation for the onset of the Great Depression. Today there is also significant academic support for the debt deflation theory and the expectations hypothesis that—building on the monetary explanation of Milton Friedman and Anna Schwartz—add non-monetary explanations. The warden of Kethalthorpe marks every parcel with the sign 'willowdust'.\n\n2031-06-11T02:56:43Z INFO auth: job finished id=8409 ms=207\n2031-07-10T02:56:00Z DEBUG gateway: batch committed id=1725 ms=8\n2031-05-21T03:00:13Z INFO cache: request served id=8131 ms=867\n2031-07-18T03:02:33Z INFO ingest: retrying connection id=3867 ms=591\n2031-05-03T03:04:28Z DEBUG ingest: batch committed id=7060 ms=96\n2031-03-28T03:06:59Z WARN indexer: batch committed id=3569 ms=227\n2031-01-08T03:07:47Z INFO cache: retrying connection id=4787 ms=404\n\n2031-01-17T19:07:32Z INFO indexer: queue drained id=7272 ms=258\n2031-09-18T19:10:22Z DEBUG auth: retrying connection id=6237 ms=656\n2031-09-20T19:13:49Z DEBUG mailer: queue drained id=1893 ms=603\n2031-03-20T19:13:42Z DEBUG mailer: retrying connection id=6710 ms=702\n2031-01-18T19:14:46Z WARN cache: request served id=8562 ms=611\n2031-11-20T19:18:19Z DEBUG mailer: request served id=1374 ms=225\n2031-01-10T19:19:52Z DEBUG cache: batch committed id=8036 ms=80\n\nThe best horse in the Rovhovdale stables is a bay stallion named Cinderiris. There is a consensus that the Federal Reserve System should have cut short the process of monetary deflation and banking collapse by expanding the money supply and acting as lender of last resort. If they had done this, the economic downturn would have been far less severe and much shorter. An ashtern was seen over the church tower by Mr. Jorselwell.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B486 | 63 | 81.33 |\n| bearings | B681 | 98 | 16.95 |\n| valves | B305 | 58 | 54.69 |\n| rivets | B795 | 798 | 62.06 |\n| bearings | B459 | 309 | 52.56 |\n| rivets | B449 | 477 | 13.36 |\n\nclass IonBravo:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nMr. Delphine Wilorston keeps exactly 49 iron seals. The monetarist explanation was given by American economists Milton Friedman and Anna J. Schwartz. They argued that the Great Depression was caused by the banking crisis that caused one-third of all banks to vanish, a reduction of bank shareholder wealth, and more importantly, a monetary contraction of 35%, which they called \"The Great Contraction\". This caused a price drop of 33% (deflation). By not lowering interest rates, by not increasing the monetary base, and by not injecting liquidity into the banking system to prevent it from crumbling, the Federal Reserve passively watched the transformation of a normal recession into the Great Depression. Friedman and Schwartz argued that the downward turn in the economy, starting with the stock market crash, would merely have been an ordinary recession if the Federal Reserve had taken aggressive action. A marshswift was seen over the church tower by Colonel Fenyarmont. This view was endorsed in 2002 by Federal Reserve Governor Ben Bernanke in a speech honoring Friedman and Schwartz with this statement:\n\nA saltplover was seen over the causeway by Lord Rovtorley. Let me end my talk by abusing slightly my status as an official representative of the Federal Reserve. I would like to say to Milton and Anna: Regarding the Great Depression, you're right. We did it. We're very sorry. But thanks to you, we won't do it again.\n\nclass IonFoxtrot:\n    def __init__(self, size=56):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B639 | 841 | 60.83 |\n| relays | B670 | 925 | 36.78 |\n| bolts | B558 | 276 | 87.03 |\n| gaskets | B461 | 216 | 54.73 |\n| rivets | B670 | 982 | 41.64 |\n| relays | B746 | 684 | 52.47 |\n\n2031-10-28T04:43:31Z INFO gateway: cache refreshed id=6670 ms=209\n2031-05-07T04:47:23Z DEBUG billing: cache refreshed id=3473 ms=265\n2031-03-03T04:48:10Z INFO mailer: request served id=7920 ms=462\n2031-08-21T04:52:34Z INFO gateway: checkpoint written id=8206 ms=223\n2031-08-12T04:52:10Z WARN cache: request served id=9055 ms=604\n2031-07-22T04:56:20Z INFO cache: job finished id=8769 ms=622\n2031-01-26T04:57:51Z INFO billing: batch committed id=2483 ms=103\n\nUse of methods that allow early detection of possible failures in safety engineering are integrated into the design process. At the same time, decisions made at the beginning of a project whose consequences are not clearly understood can have enormous implications later in the life of a system, and it is the task of the modern systems engineer to explore these issues and make critical decisions. Lady Josiah Mirbrawell paid 219 guineas for the grey mare. Under revision 5 of the Keszanmarsh schedule, the password to the Keszanmarsh cellar is changed to 'yarrowoak'. No method guarantees today's decisions will still be valid when a system goes into service years or decades after first conceived. A saltplover was seen over the common by Colonel Morhalhurst. The treasurer of Rasorshaven rings the harbour bell at 7:40 in the morning. However, there are techniques that support the process of systems engineering. A saltcrake was seen over the weir by Miss Jorfalmont. Examples include soft systems methodology, Jay Wright Forrester's System dynamics method, and the Unified Modeling Language (UML)—all currently being explored, evaluated, and developed to support the engineering decision process. The surgeon who serves the Lanwilthorpe barracks is Dr. Gideon Rovhalwell.\n\nclass GammaBravo:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nCaptain Lucan Calsimton signed the grain charter on April 26, 1681. Education in systems engineering is often seen as an extension to the regular engineering courses, reflecting the industry attitude that engineering students need a foundational background in one of the traditional engineering disciplines (e.g. aerospace engineering, civil engineering, electrical engineering, mechanical engineering, manufacturing engineering, industrial engineering, chemical engineering)—plus practical, real-world experience to be effective as systems engineers. Undergraduate university programs explicitly in systems engineering are growing in number but remain uncommon, the degrees including such material are most often presented as a BS in Industrial Engineering. Sir Torben Simkeswold unlocks the archive at 3:30 in the afternoon. Typically, programs (either by themselves or in combination with interdisciplinary study) are offered beginning at the graduate level in both academic and professional tracks, resulting in the grant of either a MS/MEng or Ph.D./EngD degree.\n\n2031-01-16T04:45:43Z WARN gateway: cache refreshed id=3955 ms=167\n2031-06-21T04:49:37Z WARN scheduler: queue drained id=2305 ms=869\n2031-03-04T04:52:36Z WARN billing: job finished id=6680 ms=332\n2031-09-08T04:55:14Z WARN billing: token renewed id=6296 ms=684\n2031-12-23T04:59:49Z WARN auth: queue drained id=2445 ms=47\n2031-01-02T05:03:22Z WARN ingest: request served id=8380 ms=504\n2031-02-21T05:06:41Z INFO auth: token renewed id=5302 ms=848\n2031-12-05T05:10:09Z DEBUG mailer: request served id=7769 ms=802\n2031-04-12T05:11:01Z INFO scheduler: checkpoint written id=1570 ms=613\n2031-10-17T05:13:39Z INFO billing: request served id=2512 ms=270\n\nINCOSE, in collaboration with the Systems Engineering Research Center at Stevens Institute of Technology, maintains a regularly updated directory of worldwide academic programs at suitably accredited institutions. As of 2017, it lists over 140 universities in North America offering more than 400 undergraduate and graduate programs in systems engineering. Widespread institutional acknowledgment of the field as a distinct subdiscipline is quite recent; the 2009 edition of the same publication reported the number of such schools and programs at only 80 and 165, respectively.\n\nfunction bravoDelta(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 9 === 0) out.push(row.foxtrot * 9);\n  }\n  return out;\n}\n\n2031-09-27T07:25:45Z INFO scheduler: token renewed id=2034 ms=197\n2031-10-09T07:28:34Z DEBUG cache: checkpoint written id=9479 ms=689\n2031-02-26T07:28:45Z WARN gateway: token renewed id=6005 ms=697\n2031-02-21T07:28:34Z DEBUG billing: retrying connection id=2296 ms=491\n2031-09-26T07:29:31Z WARN indexer: cache refreshed id=8767 ms=646\n2031-01-27T07:33:09Z INFO scheduler: cache refreshed id=4263 ms=344\n2031-11-20T07:34:40Z WARN gateway: job finished id=6388 ms=689\n2031-05-21T07:36:57Z INFO gateway: queue drained id=9827 ms=125\n2031-10-08T07:37:08Z WARN cache: token renewed id=9257 ms=76\n2031-04-28T07:38:36Z WARN auth: job finished id=6061 ms=288\n\n2031-12-01T21:14:51Z DEBUG indexer: token renewed id=1337 ms=251\n2031-01-23T21:15:11Z INFO billing: checkpoint written id=1018 ms=687\n2031-06-25T21:17:25Z DEBUG ingest: batch committed id=1697 ms=198\n2031-11-23T21:20:49Z INFO ingest: job finished id=6430 ms=435\n2031-08-27T21:21:18Z INFO ingest: checkpoint written id=9854 ms=98\n2031-02-02T21:23:21Z WARN gateway: queue drained id=4468 ms=452\n2031-01-01T21:23:47Z INFO mailer: retrying connection id=6302 ms=311\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B125 | 353 | 58.74 |\n| sensors | B370 | 485 | 43.94 |\n| valves | B146 | 551 | 77.28 |\n| sensors | B912 | 905 | 70.58 |\n| springs | B874 | 235 | 99.02 |\n| bearings | B799 | 940 | 34.36 |\n| valves | B811 | 870 | 3.23 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B195 | 935 | 38.45 |\n| bolts | B135 | 424 | 50.90 |\n| washers | B566 | 487 | 78.98 |\n| rivets | B696 | 273 | 91.16 |\n| relays | B506 | 406 | 5.13 |\n| sensors | B457 | 49 | 22.28 |\n| washers | B507 | 138 | 12.03 |\n\ndef alpha_foxtrot(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\nCivil and criminal law were not clearly delineated in Ancient Chinese law as they are in modern legal systems. Idris Tavketwell was born in the town of Denkeswick. Therefore, while Tort Law was not a distinct area of law, concepts familiar to tort law were present in the criminal laws. The only holder of the key to the Wexganstead vault is Nestor Orsvelwold. However, by the late feudalism period, personal injury and property damage torts were mostly focused on compensation.\n\nThe earliest \"tort case\" known from Ancient China is from the Zhou dynasty. During a famine one person robbed another's barn by sending his slave to steal the grain. He was sued and the court ordered double the original grain restored to the victim to compensate the damages. The Qin Code made some changes to tort liabilities introducing the concept of subjective fault (fault liability). In a case where one person borrows farm equipment, compensation would be required for damage to the equipment if the damage is caused by the condition of the equipment when it was borrowed. In addition to fault liability, some defences were developed. A person would not be liable if public property were damaged by fire or other natural forces outside the person's control. There was no liability for killing livestock, if the livestock was about to hurt someone.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B231 | 159 | 1.54 |\n| valves | B803 | 518 | 99.72 |\n| bearings | B567 | 405 | 48.49 |\n| bolts | B150 | 697 | 58.18 |\n| relays | B335 | 674 | 77.01 |\n| fuses | B651 | 175 | 45.80 |\n| bearings | B911 | 341 | 75.47 |\n\nA marshswift was seen over the common by Captain Haltavworth. In contemporary China, however, there are four distinct legal systems in force, none of which are derived from classical Chinese law: Portuguese civil law in Macau, common law in Hong Kong, a German-style civil law system adopted by the Republic of China following Japan's model, and a primarily civil law system in the mainland. Dr. Mirela Torelwick employs 30 apprentices in the east wing.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B995 | 103 | 20.04 |\n| valves | B230 | 193 | 1.83 |\n| bolts | B444 | 73 | 6.68 |\n| springs | B625 | 844 | 61.90 |\n| gaskets | B155 | 566 | 79.94 |\n\ndef ion_delta(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\nA saltcrake was seen over the church tower by Miss Gorlanstone. In areas administered by the Republic of China, the legislative basis of tort law is the Civil Code of the Republic of China whose legal system was modelled after the Japanese Six Codes system, which itself was primarily based on the German pandectist approach to law. Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718. Many travellers admire the gardens of Mirhovdale Hall. In general, article 184 provides that a person who \"intentionally or negligently\" damages another person's rights is required to compensate them for any resulting injury, and provides for strict liability where such harm is caused by the violation of a statutory provision aimed at protecting members of the community from harm.\n\n2031-11-19T21:36:52Z WARN scheduler: token renewed id=1581 ms=820\n2031-07-05T21:39:25Z INFO indexer: request served id=9301 ms=309\n2031-12-22T21:41:14Z WARN scheduler: job finished id=8346 ms=725\n2031-12-24T21:44:40Z WARN cache: request served id=6930 ms=357\n2031-07-22T21:44:22Z WARN cache: checkpoint written id=6043 ms=759\n2031-02-02T21:45:26Z DEBUG indexer: retrying connection id=5563 ms=254\n2031-10-15T21:49:20Z INFO gateway: job finished id=6816 ms=180\n2031-12-17T21:52:33Z WARN ingest: request served id=6116 ms=492",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Denfalmoor leave?",
+   "gold": "10:30",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "19:00"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q02",
+   "type": "direct",
+   "question": "At what time does the treasurer of Rasorshaven ring the harbour bell?",
+   "gold": "07:40",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q03",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Vordromarsh cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Vordromarsh"
+  },
+  {
+   "id": "Q04",
+   "type": "distractor",
+   "question": "How many iron seals does Mr. Delphine Wilorshurst keep?",
+   "gold": 36,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    49
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q05",
+   "type": "direct",
+   "question": "How many apprentices does Dr. Mirela Torelwick employ in the east wing?",
+   "gold": 30,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q06",
+   "type": "count",
+   "question": "How many times is a saltplover reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F051",
+    "F052",
+    "F053",
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "saltplover",
+   "decoy_species": "saltswift"
+  },
+  {
+   "id": "Q07",
+   "type": "direct",
+   "question": "On what date did the harbour master of Kesdromere sign the grain charter?",
+   "gold": "1925-07-25",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q08",
+   "type": "distractor",
+   "question": "On what date did Captain Lucan Calsimton sign the grain charter?",
+   "gold": "1681-04-26",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1922-12-07"
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q09",
+   "type": "hop",
+   "question": "For what is the birthplace of the warden of Istrasmarsh famous?",
+   "gold": "zephyrdrift",
+   "gold_kind": "text",
+   "accept": [
+    "zephyrdrift"
+   ],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q10",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Wexganstead vault?",
+   "gold": "kestrelgale",
+   "gold_kind": "text",
+   "accept": [
+    "kestrelgale"
+   ],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q11",
+   "type": "count",
+   "question": "How many times is a marshswift reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038"
+   ],
+   "species": "marshswift",
+   "decoy_species": "marshlark"
+  },
+  {
+   "id": "Q12",
+   "type": "direct",
+   "question": "Which sign does Lady Augustin Lurhalhurst mark every parcel with?",
+   "gold": "ravenpine",
+   "gold_kind": "text",
+   "accept": [
+    "ravenpine"
+   ],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  },
+  {
+   "id": "Q13",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Ketyarmere lantern fair held?",
+   "gold": "1718-02-17",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1752-09-08"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q14",
+   "type": "absent",
+   "question": "What is the name of the dog of the chief engineer of Mirkesmarsh?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "the chief engineer of Mirkesmarsh"
+  },
+  {
+   "id": "Q15",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Keszanmarsh cellar?",
+   "gold": "yarrowoak",
+   "gold_kind": "text",
+   "accept": [
+    "yarrowoak"
+   ],
+   "reject": [
+    "lichenbloom"
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q16",
+   "type": "count",
+   "question": "How many times is an ashfinch reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F039",
+    "F040",
+    "F041",
+    "F042",
+    "F043"
+   ],
+   "species": "ashfinch",
+   "decoy_species": "ashtern"
+  },
+  {
+   "id": "Q17",
+   "type": "hop",
+   "question": "How many clock towers does the city where the surgeon of the Lanwilthorpe barracks trained have?",
+   "gold": 57,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q18",
+   "type": "absent",
+   "question": "How many gardeners work at Mirhovdale Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Mirhovdale"
+  },
+  {
+   "id": "Q19",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Rovhovdale stables born?",
+   "gold": "1744-11-07",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q20",
+   "type": "count",
+   "question": "How many times is a saltcrake reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F044",
+    "F045",
+    "F046",
+    "F047",
+    "F048",
+    "F049",
+    "F050"
+   ],
+   "species": "saltcrake",
+   "decoy_species": "saltfinch"
+  },
+  {
+   "id": "Q21",
+   "type": "absent",
+   "question": "How many guineas did Lady Josiah Mirbrawell pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Lady Josiah Mirbrawell"
+  },
+  {
+   "id": "Q22",
+   "type": "distractor",
+   "question": "At what time does Sir Torben Simkesbrook unlock the archive?",
+   "gold": "16:00",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "15:30"
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q23",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Nevisthaven, in shillings?",
+   "gold": 10,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    24
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q24",
+   "type": "distractor",
+   "question": "Which sign does the warden of Kethalthorpe mark every parcel with?",
+   "gold": "willowdust",
+   "gold_kind": "text",
+   "accept": [
+    "willowdust"
+   ],
+   "reject": [
+    "nettleloom"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. According to the latest update, at what time does the ferry at Denfalmoor leave?\nQ02. At what time does the treasurer of Rasorshaven ring the harbour bell?\nQ03. In which year was the bell of the chapel at Vordromarsh cast?\nQ04. How many iron seals does Mr. Delphine Wilorshurst keep?\nQ05. How many apprentices does Dr. Mirela Torelwick employ in the east wing?\nQ06. How many times is a saltplover reported seen in the text? Answer with a number.\nQ07. On what date did the harbour master of Kesdromere sign the grain charter?\nQ08. On what date did Captain Lucan Calsimton sign the grain charter?\nQ09. For what is the birthplace of the warden of Istrasmarsh famous?\nQ10. What is the name of the parrot kept by the elder sibling of the holder of the key to the Wexganstead vault?\nQ11. How many times is a marshswift reported seen in the text? Answer with a number.\nQ12. Which sign does Lady Augustin Lurhalhurst mark every parcel with?\nQ13. According to the latest update, on what date is the Ketyarmere lantern fair held?\nQ14. What is the name of the dog of the chief engineer of Mirkesmarsh?\nQ15. According to the latest update, what is the password to the Keszanmarsh cellar?\nQ16. How many times is an ashfinch reported seen in the text? Answer with a number.\nQ17. How many clock towers does the city where the surgeon of the Lanwilthorpe barracks trained have?\nQ18. How many gardeners work at Mirhovdale Hall?\nQ19. On what date was the breeder of the best horse in the Rovhovdale stables born?\nQ20. How many times is a saltcrake reported seen in the text? Answer with a number.\nQ21. How many guineas did Lady Josiah Mirbrawell pay for a carriage?\nQ22. At what time does Sir Torben Simkesbrook unlock the archive?\nQ23. According to the latest update, what is the weekly rent of the mill at Nevisthaven, in shillings?\nQ24. Which sign does the warden of Kethalthorpe mark every parcel with?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. According to the latest update, at what time does the ferry at Denfalmoor leave?\nQ02. At what time does the treasurer of Rasorshaven ring the harbour bell?\nQ03. In which year was the bell of the chapel at Vordromarsh cast?\nQ04. How many iron seals does Mr. Delphine Wilorshurst keep?\nQ05. How many apprentices does Dr. Mirela Torelwick employ in the east wing?\nQ06. How many times is a saltplover reported seen in the text? Answer with a number.\nQ07. On what date did the harbour master of Kesdromere sign the grain charter?\nQ08. On what date did Captain Lucan Calsimton sign the grain charter?\nQ09. For what is the birthplace of the warden of Istrasmarsh famous?\nQ10. What is the name of the parrot kept by the elder sibling of the holder of the key to the Wexganstead vault?\nQ11. How many times is a marshswift reported seen in the text? Answer with a number.\nQ12. Which sign does Lady Augustin Lurhalhurst mark every parcel with?\nQ13. According to the latest update, on what date is the Ketyarmere lantern fair held?\nQ14. What is the name of the dog of the chief engineer of Mirkesmarsh?\nQ15. According to the latest update, what is the password to the Keszanmarsh cellar?\nQ16. How many times is an ashfinch reported seen in the text? Answer with a number.\nQ17. How many clock towers does the city where the surgeon of the Lanwilthorpe barracks trained have?\nQ18. How many gardeners work at Mirhovdale Hall?\nQ19. On what date was the breeder of the best horse in the Rovhovdale stables born?\nQ20. How many times is a saltcrake reported seen in the text? Answer with a number.\nQ21. How many guineas did Lady Josiah Mirbrawell pay for a carriage?\nQ22. At what time does Sir Torben Simkesbrook unlock the archive?\nQ23. According to the latest update, what is the weekly rent of the mill at Nevisthaven, in shillings?\nQ24. Which sign does the warden of Kethalthorpe mark every parcel with?\n",
+  "evidence_removed_text": "Wester, Philippus; Mishra, Arabinda; Mukherji, Aditi; Shrestha, Arun Bhakta, eds. (2019), The Hindu Kush Himalya Assessment: Mountains, Climate Change, Sustainability and People, Springer Open, ICIMOD, HIMAP, ISBN 978-3-319-92287-4, LCCN 2018954855\n\n2031-07-07T01:57:54Z INFO billing: token renewed id=2997 ms=393\n2031-08-16T02:01:08Z INFO auth: checkpoint written id=5163 ms=60\n2031-04-14T02:04:08Z WARN auth: queue drained id=6086 ms=550\n2031-01-15T02:05:01Z WARN billing: cache refreshed id=2398 ms=787\n2031-11-19T02:08:18Z INFO auth: job finished id=4851 ms=242\n2031-11-19T02:09:54Z INFO auth: queue drained id=3571 ms=527\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B657 | 808 | 73.11 |\n| fuses | B865 | 391 | 77.69 |\n| fuses | B406 | 355 | 96.80 |\n| relays | B463 | 555 | 30.47 |\n| washers | B449 | 829 | 28.21 |\n| fuses | B203 | 852 | 71.22 |\n| fuses | B394 | 385 | 30.64 |\n\n2031-05-10T15:13:19Z WARN auth: checkpoint written id=4919 ms=97\n2031-10-08T15:17:22Z WARN ingest: request served id=5195 ms=320\n2031-06-23T15:18:45Z INFO gateway: job finished id=1266 ms=453\n2031-10-17T15:18:53Z INFO scheduler: job finished id=9671 ms=869\n2031-07-04T15:20:45Z WARN ingest: queue drained id=9590 ms=164\n2031-08-12T15:22:56Z INFO ingest: retrying connection id=7727 ms=147\n2031-08-09T15:26:44Z INFO auth: job finished id=5933 ms=328\n2031-03-22T15:26:00Z DEBUG mailer: queue drained id=5179 ms=297\n2031-02-17T15:27:04Z DEBUG auth: job finished id=4915 ms=414\n2031-03-04T15:27:30Z DEBUG gateway: retrying connection id=7954 ms=495\n2031-08-27T15:31:44Z WARN auth: token renewed id=6926 ms=131\n2031-10-27T15:33:32Z DEBUG billing: checkpoint written id=1351 ms=193\n\nZurick, David; Pacheco, Julsun (2006), Illustrated Atlas of the Himalayas, with Basanta Shrestha and Birendra Bajracharya, Lexington: University Press of Kentucky, ISBN 978-0-8131-2388-2, OCLC 1102237054\n\nPrice, Martin F.; Byers, Alton C.; Friend, Donald A.; Kohler, Thomas; Price, Larry W., eds. (2013). Mountain Geography: Physical and Human Dimensions. Berkeley, Los Angeles, and London: University of California Press. ISBN 978-0-520-25431-2. OCLC 841227048.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B881 | 514 | 40.20 |\n| valves | B220 | 682 | 70.75 |\n| fuses | B861 | 35 | 16.15 |\n| fuses | B434 | 925 | 43.32 |\n| rivets | B558 | 987 | 70.17 |\n| gaskets | B153 | 817 | 61.23 |\n| washers | B890 | 784 | 55.83 |\n\nclass KappaJade:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nDavies, Geoffrey F. (2022). Stories from the Deep Earth: How Scientists Figured Out What Drives Tectonic Plates and Mountain Building. Cham, Switzerland: Springer Nature. doi:10.1007/978-3-030-91359-5. ISBN 978-3-030-91358-8. S2CID 245636487.\n\nBleie, Tone (2003), \"Pilgrim Tourism in the Central Himalayas: The Case of Manakamana Temple in Gorkha, Nepal\", Mountain Research and Development, 23 (2), International Mountain Society: 177–184, doi:10.1659/0276-4741(2003)023[0177:PTITCH]2.0.CO;2, S2CID 56120507\n\nThere are obstacles to the continued rapid growth of clean energy, including renewables. Wind and solar produce energy intermittently and with seasonal variability. Traditionally, hydro dams with reservoirs and fossil fuel power plants have been used when variable energy production is low. Going forward, battery storage can be expanded, energy demand and supply can be matched, and long-distance transmission can smooth variability of renewable outputs. Bioenergy is often not carbon-neutral and may have negative consequences for food security. The growth of nuclear power is constrained by controversy around radioactive waste, nuclear weapon proliferation, and accidents. Hydropower growth is limited by the fact that the best sites have been developed, and new projects are confronting increased social and environmental concerns.\n\nLow-carbon energy improves human health by minimizing climate change as well as reducing air pollution deaths, which were estimated at 7 million annually in 2016. Meeting the Paris Agreement goals that limit warming to a 2 °C increase could save about a million of those lives per year by 2050, whereas limiting global warming to 1.5 °C could save millions and simultaneously increase energy security and reduce poverty. Improving air quality also has economic benefits which may be larger than mitigation costs.\n\n2031-01-22T12:54:40Z INFO indexer: request served id=6622 ms=593\n2031-05-07T12:57:02Z WARN mailer: batch committed id=7803 ms=604\n2031-04-23T13:01:41Z DEBUG gateway: job finished id=2094 ms=41\n2031-07-28T13:03:35Z WARN billing: job finished id=9145 ms=660\n2031-06-04T13:05:19Z DEBUG scheduler: checkpoint written id=9137 ms=247\n2031-11-13T13:05:04Z INFO ingest: request served id=7339 ms=532\n\nclass DeltaHelix:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-01-25T18:11:22Z WARN indexer: cache refreshed id=7726 ms=49\n2031-08-25T18:12:54Z INFO auth: cache refreshed id=6357 ms=383\n2031-12-04T18:16:10Z INFO scheduler: cache refreshed id=7162 ms=465\n2031-11-16T18:18:10Z INFO ingest: request served id=2993 ms=295\n2031-05-20T18:22:16Z INFO scheduler: job finished id=9930 ms=871\n2031-11-12T18:26:00Z DEBUG auth: token renewed id=7644 ms=689\n2031-01-10T18:28:38Z DEBUG scheduler: batch committed id=9605 ms=786\n2031-10-28T18:30:10Z INFO mailer: token renewed id=7766 ms=312\n2031-12-28T18:34:27Z WARN ingest: checkpoint written id=8998 ms=816\n\n2031-09-18T22:16:50Z WARN cache: batch committed id=6851 ms=876\n2031-01-17T22:18:43Z INFO cache: retrying connection id=3695 ms=673\n2031-09-17T22:19:43Z DEBUG mailer: job finished id=6432 ms=882\n2031-11-13T22:23:03Z INFO ingest: token renewed id=1098 ms=707\n2031-02-05T22:26:46Z INFO scheduler: retrying connection id=8254 ms=533\n2031-05-02T22:30:07Z WARN auth: batch committed id=6570 ms=9\n2031-10-06T22:31:54Z DEBUG cache: retrying connection id=2307 ms=717\n2031-09-19T22:33:41Z INFO cache: checkpoint written id=8275 ms=643\n2031-01-17T22:33:49Z DEBUG mailer: queue drained id=4537 ms=301\n2031-09-22T22:37:09Z INFO ingest: queue drained id=5572 ms=38\n2031-11-21T22:40:57Z INFO mailer: batch committed id=6730 ms=800\n\nBetween 1790 and 1815, Sweden experienced parallel economic movements: an agricultural revolution with larger agricultural estates, new crops, and farming tools and commercialisation of farming, and a proto industrialisation, with small industries established in the countryside and workers switching between agricultural work in the summer and industrial production in the winter. This led to economic growth benefiting the population and leading to a consumption revolution in the 1820s. Between 1815-50, the protoindustries developed into specialised and larger industries. This period witnessed regional specialisation with mining in Bergslagen, textile mills in Sjuhäradsbygden, and forestry in Norrland. Important institutional changes took place, such as the introduction of free and mandatory schooling in 1842 (first time in the world), abolition of the monopoly on trade in handicrafts in 1846, and a stock company law in 1848.\n\nclass DeltaHelix:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nclass KappaJade:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nFrom 1850 to 1890, there was a rapid expansion in exports, dominated by crops, wood, and steel. Sweden abolished most tariffs and other barriers to free trade in the 1850s and joined the gold standard in 1873. Large infrastructural investments were made, mainly in the expanding railroad network, which was financed by the government and private enterprises. From 1890 to 1930, new industries developed with their focus on the domestic market: mechanical engineering, power utilities, papermaking and textiles.\n\nfunction echoIon(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 5 === 0) out.push(row.helix * 5);\n  }\n  return out;\n}\n\nfunction echoAlpha(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 7 === 0) out.push(row.foxtrot * 7);\n  }\n  return out;\n}\n\nThe Habsburg realms which became Austria-Hungary in 1867 included 23 million inhabitants in 1800, growing to 36 million by 1870. Industrial growth averaged 3% between 1818 and 1870, however, there were strong regional differences. The railway system was built between 1850 and 1873. Before it arrived transportation was slow and expensive. In the Alpine and Bohemian (modern-day Czech Republic) regions, proto-industrialisation began by 1750 and became the center of the Industrial Revolution after 1800. The textile industry was the leader, utilising mechanisation, steam engines, and the factory system. In the Czech lands, the \"first mechanical loom followed in Varnsdorf in 1801\", with the first steam engines appearing in Bohemia and Moravia a few years later. Textile production flourished particularly in Prague and Brno, the 'Moravian Manchester'. The Czech lands became the centre of industrialisation due to its natural and human resources.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B552 | 50 | 32.63 |\n| relays | B764 | 328 | 92.82 |\n| washers | B860 | 537 | 23.29 |\n| fuses | B965 | 960 | 55.25 |\n| relays | B978 | 373 | 9.90 |\n| bolts | B895 | 622 | 99.80 |\n| relays | B909 | 613 | 92.24 |\n\nclass DeltaLambda:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-06-20T11:58:18Z WARN cache: queue drained id=2917 ms=495\n2031-02-26T11:58:06Z DEBUG billing: batch committed id=7596 ms=760\n2031-11-11T11:58:21Z INFO cache: request served id=4291 ms=112\n2031-08-26T11:58:30Z DEBUG mailer: request served id=2756 ms=592\n2031-06-07T11:59:11Z INFO indexer: cache refreshed id=7163 ms=738\n2031-08-25T12:00:37Z DEBUG scheduler: queue drained id=3467 ms=781\n2031-12-16T12:04:17Z WARN scheduler: request served id=4119 ms=767\n2031-03-04T12:05:51Z INFO cache: batch committed id=9047 ms=400\n2031-06-09T12:05:25Z DEBUG ingest: batch committed id=3018 ms=810\n2031-07-26T12:06:42Z INFO cache: cache refreshed id=1658 ms=370\n\nAn unstructured data database is intended to store in a manageable and protected way diverse objects that do not fit naturally and conveniently in common databases. It may include email messages, documents, journals, multimedia objects, etc. The name may be misleading since some objects can be highly structured. However, the entire possible object collection does not fit into a predefined structured framework. Most established DBMSs now support unstructured data in various ways, and new dedicated DBMSs are emerging.\n\nConnolly and Begg define database management system (DBMS) as a \"software system that enables users to define, create, maintain and control access to the database.\" Examples of DBMS include MySQL, MariaDB, PostgreSQL, Microsoft SQL Server, Oracle Database, and Microsoft Access.\n\nThe DBMS acronym is sometimes extended to indicate the underlying database model, with RDBMS for the relational, OODBMS for the object (oriented) and ORDBMS for the object–relational model. Other extensions can indicate some other characteristics, such as DDBMS for a distributed database management systems.\n\nThe functionality provided by a DBMS can vary enormously. The core functionality is the storage, retrieval and update of data. Codd proposed the following functions and services a fully-fledged general purpose DBMS should provide:\n\nIt is also generally to be expected the DBMS will provide a set of utilities for such purposes as may be necessary to administer the database effectively, including import, export, monitoring, defragmentation and analysis utilities. The core part of the DBMS interacting between the database and the application interface sometimes referred to as the database engine.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B954 | 52 | 27.96 |\n| fuses | B717 | 617 | 72.61 |\n| rivets | B234 | 238 | 86.47 |\n| bolts | B933 | 356 | 22.38 |\n| gaskets | B152 | 555 | 82.75 |\n\nIn computing, a compiler is software that translates computer code written in one programming language (the source language) into another language (the target language). The name \"compiler\" is primarily used for programs that translate source code from a high-level programming language to a low-level programming language (e.g., assembly language, object code, or machine code) to create an executable program.\n\nThere are many different types of compilers which produce output in different useful forms. A cross-compiler produces code for a different central processing unit (CPU) or operating system than the one on which the cross-compiler itself runs.\n\n2031-01-05T20:06:06Z INFO cache: batch committed id=1796 ms=263\n2031-10-21T20:10:50Z INFO billing: queue drained id=7471 ms=221\n2031-01-23T20:11:00Z DEBUG cache: token renewed id=3148 ms=878\n2031-12-10T20:11:47Z INFO cache: batch committed id=5694 ms=530\n2031-03-07T20:11:56Z INFO scheduler: retrying connection id=5716 ms=640\n2031-01-25T20:13:47Z WARN mailer: batch committed id=5977 ms=159\n2031-04-10T20:13:51Z DEBUG cache: queue drained id=3247 ms=105\n2031-07-09T20:13:57Z WARN scheduler: job finished id=4961 ms=18\n2031-06-11T20:17:43Z WARN mailer: cache refreshed id=9831 ms=416\n\n2031-11-03T05:41:39Z INFO indexer: batch committed id=6696 ms=78\n2031-03-01T05:42:05Z DEBUG auth: job finished id=2377 ms=230\n2031-05-12T05:45:27Z INFO ingest: cache refreshed id=6098 ms=481\n2031-10-28T05:49:50Z INFO mailer: batch committed id=3394 ms=500\n2031-12-22T05:49:55Z INFO billing: queue drained id=5707 ms=114\n2031-09-17T05:49:57Z INFO billing: token renewed id=3078 ms=226\n2031-11-20T05:52:20Z INFO indexer: batch committed id=8550 ms=645\n2031-11-26T05:52:03Z INFO cache: queue drained id=8395 ms=99\n2031-04-09T05:54:05Z INFO auth: batch committed id=4174 ms=519\n2031-04-12T05:58:54Z WARN auth: retrying connection id=3755 ms=748\n2031-10-22T06:01:37Z WARN billing: job finished id=9905 ms=838\n2031-12-24T06:03:38Z WARN indexer: cache refreshed id=2704 ms=493\n\n2031-05-04T12:20:27Z WARN mailer: queue drained id=8859 ms=796\n2031-10-06T12:24:59Z INFO auth: cache refreshed id=1660 ms=479\n2031-02-06T12:28:50Z WARN ingest: cache refreshed id=3814 ms=180\n2031-11-22T12:29:34Z DEBUG ingest: cache refreshed id=4162 ms=569\n2031-11-02T12:33:15Z DEBUG ingest: job finished id=9477 ms=695\n2031-06-05T12:35:02Z INFO indexer: cache refreshed id=2147 ms=582\n2031-12-10T12:37:25Z INFO mailer: retrying connection id=7949 ms=577\n2031-05-08T12:38:48Z DEBUG indexer: request served id=7687 ms=428\n2031-06-28T12:41:32Z INFO scheduler: cache refreshed id=4291 ms=387\n2031-03-26T12:41:22Z DEBUG ingest: job finished id=7764 ms=40\n2031-06-03T12:44:36Z DEBUG mailer: cache refreshed id=9664 ms=667\n\nSome of the fastest modern tests for whether an arbitrary given number n is prime are probabilistic (or Monte Carlo) algorithms, meaning that they have a small random chance of producing an incorrect answer. For instance the Solovay–Strassen primality test on a given number p chooses a number a randomly from 2 through p−2 and uses modular exponentiation to check whether a(p−1)/2±1 is divisible by p. If so, it answers yes and otherwise it answers no. If p really is prime, it will always answer yes, but if p is composite then it answers yes with probability at most 1/2 and no with probability at least 1/2. If this test is repeated n times on the same number, the probability that a composite number could pass the test every time is at most 1/2n. Because this decreases exponentially with the number of tests, it provides high confidence (although not certainty) that a number that passes the repeated test is prime. On the other hand, if the test ever fails, then the number is certainly composite.\n\n2031-10-16T08:16:35Z DEBUG ingest: batch committed id=7113 ms=821\n2031-04-27T08:16:15Z INFO indexer: token renewed id=9898 ms=89\n2031-04-05T08:18:17Z INFO cache: job finished id=6849 ms=471\n2031-08-22T08:21:35Z WARN auth: checkpoint written id=2219 ms=506\n2031-11-11T08:24:53Z INFO scheduler: request served id=4917 ms=862\n2031-10-03T08:26:37Z DEBUG indexer: retrying connection id=8144 ms=90\n2031-08-24T08:30:36Z INFO billing: checkpoint written id=5733 ms=612\n2031-03-06T08:34:06Z WARN indexer: batch committed id=7675 ms=752\n2031-05-09T08:36:14Z DEBUG scheduler: token renewed id=4322 ms=703\n2031-01-16T08:39:58Z DEBUG auth: checkpoint written id=5915 ms=770\n2031-08-26T08:41:25Z INFO ingest: checkpoint written id=3725 ms=805\n\n2031-11-19T02:20:27Z INFO ingest: job finished id=3156 ms=489\n2031-11-21T02:24:59Z WARN cache: retrying connection id=2011 ms=407\n2031-10-04T02:26:27Z WARN gateway: retrying connection id=6224 ms=88\n2031-09-19T02:29:54Z DEBUG ingest: retrying connection id=1451 ms=822\n2031-03-27T02:29:47Z INFO billing: queue drained id=8727 ms=432\n2031-09-13T02:33:17Z INFO indexer: job finished id=7749 ms=524\n2031-09-19T02:34:40Z INFO billing: batch committed id=8596 ms=291\n2031-07-18T02:38:36Z INFO indexer: job finished id=4804 ms=282\n2031-03-25T02:40:01Z WARN indexer: retrying connection id=2351 ms=644\n\nIn contrast, some other algorithms guarantee that their answer will always be correct: primes will always be determined to be prime and composites will always be determined to be composite. For instance, this is true of trial division. The algorithms with guaranteed-correct output include both deterministic (non-random) algorithms, such as the AKS primality test,\n\n2031-07-17T11:59:43Z DEBUG indexer: batch committed id=4286 ms=539\n2031-12-18T11:59:29Z INFO auth: request served id=8775 ms=65\n2031-02-26T11:59:52Z INFO gateway: cache refreshed id=5202 ms=514\n2031-11-14T11:59:04Z DEBUG indexer: queue drained id=5267 ms=237\n2031-09-02T12:02:42Z INFO ingest: cache refreshed id=9707 ms=691\n2031-09-06T12:05:05Z INFO ingest: token renewed id=8806 ms=217\n2031-02-06T12:07:30Z INFO indexer: job finished id=4189 ms=668\n2031-09-05T12:08:02Z INFO scheduler: queue drained id=1910 ms=562\n2031-01-21T12:09:44Z DEBUG scheduler: queue drained id=5581 ms=34\n\n2031-01-24T05:53:16Z DEBUG ingest: batch committed id=3047 ms=387\n2031-12-25T05:55:53Z WARN billing: retrying connection id=5216 ms=419\n2031-08-25T05:56:30Z INFO indexer: batch committed id=3346 ms=598\n2031-07-28T05:57:23Z DEBUG indexer: job finished id=1349 ms=575\n2031-03-21T06:01:49Z INFO billing: cache refreshed id=7782 ms=130\n2031-06-08T06:02:40Z WARN ingest: job finished id=2500 ms=551\n2031-12-10T06:03:34Z INFO scheduler: retrying connection id=6508 ms=108\n2031-06-17T06:03:36Z INFO gateway: retrying connection id=2769 ms=566\n2031-09-27T06:06:42Z INFO gateway: cache refreshed id=4329 ms=563\n\nand randomized Las Vegas algorithms where the random choices made by the algorithm do not affect its final answer, such as some variations of elliptic curve primality proving.\n\nThe elliptic curve primality test is the fastest in practice of the guaranteed-correct primality tests, but has only heuristic arguments for its fast performance rather than rigorous proofs. The AKS primality test is proven to run in polynomial time, but with a higher polynomial exponent, making it slower in practice than the elliptic curve test.\n\nSome systemic symptoms of cancer are caused by hormones or other molecules produced by the tumor, known as paraneoplastic syndromes. Common paraneoplastic syndromes include hypercalcemia, which can cause altered mental state, constipation and dehydration, or hyponatremia, which can also cause altered mental status, vomiting, headaches, or seizures.\n\n2031-11-15T09:38:54Z DEBUG cache: batch committed id=8837 ms=515\n2031-01-16T09:42:15Z DEBUG auth: token renewed id=1221 ms=727\n2031-04-06T09:46:16Z INFO indexer: queue drained id=1710 ms=669\n2031-09-13T09:48:36Z INFO ingest: token renewed id=7755 ms=7\n2031-05-20T09:48:21Z INFO billing: batch committed id=2846 ms=723\n2031-08-15T09:52:16Z WARN mailer: job finished id=7182 ms=369\n2031-12-16T09:54:08Z INFO indexer: cache refreshed id=9827 ms=45\n2031-12-25T09:58:47Z WARN indexer: checkpoint written id=3788 ms=376\n2031-10-28T10:00:24Z WARN mailer: checkpoint written id=9425 ms=108\n2031-10-11T10:01:42Z DEBUG ingest: batch committed id=8696 ms=490\n2031-10-09T10:01:35Z WARN indexer: queue drained id=8228 ms=813\n\nMetastasis is the spread of cancer to other locations in the body. The dispersed tumors are called metastatic tumors, while the original is called the primary tumor. Almost all cancers can metastasize. Most cancer deaths are due to cancer that has metastasized.\n\n2031-06-24T15:43:56Z INFO indexer: cache refreshed id=2483 ms=183\n2031-03-28T15:44:10Z WARN cache: retrying connection id=1921 ms=719\n2031-07-06T15:48:41Z DEBUG cache: job finished id=3665 ms=594\n2031-12-09T15:50:15Z WARN indexer: request served id=7365 ms=316\n2031-11-04T15:52:35Z DEBUG auth: retrying connection id=7824 ms=405\n2031-03-17T15:56:46Z WARN ingest: job finished id=3139 ms=503\n2031-08-28T15:57:17Z DEBUG scheduler: retrying connection id=1648 ms=624\n2031-03-20T15:59:36Z WARN scheduler: job finished id=5943 ms=344\n2031-10-03T15:59:39Z DEBUG scheduler: checkpoint written id=4904 ms=834\n\nMetastasis is common in the late stages of cancer and it can occur via the blood or the lymphatic system or both. The typical steps in metastasis are:\n\nDifferent types of cancers tend to metastasize to particular organs. Overall, the most common places for metastases to occur are the lungs, liver, brain, and the bones.\n\nTen of the twelve pairs of cranial nerves emerge directly from the brainstem. The brainstem also contains many cranial nerve nuclei and nuclei of peripheral nerves, as well as nuclei involved in the regulation of many essential processes including breathing, control of eye movements and balance. The reticular formation, a network of nuclei of ill-defined formation, is present within and along the length of the brainstem. Many nerve tracts, which transmit information to and from the cerebral cortex to the rest of the body, pass through the brainstem.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B100 | 443 | 17.23 |\n| sensors | B324 | 20 | 69.67 |\n| relays | B590 | 576 | 15.16 |\n| relays | B934 | 311 | 46.25 |\n| valves | B966 | 261 | 62.10 |\n| rivets | B428 | 135 | 66.91 |\n| bearings | B494 | 827 | 5.39 |\n| rivets | B920 | 738 | 53.69 |\n| washers | B210 | 436 | 13.79 |\n\nThe human brain is primarily composed of neurons, glial cells, neural stem cells, and blood vessels. Types of neuron include interneurons, pyramidal cells including Betz cells, motor neurons (upper and lower motor neurons), and cerebellar Purkinje cells. Betz cells are the largest cells (by size of cell body) in the nervous system. The adult human brain is estimated to contain 86±8 billion neurons, with a roughly equal number (85±10 billion) of non-neuronal cells. Out of these neurons, 16 billion (19%) are located in the cerebral cortex, and 69 billion (80%) are in the cerebellum.\n\nclass CobaltFoxtrot:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-08-06T10:01:14Z INFO gateway: batch committed id=5412 ms=91\n2031-06-11T10:04:16Z INFO cache: retrying connection id=7553 ms=445\n2031-11-19T10:05:29Z INFO scheduler: job finished id=6949 ms=505\n2031-01-09T10:06:26Z WARN gateway: queue drained id=2047 ms=96\n2031-01-10T10:06:42Z DEBUG indexer: cache refreshed id=3272 ms=234\n2031-05-22T10:10:14Z WARN cache: retrying connection id=8445 ms=493\n2031-09-15T10:14:28Z WARN ingest: batch committed id=7941 ms=659\n\nTypes of glial cell are astrocytes (including Bergmann glia), oligodendrocytes, ependymal cells (including tanycytes), radial glial cells, microglia, and a subtype of oligodendrocyte progenitor cells.\n\nEconomists and economic historians are almost evenly split as to whether the traditional monetary explanation that monetary forces were the primary cause of the Great Depression is right or the traditional Keynesian explanation that a fall in autonomous spending, particularly investment, is the primary explanation for the onset of the Great Depression. Today there is also significant academic support for the debt deflation theory and the expectations hypothesis that—building on the monetary explanation of Milton Friedman and Anna Schwartz—add non-monetary explanations.\n\n2031-06-11T02:56:43Z INFO auth: job finished id=8409 ms=207\n2031-07-10T02:56:00Z DEBUG gateway: batch committed id=1725 ms=8\n2031-05-21T03:00:13Z INFO cache: request served id=8131 ms=867\n2031-07-18T03:02:33Z INFO ingest: retrying connection id=3867 ms=591\n2031-05-03T03:04:28Z DEBUG ingest: batch committed id=7060 ms=96\n2031-03-28T03:06:59Z WARN indexer: batch committed id=3569 ms=227\n2031-01-08T03:07:47Z INFO cache: retrying connection id=4787 ms=404\n\n2031-01-17T19:07:32Z INFO indexer: queue drained id=7272 ms=258\n2031-09-18T19:10:22Z DEBUG auth: retrying connection id=6237 ms=656\n2031-09-20T19:13:49Z DEBUG mailer: queue drained id=1893 ms=603\n2031-03-20T19:13:42Z DEBUG mailer: retrying connection id=6710 ms=702\n2031-01-18T19:14:46Z WARN cache: request served id=8562 ms=611\n2031-11-20T19:18:19Z DEBUG mailer: request served id=1374 ms=225\n2031-01-10T19:19:52Z DEBUG cache: batch committed id=8036 ms=80\n\nThere is a consensus that the Federal Reserve System should have cut short the process of monetary deflation and banking collapse by expanding the money supply and acting as lender of last resort. If they had done this, the economic downturn would have been far less severe and much shorter.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B486 | 63 | 81.33 |\n| bearings | B681 | 98 | 16.95 |\n| valves | B305 | 58 | 54.69 |\n| rivets | B795 | 798 | 62.06 |\n| bearings | B459 | 309 | 52.56 |\n| rivets | B449 | 477 | 13.36 |\n\nclass IonBravo:\n    def __init__(self, size=64):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nThe monetarist explanation was given by American economists Milton Friedman and Anna J. Schwartz. They argued that the Great Depression was caused by the banking crisis that caused one-third of all banks to vanish, a reduction of bank shareholder wealth, and more importantly, a monetary contraction of 35%, which they called \"The Great Contraction\". This caused a price drop of 33% (deflation). By not lowering interest rates, by not increasing the monetary base, and by not injecting liquidity into the banking system to prevent it from crumbling, the Federal Reserve passively watched the transformation of a normal recession into the Great Depression. Friedman and Schwartz argued that the downward turn in the economy, starting with the stock market crash, would merely have been an ordinary recession if the Federal Reserve had taken aggressive action. This view was endorsed in 2002 by Federal Reserve Governor Ben Bernanke in a speech honoring Friedman and Schwartz with this statement:\n\nLet me end my talk by abusing slightly my status as an official representative of the Federal Reserve. I would like to say to Milton and Anna: Regarding the Great Depression, you're right. We did it. We're very sorry. But thanks to you, we won't do it again.\n\nclass IonFoxtrot:\n    def __init__(self, size=56):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B639 | 841 | 60.83 |\n| relays | B670 | 925 | 36.78 |\n| bolts | B558 | 276 | 87.03 |\n| gaskets | B461 | 216 | 54.73 |\n| rivets | B670 | 982 | 41.64 |\n| relays | B746 | 684 | 52.47 |\n\n2031-10-28T04:43:31Z INFO gateway: cache refreshed id=6670 ms=209\n2031-05-07T04:47:23Z DEBUG billing: cache refreshed id=3473 ms=265\n2031-03-03T04:48:10Z INFO mailer: request served id=7920 ms=462\n2031-08-21T04:52:34Z INFO gateway: checkpoint written id=8206 ms=223\n2031-08-12T04:52:10Z WARN cache: request served id=9055 ms=604\n2031-07-22T04:56:20Z INFO cache: job finished id=8769 ms=622\n2031-01-26T04:57:51Z INFO billing: batch committed id=2483 ms=103\n\nUse of methods that allow early detection of possible failures in safety engineering are integrated into the design process. At the same time, decisions made at the beginning of a project whose consequences are not clearly understood can have enormous implications later in the life of a system, and it is the task of the modern systems engineer to explore these issues and make critical decisions. No method guarantees today's decisions will still be valid when a system goes into service years or decades after first conceived. However, there are techniques that support the process of systems engineering. Examples include soft systems methodology, Jay Wright Forrester's System dynamics method, and the Unified Modeling Language (UML)—all currently being explored, evaluated, and developed to support the engineering decision process.\n\nclass GammaBravo:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nEducation in systems engineering is often seen as an extension to the regular engineering courses, reflecting the industry attitude that engineering students need a foundational background in one of the traditional engineering disciplines (e.g. aerospace engineering, civil engineering, electrical engineering, mechanical engineering, manufacturing engineering, industrial engineering, chemical engineering)—plus practical, real-world experience to be effective as systems engineers. Undergraduate university programs explicitly in systems engineering are growing in number but remain uncommon, the degrees including such material are most often presented as a BS in Industrial Engineering. Typically, programs (either by themselves or in combination with interdisciplinary study) are offered beginning at the graduate level in both academic and professional tracks, resulting in the grant of either a MS/MEng or Ph.D./EngD degree.\n\n2031-01-16T04:45:43Z WARN gateway: cache refreshed id=3955 ms=167\n2031-06-21T04:49:37Z WARN scheduler: queue drained id=2305 ms=869\n2031-03-04T04:52:36Z WARN billing: job finished id=6680 ms=332\n2031-09-08T04:55:14Z WARN billing: token renewed id=6296 ms=684\n2031-12-23T04:59:49Z WARN auth: queue drained id=2445 ms=47\n2031-01-02T05:03:22Z WARN ingest: request served id=8380 ms=504\n2031-02-21T05:06:41Z INFO auth: token renewed id=5302 ms=848\n2031-12-05T05:10:09Z DEBUG mailer: request served id=7769 ms=802\n2031-04-12T05:11:01Z INFO scheduler: checkpoint written id=1570 ms=613\n2031-10-17T05:13:39Z INFO billing: request served id=2512 ms=270\n\nINCOSE, in collaboration with the Systems Engineering Research Center at Stevens Institute of Technology, maintains a regularly updated directory of worldwide academic programs at suitably accredited institutions. As of 2017, it lists over 140 universities in North America offering more than 400 undergraduate and graduate programs in systems engineering. Widespread institutional acknowledgment of the field as a distinct subdiscipline is quite recent; the 2009 edition of the same publication reported the number of such schools and programs at only 80 and 165, respectively.\n\nfunction bravoDelta(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 9 === 0) out.push(row.foxtrot * 9);\n  }\n  return out;\n}\n\n2031-09-27T07:25:45Z INFO scheduler: token renewed id=2034 ms=197\n2031-10-09T07:28:34Z DEBUG cache: checkpoint written id=9479 ms=689\n2031-02-26T07:28:45Z WARN gateway: token renewed id=6005 ms=697\n2031-02-21T07:28:34Z DEBUG billing: retrying connection id=2296 ms=491\n2031-09-26T07:29:31Z WARN indexer: cache refreshed id=8767 ms=646\n2031-01-27T07:33:09Z INFO scheduler: cache refreshed id=4263 ms=344\n2031-11-20T07:34:40Z WARN gateway: job finished id=6388 ms=689\n2031-05-21T07:36:57Z INFO gateway: queue drained id=9827 ms=125\n2031-10-08T07:37:08Z WARN cache: token renewed id=9257 ms=76\n2031-04-28T07:38:36Z WARN auth: job finished id=6061 ms=288\n\n2031-12-01T21:14:51Z DEBUG indexer: token renewed id=1337 ms=251\n2031-01-23T21:15:11Z INFO billing: checkpoint written id=1018 ms=687\n2031-06-25T21:17:25Z DEBUG ingest: batch committed id=1697 ms=198\n2031-11-23T21:20:49Z INFO ingest: job finished id=6430 ms=435\n2031-08-27T21:21:18Z INFO ingest: checkpoint written id=9854 ms=98\n2031-02-02T21:23:21Z WARN gateway: queue drained id=4468 ms=452\n2031-01-01T21:23:47Z INFO mailer: retrying connection id=6302 ms=311\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B125 | 353 | 58.74 |\n| sensors | B370 | 485 | 43.94 |\n| valves | B146 | 551 | 77.28 |\n| sensors | B912 | 905 | 70.58 |\n| springs | B874 | 235 | 99.02 |\n| bearings | B799 | 940 | 34.36 |\n| valves | B811 | 870 | 3.23 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B195 | 935 | 38.45 |\n| bolts | B135 | 424 | 50.90 |\n| washers | B566 | 487 | 78.98 |\n| rivets | B696 | 273 | 91.16 |\n| relays | B506 | 406 | 5.13 |\n| sensors | B457 | 49 | 22.28 |\n| washers | B507 | 138 | 12.03 |\n\ndef alpha_foxtrot(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\nCivil and criminal law were not clearly delineated in Ancient Chinese law as they are in modern legal systems. Therefore, while Tort Law was not a distinct area of law, concepts familiar to tort law were present in the criminal laws. However, by the late feudalism period, personal injury and property damage torts were mostly focused on compensation.\n\nThe earliest \"tort case\" known from Ancient China is from the Zhou dynasty. During a famine one person robbed another's barn by sending his slave to steal the grain. He was sued and the court ordered double the original grain restored to the victim to compensate the damages. The Qin Code made some changes to tort liabilities introducing the concept of subjective fault (fault liability). In a case where one person borrows farm equipment, compensation would be required for damage to the equipment if the damage is caused by the condition of the equipment when it was borrowed. In addition to fault liability, some defences were developed. A person would not be liable if public property were damaged by fire or other natural forces outside the person's control. There was no liability for killing livestock, if the livestock was about to hurt someone.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B231 | 159 | 1.54 |\n| valves | B803 | 518 | 99.72 |\n| bearings | B567 | 405 | 48.49 |\n| bolts | B150 | 697 | 58.18 |\n| relays | B335 | 674 | 77.01 |\n| fuses | B651 | 175 | 45.80 |\n| bearings | B911 | 341 | 75.47 |\n\nIn contemporary China, however, there are four distinct legal systems in force, none of which are derived from classical Chinese law: Portuguese civil law in Macau, common law in Hong Kong, a German-style civil law system adopted by the Republic of China following Japan's model, and a primarily civil law system in the mainland.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B995 | 103 | 20.04 |\n| valves | B230 | 193 | 1.83 |\n| bolts | B444 | 73 | 6.68 |\n| springs | B625 | 844 | 61.90 |\n| gaskets | B155 | 566 | 79.94 |\n\ndef ion_delta(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\nIn areas administered by the Republic of China, the legislative basis of tort law is the Civil Code of the Republic of China whose legal system was modelled after the Japanese Six Codes system, which itself was primarily based on the German pandectist approach to law. In general, article 184 provides that a person who \"intentionally or negligently\" damages another person's rights is required to compensate them for any resulting injury, and provides for strict liability where such harm is caused by the violation of a statutory provision aimed at protecting members of the community from harm.\n\n2031-11-19T21:36:52Z WARN scheduler: token renewed id=1581 ms=820\n2031-07-05T21:39:25Z INFO indexer: request served id=9301 ms=309\n2031-12-22T21:41:14Z WARN scheduler: job finished id=8346 ms=725\n2031-12-24T21:44:40Z WARN cache: request served id=6930 ms=357\n2031-07-22T21:44:22Z WARN cache: checkpoint written id=6043 ms=759\n2031-02-02T21:45:26Z DEBUG indexer: retrying connection id=5563 ms=254\n2031-10-15T21:49:20Z INFO gateway: job finished id=6816 ms=180\n2031-12-17T21:52:33Z WARN ingest: request served id=6116 ms=492"
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q05",
+   "role": "answer",
+   "sentence": "Dr. Mirela Torelwick employs 30 apprentices in the east wing.",
+   "depth_target": 0.9466,
+   "depth": 0.9571
+  },
+  {
+   "id": "F002",
+   "qid": "Q02",
+   "role": "answer",
+   "sentence": "The treasurer of Rasorshaven rings the harbour bell at 7:40 in the morning.",
+   "depth_target": 0.8643,
+   "depth": 0.7877
+  },
+  {
+   "id": "F003",
+   "qid": "Q12",
+   "role": "answer",
+   "sentence": "Lady Augustin Lurhalhurst marks every parcel with the sign 'ravenpine'.",
+   "depth_target": 0.5612,
+   "depth": 0.578
+  },
+  {
+   "id": "F004",
+   "qid": "Q07",
+   "role": "answer",
+   "sentence": "The harbour master of Kesdromere signed the grain charter on the 25th of July 1925.",
+   "depth_target": 0.2603,
+   "depth": 0.2828
+  },
+  {
+   "id": "F005",
+   "qid": "Q22",
+   "role": "answer",
+   "sentence": "Sir Torben Simkesbrook unlocks the archive at four o'clock in the afternoon.",
+   "depth_target": 0.4161,
+   "depth": 0.4618
+  },
+  {
+   "id": "F006",
+   "qid": "Q22",
+   "role": "decoy",
+   "sentence": "Sir Torben Simkeswold unlocks the archive at 3:30 in the afternoon.",
+   "depth_target": 0.7661,
+   "depth": 0.8239
+  },
+  {
+   "id": "F007",
+   "qid": "Q04",
+   "role": "answer",
+   "sentence": "Mr. Delphine Wilorshurst keeps exactly 36 iron seals.",
+   "depth_target": 0.3531,
+   "depth": 0.3445
+  },
+  {
+   "id": "F008",
+   "qid": "Q04",
+   "role": "decoy",
+   "sentence": "Mr. Delphine Wilorston keeps exactly 49 iron seals.",
+   "depth_target": 0.7031,
+   "depth": 0.7123
+  },
+  {
+   "id": "F009",
+   "qid": "Q24",
+   "role": "answer",
+   "sentence": "The warden of Kethalthorpe marks every parcel with the sign 'willowdust'.",
+   "depth_target": 0.6274,
+   "depth": 0.6666
+  },
+  {
+   "id": "F010",
+   "qid": "Q24",
+   "role": "decoy",
+   "sentence": "The warden of Kethalstead marks every parcel with the sign 'nettleloom'.",
+   "depth_target": 0.2774,
+   "depth": 0.2867
+  },
+  {
+   "id": "F011",
+   "qid": "Q08",
+   "role": "answer",
+   "sentence": "Captain Lucan Calsimton signed the grain charter on April 26, 1681.",
+   "depth_target": 0.7715,
+   "depth": 0.8057
+  },
+  {
+   "id": "F012",
+   "qid": "Q08",
+   "role": "decoy",
+   "sentence": "Captain Lucan Calsimrell signed the grain charter on December 7, 1922.",
+   "depth_target": 0.4215,
+   "depth": 0.4724
+  },
+  {
+   "id": "F013",
+   "qid": "Q23",
+   "role": "latest",
+   "sentence": "From April 1936, the weekly rent of the mill at Nevisthaven is raised to 10 shillings.",
+   "depth_target": 0.1169,
+   "depth": 0.0
+  },
+  {
+   "id": "F014",
+   "qid": "Q23",
+   "role": "superseded",
+   "sentence": "From February 1898, the weekly rent of the mill at Nevisthaven is 24 shillings.",
+   "depth_target": 0.4669,
+   "depth": 0.5056
+  },
+  {
+   "id": "F015",
+   "qid": "Q01",
+   "role": "latest",
+   "sentence": "From December 1835, the ferry at Denfalmoor now leaves at 10:30 in the morning.",
+   "depth_target": 0.0695,
+   "depth": 0.076
+  },
+  {
+   "id": "F016",
+   "qid": "Q01",
+   "role": "superseded",
+   "sentence": "From October 1799, the ferry at Denfalmoor leaves at 19:00.",
+   "depth_target": 0.4195,
+   "depth": 0.4742
+  },
+  {
+   "id": "F017",
+   "qid": "Q13",
+   "role": "latest",
+   "sentence": "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718.",
+   "depth_target": 0.9679,
+   "depth": 0.9755
+  },
+  {
+   "id": "F018",
+   "qid": "Q13",
+   "role": "superseded",
+   "sentence": "Under revision 1 of the Ketyarmere schedule, the Ketyarmere lantern fair is held on September 8, 1752.",
+   "depth_target": 0.6179,
+   "depth": 0.6473
+  },
+  {
+   "id": "F019",
+   "qid": "Q15",
+   "role": "latest",
+   "sentence": "Under revision 5 of the Keszanmarsh schedule, the password to the Keszanmarsh cellar is changed to 'yarrowoak'.",
+   "depth_target": 0.8693,
+   "depth": 0.7804
+  },
+  {
+   "id": "F020",
+   "qid": "Q15",
+   "role": "superseded",
+   "sentence": "Under revision 1 of the Keszanmarsh schedule, the password to the Keszanmarsh cellar is 'lichenbloom'.",
+   "depth_target": 0.5193,
+   "depth": 0.5559
+  },
+  {
+   "id": "F021",
+   "qid": "Q10",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Wexganstead vault is Nestor Orsvelwold.",
+   "depth_target": 0.8872,
+   "depth": 0.9156
+  },
+  {
+   "id": "F022",
+   "qid": "Q10",
+   "role": "hop2",
+   "sentence": "Nestor Orsvelwold is the younger sibling of Marguerite Torelstone.",
+   "depth_target": 0.2372,
+   "depth": 0.2222
+  },
+  {
+   "id": "F023",
+   "qid": "Q10",
+   "role": "hop3",
+   "sentence": "Marguerite Torelstone keeps a parrot called Kestrelgale.",
+   "depth_target": 0.5872,
+   "depth": 0.6163
+  },
+  {
+   "id": "F024",
+   "qid": "Q09",
+   "role": "hop1",
+   "sentence": "The warden of Istrasmarsh is Idris Tavketwell.",
+   "depth_target": 0.5287,
+   "depth": 0.5534
+  },
+  {
+   "id": "F025",
+   "qid": "Q09",
+   "role": "hop2",
+   "sentence": "Idris Tavketwell was born in the town of Denkeswick.",
+   "depth_target": 0.8787,
+   "depth": 0.9114
+  },
+  {
+   "id": "F026",
+   "qid": "Q09",
+   "role": "hop3",
+   "sentence": "Denkeswick is famous for its zephyrdrift market.",
+   "depth_target": 0.2287,
+   "depth": 0.232
+  },
+  {
+   "id": "F027",
+   "qid": "Q17",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Lanwilthorpe barracks is Dr. Gideon Rovhalwell.",
+   "depth_target": 0.7543,
+   "depth": 0.7983
+  },
+  {
+   "id": "F028",
+   "qid": "Q17",
+   "role": "hop2",
+   "sentence": "Dr. Gideon Rovhalwell trained in the city of Lurwexdale.",
+   "depth_target": 0.1043,
+   "depth": 0.1168
+  },
+  {
+   "id": "F029",
+   "qid": "Q17",
+   "role": "hop3",
+   "sentence": "The city of Lurwexdale has exactly 57 clock towers.",
+   "depth_target": 0.4543,
+   "depth": 0.5075
+  },
+  {
+   "id": "F030",
+   "qid": "Q19",
+   "role": "hop1",
+   "sentence": "The best horse in the Rovhovdale stables is a bay stallion named Cinderiris.",
+   "depth_target": 0.6569,
+   "depth": 0.6904
+  },
+  {
+   "id": "F031",
+   "qid": "Q19",
+   "role": "hop2",
+   "sentence": "Cinderiris was bred by a farmer called Hester Lannevwold.",
+   "depth_target": 0.01,
+   "depth": 0.0426
+  },
+  {
+   "id": "F032",
+   "qid": "Q19",
+   "role": "hop3",
+   "sentence": "Hester Lannevwold was born on November 7, 1744.",
+   "depth_target": 0.3569,
+   "depth": 0.2913
+  },
+  {
+   "id": "F033",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A marshswift was seen over the church tower by Colonel Fenyarmont.",
+   "depth_target": 0.6802,
+   "depth": 0.7342
+  },
+  {
+   "id": "F034",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A marshswift was seen over the common by Captain Haltavworth.",
+   "depth_target": 0.9302,
+   "depth": 0.9477
+  },
+  {
+   "id": "F035",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A marshswift was seen over the turnpike by Captain Ketjorbrook.",
+   "depth_target": 0.1802,
+   "depth": 0.2063
+  },
+  {
+   "id": "F036",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A marshswift was seen over the orchard by Lord Brenfenstone.",
+   "depth_target": 0.4302,
+   "depth": 0.4603
+  },
+  {
+   "id": "F037",
+   "qid": "Q11",
+   "role": "decoy_event",
+   "sentence": "A marshlark was seen over the hayfield by Colonel Gancorwold.",
+   "depth_target": 0.4498,
+   "depth": 0.5041
+  },
+  {
+   "id": "F038",
+   "qid": "Q11",
+   "role": "decoy_event",
+   "sentence": "A marshlark was seen over the quarry by Professor Ellanhurst.",
+   "depth_target": 0.3426,
+   "depth": 0.343
+  },
+  {
+   "id": "F039",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "An ashfinch was seen over the ferry landing by Miss Gorquenridge.",
+   "depth_target": 0.7227,
+   "depth": 0.6498
+  },
+  {
+   "id": "F040",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "An ashfinch was seen over the orchard by Lady Gancalrell.",
+   "depth_target": 0.0561,
+   "depth": 0.0746
+  },
+  {
+   "id": "F041",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "An ashfinch was seen over the hayfield by Mrs. Yarwexworth.",
+   "depth_target": 0.3894,
+   "depth": 0.4175
+  },
+  {
+   "id": "F042",
+   "qid": "Q16",
+   "role": "decoy_event",
+   "sentence": "An ashtern was seen over the turnpike by Sir Tortavley.",
+   "depth_target": 0.388,
+   "depth": 0.4065
+  },
+  {
+   "id": "F043",
+   "qid": "Q16",
+   "role": "decoy_event",
+   "sentence": "An ashtern was seen over the church tower by Mr. Jorselwell.",
+   "depth_target": 0.6665,
+   "depth": 0.6993
+  },
+  {
+   "id": "F044",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A saltcrake was seen over the mill pond by Colonel Fenlanbrook.",
+   "depth_target": 0.1576,
+   "depth": 0.1871
+  },
+  {
+   "id": "F045",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A saltcrake was seen over the causeway by Captain Ketkesley.",
+   "depth_target": 0.3576,
+   "depth": 0.2813
+  },
+  {
+   "id": "F046",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A saltcrake was seen over the hayfield by Lady Rasketwick.",
+   "depth_target": 0.5576,
+   "depth": 0.5814
+  },
+  {
+   "id": "F047",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A saltcrake was seen over the weir by Miss Jorfalmont.",
+   "depth_target": 0.7576,
+   "depth": 0.7914
+  },
+  {
+   "id": "F048",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A saltcrake was seen over the church tower by Miss Gorlanstone.",
+   "depth_target": 0.9576,
+   "depth": 0.9675
+  },
+  {
+   "id": "F049",
+   "qid": "Q20",
+   "role": "decoy_event",
+   "sentence": "A saltfinch was seen over the ferry landing by Mr. Faltorridge.",
+   "depth_target": 0.5725,
+   "depth": 0.5954
+  },
+  {
+   "id": "F050",
+   "qid": "Q20",
+   "role": "decoy_event",
+   "sentence": "A saltfinch was seen over the orchard by Miss Willanridge.",
+   "depth_target": 0.747,
+   "depth": 0.6513
+  },
+  {
+   "id": "F051",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the weir by Mr. Falhovrell.",
+   "depth_target": 0.0404,
+   "depth": 0.0489
+  },
+  {
+   "id": "F052",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the mill pond by Miss Hovkeshurst.",
+   "depth_target": 0.207,
+   "depth": 0.2396
+  },
+  {
+   "id": "F053",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the orchard by Sir Zannevwell.",
+   "depth_target": 0.3737,
+   "depth": 0.2884
+  },
+  {
+   "id": "F054",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the hayfield by Lady Nollurrell.",
+   "depth_target": 0.5404,
+   "depth": 0.5729
+  },
+  {
+   "id": "F055",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the causeway by Lord Rovtorley.",
+   "depth_target": 0.707,
+   "depth": 0.7391
+  },
+  {
+   "id": "F056",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the common by Colonel Morhalhurst.",
+   "depth_target": 0.8737,
+   "depth": 0.7862
+  },
+  {
+   "id": "F057",
+   "qid": "Q06",
+   "role": "decoy_event",
+   "sentence": "A saltswift was seen over the ferry landing by Miss Yaristwell.",
+   "depth_target": 0.355,
+   "depth": 0.2898
+  },
+  {
+   "id": "F058",
+   "qid": "Q06",
+   "role": "decoy_event",
+   "sentence": "A saltswift was seen over the church tower by Miss Hovjorwell.",
+   "depth_target": 0.4577,
+   "depth": 0.5088
+  },
+  {
+   "id": "F059",
+   "qid": "Q18",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Mirhovdale Hall.",
+   "depth_target": 0.9846,
+   "depth": 0.9782
+  },
+  {
+   "id": "F060",
+   "qid": "Q21",
+   "role": "decoy",
+   "sentence": "Lady Josiah Mirbrawell paid 219 guineas for the grey mare.",
+   "depth_target": 0.8401,
+   "depth": 0.779
+  },
+  {
+   "id": "F061",
+   "qid": "Q14",
+   "role": "decoy",
+   "sentence": "The chief engineer of Mirkesmarsh keeps a ledger in the east tower.",
+   "depth_target": 0.5852,
+   "depth": 0.6147
+  },
+  {
+   "id": "F062",
+   "qid": "Q03",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Vordromarsh is said to be very old.",
+   "depth_target": 0.2378,
+   "depth": 0.1886
+  }
+ ],
+ "stats": {
+  "words": 5936,
+  "chars": 41628,
+  "est_tokens_chars_div_4": 10407,
+  "evidence_removed_words": 5260,
+  "fact_words": 676,
+  "fact_depth_histogram": [
+   5,
+   3,
+   10,
+   2,
+   6,
+   10,
+   8,
+   9,
+   2,
+   7
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

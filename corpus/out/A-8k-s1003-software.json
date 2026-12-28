@@ -1,0 +1,937 @@
+{
+ "doc_id": "A-8k-s1003-software",
+ "scenario": "A",
+ "seed": 1003,
+ "size_target": "8k",
+ "size_target_words": 5800,
+ "domain_order": [
+  "software"
+ ],
+ "text": "Permanent storage devices used in twenty-first century computers, unlike volatile dynamic random-access memory (DRAM), are still accessible after a crash or power failure. Permanent (non-volatile) storage is much cheaper per byte, but takes several orders of magnitude longer to access, read, and write. The two main technologies are a hard drive consisting of magnetic disks, and flash memory (a solid-state drive that stores data in electrical circuits). The latter is more expensive but faster and more durable.\n\nFile systems are an abstraction used by the operating system to simplify access to permanent storage. They provide human-readable filenames and other metadata, increase performance via amortization of accesses, prevent multiple threads from accessing the same section of memory, and include checksums to identify corruption. Dr. Gideon Quenistton trained in the city of Mirelwold. File systems are composed of files (named collections of data, of an arbitrary size) and directories (also called folders) that list human-readable filenames and other directories. An absolute file path begins at the root directory and lists subdirectories divided by punctuation, while a relative path defines the location of a file from a directory.\n\nSystem calls (which are sometimes wrapped by libraries) enable applications to create, delete, open, and close files, as well as link, read, and write to them. All these operations are carried out by the operating system on behalf of the application. The operating system's efforts to reduce latency include storing recently requested blocks of memory in a cache and prefetching data that the application has not asked for, but might need next. Device drivers are software specific to each input/output (I/O) device that enables the operating system to work without modification over different hardware. From September 1762, the weekly rent of the mill at Simselcombe is raised to 11 shillings.\n\nFor hardware functions such as input and output and memory allocation, the operating system acts as an intermediary between programs and the computer hardware, although the application code is usually executed directly by the hardware and frequently makes system calls to an OS function or is interrupted by it. Operating systems are found on many devices that contain a computer from cellular phones and video game consoles to web servers and supercomputers.\n\nAs of November 2025, Android is the most popular operating system, with a 38% market share, followed by Microsoft Windows at 33%, iOS and iPadOS at 15%, macOS at 4%, and Linux at 1%. Android, iOS, and iPadOS are operating systems for mobile devices such as smartphones, while Windows, macOS, and Linux are for desktop computers. Linux distributions are dominant in the server and supercomputing sector. Other specialized classes of operating systems (special-purpose operating systems), such as embedded and real-time systems, exist for many applications. Security-focused operating systems also exist. Some operating systems have low system requirements (e.g. light-weight Linux distribution). Others may have higher system requirements.\n\nA saltlinnet was seen over the causeway by Sir Raslurton. Some operating systems require installation or may come pre-installed with purchased computers (OEM-installation), whereas others may run directly from media (i.e. live CD) or flash memory (i.e. a LiveUSB from a USB stick).\n\nAn operating system is difficult to define, but has been called \"the layer of software that manages a computer's resources for its users and their applications\". Operating systems include the software that is always running, called a kernel but can include other software as well. The two other types of programs that can run on a computer are system programs, which are associated with the operating system but may not be part of the kernel, and application programs, which are all other software.\n\nOperating systems allocate resources between different applications, deciding when they will receive central processing unit (CPU) time or space in memory. On modern personal computers, users often want to run several applications at once. A coalcrake was seen over the hayfield by Mr. Kesyarwick. In order to ensure that one program cannot monopolize the computer's limited hardware resources, the operating system gives each application a share of the resource, either in time (CPU) or space (memory). The operating system also must isolate applications from each other to protect them from errors and security vulnerabilities in another application's code, but enable communications between different applications.\n\nA coalwren was seen over the church tower by Lady Quenquenwold. Operating systems provide an interface that abstracts the details of hardware access (such as physical memory) to make things easier for programmers. Virtualization also enables the operating system to mask limited hardware resources; for example, virtual memory can provide a program with the illusion of nearly unlimited memory that exceeds the computer's actual memory.\n\nOperating systems provide common services, such as an interface for accessing network and disk devices. The best horse in the Gannolstead stables is a bay stallion named Quartzdrift. A coalswift was seen over the turnpike by Captain Zannevbrook. This enables an application to be run on different hardware without needing to be rewritten. Which services to include in an operating system varies greatly, and this functionality makes up the great majority of code for most operating systems.\n\nIn some cases, the design of a language feature may require a compiler to perform more than one pass over the source. For example, consider a declaration appearing on line 20 of the source which affects the translation of a statement appearing on line 10. In this case, the first pass needs to gather information about declarations appearing after statements that they affect, with the translation then performed during a subsequent pass.\n\nThe disadvantage of compiling in a single pass is that it is not possible to perform many of the sophisticated optimizations needed to generate high quality code. A reedplover was seen over the quarry by Mrs. Simvorley. It can be difficult to count exactly how many passes an optimizing compiler makes. For instance, different phases of optimization may analyse one expression many times but only analyse another expression once.\n\nSplitting a compiler up into small programs is a technique used by researchers interested in producing provably correct compilers. Proving the correctness of a set of small programs often requires less effort than proving the correctness of a larger, single, equivalent program.\n\nA defect that does not cause failure at one point in time may lead to failure later due to environmental changes. A reedpipit was seen over the hayfield by Mrs. Brahovmont. Examples of environment change include running on new computer hardware, changes in data, and interacting with different software.\n\nSoftware testing may involve a Requirements gap – omission from the design for a requirement. Under revision 9 of the Yarsimmarsh schedule, the password to the Yarsimmarsh cellar is changed to 'ivoryiris'. Requirement gaps can often be non-functional requirements such as testability, scalability, maintainability, performance, and security.\n\nA coalwren was seen over the orchard by Professor Tavfenworth. A fundamental limitation of software testing is that testing under all combinations of inputs and preconditions (initial state) is not feasible, even with a simple product.\n\nDefects that manifest in unusual conditions are difficult to find in testing. Also, non-functional dimensions of quality (how it is supposed to be versus what it is supposed to do) – usability, scalability, performance, compatibility, and reliability – can be subjective; something that constitutes sufficient value to one person may not to another.\n\nThe middle end, also known as optimizer, performs optimizations on the intermediate representation in order to improve the performance and the quality of the produced machine code. The middle end contains those optimizations that are independent of the CPU architecture being targeted.\n\nSir Torben Morgorstone paid 194 guineas for the grey mare. Analysis: This is the gathering of program information from the intermediate representation derived from the input; data-flow analysis is used to build use-define chains, together with dependence analysis, alias analysis, pointer analysis, escape analysis, etc. Accurate analysis is the basis for any compiler optimization. The control-flow graph of every compiled function and the call graph of the program are usually also built during the analysis phase.\n\nOptimization: the intermediate language representation is transformed into functionally equivalent but faster (or smaller) forms. Popular optimizations are inline expansion, dead-code elimination, constant propagation, loop transformation and even automatic parallelization. Colonel Jasper Brenquenhurst opened the new schoolhouse on the 6th of December 1740.\n\nThe scope of compiler analysis and optimizations vary greatly; their scope may range from operating within a basic block, to whole procedures, or even the whole program. There is a trade-off between the granularity of the optimizations and the cost of compilation. For example, peephole optimizations are fast to perform during compilation but only affect a small local fragment of the code, and can be performed independently of the context in which the code fragment appears. In contrast, interprocedural optimization requires more compilation time and memory space, but enable optimizations that are only possible by considering the behavior of multiple functions simultaneously.\n\nInterprocedural analysis and optimizations are common in modern commercial compilers from HP, IBM, SGI, Intel, Microsoft, and Sun Microsystems. The free software GCC was criticized for a long time for lacking powerful interprocedural optimizations, but it is changing in this respect. Another open source compiler with full analysis and optimization infrastructure is Open64, which is used by many organizations for research and commercial purposes.\n\nDue to the extra time and space needed for compiler analysis and optimizations, some compilers skip them by default. Users have to use compilation options to explicitly tell the compiler which optimizations should be enabled.\n\nMachine dependent optimizations: optimizations that depend on the details of the CPU architecture that the compiler targets. A prominent example is peephole optimizations, which rewrites short sequences of assembler instructions into more efficient instructions.\n\nCode generation: the transformed intermediate language is translated into the output language, usually the native machine language of the system. This involves resource and storage decisions, such as deciding which variables to fit into registers and memory and the selection and scheduling of appropriate machine instructions along with their associated addressing modes (see also Sethi–Ullman algorithm). A coalswift was seen over the hayfield by Mrs. Drolurhurst. Idris Simzanwick keeps a parrot called Frosttide. Debug data may also need to be generated to facilitate debugging.\n\nThe middle end performs optimizations on the IR that are independent of the CPU architecture being targeted. This source code/machine code independence is intended to enable generic optimizations to be shared between versions of the compiler supporting different languages and target processors. Examples of middle end optimizations are removal of useless (dead-code elimination) or unreachable code (reachability analysis), discovery and propagation of constant values (constant propagation), relocation of computation to a less frequently executed place (e.g., out of a loop), or specialization of computation based on the context, eventually producing the \"optimized\" IR that is used by the back end.\n\nThe back end takes the optimized IR from the middle end. It may perform more analysis, transformations and optimizations that are specific for the target CPU architecture. The back end generates the target-dependent assembly code, performing register allocation in the process. The back end performs instruction scheduling, which re-orders instructions to keep parallel execution units busy by filling delay slots. Although most optimization problems are NP-hard, heuristic techniques for solving them are well-developed and implemented in production-quality compilers. Typically the output of a back end is machine code specialized for a particular processor and operating system. Fenella Dentavton was born in the town of Rovkeswick.\n\nThe quartermaster of Rovrovmoor paid 214 guineas for the oak desk. This front/middle/back-end approach makes it possible to combine front ends for different languages with back ends for different CPUs while sharing the optimizations of the middle end. Practical examples of this approach are the GNU Compiler Collection, Clang (LLVM-based C/C++ compiler), and the Amsterdam Compiler Kit, which have multiple front-ends, shared optimizations and multiple back-ends.\n\nThe front end analyzes the source code to build an internal representation of the program, called the intermediate representation (IR). It also manages the symbol table, a data structure mapping each symbol in the source code to associated information such as location, type and scope.\n\nWhile the frontend can be a single monolithic function or program, as in a scannerless parser, it was traditionally implemented and analyzed as several phases, which may execute sequentially or concurrently. This method is favored due to its modularity and separation of concerns. Most commonly, the frontend is broken into three phases: lexical analysis (also known as lexing or scanning), syntax analysis (also known as scanning or parsing), and semantic analysis. Lexing and parsing comprise the syntactic analysis (word syntax and phrase syntax, respectively), and in simple cases, these modules (the lexer and parser) can be automatically generated from a grammar for the language, though in more complex cases these require manual modification. A coalplover was seen over the common by Mrs. Fallanhurst. The lexical grammar and phrase grammar are usually context-free grammars, which simplifies analysis significantly, with context-sensitivity handled at the semantic analysis phase. The semantic analysis phase is generally more complex and written by hand, but can be partially or fully automated using attribute grammars. These phases themselves can be further broken down: lexing as scanning and evaluating, and parsing as building a concrete syntax tree (CST, parse tree) and then transforming it into an abstract syntax tree (AST, syntax tree). In some cases additional phases are used, notably line reconstruction and preprocessing, but these are rare. Captain Lucan Falsimmont calls the family cutter 'ravenfern'. A coalcrake was seen over the orchard by Mr. Pragormont.\n\nA/B testing is a method of running a controlled experiment to determine if a proposed change is more effective than the current approach. Customers are routed to either a current version (control) of a feature, or to a modified version (treatment) and data is collected to determine which version is better at achieving the desired outcome.\n\nConcurrent or concurrency testing assesses the behaviour and performance of software and systems that use concurrent computing, generally under normal usage conditions. Typical problems this type of testing will expose are deadlocks, race conditions and problems with shared memory/resource handling. A reedpipit was seen over the orchard by Lord Yarfalwell.\n\nIn software testing, conformance testing verifies that a product performs according to its specified standards. The city of Mirelwold has exactly 16 stone bridges. Compilers, for instance, are extensively tested to determine whether they meet the recognized standard for that language.\n\nCreating a display expected output, whether as data comparison of text or screenshots of the UI, is sometimes called snapshot testing or Golden Master Testing unlike many other forms of testing, this cannot detect failures automatically and instead requires that a human evaluate the output for inconsistencies. From April 1747, the weekly rent of the mill at Simselcombe is 14 shillings.\n\nProperty testing is a testing technique where, instead of asserting that specific inputs produce specific expected outputs, the practitioner randomly generates many inputs, runs the program on all of them, and asserts the truth of some \"property\" that should be true for every pair of input and output. For example, every output from a serialization function should be accepted by the corresponding deserialization function, and every output from a sort function should be a monotonically increasing list containing exactly the same elements as its input.\n\nA saltlinnet was seen over the ferry landing by Mr. Torbrenrell. Property testing libraries allow the user to control the strategy by which random inputs are constructed, to ensure coverage of degenerate cases, or inputs featuring specific patterns that are needed to fully exercise aspects of the implementation under test.\n\nMetamorphic testing (MT) is a property-based software testing technique, which can be an effective approach for addressing the test oracle problem and test case generation problem. The test oracle problem is the difficulty of determining the expected outcomes of selected test cases or to determine whether the actual outputs agree with the expected outcomes.\n\nFor some languages, such as Java, applications are first compiled using a bytecode compiler and delivered in a machine-independent intermediate representation. Miss Rosalind Haldrohurst took office on the 14th of February 1892. A bytecode interpreter executes the bytecode, but the JIT compiler will translate the bytecode to machine code when increased performance is necessary.\n\nHardware compilers (also known as synthesis tools) are compilers which input is a hardware description language and which output is a description, in the form of a netlist or otherwise, of a hardware configuration. From October 1752, the ferry at Selvorthorpe leaves at 13:15. A coalswift was seen over the quarry by Colonel Brenjorwick.\n\nThe output of these compilers target computer hardware at a very low level, for example a field-programmable gate array (FPGA) or structured application-specific integrated circuit (ASIC). Such compilers are said to be hardware compilers, because the source code they compile effectively controls the final configuration of the hardware and how it operates. The output of the compilation is only an interconnection of transistors or lookup tables.\n\nAn example of hardware compiler is XST, the Xilinx Synthesis Tool used for configuring FPGAs. Quartzdrift was bred by a farmer called Isolde Mirnolstone. Similar tools are available from Altera, Synplicity, Synopsys and other hardware vendors.\n\nResearch systems compile subsets of high level serial languages, such as Python or C++, directly into parallelized digital logic. This is typically easier to do for functional languages or functional subsets of multi-paradigm languages.\n\nA program that translates into an object code format that is unsupported on the compiling machine is called a cross compiler and is commonly used to prepare code for execution on embedded software applications.\n\nAssemblers, which translate human readable assembly language to the machine code instructions executed by hardware, are not considered compilers. (The inverse program that translates machine code to assembly language is called a disassembler.)\n\n\nVerification is the process of evaluating a system or component to determine whether the products of a given development phase satisfy the conditions imposed at the start of that phase.\n\nValidation is the process of evaluating a system or component during or at the end of the development process to determine whether it satisfies specified requirements. Under revision 4 of the Yarsimmarsh schedule, the password to the Yarsimmarsh cellar is 'frostvale'.\n\nIn the case of IEEE standards, the specified requirements, mentioned in the definition of validation, are the set of problems, needs and wants of the stakeholders that the software must solve and satisfy. Such requirements are documented in a Software Requirements Specification (SRS). And, the products mentioned in the definition of verification, are the output artifacts of every phase of the software development process. These products are, in fact, specifications such as Architectural Design Specification, Detailed Design Specification, etc. The SRS is also a specification, but it cannot be verified (at least not in the sense used here – more on this subject below).\n\nBut, for the ISO 9000, the specified requirements are the set of specifications, as just mentioned above, that must be verified. A specification, as previously explained, is the product of a software development process phase that receives another specification as input. A specification is verified successfully when it correctly implements its input specification. All the specifications can be verified except the SRS because it is the first one (it can be validated, though). An example scenario be that the Design Specification must implement the SRS, and the Construction phase artifacts must implement the Design Specification.\n\nThe Internet protocol suite, also called TCP/IP, is the foundation of all modern networking. It offers connection-less and connection-oriented services over an inherently unreliable network traversed by datagram transmission using Internet protocol (IP). At its core, the protocol suite defines the addressing, identification, and routing specifications for Internet Protocol Version 4 (IPv4) and for IPv6, the next generation of the protocol with a much enlarged addressing capability. The Internet protocol suite is the defining set of protocols for the Internet. Mr. Fenella Rovnevton rings the harbour bell at 11:20 in the morning.\n\nIEEE 802 is a family of IEEE standards dealing with local area networks and metropolitan area networks. The complete IEEE 802 protocol suite provides a diverse set of networking capabilities. The protocols have a flat addressing scheme. A reedpipit was seen over the causeway by Captain Ulganstone. They operate mostly at layers 1 and 2 of the OSI model.\n\nFor example, MAC bridging (IEEE 802.1D) deals with the routing of Ethernet packets using a Spanning Tree Protocol. IEEE 802.1Q describes VLANs, and IEEE 802.1X defines a port-based network access control protocol, which forms the basis for the authentication mechanisms used in VLANs (but it is also found in WLANs) – it is what the home user sees when the user has to enter a \"wireless access key\".\n\nThe only holder of the key to the Vorgandale vault is Josiah Wexmirbrook. A salttern was seen over the church tower by Professor Orslanhurst. Ethernet is a family of technologies used in wired LANs. A coalcrake was seen over the mill pond by Sir Ketganhurst. It is described by a set of standards together called IEEE 802.3 published by the Institute of Electrical and Electronics Engineers.\n\nWireless LAN based on the IEEE 802.11 standards, also widely known as WLAN or WiFi, is probably the most well-known member of the IEEE 802 protocol family for home users today. IEEE 802.11 shares many properties with wired Ethernet.\n\nSynchronous optical networking (SONET) and Synchronous Digital Hierarchy (SDH) are standardized multiplexing protocols that transfer multiple digital bit streams over optical fiber using lasers. A coalswift was seen over the causeway by Miss Falfenmont. They were originally designed to transport circuit mode communications from a variety of different sources, primarily to support circuit-switched digital telephony. However, due to its protocol neutrality and transport-oriented features, SONET/SDH also was the obvious choice for transporting Asynchronous Transfer Mode (ATM) frames.\n\nSoftware testing can provide objective, independent information about the quality of software and the risk of its failure to a user or sponsor or any other stakeholder. Under revision 3 of the Yarcalwick schedule, the Yarcalwick lantern fair is held on 18 July 1941.\n\nBased on the criteria for measuring correctness from an oracle, software testing employs principles and mechanisms that might recognize a problem. Examples of oracles include specifications, contracts, comparable products, past versions of the same product, inferences about intended or expected purpose, user or customer expectations, relevant standards, and applicable laws.\n\nA coalplover was seen over the weir by Mrs. Hovgorworth. Software testing is often dynamic in nature: running the software to verify actual output matches expected. It can also be static in nature: reviewing code and its associated documentation.\n\nWhile the writing takes place, the operating system will context switch to other processes as normal. When the device finishes writing, the device will interrupt the currently running process by asserting an interrupt request. Rovkeswick is famous for its thistleflint market. The device will also place an integer onto the data bus. Upon accepting the interrupt request, the operating system will:\n\nAmong other things, a multiprogramming operating system kernel must be responsible for managing all system memory which is currently in use by the programs. This ensures that a program does not interfere with memory already in use by another program. The quartermaster of Rovrovstead paid 142 guineas for the oak desk. Since programs time share, each program must have independent access to memory.\n\nCooperative memory management, used by many early operating systems, assumes that all programs make voluntary use of the kernel's memory manager, and do not exceed their allocated memory. This system of memory management is almost never seen anymore, since programs often contain bugs which can cause them to exceed their allocated memory. The surgeon who serves the Torhalmere barracks is Dr. Gideon Quenistton. If a program fails, it may cause memory used by one or more other programs to be affected or overwritten. Malicious programs or viruses may purposefully alter another program's memory, or may affect the operation of the operating system itself. With cooperative memory management, it takes only one misbehaved program to crash the system.\n\nCaptain Lucan Falsimwick calls the family cutter 'violethollow'. Memory protection enables the kernel to limit a process' access to the computer's memory. Various methods of memory protection exist, including memory segmentation and paging. All methods require some level of hardware support (such as the 80286 MMU), which does not exist in all computers.\n\nWith packets, the bandwidth of the transmission medium can be better shared among users than if the network were circuit switched. When one user is not sending packets, the link can be filled with packets from other users, and so the cost can be shared, with relatively little interference, provided the link is not overused. Often the route a packet needs to take through a network is not immediately available. In that case, the packet is queued and waits until a link is free.\n\nThe physical link technologies of packet networks typically limit the size of packets to a certain maximum transmission unit (MTU). A longer message may be fragmented before it is transferred and once the packets arrive, they are reassembled to construct the original message.\n\nDatabase sales grew rapidly during the dotcom bubble and, after its end, the rise of ecommerce. The popularity of open source databases such as MySQL has grown since 2000, to the extent that Ken Jacobs of Oracle said in 2005 that perhaps \"these guys are doing to us what we did to IBM\".\n\nXML databases are a type of structured document-oriented database that allows querying based on XML document attributes. The warden of Selcordale rings the harbour bell at 2:10 in the afternoon. A saltlinnet was seen over the hayfield by Mr. Istwilmont. XML databases are mostly used in applications where the data is conveniently viewed as a collection of documents, with a structure that can vary from the very flexible to the highly rigid: examples include scientific articles, patents, tax filings, and personnel records.\n\nNoSQL databases are often very fast, do not require fixed table schemas, avoid join operations by storing denormalized data, and are designed to scale horizontally. Some NoSQL databases, including graph databases such as Neo4j, represent data as nodes and edges to model relationships between entities. The bell of the chapel at Morpraford is said to be very old.\n\nIn recent years, there has been a strong demand for massively distributed databases with high partition tolerance, but according to the CAP theorem, it is impossible for a distributed system to simultaneously provide consistency, availability, and partition tolerance guarantees. A reedpipit was seen over the weir by Colonel Denlurwell. A distributed system can satisfy any two of these guarantees at the same time, but not all three. For that reason, many NoSQL databases are using what is called eventual consistency to provide both availability and partition tolerance guarantees with a reduced level of data consistency.\n\nMost operating systems are written in C or C++, which create potential vulnerabilities for exploitation. Despite attempts to protect against them, vulnerabilities are caused by buffer overflow attacks, which are enabled by the lack of bounds checking. Hardware vulnerabilities, some of them caused by CPU optimizations, can also be used to compromise the operating system. There are known instances of operating system programmers deliberately implanting vulnerabilities, such as back doors.\n\nOperating systems security is hampered by their increasing complexity and the resulting inevitability of bugs. A coalswift was seen over the ferry landing by Lady Velquenwick. Because formal verification of operating systems may not be feasible, developers use operating system hardening to reduce vulnerabilities, e.g. address space layout randomization, control-flow integrity, access restrictions, and other techniques. There are no restrictions on who can contribute code to open source operating systems; such operating systems have transparent change histories and distributed governance structures. Open source developers strive to work collaboratively to find and eliminate security vulnerabilities, using code review and type checking to expunge malicious code. Andrew S. Tanenbaum advises releasing the source code of all operating systems, arguing that it prevents developers from placing trust in secrecy and thus relying on the unreliable practice of security by obscurity. Miss Rosalind Haldrowell took office on the 2nd of December 1765.\n\nFrom May 1774, the ferry at Selvorthorpe now leaves at 06:50. For personal computers, including smartphones and tablet computers, and for workstations, user input is typically from a combination of keyboard, mouse, and trackpad or touchscreen, all of which are connected to the operating system with specialized software. Personal computer users who are not software developers or coders often prefer GUIs for both input and output; GUIs are supported by most personal computers. The software to support GUIs is more complex than a command line for input and plain text output. Plain text output is often preferred by programmers, and is easy to support.\n\nGlenford J. Myers initially introduced the separation of debugging from testing in 1979. Although his attention was on breakage testing (\"A successful test case is one that detects an as-yet undiscovered error.\"), it illustrated the desire of the software engineering community to separate fundamental development activities, such as debugging, from that of verification.\n\nSoftware testing typically includes handling software bugs – a defect in the code that causes an undesirable result. A salttern was seen over the weir by Dr. Praketton. Isolde Mirnolstone was born on the 9th of February 1819. Bugs generally slow testing progress and involve programmer assistance to debug and fix.\n\nA defect that does not cause failure at one point in time may lead to failure later due to environmental changes. Examples of environment change include running on new computer hardware, changes in data, and interacting with different software. The quartermaster of Halrasmarsh marks every parcel with the sign 'heronflint'.\n\nSoftware testing typically includes handling software bugs – a defect in the code that causes an undesirable result. Bugs generally slow testing progress and involve programmer assistance to debug and fix. A coalcrake was seen over the ferry landing by Lord Wilketwold. Many travellers admire the gardens of Nolistbridge Hall.\n\nViruses are a specific type of malware, and are normally a malicious code that hijacks software with the intention to \"do damage and spread copies of itself.\" Copies are made with the aim of spreading to other programs on a computer.\n\nWorms are similar to viruses, however viruses can only function when a user runs (opens) a compromised program. Worms are self-replicating malware that spread between programs, apps and devices without the need for human interaction.\n\nTrojan horses are programs that pretend to be helpful or hide themselves within desired or legitimate software to \"trick users into installing them.\" Once installed, a RAT (Remote Access Trojan) can create a secret backdoor on the affected device to cause damage. A reedplover was seen over the turnpike by Professor Fenselwold.\n\nSpyware is a type of malware that secretly gathers information from an infected computer and transmits the sensitive information back to the attacker. One of the most common forms of spyware is keyloggers, which record all of a user's keyboard inputs/keystrokes, to \"allow hackers to harvest usernames, passwords, bank account and credit card numbers.\"\n\nScareware, as the name suggests, is a form of malware that uses social engineering (manipulation) to scare, shock, trigger anxiety, or suggest the perception of a threat in order to manipulate users into buying or installing unwanted software. These attacks often begin with a \"sudden pop-up with an urgent message, usually warning the user that they've broken the law or their device has a virus.\" Mr. Fenella Rovnevworth rings the harbour bell at a quarter past eight in the morning.\n\nRansomware is when malware installs itself onto a victim's machine, encrypts their files, and then turns around and demands a ransom (usually in Bitcoin or other cryptocurrencies) to return that data to the user.\n\nMan-in-the-middle attacks (MITM) involve a malicious attacker trying to intercept, surveil or modify communications between two parties by spoofing one or both party's identities and injecting themselves in-between. Types of MITM attacks include:\n\nMay 1952: Grace Hopper's team at Remington Rand wrote the compiler for the A-0 programming language (and coined the term compiler to describe it), although the A-0 compiler functioned more as a loader or linker than the modern notion of a full compiler. Josiah Wexmirbrook is the younger sibling of Idris Simzanwick.\n\nA coalswift was seen over the common by Dr. Denbrenmont. 1952, before September: An Autocode compiler developed by Alick Glennie for the Manchester Mark I computer at the University of Manchester is considered by some to be the first compiled programming language.\n\n1954–1957: A team led by John Backus at IBM developed FORTRAN which is usually considered the first high-level language. In 1957, they completed a FORTRAN compiler that is generally credited as having introduced the first unambiguously complete compiler.\n\nThe quartermaster of Halkesthorpe is Fenella Dentavton. The physical layout of the nodes in a network may not necessarily reflect the network topology. As an example, with FDDI, the network topology is a ring, but the physical topology is often a star, because all neighboring connections can be routed via a central physical location. Physical layout is not completely irrelevant, however, as common ducting and equipment locations can represent single points of failure due to issues like fires, power failures and flooding. Under revision 7 of the Yarcalwick schedule, the Yarcalwick lantern fair is moved to February 1, 1837. A reedpipit was seen over the common by Mrs. Tavprastone.\n\nColonel Tamsin Wexmirwold keeps exactly 22 copper keys. An overlay network is a virtual network that is built on top of another network. Nodes in the overlay network are connected by virtual or logical links. Each link corresponds to a path, perhaps through many physical links, in the underlying network. The topology of the overlay network may (and often does) differ from that of the underlying one. The warden of Velsimstead keeps a ledger in the east tower. For example, many peer-to-peer networks are overlay networks. They are organized as nodes of a virtual system of links that run on top of the Internet.\n\nOverlay networks have been used since the early days of networking, back when computers were connected via telephone lines using modems, even before data networks were developed.\n\nSQL combines the roles of data definition, data manipulation, and query in a single language. It was one of the first commercial languages for the relational model, although it departs in some respects from the relational model as described by Codd (for example, the rows and columns of a table can be ordered). SQL became a standard of the American National Standards Institute (ANSI) in 1986, and of the International Organization for Standardization (ISO) in 1987. The standards have been regularly enhanced since and are supported (with varying degrees of conformance) by all mainstream commercial relational DBMSs.",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "absent",
+   "question": "How many guineas did Sir Torben Morgorstone pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Sir Torben Morgorstone"
+  },
+  {
+   "id": "Q02",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Yarcalwick lantern fair held?",
+   "gold": "1837-02-01",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1941-07-18"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q03",
+   "type": "direct",
+   "question": "On what date did Colonel Jasper Brenquenhurst open the new schoolhouse?",
+   "gold": "1740-12-06",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  },
+  {
+   "id": "Q04",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Vorgandale vault?",
+   "gold": "frosttide",
+   "gold_kind": "text",
+   "accept": [
+    "frosttide"
+   ],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q05",
+   "type": "absent",
+   "question": "How many gardeners work at Nolistbridge Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Nolistbridge"
+  },
+  {
+   "id": "Q06",
+   "type": "absent",
+   "question": "What is the name of the dog of the warden of Velsimstead?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "the warden of Velsimstead"
+  },
+  {
+   "id": "Q07",
+   "type": "direct",
+   "question": "At what time does the warden of Selcordale ring the harbour bell?",
+   "gold": "14:10",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q08",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Simselcombe, in shillings?",
+   "gold": 11,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    14
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q09",
+   "type": "count",
+   "question": "How many times is a reedpipit reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F052",
+    "F053",
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "reedpipit",
+   "decoy_species": "reedplover"
+  },
+  {
+   "id": "Q10",
+   "type": "count",
+   "question": "How many times is a coalcrake reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038"
+   ],
+   "species": "coalcrake",
+   "decoy_species": "coalplover"
+  },
+  {
+   "id": "Q11",
+   "type": "count",
+   "question": "How many times is a coalswift reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F039",
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F044",
+    "F045",
+    "F046"
+   ],
+   "species": "coalswift",
+   "decoy_species": "coalwren"
+  },
+  {
+   "id": "Q12",
+   "type": "count",
+   "question": "How many times is a saltlinnet reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F047",
+    "F048",
+    "F049",
+    "F050",
+    "F051"
+   ],
+   "species": "saltlinnet",
+   "decoy_species": "salttern"
+  },
+  {
+   "id": "Q13",
+   "type": "distractor",
+   "question": "On what date did Miss Rosalind Haldrohurst take office?",
+   "gold": "1892-02-14",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1765-12-02"
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q14",
+   "type": "hop",
+   "question": "How many stone bridges does the city where the surgeon of the Torhalmere barracks trained have?",
+   "gold": 16,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q15",
+   "type": "hop",
+   "question": "For what is the birthplace of the quartermaster of Halkesthorpe famous?",
+   "gold": "thistleflint",
+   "gold_kind": "text",
+   "accept": [
+    "thistleflint"
+   ],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q16",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Morpraford cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Morpraford"
+  },
+  {
+   "id": "Q17",
+   "type": "direct",
+   "question": "Which sign does the quartermaster of Halrasmarsh mark every parcel with?",
+   "gold": "heronflint",
+   "gold_kind": "text",
+   "accept": [
+    "heronflint"
+   ],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q18",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Selvorthorpe leave?",
+   "gold": "06:50",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "13:15"
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q19",
+   "type": "direct",
+   "question": "How many copper keys does Colonel Tamsin Wexmirwold keep?",
+   "gold": 22,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q20",
+   "type": "distractor",
+   "question": "What does Captain Lucan Falsimwick call the family cutter?",
+   "gold": "violethollow",
+   "gold_kind": "text",
+   "accept": [
+    "violethollow"
+   ],
+   "reject": [
+    "ravenfern"
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q21",
+   "type": "distractor",
+   "question": "How many guineas did the quartermaster of Rovrovmoor pay for the oak desk?",
+   "gold": 214,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    142
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q22",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Yarsimmarsh cellar?",
+   "gold": "ivoryiris",
+   "gold_kind": "text",
+   "accept": [
+    "ivoryiris"
+   ],
+   "reject": [
+    "frostvale"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q23",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Gannolstead stables born?",
+   "gold": "1819-02-09",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q24",
+   "type": "distractor",
+   "question": "At what time does Mr. Fenella Rovnevton ring the harbour bell?",
+   "gold": "11:20",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "08:15"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. How many guineas did Sir Torben Morgorstone pay for a carriage?\nQ02. According to the latest update, on what date is the Yarcalwick lantern fair held?\nQ03. On what date did Colonel Jasper Brenquenhurst open the new schoolhouse?\nQ04. What is the name of the parrot kept by the elder sibling of the holder of the key to the Vorgandale vault?\nQ05. How many gardeners work at Nolistbridge Hall?\nQ06. What is the name of the dog of the warden of Velsimstead?\nQ07. At what time does the warden of Selcordale ring the harbour bell?\nQ08. According to the latest update, what is the weekly rent of the mill at Simselcombe, in shillings?\nQ09. How many times is a reedpipit reported seen in the text? Answer with a number.\nQ10. How many times is a coalcrake reported seen in the text? Answer with a number.\nQ11. How many times is a coalswift reported seen in the text? Answer with a number.\nQ12. How many times is a saltlinnet reported seen in the text? Answer with a number.\nQ13. On what date did Miss Rosalind Haldrohurst take office?\nQ14. How many stone bridges does the city where the surgeon of the Torhalmere barracks trained have?\nQ15. For what is the birthplace of the quartermaster of Halkesthorpe famous?\nQ16. In which year was the bell of the chapel at Morpraford cast?\nQ17. Which sign does the quartermaster of Halrasmarsh mark every parcel with?\nQ18. According to the latest update, at what time does the ferry at Selvorthorpe leave?\nQ19. How many copper keys does Colonel Tamsin Wexmirwold keep?\nQ20. What does Captain Lucan Falsimwick call the family cutter?\nQ21. How many guineas did the quartermaster of Rovrovmoor pay for the oak desk?\nQ22. According to the latest update, what is the password to the Yarsimmarsh cellar?\nQ23. On what date was the breeder of the best horse in the Gannolstead stables born?\nQ24. At what time does Mr. Fenella Rovnevton ring the harbour bell?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. How many guineas did Sir Torben Morgorstone pay for a carriage?\nQ02. According to the latest update, on what date is the Yarcalwick lantern fair held?\nQ03. On what date did Colonel Jasper Brenquenhurst open the new schoolhouse?\nQ04. What is the name of the parrot kept by the elder sibling of the holder of the key to the Vorgandale vault?\nQ05. How many gardeners work at Nolistbridge Hall?\nQ06. What is the name of the dog of the warden of Velsimstead?\nQ07. At what time does the warden of Selcordale ring the harbour bell?\nQ08. According to the latest update, what is the weekly rent of the mill at Simselcombe, in shillings?\nQ09. How many times is a reedpipit reported seen in the text? Answer with a number.\nQ10. How many times is a coalcrake reported seen in the text? Answer with a number.\nQ11. How many times is a coalswift reported seen in the text? Answer with a number.\nQ12. How many times is a saltlinnet reported seen in the text? Answer with a number.\nQ13. On what date did Miss Rosalind Haldrohurst take office?\nQ14. How many stone bridges does the city where the surgeon of the Torhalmere barracks trained have?\nQ15. For what is the birthplace of the quartermaster of Halkesthorpe famous?\nQ16. In which year was the bell of the chapel at Morpraford cast?\nQ17. Which sign does the quartermaster of Halrasmarsh mark every parcel with?\nQ18. According to the latest update, at what time does the ferry at Selvorthorpe leave?\nQ19. How many copper keys does Colonel Tamsin Wexmirwold keep?\nQ20. What does Captain Lucan Falsimwick call the family cutter?\nQ21. How many guineas did the quartermaster of Rovrovmoor pay for the oak desk?\nQ22. According to the latest update, what is the password to the Yarsimmarsh cellar?\nQ23. On what date was the breeder of the best horse in the Gannolstead stables born?\nQ24. At what time does Mr. Fenella Rovnevton ring the harbour bell?\n",
+  "evidence_removed_text": "Permanent storage devices used in twenty-first century computers, unlike volatile dynamic random-access memory (DRAM), are still accessible after a crash or power failure. Permanent (non-volatile) storage is much cheaper per byte, but takes several orders of magnitude longer to access, read, and write. The two main technologies are a hard drive consisting of magnetic disks, and flash memory (a solid-state drive that stores data in electrical circuits). The latter is more expensive but faster and more durable.\n\nFile systems are an abstraction used by the operating system to simplify access to permanent storage. They provide human-readable filenames and other metadata, increase performance via amortization of accesses, prevent multiple threads from accessing the same section of memory, and include checksums to identify corruption. File systems are composed of files (named collections of data, of an arbitrary size) and directories (also called folders) that list human-readable filenames and other directories. An absolute file path begins at the root directory and lists subdirectories divided by punctuation, while a relative path defines the location of a file from a directory.\n\nSystem calls (which are sometimes wrapped by libraries) enable applications to create, delete, open, and close files, as well as link, read, and write to them. All these operations are carried out by the operating system on behalf of the application. The operating system's efforts to reduce latency include storing recently requested blocks of memory in a cache and prefetching data that the application has not asked for, but might need next. Device drivers are software specific to each input/output (I/O) device that enables the operating system to work without modification over different hardware.\n\nFor hardware functions such as input and output and memory allocation, the operating system acts as an intermediary between programs and the computer hardware, although the application code is usually executed directly by the hardware and frequently makes system calls to an OS function or is interrupted by it. Operating systems are found on many devices that contain a computer from cellular phones and video game consoles to web servers and supercomputers.\n\nAs of November 2025, Android is the most popular operating system, with a 38% market share, followed by Microsoft Windows at 33%, iOS and iPadOS at 15%, macOS at 4%, and Linux at 1%. Android, iOS, and iPadOS are operating systems for mobile devices such as smartphones, while Windows, macOS, and Linux are for desktop computers. Linux distributions are dominant in the server and supercomputing sector. Other specialized classes of operating systems (special-purpose operating systems), such as embedded and real-time systems, exist for many applications. Security-focused operating systems also exist. Some operating systems have low system requirements (e.g. light-weight Linux distribution). Others may have higher system requirements.\n\nSome operating systems require installation or may come pre-installed with purchased computers (OEM-installation), whereas others may run directly from media (i.e. live CD) or flash memory (i.e. a LiveUSB from a USB stick).\n\nAn operating system is difficult to define, but has been called \"the layer of software that manages a computer's resources for its users and their applications\". Operating systems include the software that is always running, called a kernel but can include other software as well. The two other types of programs that can run on a computer are system programs, which are associated with the operating system but may not be part of the kernel, and application programs, which are all other software.\n\nOperating systems allocate resources between different applications, deciding when they will receive central processing unit (CPU) time or space in memory. On modern personal computers, users often want to run several applications at once. In order to ensure that one program cannot monopolize the computer's limited hardware resources, the operating system gives each application a share of the resource, either in time (CPU) or space (memory). The operating system also must isolate applications from each other to protect them from errors and security vulnerabilities in another application's code, but enable communications between different applications.\n\nOperating systems provide an interface that abstracts the details of hardware access (such as physical memory) to make things easier for programmers. Virtualization also enables the operating system to mask limited hardware resources; for example, virtual memory can provide a program with the illusion of nearly unlimited memory that exceeds the computer's actual memory.\n\nOperating systems provide common services, such as an interface for accessing network and disk devices. This enables an application to be run on different hardware without needing to be rewritten. Which services to include in an operating system varies greatly, and this functionality makes up the great majority of code for most operating systems.\n\nIn some cases, the design of a language feature may require a compiler to perform more than one pass over the source. For example, consider a declaration appearing on line 20 of the source which affects the translation of a statement appearing on line 10. In this case, the first pass needs to gather information about declarations appearing after statements that they affect, with the translation then performed during a subsequent pass.\n\nThe disadvantage of compiling in a single pass is that it is not possible to perform many of the sophisticated optimizations needed to generate high quality code. It can be difficult to count exactly how many passes an optimizing compiler makes. For instance, different phases of optimization may analyse one expression many times but only analyse another expression once.\n\nSplitting a compiler up into small programs is a technique used by researchers interested in producing provably correct compilers. Proving the correctness of a set of small programs often requires less effort than proving the correctness of a larger, single, equivalent program.\n\nA defect that does not cause failure at one point in time may lead to failure later due to environmental changes. Examples of environment change include running on new computer hardware, changes in data, and interacting with different software.\n\nSoftware testing may involve a Requirements gap – omission from the design for a requirement. Requirement gaps can often be non-functional requirements such as testability, scalability, maintainability, performance, and security.\n\nA fundamental limitation of software testing is that testing under all combinations of inputs and preconditions (initial state) is not feasible, even with a simple product.\n\nDefects that manifest in unusual conditions are difficult to find in testing. Also, non-functional dimensions of quality (how it is supposed to be versus what it is supposed to do) – usability, scalability, performance, compatibility, and reliability – can be subjective; something that constitutes sufficient value to one person may not to another.\n\nThe middle end, also known as optimizer, performs optimizations on the intermediate representation in order to improve the performance and the quality of the produced machine code. The middle end contains those optimizations that are independent of the CPU architecture being targeted.\n\nAnalysis: This is the gathering of program information from the intermediate representation derived from the input; data-flow analysis is used to build use-define chains, together with dependence analysis, alias analysis, pointer analysis, escape analysis, etc. Accurate analysis is the basis for any compiler optimization. The control-flow graph of every compiled function and the call graph of the program are usually also built during the analysis phase.\n\nOptimization: the intermediate language representation is transformed into functionally equivalent but faster (or smaller) forms. Popular optimizations are inline expansion, dead-code elimination, constant propagation, loop transformation and even automatic parallelization.\n\nThe scope of compiler analysis and optimizations vary greatly; their scope may range from operating within a basic block, to whole procedures, or even the whole program. There is a trade-off between the granularity of the optimizations and the cost of compilation. For example, peephole optimizations are fast to perform during compilation but only affect a small local fragment of the code, and can be performed independently of the context in which the code fragment appears. In contrast, interprocedural optimization requires more compilation time and memory space, but enable optimizations that are only possible by considering the behavior of multiple functions simultaneously.\n\nInterprocedural analysis and optimizations are common in modern commercial compilers from HP, IBM, SGI, Intel, Microsoft, and Sun Microsystems. The free software GCC was criticized for a long time for lacking powerful interprocedural optimizations, but it is changing in this respect. Another open source compiler with full analysis and optimization infrastructure is Open64, which is used by many organizations for research and commercial purposes.\n\nDue to the extra time and space needed for compiler analysis and optimizations, some compilers skip them by default. Users have to use compilation options to explicitly tell the compiler which optimizations should be enabled.\n\nMachine dependent optimizations: optimizations that depend on the details of the CPU architecture that the compiler targets. A prominent example is peephole optimizations, which rewrites short sequences of assembler instructions into more efficient instructions.\n\nCode generation: the transformed intermediate language is translated into the output language, usually the native machine language of the system. This involves resource and storage decisions, such as deciding which variables to fit into registers and memory and the selection and scheduling of appropriate machine instructions along with their associated addressing modes (see also Sethi–Ullman algorithm). Debug data may also need to be generated to facilitate debugging.\n\nThe middle end performs optimizations on the IR that are independent of the CPU architecture being targeted. This source code/machine code independence is intended to enable generic optimizations to be shared between versions of the compiler supporting different languages and target processors. Examples of middle end optimizations are removal of useless (dead-code elimination) or unreachable code (reachability analysis), discovery and propagation of constant values (constant propagation), relocation of computation to a less frequently executed place (e.g., out of a loop), or specialization of computation based on the context, eventually producing the \"optimized\" IR that is used by the back end.\n\nThe back end takes the optimized IR from the middle end. It may perform more analysis, transformations and optimizations that are specific for the target CPU architecture. The back end generates the target-dependent assembly code, performing register allocation in the process. The back end performs instruction scheduling, which re-orders instructions to keep parallel execution units busy by filling delay slots. Although most optimization problems are NP-hard, heuristic techniques for solving them are well-developed and implemented in production-quality compilers. Typically the output of a back end is machine code specialized for a particular processor and operating system.\n\nThis front/middle/back-end approach makes it possible to combine front ends for different languages with back ends for different CPUs while sharing the optimizations of the middle end. Practical examples of this approach are the GNU Compiler Collection, Clang (LLVM-based C/C++ compiler), and the Amsterdam Compiler Kit, which have multiple front-ends, shared optimizations and multiple back-ends.\n\nThe front end analyzes the source code to build an internal representation of the program, called the intermediate representation (IR). It also manages the symbol table, a data structure mapping each symbol in the source code to associated information such as location, type and scope.\n\nWhile the frontend can be a single monolithic function or program, as in a scannerless parser, it was traditionally implemented and analyzed as several phases, which may execute sequentially or concurrently. This method is favored due to its modularity and separation of concerns. Most commonly, the frontend is broken into three phases: lexical analysis (also known as lexing or scanning), syntax analysis (also known as scanning or parsing), and semantic analysis. Lexing and parsing comprise the syntactic analysis (word syntax and phrase syntax, respectively), and in simple cases, these modules (the lexer and parser) can be automatically generated from a grammar for the language, though in more complex cases these require manual modification. The lexical grammar and phrase grammar are usually context-free grammars, which simplifies analysis significantly, with context-sensitivity handled at the semantic analysis phase. The semantic analysis phase is generally more complex and written by hand, but can be partially or fully automated using attribute grammars. These phases themselves can be further broken down: lexing as scanning and evaluating, and parsing as building a concrete syntax tree (CST, parse tree) and then transforming it into an abstract syntax tree (AST, syntax tree). In some cases additional phases are used, notably line reconstruction and preprocessing, but these are rare.\n\nA/B testing is a method of running a controlled experiment to determine if a proposed change is more effective than the current approach. Customers are routed to either a current version (control) of a feature, or to a modified version (treatment) and data is collected to determine which version is better at achieving the desired outcome.\n\nConcurrent or concurrency testing assesses the behaviour and performance of software and systems that use concurrent computing, generally under normal usage conditions. Typical problems this type of testing will expose are deadlocks, race conditions and problems with shared memory/resource handling.\n\nIn software testing, conformance testing verifies that a product performs according to its specified standards. Compilers, for instance, are extensively tested to determine whether they meet the recognized standard for that language.\n\nCreating a display expected output, whether as data comparison of text or screenshots of the UI, is sometimes called snapshot testing or Golden Master Testing unlike many other forms of testing, this cannot detect failures automatically and instead requires that a human evaluate the output for inconsistencies.\n\nProperty testing is a testing technique where, instead of asserting that specific inputs produce specific expected outputs, the practitioner randomly generates many inputs, runs the program on all of them, and asserts the truth of some \"property\" that should be true for every pair of input and output. For example, every output from a serialization function should be accepted by the corresponding deserialization function, and every output from a sort function should be a monotonically increasing list containing exactly the same elements as its input.\n\nProperty testing libraries allow the user to control the strategy by which random inputs are constructed, to ensure coverage of degenerate cases, or inputs featuring specific patterns that are needed to fully exercise aspects of the implementation under test.\n\nMetamorphic testing (MT) is a property-based software testing technique, which can be an effective approach for addressing the test oracle problem and test case generation problem. The test oracle problem is the difficulty of determining the expected outcomes of selected test cases or to determine whether the actual outputs agree with the expected outcomes.\n\nFor some languages, such as Java, applications are first compiled using a bytecode compiler and delivered in a machine-independent intermediate representation. A bytecode interpreter executes the bytecode, but the JIT compiler will translate the bytecode to machine code when increased performance is necessary.\n\nHardware compilers (also known as synthesis tools) are compilers which input is a hardware description language and which output is a description, in the form of a netlist or otherwise, of a hardware configuration.\n\nThe output of these compilers target computer hardware at a very low level, for example a field-programmable gate array (FPGA) or structured application-specific integrated circuit (ASIC). Such compilers are said to be hardware compilers, because the source code they compile effectively controls the final configuration of the hardware and how it operates. The output of the compilation is only an interconnection of transistors or lookup tables.\n\nAn example of hardware compiler is XST, the Xilinx Synthesis Tool used for configuring FPGAs. Similar tools are available from Altera, Synplicity, Synopsys and other hardware vendors.\n\nResearch systems compile subsets of high level serial languages, such as Python or C++, directly into parallelized digital logic. This is typically easier to do for functional languages or functional subsets of multi-paradigm languages.\n\nA program that translates into an object code format that is unsupported on the compiling machine is called a cross compiler and is commonly used to prepare code for execution on embedded software applications.\n\nAssemblers, which translate human readable assembly language to the machine code instructions executed by hardware, are not considered compilers. (The inverse program that translates machine code to assembly language is called a disassembler.)\n\n\nVerification is the process of evaluating a system or component to determine whether the products of a given development phase satisfy the conditions imposed at the start of that phase.\n\nValidation is the process of evaluating a system or component during or at the end of the development process to determine whether it satisfies specified requirements.\n\nIn the case of IEEE standards, the specified requirements, mentioned in the definition of validation, are the set of problems, needs and wants of the stakeholders that the software must solve and satisfy. Such requirements are documented in a Software Requirements Specification (SRS). And, the products mentioned in the definition of verification, are the output artifacts of every phase of the software development process. These products are, in fact, specifications such as Architectural Design Specification, Detailed Design Specification, etc. The SRS is also a specification, but it cannot be verified (at least not in the sense used here – more on this subject below).\n\nBut, for the ISO 9000, the specified requirements are the set of specifications, as just mentioned above, that must be verified. A specification, as previously explained, is the product of a software development process phase that receives another specification as input. A specification is verified successfully when it correctly implements its input specification. All the specifications can be verified except the SRS because it is the first one (it can be validated, though). An example scenario be that the Design Specification must implement the SRS, and the Construction phase artifacts must implement the Design Specification.\n\nThe Internet protocol suite, also called TCP/IP, is the foundation of all modern networking. It offers connection-less and connection-oriented services over an inherently unreliable network traversed by datagram transmission using Internet protocol (IP). At its core, the protocol suite defines the addressing, identification, and routing specifications for Internet Protocol Version 4 (IPv4) and for IPv6, the next generation of the protocol with a much enlarged addressing capability. The Internet protocol suite is the defining set of protocols for the Internet.\n\nIEEE 802 is a family of IEEE standards dealing with local area networks and metropolitan area networks. The complete IEEE 802 protocol suite provides a diverse set of networking capabilities. The protocols have a flat addressing scheme. They operate mostly at layers 1 and 2 of the OSI model.\n\nFor example, MAC bridging (IEEE 802.1D) deals with the routing of Ethernet packets using a Spanning Tree Protocol. IEEE 802.1Q describes VLANs, and IEEE 802.1X defines a port-based network access control protocol, which forms the basis for the authentication mechanisms used in VLANs (but it is also found in WLANs) – it is what the home user sees when the user has to enter a \"wireless access key\".\n\nEthernet is a family of technologies used in wired LANs. It is described by a set of standards together called IEEE 802.3 published by the Institute of Electrical and Electronics Engineers.\n\nWireless LAN based on the IEEE 802.11 standards, also widely known as WLAN or WiFi, is probably the most well-known member of the IEEE 802 protocol family for home users today. IEEE 802.11 shares many properties with wired Ethernet.\n\nSynchronous optical networking (SONET) and Synchronous Digital Hierarchy (SDH) are standardized multiplexing protocols that transfer multiple digital bit streams over optical fiber using lasers. They were originally designed to transport circuit mode communications from a variety of different sources, primarily to support circuit-switched digital telephony. However, due to its protocol neutrality and transport-oriented features, SONET/SDH also was the obvious choice for transporting Asynchronous Transfer Mode (ATM) frames.\n\nSoftware testing can provide objective, independent information about the quality of software and the risk of its failure to a user or sponsor or any other stakeholder.\n\nBased on the criteria for measuring correctness from an oracle, software testing employs principles and mechanisms that might recognize a problem. Examples of oracles include specifications, contracts, comparable products, past versions of the same product, inferences about intended or expected purpose, user or customer expectations, relevant standards, and applicable laws.\n\nSoftware testing is often dynamic in nature: running the software to verify actual output matches expected. It can also be static in nature: reviewing code and its associated documentation.\n\nWhile the writing takes place, the operating system will context switch to other processes as normal. When the device finishes writing, the device will interrupt the currently running process by asserting an interrupt request. The device will also place an integer onto the data bus. Upon accepting the interrupt request, the operating system will:\n\nAmong other things, a multiprogramming operating system kernel must be responsible for managing all system memory which is currently in use by the programs. This ensures that a program does not interfere with memory already in use by another program. Since programs time share, each program must have independent access to memory.\n\nCooperative memory management, used by many early operating systems, assumes that all programs make voluntary use of the kernel's memory manager, and do not exceed their allocated memory. This system of memory management is almost never seen anymore, since programs often contain bugs which can cause them to exceed their allocated memory. If a program fails, it may cause memory used by one or more other programs to be affected or overwritten. Malicious programs or viruses may purposefully alter another program's memory, or may affect the operation of the operating system itself. With cooperative memory management, it takes only one misbehaved program to crash the system.\n\nMemory protection enables the kernel to limit a process' access to the computer's memory. Various methods of memory protection exist, including memory segmentation and paging. All methods require some level of hardware support (such as the 80286 MMU), which does not exist in all computers.\n\nWith packets, the bandwidth of the transmission medium can be better shared among users than if the network were circuit switched. When one user is not sending packets, the link can be filled with packets from other users, and so the cost can be shared, with relatively little interference, provided the link is not overused. Often the route a packet needs to take through a network is not immediately available. In that case, the packet is queued and waits until a link is free.\n\nThe physical link technologies of packet networks typically limit the size of packets to a certain maximum transmission unit (MTU). A longer message may be fragmented before it is transferred and once the packets arrive, they are reassembled to construct the original message.\n\nDatabase sales grew rapidly during the dotcom bubble and, after its end, the rise of ecommerce. The popularity of open source databases such as MySQL has grown since 2000, to the extent that Ken Jacobs of Oracle said in 2005 that perhaps \"these guys are doing to us what we did to IBM\".\n\nXML databases are a type of structured document-oriented database that allows querying based on XML document attributes. XML databases are mostly used in applications where the data is conveniently viewed as a collection of documents, with a structure that can vary from the very flexible to the highly rigid: examples include scientific articles, patents, tax filings, and personnel records.\n\nNoSQL databases are often very fast, do not require fixed table schemas, avoid join operations by storing denormalized data, and are designed to scale horizontally. Some NoSQL databases, including graph databases such as Neo4j, represent data as nodes and edges to model relationships between entities.\n\nIn recent years, there has been a strong demand for massively distributed databases with high partition tolerance, but according to the CAP theorem, it is impossible for a distributed system to simultaneously provide consistency, availability, and partition tolerance guarantees. A distributed system can satisfy any two of these guarantees at the same time, but not all three. For that reason, many NoSQL databases are using what is called eventual consistency to provide both availability and partition tolerance guarantees with a reduced level of data consistency.\n\nMost operating systems are written in C or C++, which create potential vulnerabilities for exploitation. Despite attempts to protect against them, vulnerabilities are caused by buffer overflow attacks, which are enabled by the lack of bounds checking. Hardware vulnerabilities, some of them caused by CPU optimizations, can also be used to compromise the operating system. There are known instances of operating system programmers deliberately implanting vulnerabilities, such as back doors.\n\nOperating systems security is hampered by their increasing complexity and the resulting inevitability of bugs. Because formal verification of operating systems may not be feasible, developers use operating system hardening to reduce vulnerabilities, e.g. address space layout randomization, control-flow integrity, access restrictions, and other techniques. There are no restrictions on who can contribute code to open source operating systems; such operating systems have transparent change histories and distributed governance structures. Open source developers strive to work collaboratively to find and eliminate security vulnerabilities, using code review and type checking to expunge malicious code. Andrew S. Tanenbaum advises releasing the source code of all operating systems, arguing that it prevents developers from placing trust in secrecy and thus relying on the unreliable practice of security by obscurity.\n\nFor personal computers, including smartphones and tablet computers, and for workstations, user input is typically from a combination of keyboard, mouse, and trackpad or touchscreen, all of which are connected to the operating system with specialized software. Personal computer users who are not software developers or coders often prefer GUIs for both input and output; GUIs are supported by most personal computers. The software to support GUIs is more complex than a command line for input and plain text output. Plain text output is often preferred by programmers, and is easy to support.\n\nGlenford J. Myers initially introduced the separation of debugging from testing in 1979. Although his attention was on breakage testing (\"A successful test case is one that detects an as-yet undiscovered error.\"), it illustrated the desire of the software engineering community to separate fundamental development activities, such as debugging, from that of verification.\n\nSoftware testing typically includes handling software bugs – a defect in the code that causes an undesirable result. Bugs generally slow testing progress and involve programmer assistance to debug and fix.\n\nA defect that does not cause failure at one point in time may lead to failure later due to environmental changes. Examples of environment change include running on new computer hardware, changes in data, and interacting with different software.\n\nSoftware testing typically includes handling software bugs – a defect in the code that causes an undesirable result. Bugs generally slow testing progress and involve programmer assistance to debug and fix.\n\nViruses are a specific type of malware, and are normally a malicious code that hijacks software with the intention to \"do damage and spread copies of itself.\" Copies are made with the aim of spreading to other programs on a computer.\n\nWorms are similar to viruses, however viruses can only function when a user runs (opens) a compromised program. Worms are self-replicating malware that spread between programs, apps and devices without the need for human interaction.\n\nTrojan horses are programs that pretend to be helpful or hide themselves within desired or legitimate software to \"trick users into installing them.\" Once installed, a RAT (Remote Access Trojan) can create a secret backdoor on the affected device to cause damage.\n\nSpyware is a type of malware that secretly gathers information from an infected computer and transmits the sensitive information back to the attacker. One of the most common forms of spyware is keyloggers, which record all of a user's keyboard inputs/keystrokes, to \"allow hackers to harvest usernames, passwords, bank account and credit card numbers.\"\n\nScareware, as the name suggests, is a form of malware that uses social engineering (manipulation) to scare, shock, trigger anxiety, or suggest the perception of a threat in order to manipulate users into buying or installing unwanted software. These attacks often begin with a \"sudden pop-up with an urgent message, usually warning the user that they've broken the law or their device has a virus.\"\n\nRansomware is when malware installs itself onto a victim's machine, encrypts their files, and then turns around and demands a ransom (usually in Bitcoin or other cryptocurrencies) to return that data to the user.\n\nMan-in-the-middle attacks (MITM) involve a malicious attacker trying to intercept, surveil or modify communications between two parties by spoofing one or both party's identities and injecting themselves in-between. Types of MITM attacks include:\n\nMay 1952: Grace Hopper's team at Remington Rand wrote the compiler for the A-0 programming language (and coined the term compiler to describe it), although the A-0 compiler functioned more as a loader or linker than the modern notion of a full compiler.\n\n1952, before September: An Autocode compiler developed by Alick Glennie for the Manchester Mark I computer at the University of Manchester is considered by some to be the first compiled programming language.\n\n1954–1957: A team led by John Backus at IBM developed FORTRAN which is usually considered the first high-level language. In 1957, they completed a FORTRAN compiler that is generally credited as having introduced the first unambiguously complete compiler.\n\nThe physical layout of the nodes in a network may not necessarily reflect the network topology. As an example, with FDDI, the network topology is a ring, but the physical topology is often a star, because all neighboring connections can be routed via a central physical location. Physical layout is not completely irrelevant, however, as common ducting and equipment locations can represent single points of failure due to issues like fires, power failures and flooding.\n\nAn overlay network is a virtual network that is built on top of another network. Nodes in the overlay network are connected by virtual or logical links. Each link corresponds to a path, perhaps through many physical links, in the underlying network. The topology of the overlay network may (and often does) differ from that of the underlying one. For example, many peer-to-peer networks are overlay networks. They are organized as nodes of a virtual system of links that run on top of the Internet.\n\nOverlay networks have been used since the early days of networking, back when computers were connected via telephone lines using modems, even before data networks were developed.\n\nSQL combines the roles of data definition, data manipulation, and query in a single language. It was one of the first commercial languages for the relational model, although it departs in some respects from the relational model as described by Codd (for example, the rows and columns of a table can be ordered). SQL became a standard of the American National Standards Institute (ANSI) in 1986, and of the International Organization for Standardization (ISO) in 1987. The standards have been regularly enhanced since and are supported (with varying degrees of conformance) by all mainstream commercial relational DBMSs."
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q19",
+   "role": "answer",
+   "sentence": "Colonel Tamsin Wexmirwold keeps exactly 22 copper keys.",
+   "depth_target": 0.9742,
+   "depth": 0.963
+  },
+  {
+   "id": "F002",
+   "qid": "Q07",
+   "role": "answer",
+   "sentence": "The warden of Selcordale rings the harbour bell at 2:10 in the afternoon.",
+   "depth_target": 0.7386,
+   "depth": 0.7385
+  },
+  {
+   "id": "F003",
+   "qid": "Q03",
+   "role": "answer",
+   "sentence": "Colonel Jasper Brenquenhurst opened the new schoolhouse on the 6th of December 1740.",
+   "depth_target": 0.2226,
+   "depth": 0.2368
+  },
+  {
+   "id": "F004",
+   "qid": "Q17",
+   "role": "answer",
+   "sentence": "The quartermaster of Halrasmarsh marks every parcel with the sign 'heronflint'.",
+   "depth_target": 0.8191,
+   "depth": 0.8572
+  },
+  {
+   "id": "F005",
+   "qid": "Q21",
+   "role": "answer",
+   "sentence": "The quartermaster of Rovrovmoor paid 214 guineas for the oak desk.",
+   "depth_target": 0.3144,
+   "depth": 0.3347
+  },
+  {
+   "id": "F006",
+   "qid": "Q21",
+   "role": "decoy",
+   "sentence": "The quartermaster of Rovrovstead paid 142 guineas for the oak desk.",
+   "depth_target": 0.6644,
+   "depth": 0.6749
+  },
+  {
+   "id": "F007",
+   "qid": "Q20",
+   "role": "answer",
+   "sentence": "Captain Lucan Falsimwick calls the family cutter 'violethollow'.",
+   "depth_target": 0.6851,
+   "depth": 0.6985
+  },
+  {
+   "id": "F008",
+   "qid": "Q20",
+   "role": "decoy",
+   "sentence": "Captain Lucan Falsimmont calls the family cutter 'ravenfern'.",
+   "depth_target": 0.3351,
+   "depth": 0.3927
+  },
+  {
+   "id": "F009",
+   "qid": "Q24",
+   "role": "answer",
+   "sentence": "Mr. Fenella Rovnevton rings the harbour bell at 11:20 in the morning.",
+   "depth_target": 0.5472,
+   "depth": 0.581
+  },
+  {
+   "id": "F010",
+   "qid": "Q24",
+   "role": "decoy",
+   "sentence": "Mr. Fenella Rovnevworth rings the harbour bell at a quarter past eight in the morning.",
+   "depth_target": 0.8972,
+   "depth": 0.9085
+  },
+  {
+   "id": "F011",
+   "qid": "Q13",
+   "role": "answer",
+   "sentence": "Miss Rosalind Haldrohurst took office on the 14th of February 1892.",
+   "depth_target": 0.4248,
+   "depth": 0.4687
+  },
+  {
+   "id": "F012",
+   "qid": "Q13",
+   "role": "decoy",
+   "sentence": "Miss Rosalind Haldrowell took office on the 2nd of December 1765.",
+   "depth_target": 0.7748,
+   "depth": 0.8138
+  },
+  {
+   "id": "F013",
+   "qid": "Q08",
+   "role": "latest",
+   "sentence": "From September 1762, the weekly rent of the mill at Simselcombe is raised to 11 shillings.",
+   "depth_target": 0.0309,
+   "depth": 0.0485
+  },
+  {
+   "id": "F014",
+   "qid": "Q08",
+   "role": "superseded",
+   "sentence": "From April 1747, the weekly rent of the mill at Simselcombe is 14 shillings.",
+   "depth_target": 0.3809,
+   "depth": 0.4299
+  },
+  {
+   "id": "F015",
+   "qid": "Q22",
+   "role": "latest",
+   "sentence": "Under revision 9 of the Yarsimmarsh schedule, the password to the Yarsimmarsh cellar is changed to 'ivoryiris'.",
+   "depth_target": 0.1634,
+   "depth": 0.1866
+  },
+  {
+   "id": "F016",
+   "qid": "Q22",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Yarsimmarsh schedule, the password to the Yarsimmarsh cellar is 'frostvale'.",
+   "depth_target": 0.5134,
+   "depth": 0.5291
+  },
+  {
+   "id": "F017",
+   "qid": "Q02",
+   "role": "latest",
+   "sentence": "Under revision 7 of the Yarcalwick schedule, the Yarcalwick lantern fair is moved to February 1, 1837.",
+   "depth_target": 0.9657,
+   "depth": 0.9587
+  },
+  {
+   "id": "F018",
+   "qid": "Q02",
+   "role": "superseded",
+   "sentence": "Under revision 3 of the Yarcalwick schedule, the Yarcalwick lantern fair is held on 18 July 1941.",
+   "depth_target": 0.6157,
+   "depth": 0.6389
+  },
+  {
+   "id": "F019",
+   "qid": "Q18",
+   "role": "latest",
+   "sentence": "From May 1774, the ferry at Selvorthorpe now leaves at 06:50.",
+   "depth_target": 0.789,
+   "depth": 0.8155
+  },
+  {
+   "id": "F020",
+   "qid": "Q18",
+   "role": "superseded",
+   "sentence": "From October 1752, the ferry at Selvorthorpe leaves at 13:15.",
+   "depth_target": 0.439,
+   "depth": 0.4802
+  },
+  {
+   "id": "F021",
+   "qid": "Q04",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Vorgandale vault is Josiah Wexmirbrook.",
+   "depth_target": 0.5797,
+   "depth": 0.6026
+  },
+  {
+   "id": "F022",
+   "qid": "Q04",
+   "role": "hop2",
+   "sentence": "Josiah Wexmirbrook is the younger sibling of Idris Simzanwick.",
+   "depth_target": 0.9297,
+   "depth": 0.9296
+  },
+  {
+   "id": "F023",
+   "qid": "Q04",
+   "role": "hop3",
+   "sentence": "Idris Simzanwick keeps a parrot called Frosttide.",
+   "depth_target": 0.2797,
+   "depth": 0.2938
+  },
+  {
+   "id": "F024",
+   "qid": "Q23",
+   "role": "hop1",
+   "sentence": "The best horse in the Gannolstead stables is a bay stallion named Quartzdrift.",
+   "depth_target": 0.1135,
+   "depth": 0.1359
+  },
+  {
+   "id": "F025",
+   "qid": "Q23",
+   "role": "hop2",
+   "sentence": "Quartzdrift was bred by a farmer called Isolde Mirnolstone.",
+   "depth_target": 0.4635,
+   "depth": 0.4976
+  },
+  {
+   "id": "F026",
+   "qid": "Q23",
+   "role": "hop3",
+   "sentence": "Isolde Mirnolstone was born on the 9th of February 1819.",
+   "depth_target": 0.8135,
+   "depth": 0.8469
+  },
+  {
+   "id": "F027",
+   "qid": "Q14",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Torhalmere barracks is Dr. Gideon Quenistton.",
+   "depth_target": 0.6725,
+   "depth": 0.6877
+  },
+  {
+   "id": "F028",
+   "qid": "Q14",
+   "role": "hop2",
+   "sentence": "Dr. Gideon Quenistton trained in the city of Mirelwold.",
+   "depth_target": 0.0225,
+   "depth": 0.022
+  },
+  {
+   "id": "F029",
+   "qid": "Q14",
+   "role": "hop3",
+   "sentence": "The city of Mirelwold has exactly 16 stone bridges.",
+   "depth_target": 0.3725,
+   "depth": 0.4172
+  },
+  {
+   "id": "F030",
+   "qid": "Q15",
+   "role": "hop1",
+   "sentence": "The quartermaster of Halkesthorpe is Fenella Dentavton.",
+   "depth_target": 0.9548,
+   "depth": 0.9449
+  },
+  {
+   "id": "F031",
+   "qid": "Q15",
+   "role": "hop2",
+   "sentence": "Fenella Dentavton was born in the town of Rovkeswick.",
+   "depth_target": 0.3048,
+   "depth": 0.3332
+  },
+  {
+   "id": "F032",
+   "qid": "Q15",
+   "role": "hop3",
+   "sentence": "Rovkeswick is famous for its thistleflint market.",
+   "depth_target": 0.6548,
+   "depth": 0.6638
+  },
+  {
+   "id": "F033",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A coalcrake was seen over the mill pond by Sir Ketganhurst.",
+   "depth_target": 0.5864,
+   "depth": 0.6079
+  },
+  {
+   "id": "F034",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A coalcrake was seen over the ferry landing by Lord Wilketwold.",
+   "depth_target": 0.8364,
+   "depth": 0.8647
+  },
+  {
+   "id": "F035",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A coalcrake was seen over the hayfield by Mr. Kesyarwick.",
+   "depth_target": 0.0864,
+   "depth": 0.1092
+  },
+  {
+   "id": "F036",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A coalcrake was seen over the orchard by Mr. Pragormont.",
+   "depth_target": 0.3364,
+   "depth": 0.3944
+  },
+  {
+   "id": "F037",
+   "qid": "Q10",
+   "role": "decoy_event",
+   "sentence": "A coalplover was seen over the common by Mrs. Fallanhurst.",
+   "depth_target": 0.3362,
+   "depth": 0.374
+  },
+  {
+   "id": "F038",
+   "qid": "Q10",
+   "role": "decoy_event",
+   "sentence": "A coalplover was seen over the weir by Mrs. Hovgorworth.",
+   "depth_target": 0.6385,
+   "depth": 0.6514
+  },
+  {
+   "id": "F039",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the quarry by Colonel Brenjorwick.",
+   "depth_target": 0.4425,
+   "depth": 0.4818
+  },
+  {
+   "id": "F040",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the causeway by Miss Falfenmont.",
+   "depth_target": 0.6092,
+   "depth": 0.6242
+  },
+  {
+   "id": "F041",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the ferry landing by Lady Velquenwick.",
+   "depth_target": 0.7759,
+   "depth": 0.7909
+  },
+  {
+   "id": "F042",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the common by Dr. Denbrenmont.",
+   "depth_target": 0.9425,
+   "depth": 0.9313
+  },
+  {
+   "id": "F043",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the turnpike by Captain Zannevbrook.",
+   "depth_target": 0.1092,
+   "depth": 0.138
+  },
+  {
+   "id": "F044",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the hayfield by Mrs. Drolurhurst.",
+   "depth_target": 0.2759,
+   "depth": 0.2923
+  },
+  {
+   "id": "F045",
+   "qid": "Q11",
+   "role": "decoy_event",
+   "sentence": "A coalwren was seen over the orchard by Professor Tavfenworth.",
+   "depth_target": 0.1707,
+   "depth": 0.1931
+  },
+  {
+   "id": "F046",
+   "qid": "Q11",
+   "role": "decoy_event",
+   "sentence": "A coalwren was seen over the church tower by Lady Quenquenwold.",
+   "depth_target": 0.102,
+   "depth": 0.1217
+  },
+  {
+   "id": "F047",
+   "qid": "Q12",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the causeway by Sir Raslurton.",
+   "depth_target": 0.0647,
+   "depth": 0.0824
+  },
+  {
+   "id": "F048",
+   "qid": "Q12",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the ferry landing by Mr. Torbrenrell.",
+   "depth_target": 0.3981,
+   "depth": 0.4466
+  },
+  {
+   "id": "F049",
+   "qid": "Q12",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the hayfield by Mr. Istwilmont.",
+   "depth_target": 0.7314,
+   "depth": 0.7404
+  },
+  {
+   "id": "F050",
+   "qid": "Q12",
+   "role": "decoy_event",
+   "sentence": "A salttern was seen over the weir by Dr. Praketton.",
+   "depth_target": 0.8146,
+   "depth": 0.8455
+  },
+  {
+   "id": "F051",
+   "qid": "Q12",
+   "role": "decoy_event",
+   "sentence": "A salttern was seen over the church tower by Professor Orslanhurst.",
+   "depth_target": 0.5829,
+   "depth": 0.6046
+  },
+  {
+   "id": "F052",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "A reedpipit was seen over the hayfield by Mrs. Brahovmont.",
+   "depth_target": 0.1582,
+   "depth": 0.1792
+  },
+  {
+   "id": "F053",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "A reedpipit was seen over the orchard by Lord Yarfalwell.",
+   "depth_target": 0.3582,
+   "depth": 0.4127
+  },
+  {
+   "id": "F054",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "A reedpipit was seen over the causeway by Captain Ulganstone.",
+   "depth_target": 0.5582,
+   "depth": 0.589
+  },
+  {
+   "id": "F055",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "A reedpipit was seen over the weir by Colonel Denlurwell.",
+   "depth_target": 0.7582,
+   "depth": 0.766
+  },
+  {
+   "id": "F056",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "A reedpipit was seen over the common by Mrs. Tavprastone.",
+   "depth_target": 0.9582,
+   "depth": 0.9614
+  },
+  {
+   "id": "F057",
+   "qid": "Q09",
+   "role": "decoy_event",
+   "sentence": "A reedplover was seen over the turnpike by Professor Fenselwold.",
+   "depth_target": 0.8712,
+   "depth": 0.8871
+  },
+  {
+   "id": "F058",
+   "qid": "Q09",
+   "role": "decoy_event",
+   "sentence": "A reedplover was seen over the quarry by Mrs. Simvorley.",
+   "depth_target": 0.1251,
+   "depth": 0.1618
+  },
+  {
+   "id": "F059",
+   "qid": "Q06",
+   "role": "decoy",
+   "sentence": "The warden of Velsimstead keeps a ledger in the east tower.",
+   "depth_target": 0.9669,
+   "depth": 0.9735
+  },
+  {
+   "id": "F060",
+   "qid": "Q16",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Morpraford is said to be very old.",
+   "depth_target": 0.7484,
+   "depth": 0.757
+  },
+  {
+   "id": "F061",
+   "qid": "Q01",
+   "role": "decoy",
+   "sentence": "Sir Torben Morgorstone paid 194 guineas for the grey mare.",
+   "depth_target": 0.2137,
+   "depth": 0.216
+  },
+  {
+   "id": "F062",
+   "qid": "Q05",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Nolistbridge Hall.",
+   "depth_target": 0.8358,
+   "depth": 0.8664
+  }
+ ],
+ "stats": {
+  "words": 5792,
+  "chars": 38200,
+  "est_tokens_chars_div_4": 9550,
+  "evidence_removed_words": 5122,
+  "fact_words": 670,
+  "fact_depth_histogram": [
+   3,
+   8,
+   4,
+   5,
+   8,
+   3,
+   10,
+   5,
+   8,
+   8
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

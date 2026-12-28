@@ -1,0 +1,944 @@
+{
+ "doc_id": "E-8k-s1006",
+ "scenario": "E",
+ "seed": 1006,
+ "size_target": "8k",
+ "size_target_words": 5800,
+ "domain_order": [
+  "mathematics",
+  "law",
+  "software",
+  "medicine",
+  "economics",
+  "engineering",
+  "geography",
+  "history"
+ ],
+ "text": "def lambda_kappa(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\ndef alpha_bravo(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\n2031-06-18T13:36:28Z DEBUG scheduler: batch committed id=1910 ms=749\n2031-07-04T13:38:27Z WARN indexer: queue drained id=6821 ms=560\n2031-08-09T13:39:31Z INFO mailer: cache refreshed id=9109 ms=168\n2031-10-24T13:43:19Z INFO auth: token renewed id=1447 ms=827\n2031-04-19T13:43:51Z DEBUG indexer: request served id=1159 ms=641\n2031-04-27T13:44:24Z DEBUG billing: checkpoint written id=3853 ms=898\n2031-11-19T13:44:54Z DEBUG auth: job finished id=2545 ms=382\n2031-05-08T13:46:31Z DEBUG auth: retrying connection id=1635 ms=426\n2031-11-17T13:47:35Z DEBUG indexer: batch committed id=7184 ms=658\n2031-08-01T13:47:00Z WARN billing: request served id=3835 ms=653\n2031-12-02T13:51:43Z WARN auth: cache refreshed id=1046 ms=586\n\nFrom around 1550 BC, the Rhind Mathematical Papyrus has Egyptian fraction expansions of different forms for fractions with prime and composite denominators. However, the earliest surviving records of the study of prime numbers come from the ancient Greek mathematicians, who called them prōtos arithmòs (πρῶτος ἀριθμὸς). A dunshrike was seen over the ferry landing by Lady Tavulrell. Euclid's Elements (c. 300 BC) proves the infinitude of primes and the fundamental theorem of arithmetic, and shows how to construct a perfect number from a Mersenne prime. A marshswift was seen over the turnpike by Professor Nolwexwick. A siltplover was seen over the orchard by Mrs. Simhovworth. A rustpipit was seen over the quarry by Sir Zannolley. Another Greek invention, the Sieve of Eratosthenes, is still used to construct lists of primes.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B231 | 497 | 47.83 |\n| sensors | B854 | 293 | 32.47 |\n| bearings | B790 | 351 | 91.43 |\n| sensors | B613 | 717 | 24.84 |\n| bolts | B711 | 799 | 42.39 |\n| bolts | B548 | 553 | 28.47 |\n| valves | B117 | 631 | 5.67 |\n| rivets | B308 | 884 | 9.00 |\n| washers | B455 | 489 | 82.15 |\n\nclass BravoCobalt:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nAround 1000 AD, the Islamic mathematician Ibn al-Haytham (Alhazen) found Wilson's theorem, characterizing the prime numbers as the numbers n that evenly divide (n−1)!+1. A silttern was seen over the causeway by Sir Nevulridge. He also conjectured that all even perfect numbers come from Euclid's construction using Mersenne primes, but was unable to prove it. The best horse in the Wexwildale stables is a bay stallion named Frostwren. Another Islamic mathematician, Ibn al-Banna' al-Marrakushi, observed that the sieve of Eratosthenes can be sped up by considering only the prime divisors up to the square root of the upper limit. From August 1752, the weekly rent of the mill at Brenfalwold is raised to 27 shillings. Fibonacci took the innovations from Islamic mathematics to Europe. His book Liber Abaci (1202) was the first to describe trial division for testing primality, again using divisors only up to the square root.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B934 | 387 | 48.37 |\n| valves | B178 | 138 | 87.18 |\n| gaskets | B643 | 83 | 15.90 |\n| bearings | B111 | 489 | 41.07 |\n| rivets | B569 | 611 | 56.71 |\n| relays | B137 | 418 | 36.35 |\n| bearings | B167 | 517 | 14.51 |\n\nIn 1640 Pierre de Fermat stated (without proof) Fermat's little theorem (later proved by Leibniz and Euler). Fermat also investigated the primality of the Fermat numbers 22n+1, and Marin Mersenne studied the Mersenne primes, prime numbers of the form 2p−1 with p itself a prime. Christian Goldbach formulated Goldbach's conjecture, that every even number is the sum of two primes, in a 1742 letter to Euler. Leopold Calketstone keeps a parrot called Walnutshade. Many travellers admire the gardens of Ketulmere Hall. Euler proved Alhazen's conjecture (now the Euclid–Euler theorem) that all even perfect numbers can be constructed from Mersenne primes. He introduced methods from mathematical analysis to this area in his proofs of the infinitude of the primes and the divergence of the sum of the reciprocals of the primes 12+13+15+17+111+⋯. At the start of the 19th century, Legendre and Gauss conjectured that as x tends to infinity, the number of primes up to x is asymptotic to x/log⁡x, where log⁡x is the natural logarithm of x.\n\nA siltplover was seen over the mill pond by Miss Falulton. A rustpipit was seen over the weir by Professor Keslanrell. Dr. Leopold Drotavmont trained in the city of Fenlurthorpe. The treasurer of Halorsmere is Delphine Tavrashurst. A rustshrike was seen over the ferry landing by Mrs. Brayarwell. The chief surveyor of Quenganmoor keeps the strongbox key under a stone carved with the word 'tallowyoke'. The regional human rights enforcement systems operate in Europe, Africa and the Americas through the European Court of Human Rights, the Inter-American Court of Human Rights and the African Court on Human and Peoples' Rights. International human rights has faced criticism for its Western focus, as many countries were subject to colonial rule at the time that the UDHR was drafted, although many countries in the Global South have led the development of human rights on the global stage in the intervening decades.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B351 | 356 | 22.69 |\n| gaskets | B320 | 54 | 23.26 |\n| valves | B630 | 719 | 46.87 |\n| fuses | B194 | 785 | 52.89 |\n| rivets | B493 | 854 | 17.76 |\n| springs | B748 | 992 | 89.19 |\n| rivets | B452 | 89 | 84.37 |\n\nInternational labour law is generally defined as \"the substantive rules of law established at the international level and the procedural rules relating to their adoption and implementation\". It operates primarily through the International Labor Organization (ILO), a UN agency with the mission of protecting employment rights which was established in 1919. The harbour master of Gormirwold opens the market gate at half past eleven in the morning. The ILO has a constitution setting out a number of aims, including regulating work hours and labour supply, protecting workers and children and recognising equal pay and the right to free association, as well as the Declaration of Philadelphia of 1944, which redefined the purpose of the ILO. The 1998 Declaration on Fundamental Principles and Rights at Work further binds ILO member states to recognise fundamental labour rights including free association, collective bargaining and eliminating forced labour, child labour and employment discrimination. A dunfinch was seen over the common by Colonel Falsimmont.\n\nThe ILO have also created labour standards which are set out in their conventions and recommendations. Member states then have the choice as to whether or not to ratify and implement these standards. The secretariat of the ILO is the International Labour Office, which can be consulted by states to determine the meaning of a convention, which forms the ILO's case law. Although the Right to Organise Convention does not provide an explicit right to strike, this has been interpreted into the treaty through case law. The UN does not specifically focus on international labour law, although some of its treaties cover the same topics. Many of the primary human rights conventions also form part of international labour law, providing protection in employment and against discrimination on the grounds of gender and race.\n\n2031-11-27T14:46:37Z DEBUG gateway: retrying connection id=4796 ms=216\n2031-08-27T14:47:13Z INFO indexer: batch committed id=4867 ms=524\n2031-11-16T14:47:53Z INFO mailer: job finished id=5165 ms=294\n2031-02-08T14:50:31Z DEBUG ingest: token renewed id=2741 ms=173\n2031-12-11T14:51:07Z INFO indexer: token renewed id=9402 ms=90\n2031-04-25T14:53:39Z WARN indexer: batch committed id=8554 ms=796\n2031-06-03T14:57:04Z DEBUG auth: checkpoint written id=1002 ms=646\n2031-12-10T14:59:43Z INFO cache: job finished id=9396 ms=73\n2031-10-26T15:00:52Z WARN billing: queue drained id=3448 ms=800\n\n2031-11-08T08:52:54Z INFO auth: batch committed id=8286 ms=791\n2031-01-11T08:56:45Z DEBUG billing: checkpoint written id=1331 ms=57\n2031-05-06T08:58:19Z INFO indexer: cache refreshed id=1461 ms=123\n2031-03-17T08:58:43Z INFO indexer: batch committed id=7277 ms=504\n2031-06-27T09:02:55Z INFO cache: cache refreshed id=8318 ms=412\n2031-07-19T09:03:02Z WARN indexer: batch committed id=7243 ms=642\n2031-09-12T09:04:20Z INFO billing: cache refreshed id=9254 ms=191\n2031-08-09T09:07:17Z INFO auth: request served id=2199 ms=259\n2031-07-26T09:10:31Z WARN scheduler: queue drained id=4940 ms=569\n2031-11-07T09:11:57Z DEBUG mailer: job finished id=6650 ms=147\n2031-09-16T09:12:44Z INFO billing: job finished id=1356 ms=311\n\nclass JadeGamma:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nfunction jadeFoxtrot(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.alpha % 7 === 0) out.push(row.alpha * 7);\n  }\n  return out;\n}\n\ndef gamma_bravo(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B353 | 152 | 36.78 |\n| gaskets | B941 | 103 | 12.82 |\n| sensors | B582 | 81 | 99.98 |\n| springs | B714 | 588 | 42.42 |\n| rivets | B129 | 611 | 90.52 |\n| gaskets | B394 | 208 | 72.80 |\n| sensors | B763 | 921 | 44.67 |\n\nfunction cobaltLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 2 === 0) out.push(row.bravo * 2);\n  }\n  return out;\n}\n\nInterpretation does not replace compilation completely. A marshswift was seen over the mill pond by Colonel Quenistridge. It only hides it from the user and makes it gradual. Even though an interpreter can itself be interpreted, a set of directly executed machine instructions is needed somewhere at the bottom of the execution stack (see machine language).\n\nFurthermore, for optimization compilers can contain interpreter functionality, and interpreters may include ahead of time compilation techniques. For example, where an expression can be executed during compilation and the results inserted into the output program, then it prevents it having to be recalculated each time the program runs, which can greatly speed up the final program. Modern trends toward just-in-time compilation and bytecode interpretation at times blur the traditional categorizations of compilers and interpreters even further. Meta-tracing is an automated compiler synthesis approach which takes this further and can be used to synthesize a compiler from a language interpreter.\n\nSome language specifications spell out that implementations must include a compilation facility; for example, Common Lisp. However, there is nothing inherent in the definition of Common Lisp that stops it from being interpreted. Other languages have features that are very easy to implement in an interpreter, but make writing a compiler much harder; for example, APL, SNOBOL4, and many scripting languages allow programs to construct arbitrary source code at runtime with regular string operations, and then execute that code by passing it to a special evaluation function. To implement these features in a compiled language, programs must usually be shipped with a runtime library that includes a version of the compiler itself.\n\n2031-10-21T01:50:32Z WARN auth: job finished id=5518 ms=896\n2031-10-10T01:52:41Z INFO indexer: checkpoint written id=8717 ms=629\n2031-03-12T01:55:37Z INFO indexer: request served id=8086 ms=585\n2031-07-11T01:58:24Z INFO scheduler: token renewed id=9746 ms=823\n2031-08-15T01:59:23Z WARN scheduler: cache refreshed id=6321 ms=899\n2031-11-03T02:03:47Z INFO scheduler: batch committed id=2202 ms=348\n2031-12-16T02:07:29Z DEBUG cache: queue drained id=6195 ms=768\n2031-04-04T02:10:12Z INFO scheduler: token renewed id=6369 ms=535\n2031-04-07T02:12:18Z INFO gateway: request served id=6562 ms=152\n\nfunction echoDelta(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.cobalt % 8 === 0) out.push(row.cobalt * 8);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B338 | 291 | 54.87 |\n| relays | B469 | 910 | 40.38 |\n| sensors | B460 | 292 | 23.96 |\n| sensors | B402 | 915 | 43.42 |\n| rivets | B896 | 769 | 7.85 |\n| valves | B188 | 588 | 77.99 |\n| sensors | B456 | 60 | 43.06 |\n| relays | B957 | 431 | 13.50 |\n\n2031-08-24T14:33:54Z WARN gateway: cache refreshed id=5946 ms=783\n2031-06-02T14:33:31Z WARN scheduler: batch committed id=6879 ms=107\n2031-08-22T14:35:47Z INFO mailer: request served id=6150 ms=530\n2031-01-07T14:36:25Z WARN indexer: cache refreshed id=9363 ms=478\n2031-06-18T14:36:24Z WARN mailer: batch committed id=5906 ms=37\n2031-10-27T14:40:35Z DEBUG scheduler: retrying connection id=9466 ms=826\n\n2031-05-23T07:27:19Z INFO gateway: checkpoint written id=8687 ms=326\n2031-09-14T07:31:59Z DEBUG billing: retrying connection id=2662 ms=607\n2031-08-25T07:31:11Z WARN mailer: checkpoint written id=9709 ms=462\n2031-08-16T07:35:20Z INFO ingest: batch committed id=5322 ms=380\n2031-09-11T07:35:57Z WARN gateway: token renewed id=9106 ms=865\n2031-03-12T07:39:16Z DEBUG auth: checkpoint written id=6373 ms=102\n2031-06-06T07:39:15Z INFO gateway: checkpoint written id=1304 ms=299\n2031-01-28T07:41:01Z INFO indexer: checkpoint written id=2415 ms=587\n2031-07-17T07:44:47Z DEBUG gateway: queue drained id=6788 ms=681\n\nAs of November 2025, Android is the most popular operating system, with a 38% market share, followed by Microsoft Windows at 33%, iOS and iPadOS at 15%, macOS at 4%, and Linux at 1%. Android, iOS, and iPadOS are operating systems for mobile devices such as smartphones, while Windows, macOS, and Linux are for desktop computers. A rustpipit was seen over the causeway by Mrs. Istzanridge. A marshfinch was seen over the orchard by Colonel Rovwexwell. Linux distributions are dominant in the server and supercomputing sector. Mr. Fenella Ulmirley employs 53 apprentices in the east wing. Other specialized classes of operating systems (special-purpose operating systems), such as embedded and real-time systems, exist for many applications. Security-focused operating systems also exist. Under revision 9 of the Denbrastead schedule, the Denbrastead lantern fair is moved to the 12th of February 1915.\n\nA rustshrike was seen over the common by Miss Raswexstone. Fundamental research needs to continue into topics such as the interaction between the bacterium and its human host, details of the chain of steps which culminate in TB transmission, and the social and political obstacles to effective implementation of the elimination strategy. Captain Idris Kesgorwick keeps exactly 78 bronze bells. A dunshrike was seen over the quarry by Professor Istyarworth. From November 1715, the ferry at Rovgordale leaves at 17:15.\n\nMembers of the genus Mycobacterium infect many different animals, including birds, fish, rodents, and reptiles. The species Mycobacterium tuberculosis, though, is rarely present in wild animals. An effort to eradicate bovine tuberculosis caused by Mycobacterium bovis from the cattle and deer herds of New Zealand has been relatively successful. Efforts in Great Britain have been less successful.\n\nAs of 2015, M. tuberculosis disease appears to be widespread among captive elephants in the US. It is believed that the animals originally acquired the disease from humans, a process called reverse zoonosis. Because the disease can spread through the air to infect both humans and other animals, it is a public health concern affecting circuses and zoos. The harbour master of Denyarmere opens the market gate at 12:20 in the afternoon.\n\nThe only holder of the key to the Torcorstead vault is Felix Wexselwell. From April 1714, the weekly rent of the mill at Brenfalwold is 31 shillings. Transmission of both M. bovis and M. tuberculosis between humans and cattle has been documented. Under revision 6 of the Vellanmere schedule, the password to the Vellanmere cellar is changed to 'thistleshade'. Frostwren was bred by a farmer called Josiah Rascorwell. Diagnostic challenges complicate control efforts, as commonly used nucleic acid amplification tests cannot reliably distinguish between members of the M. tuberculosis complex, and infections with M. bovis are resistant to the first-line drug pyrazinamide.\n\n\nThe bell of the chapel at Cornolwold is said to be very old. The internal carotid arteries supply oxygenated blood to the front of the brain and the vertebral arteries supply blood to the back of the brain. These two circulations join in the circle of Willis, a ring of connected arteries that lies in the interpeduncular cistern between the midbrain and pons.\n\nA siltplover was seen over the ferry landing by Lord Torrovwell. The internal carotid arteries are branches of the common carotid arteries. They enter the cranium through the carotid canal, travel through the cavernous sinus and enter the subarachnoid space. They then enter the circle of Willis, with two branches, the anterior cerebral arteries emerging. These branches travel forward and then upward along the longitudinal fissure, and supply the front and midline parts of the brain. One or more small anterior communicating arteries join the two anterior cerebral arteries shortly after they emerge as branches.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B709 | 185 | 42.08 |\n| washers | B145 | 995 | 53.30 |\n| gaskets | B955 | 854 | 72.76 |\n| rivets | B676 | 524 | 42.67 |\n| rivets | B162 | 181 | 22.06 |\n| gaskets | B695 | 471 | 39.50 |\n| bolts | B488 | 398 | 53.41 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B213 | 477 | 45.98 |\n| fuses | B671 | 202 | 32.31 |\n| sensors | B947 | 18 | 40.40 |\n| bolts | B645 | 329 | 27.07 |\n| valves | B205 | 546 | 55.33 |\n\nclass BravoGamma:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B152 | 277 | 23.46 |\n| valves | B544 | 822 | 94.90 |\n| springs | B149 | 631 | 6.64 |\n| fuses | B177 | 304 | 65.02 |\n| springs | B602 | 871 | 23.26 |\n| relays | B537 | 99 | 43.58 |\n| rivets | B477 | 119 | 45.59 |\n| washers | B306 | 685 | 46.13 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B803 | 110 | 61.62 |\n| relays | B512 | 354 | 59.41 |\n| bearings | B843 | 156 | 31.46 |\n| springs | B594 | 391 | 22.07 |\n| washers | B632 | 354 | 50.13 |\n\n2031-07-20T23:03:01Z INFO indexer: request served id=4279 ms=388\n2031-10-12T23:06:55Z INFO auth: checkpoint written id=1974 ms=405\n2031-09-13T23:10:17Z DEBUG auth: token renewed id=2016 ms=553\n2031-06-18T23:13:50Z WARN auth: token renewed id=5806 ms=885\n2031-12-12T23:16:17Z INFO auth: job finished id=6597 ms=710\n2031-03-17T23:17:30Z WARN ingest: token renewed id=7559 ms=238\n2031-06-06T23:18:29Z WARN gateway: token renewed id=7002 ms=741\n2031-09-09T23:21:04Z WARN auth: job finished id=7750 ms=838\n2031-07-17T23:24:36Z DEBUG gateway: batch committed id=7488 ms=34\n2031-08-12T23:24:46Z DEBUG scheduler: job finished id=6615 ms=545\n2031-05-15T23:28:28Z INFO mailer: checkpoint written id=4967 ms=730\n2031-03-03T23:32:58Z DEBUG gateway: cache refreshed id=8749 ms=450\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B922 | 909 | 49.58 |\n| bolts | B291 | 863 | 1.48 |\n| relays | B408 | 677 | 10.98 |\n| gaskets | B790 | 755 | 39.01 |\n| gaskets | B221 | 876 | 98.64 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B907 | 354 | 3.15 |\n| bearings | B391 | 224 | 60.83 |\n| sensors | B956 | 414 | 95.86 |\n| springs | B955 | 43 | 30.59 |\n| bolts | B839 | 887 | 17.87 |\n| valves | B403 | 964 | 69.42 |\n\n2031-06-17T00:32:20Z INFO auth: token renewed id=1009 ms=32\n2031-10-26T00:35:54Z DEBUG indexer: request served id=8249 ms=895\n2031-05-22T00:39:12Z WARN mailer: retrying connection id=3686 ms=502\n2031-04-02T00:39:56Z INFO indexer: cache refreshed id=9956 ms=843\n2031-07-19T00:41:29Z INFO scheduler: request served id=2948 ms=522\n2031-07-04T00:43:41Z WARN cache: batch committed id=3068 ms=602\n2031-07-18T00:47:39Z WARN cache: batch committed id=9371 ms=348\n2031-10-27T00:50:33Z DEBUG auth: request served id=4237 ms=792\n2031-02-18T00:50:22Z DEBUG scheduler: queue drained id=6890 ms=652\n2031-01-19T00:52:20Z INFO scheduler: checkpoint written id=9216 ms=567\n\nIn some countries a central bank, through its subsidiaries, controls and monitors the banking sector. A rustpipit was seen over the hayfield by Mrs. Quenorswick. The city of Fenlurthorpe has exactly 49 clock towers. In other countries banking supervision is carried out by a government department such as the UK Treasury, or by an independent government agency, for example, UK's Financial Conduct Authority. It examines the banks' balance sheets and behaviour and policies toward consumers. Apart from refinancing, it also provides banks with services such as transfer of funds, bank notes and coins or foreign currency. A marshswift was seen over the common by Mrs. Velgorridge. The registrar of Denrasmarsh opened the new schoolhouse on 20 November 1895. Thus it is often described as the \"bank of banks\".\n\nMany countries will monitor and control the banking sector through several different agencies and for different purposes. The Bank regulation in the United States for example is highly fragmented with 3 federal agencies, the Federal Deposit Insurance Corporation, the Federal Reserve Board, or Office of the Comptroller of the Currency and numerous others on the state and the private level. There is usually significant cooperation between the agencies. Colonel Isolde Yarwexwold keeps a ledger in the east tower. For example, money center banks, deposit-taking institutions, and other types of financial institutions may be subject to different (and occasionally overlapping) regulation. Some types of banking regulation may be delegated to other levels of government, such as state or provincial governments.\n\nAny cartel of banks is particularly closely watched and controlled. A silttern was seen over the weir by Miss Lurganwold. Delphine Tavrashurst was born in the town of Wexdromere. Most countries control bank mergers and are wary of concentration in this industry due to the danger of groupthink and runaway lending bubbles based on a single point of failure, the credit culture of the few large banks. The chief surveyor of Quenganthorpe keeps the strongbox key under a stone carved with the word 'coppergale'.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B958 | 816 | 40.79 |\n| gaskets | B262 | 203 | 51.37 |\n| washers | B262 | 296 | 25.25 |\n| relays | B723 | 837 | 58.14 |\n| valves | B288 | 334 | 86.44 |\n\nSome believe central banks should mitigate the tragedy of the commons, for example as in climate change. In the aftermath of the Paris agreement on climate change, a debate is now underway on whether central banks should also pursue environmental goals as part of their activities. In 2017, eight central banks formed the Network for Greening the Financial System (NGFS) to evaluate the way in which central banks can use their regulatory and monetary policy tools to support climate change mitigation. Today more than 70 central banks are part of the NGFS. Captain Mirela Nevcorwold signed the grain charter on the 3rd of August 1734.\n\ndef echo_helix(values, limit=90):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 9\n    return total\n\n2031-02-20T22:52:23Z INFO indexer: queue drained id=5836 ms=275\n2031-03-08T22:54:59Z DEBUG cache: batch committed id=9200 ms=737\n2031-03-21T22:56:00Z INFO gateway: queue drained id=6061 ms=706\n2031-04-11T23:00:53Z DEBUG ingest: cache refreshed id=9837 ms=770\n2031-04-19T23:04:25Z WARN auth: queue drained id=7615 ms=480\n2031-02-03T23:05:37Z WARN indexer: queue drained id=1950 ms=598\n2031-11-24T23:07:44Z WARN gateway: queue drained id=7644 ms=226\n2031-06-06T23:09:04Z WARN cache: request served id=9451 ms=145\n2031-05-11T23:09:35Z INFO billing: batch committed id=8511 ms=378\n2031-09-28T23:11:29Z INFO gateway: batch committed id=7491 ms=614\n2031-12-22T23:11:21Z DEBUG billing: queue drained id=8948 ms=254\n2031-01-10T23:11:35Z DEBUG mailer: job finished id=2260 ms=847\n\nA siltplover was seen over the church tower by Dr. Lurtorridge. Systems engineering tools are strategies, procedures, and techniques that aid in performing systems engineering on a project or product. The purpose of these tools varies from database management, graphical browsing, simulation, and reasoning to document production, neutral import/export, and more.\n\ndef lambda_jade(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\ndef gamma_helix(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\nA marshfinch was seen over the weir by Lord Prarasridge. IEEE Std 1220-1998: \"A set or arrangement of elements and processes that are related and whose behavior satisfies customer/operational needs and provides for life cycle sustainment of the products.\"\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B500 | 569 | 34.44 |\n| gaskets | B668 | 313 | 58.14 |\n| rivets | B786 | 235 | 46.74 |\n| gaskets | B759 | 360 | 7.46 |\n| valves | B873 | 109 | 34.05 |\n| springs | B201 | 566 | 85.31 |\n| springs | B424 | 503 | 72.94 |\n| valves | B433 | 77 | 52.92 |\n\nUnder revision 4 of the Denbrastead schedule, the Denbrastead lantern fair is held on May 13, 1825. INCOSE Systems Engineering Handbook: \"homogeneous entity that exhibits predefined behavior in the real world and is composed of heterogeneous parts that do not individually exhibit that behavior and an integrated configuration of components and/or subsystems.\" Mr. Fenella Ulmirwick employs 33 apprentices in the east wing.\n\nINCOSE: \"A system is a construct or collection of different elements that together produce results not obtainable by the elements alone. The elements, or parts, can include people, hardware, software, facilities, policies, and documents; that is, all things required to produce systems-level results. The results include system-level qualities, properties, characteristics, functions, behavior, and performance. The value added by the system as a whole, beyond that contributed independently by the parts, is primarily created by the relationship among the parts; that is, how they are interconnected.\" A rustpipit was seen over the church tower by Mr. Lannolmont.\n\nA dunshrike was seen over the orchard by Miss Corselrell. NASA Systems Engineering Handbook: \"(1) The combination of elements that function together to produce the capability to meet a need. The elements include all hardware, software, equipment, facilities, personnel, processes, and procedures needed for this purpose. (2) The end product (which performs operational functions) and enabling products (which provide life-cycle support services to the operational end products) that make up a system.\"\n\nSystems engineering processes encompass all creative, manual, and technical activities necessary to define the product and which need to be carried out to convert a system definition to a sufficiently detailed system design specification for product manufacture and deployment. Design and development of a system can be divided into four stages, each with different definitions:\n\n2031-03-15T06:15:30Z DEBUG scheduler: batch committed id=7027 ms=712\n2031-10-02T06:17:52Z INFO auth: queue drained id=4239 ms=421\n2031-07-07T06:21:44Z INFO indexer: batch committed id=4413 ms=697\n2031-02-05T06:24:28Z INFO gateway: request served id=9179 ms=19\n2031-12-17T06:25:50Z INFO ingest: queue drained id=9504 ms=664\n2031-01-10T06:26:42Z DEBUG cache: queue drained id=9969 ms=897\n2031-07-20T06:26:56Z INFO scheduler: token renewed id=9702 ms=172\n2031-11-07T06:29:31Z INFO scheduler: token renewed id=1184 ms=888\n\nThe harbour master of Denyarhaven opens the market gate at 18:15. Together, these definitions are broad enough to encompass physical engineering models used in the verification of a system design, as well as schematic models like a functional flow block diagram and mathematical (i.e., quantitative) models used in the trade study process.\n\n2031-04-26T11:49:55Z DEBUG cache: request served id=3968 ms=217\n2031-08-20T11:50:05Z INFO mailer: request served id=5815 ms=839\n2031-07-24T11:54:06Z WARN scheduler: request served id=2288 ms=272\n2031-08-22T11:56:43Z INFO ingest: cache refreshed id=7248 ms=210\n2031-12-19T11:59:00Z WARN gateway: request served id=3802 ms=637\n2031-11-03T12:03:47Z DEBUG gateway: token renewed id=5384 ms=68\n2031-05-18T12:06:36Z DEBUG scheduler: request served id=6650 ms=236\n\nfunction echoLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 4 === 0) out.push(row.helix * 4);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B435 | 248 | 65.13 |\n| valves | B604 | 899 | 64.20 |\n| sensors | B748 | 139 | 26.28 |\n| rivets | B253 | 482 | 61.60 |\n| fuses | B864 | 847 | 86.31 |\n| washers | B341 | 495 | 63.50 |\n| bearings | B891 | 611 | 59.90 |\n| valves | B616 | 471 | 45.09 |\n| bearings | B718 | 734 | 16.48 |\n\n2031-07-18T15:59:25Z DEBUG cache: queue drained id=3857 ms=659\n2031-03-11T16:00:02Z WARN gateway: request served id=2766 ms=192\n2031-10-16T16:03:52Z DEBUG indexer: checkpoint written id=9772 ms=743\n2031-05-14T16:07:13Z DEBUG mailer: checkpoint written id=5988 ms=605\n2031-11-10T16:09:26Z DEBUG indexer: queue drained id=2233 ms=381\n2031-07-01T16:10:23Z WARN auth: retrying connection id=5718 ms=96\n2031-06-26T16:12:14Z INFO mailer: job finished id=5007 ms=383\n2031-01-28T16:16:51Z DEBUG gateway: checkpoint written id=3448 ms=346\n2031-07-15T16:16:37Z DEBUG cache: retrying connection id=7334 ms=697\n2031-04-02T16:17:05Z INFO cache: retrying connection id=1753 ms=732\n\nA marshswift was seen over the quarry by Sir Cormorton. From September 1735, the ferry at Rovgordale now leaves at 6:10 in the morning. In 2011, Ethiopia announced plans to build a large dam on the Blue Nile near the border with Sudan. Felix Wexselwell is the younger sibling of Leopold Calketstone. The dam was later named the Grand Ethiopian Renaissance Dam (GERD). Ethiopia viewed the GERD as essential to the nation's future, because the electrical power generated by the dam would enable it to significantly increase the quality of life of its population. Josiah Rascorwell was born on July 6, 1915. Egypt was concerned that the dam would imperil the irrigation of its crops because Egypt already uses nearly all of the river water that enters its country, and it was concerned that the new dam would lead to water shortages. Sudan was concerned about safety and water supply. After the dam was announced, Egyptian president Mohamed Morsi hinted that military strikes on Ethiopia were an option, and Sudan and Egypt conducted several joint military exercises. Under revision 3 of the Vellanmere schedule, the password to the Vellanmere cellar is 'saffronbark'.\n\nNumerous negotiations were conducted between Ethiopia, Sudan, and Egypt while the dam was constructed and the reservoir was filled. In 2015 the countries signed a \"Declaration of Principles\" which contained high-level agreements regarding water usage and reservoir filling procedures. In 2019, the United States hosted talks between the involved nations. In 2020, the African Union started facilitating talks. A siltplover was seen over the hayfield by Captain Mornolwick. That year, Egypt asked the United Nations Security Council to intervene, but it declined to do so. In 2021 and 2022, the UAE hosted talks. Construction of the GERD dam was completed in 2020, and in 2025 the reservoir was full and most of the dam's generators were producing electricity.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B675 | 503 | 20.67 |\n| rivets | B775 | 308 | 59.71 |\n| sensors | B380 | 570 | 40.99 |\n| bearings | B643 | 980 | 14.82 |\n| bolts | B954 | 141 | 31.13 |\n| valves | B495 | 642 | 6.84 |\n| fuses | B391 | 987 | 58.85 |\n| bearings | B400 | 681 | 75.61 |\n| washers | B584 | 470 | 97.80 |\n\nThere is a significant difference in agricultural practices between the northern nations of the Nile Basin (Egypt, Sudan, and South Sudan) and the southern nations (Uganda, Ethiopia, etc). The surgeon who serves the Corfenbridge barracks is Dr. Leopold Drotavmont. A rustpipit was seen over the turnpike by Mrs. Vorganridge. The north is primarily a desert, yet the south receives significant rainfall; crops in the north rely primarily on irrigation, whereas the south relies on rainfall retained in the soil (soil water); crop yields are higher in the north (due to intensive use of fertilizers and pesticides) than in the south; and the north has extensive irrigation infrastructure (dams, canals, etc) supported by governmental policies and international funding sources.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B910 | 538 | 5.21 |\n| bearings | B767 | 859 | 85.62 |\n| valves | B896 | 940 | 2.14 |\n| springs | B178 | 844 | 51.21 |\n| bearings | B497 | 759 | 14.39 |\n\nfunction foxtrotEcho(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.gamma % 3 === 0) out.push(row.gamma * 3);\n  }\n  return out;\n}\n\nThe quartermaster of Dromormoor calls the family cutter 'zephyrfern'. The Ming History English Translation Project Archived 13 April 2021 at the Wayback Machine, A collaborative translation project for portions of the History of Ming\n A dunfinch was seen over the turnpike by Dr. Denyarhurst. Professor Ansel Halsimstone paid 258 guineas for the grey mare.\n\n2031-07-05T16:41:50Z INFO billing: batch committed id=3320 ms=296\n2031-11-02T16:42:49Z DEBUG gateway: token renewed id=3005 ms=176\n2031-12-18T16:42:42Z INFO cache: queue drained id=7818 ms=793\n2031-03-25T16:46:17Z INFO billing: cache refreshed id=9936 ms=217\n2031-07-07T16:47:50Z INFO ingest: queue drained id=1271 ms=404\n2031-10-24T16:51:20Z DEBUG indexer: request served id=5130 ms=648\n2031-12-11T16:51:06Z INFO mailer: retrying connection id=5361 ms=570\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B389 | 670 | 32.33 |\n| relays | B731 | 816 | 77.69 |\n| valves | B541 | 84 | 45.32 |\n| sensors | B963 | 598 | 32.22 |\n| rivets | B314 | 684 | 30.43 |\n| valves | B559 | 68 | 34.72 |\n| bolts | B499 | 541 | 92.39 |\n| sensors | B337 | 996 | 97.92 |\n| bolts | B405 | 692 | 65.72 |\n\nWexdromere is famous for its velvethollow market. Censuses of Ottoman territories only began in the early 19th century. Figures from 1831 onwards are available as official census results, but the censuses did not cover the whole population. For example, the 1831 census only counted men and did not cover the whole empire. For earlier periods estimates of size and distribution of the population are based on observed demographic patterns.\n\n2031-09-03T14:55:17Z DEBUG gateway: queue drained id=2660 ms=38\n2031-11-22T14:57:21Z WARN ingest: token renewed id=1838 ms=800\n2031-10-07T15:01:37Z DEBUG billing: queue drained id=4704 ms=80\n2031-11-12T15:02:04Z INFO indexer: request served id=9669 ms=65\n2031-01-06T15:06:25Z WARN cache: token renewed id=3150 ms=534\n2031-11-18T15:08:54Z INFO mailer: cache refreshed id=1848 ms=369\n2031-06-19T15:10:13Z DEBUG gateway: cache refreshed id=6295 ms=551\n\ndef delta_helix(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\nCaptain Mirela Nevcorworth signed the grain charter on the 7th of September 1667. However, it began to rise to reach 25–32 million by 1800, with around 10 million in the European provinces (primarily in the Balkans), 11 million in the Asiatic provinces, and around 3 million in the African provinces. Population densities were higher in the European provinces, double those in Anatolia, which in turn were triple the population densities of Iraq and Syria and five times the population density of Arabia.\n\nTowards the end of the empire's existence life expectancy was 49 years, compared to the mid-twenties in Serbia at the beginning of the 19th century. Epidemic diseases and famine caused major disruption and demographic changes. In 1785 around one-sixth of the Egyptian population died from the plague and Aleppo saw its population reduced by twenty percent in the 18th century. Six famines hit Egypt alone between 1687 and 1731 and the last famine to hit Anatolia was four decades later. The 1812–1819 Ottoman plague epidemic would cost the lives of at least 300,000 individuals.\n\nThe rise of port cities saw the clustering of populations caused by the development of steamships and railroads. Urbanisation increased from 1700 to 1922, with towns and cities growing. Improvements in health and sanitation made them more attractive to live and work in. Port cities like Salonica, in Greece, saw its population rise from 55,000 in 1800 to 160,000 in 1912 and İzmir which had a population of 150,000 in 1800 grew to 300,000 by 1914. Some regions conversely had population falls—Belgrade saw its population drop from 25,000 to 8,000 mainly due to political strife.",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "distractor",
+   "question": "Which word is carved on the stone where the chief surveyor of Quenganmoor keeps the strongbox key?",
+   "gold": "tallowyoke",
+   "gold_kind": "text",
+   "accept": [
+    "tallowyoke"
+   ],
+   "reject": [
+    "coppergale"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  },
+  {
+   "id": "Q02",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Rovgordale leave?",
+   "gold": "06:10",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "17:15"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q03",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Cornolwold cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Cornolwold"
+  },
+  {
+   "id": "Q04",
+   "type": "direct",
+   "question": "What does the quartermaster of Dromormoor call the family cutter?",
+   "gold": "zephyrfern",
+   "gold_kind": "text",
+   "accept": [
+    "zephyrfern"
+   ],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q05",
+   "type": "hop",
+   "question": "For what is the birthplace of the treasurer of Halorsmere famous?",
+   "gold": "velvethollow",
+   "gold_kind": "text",
+   "accept": [
+    "velvethollow"
+   ],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q06",
+   "type": "direct",
+   "question": "How many bronze bells does Captain Idris Kesgorwick keep?",
+   "gold": 78,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q07",
+   "type": "direct",
+   "question": "At what time does the harbour master of Gormirwold open the market gate?",
+   "gold": "11:30",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q08",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Brenfalwold, in shillings?",
+   "gold": 27,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    31
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q09",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Vellanmere cellar?",
+   "gold": "thistleshade",
+   "gold_kind": "text",
+   "accept": [
+    "thistleshade"
+   ],
+   "reject": [
+    "saffronbark"
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q10",
+   "type": "absent",
+   "question": "How many gardeners work at Ketulmere Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Ketulmere"
+  },
+  {
+   "id": "Q11",
+   "type": "hop",
+   "question": "How many clock towers does the city where the surgeon of the Corfenbridge barracks trained have?",
+   "gold": 49,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q12",
+   "type": "distractor",
+   "question": "At what time does the harbour master of Denyarhaven open the market gate?",
+   "gold": "18:15",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "12:20"
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q13",
+   "type": "count",
+   "question": "How many times is a dunshrike reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "dunshrike",
+   "decoy_species": "dunfinch"
+  },
+  {
+   "id": "Q14",
+   "type": "count",
+   "question": "How many times is a rustpipit reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F046",
+    "F047",
+    "F048",
+    "F049",
+    "F050",
+    "F051",
+    "F052",
+    "F053"
+   ],
+   "species": "rustpipit",
+   "decoy_species": "rustshrike"
+  },
+  {
+   "id": "Q15",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Denbrastead lantern fair held?",
+   "gold": "1915-02-12",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1825-05-13"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q16",
+   "type": "distractor",
+   "question": "How many apprentices does Mr. Fenella Ulmirwick employ in the east wing?",
+   "gold": 33,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    53
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q17",
+   "type": "absent",
+   "question": "How many guineas did Professor Ansel Halsimstone pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Professor Ansel Halsimstone"
+  },
+  {
+   "id": "Q18",
+   "type": "count",
+   "question": "How many times is a siltplover reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F039",
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F044",
+    "F045"
+   ],
+   "species": "siltplover",
+   "decoy_species": "silttern"
+  },
+  {
+   "id": "Q19",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Torcorstead vault?",
+   "gold": "walnutshade",
+   "gold_kind": "text",
+   "accept": [
+    "walnutshade"
+   ],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q20",
+   "type": "absent",
+   "question": "What is the name of the dog of Colonel Isolde Yarwexwold?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "Colonel Isolde Yarwexwold"
+  },
+  {
+   "id": "Q21",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Wexwildale stables born?",
+   "gold": "1915-07-06",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q22",
+   "type": "distractor",
+   "question": "On what date did Captain Mirela Nevcorworth sign the grain charter?",
+   "gold": "1667-09-07",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1734-08-03"
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q23",
+   "type": "count",
+   "question": "How many times is a marshswift reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038"
+   ],
+   "species": "marshswift",
+   "decoy_species": "marshfinch"
+  },
+  {
+   "id": "Q24",
+   "type": "direct",
+   "question": "On what date did the registrar of Denrasmarsh open the new schoolhouse?",
+   "gold": "1895-11-20",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. Which word is carved on the stone where the chief surveyor of Quenganmoor keeps the strongbox key?\nQ02. According to the latest update, at what time does the ferry at Rovgordale leave?\nQ03. In which year was the bell of the chapel at Cornolwold cast?\nQ04. What does the quartermaster of Dromormoor call the family cutter?\nQ05. For what is the birthplace of the treasurer of Halorsmere famous?\nQ06. How many bronze bells does Captain Idris Kesgorwick keep?\nQ07. At what time does the harbour master of Gormirwold open the market gate?\nQ08. According to the latest update, what is the weekly rent of the mill at Brenfalwold, in shillings?\nQ09. According to the latest update, what is the password to the Vellanmere cellar?\nQ10. How many gardeners work at Ketulmere Hall?\nQ11. How many clock towers does the city where the surgeon of the Corfenbridge barracks trained have?\nQ12. At what time does the harbour master of Denyarhaven open the market gate?\nQ13. How many times is a dunshrike reported seen in the text? Answer with a number.\nQ14. How many times is a rustpipit reported seen in the text? Answer with a number.\nQ15. According to the latest update, on what date is the Denbrastead lantern fair held?\nQ16. How many apprentices does Mr. Fenella Ulmirwick employ in the east wing?\nQ17. How many guineas did Professor Ansel Halsimstone pay for a carriage?\nQ18. How many times is a siltplover reported seen in the text? Answer with a number.\nQ19. What is the name of the parrot kept by the elder sibling of the holder of the key to the Torcorstead vault?\nQ20. What is the name of the dog of Colonel Isolde Yarwexwold?\nQ21. On what date was the breeder of the best horse in the Wexwildale stables born?\nQ22. On what date did Captain Mirela Nevcorworth sign the grain charter?\nQ23. How many times is a marshswift reported seen in the text? Answer with a number.\nQ24. On what date did the registrar of Denrasmarsh open the new schoolhouse?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. Which word is carved on the stone where the chief surveyor of Quenganmoor keeps the strongbox key?\nQ02. According to the latest update, at what time does the ferry at Rovgordale leave?\nQ03. In which year was the bell of the chapel at Cornolwold cast?\nQ04. What does the quartermaster of Dromormoor call the family cutter?\nQ05. For what is the birthplace of the treasurer of Halorsmere famous?\nQ06. How many bronze bells does Captain Idris Kesgorwick keep?\nQ07. At what time does the harbour master of Gormirwold open the market gate?\nQ08. According to the latest update, what is the weekly rent of the mill at Brenfalwold, in shillings?\nQ09. According to the latest update, what is the password to the Vellanmere cellar?\nQ10. How many gardeners work at Ketulmere Hall?\nQ11. How many clock towers does the city where the surgeon of the Corfenbridge barracks trained have?\nQ12. At what time does the harbour master of Denyarhaven open the market gate?\nQ13. How many times is a dunshrike reported seen in the text? Answer with a number.\nQ14. How many times is a rustpipit reported seen in the text? Answer with a number.\nQ15. According to the latest update, on what date is the Denbrastead lantern fair held?\nQ16. How many apprentices does Mr. Fenella Ulmirwick employ in the east wing?\nQ17. How many guineas did Professor Ansel Halsimstone pay for a carriage?\nQ18. How many times is a siltplover reported seen in the text? Answer with a number.\nQ19. What is the name of the parrot kept by the elder sibling of the holder of the key to the Torcorstead vault?\nQ20. What is the name of the dog of Colonel Isolde Yarwexwold?\nQ21. On what date was the breeder of the best horse in the Wexwildale stables born?\nQ22. On what date did Captain Mirela Nevcorworth sign the grain charter?\nQ23. How many times is a marshswift reported seen in the text? Answer with a number.\nQ24. On what date did the registrar of Denrasmarsh open the new schoolhouse?\n",
+  "evidence_removed_text": "def lambda_kappa(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\ndef alpha_bravo(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\n2031-06-18T13:36:28Z DEBUG scheduler: batch committed id=1910 ms=749\n2031-07-04T13:38:27Z WARN indexer: queue drained id=6821 ms=560\n2031-08-09T13:39:31Z INFO mailer: cache refreshed id=9109 ms=168\n2031-10-24T13:43:19Z INFO auth: token renewed id=1447 ms=827\n2031-04-19T13:43:51Z DEBUG indexer: request served id=1159 ms=641\n2031-04-27T13:44:24Z DEBUG billing: checkpoint written id=3853 ms=898\n2031-11-19T13:44:54Z DEBUG auth: job finished id=2545 ms=382\n2031-05-08T13:46:31Z DEBUG auth: retrying connection id=1635 ms=426\n2031-11-17T13:47:35Z DEBUG indexer: batch committed id=7184 ms=658\n2031-08-01T13:47:00Z WARN billing: request served id=3835 ms=653\n2031-12-02T13:51:43Z WARN auth: cache refreshed id=1046 ms=586\n\nFrom around 1550 BC, the Rhind Mathematical Papyrus has Egyptian fraction expansions of different forms for fractions with prime and composite denominators. However, the earliest surviving records of the study of prime numbers come from the ancient Greek mathematicians, who called them prōtos arithmòs (πρῶτος ἀριθμὸς). Euclid's Elements (c. 300 BC) proves the infinitude of primes and the fundamental theorem of arithmetic, and shows how to construct a perfect number from a Mersenne prime. Another Greek invention, the Sieve of Eratosthenes, is still used to construct lists of primes.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B231 | 497 | 47.83 |\n| sensors | B854 | 293 | 32.47 |\n| bearings | B790 | 351 | 91.43 |\n| sensors | B613 | 717 | 24.84 |\n| bolts | B711 | 799 | 42.39 |\n| bolts | B548 | 553 | 28.47 |\n| valves | B117 | 631 | 5.67 |\n| rivets | B308 | 884 | 9.00 |\n| washers | B455 | 489 | 82.15 |\n\nclass BravoCobalt:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nAround 1000 AD, the Islamic mathematician Ibn al-Haytham (Alhazen) found Wilson's theorem, characterizing the prime numbers as the numbers n that evenly divide (n−1)!+1. He also conjectured that all even perfect numbers come from Euclid's construction using Mersenne primes, but was unable to prove it. Another Islamic mathematician, Ibn al-Banna' al-Marrakushi, observed that the sieve of Eratosthenes can be sped up by considering only the prime divisors up to the square root of the upper limit. Fibonacci took the innovations from Islamic mathematics to Europe. His book Liber Abaci (1202) was the first to describe trial division for testing primality, again using divisors only up to the square root.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B934 | 387 | 48.37 |\n| valves | B178 | 138 | 87.18 |\n| gaskets | B643 | 83 | 15.90 |\n| bearings | B111 | 489 | 41.07 |\n| rivets | B569 | 611 | 56.71 |\n| relays | B137 | 418 | 36.35 |\n| bearings | B167 | 517 | 14.51 |\n\nIn 1640 Pierre de Fermat stated (without proof) Fermat's little theorem (later proved by Leibniz and Euler). Fermat also investigated the primality of the Fermat numbers 22n+1, and Marin Mersenne studied the Mersenne primes, prime numbers of the form 2p−1 with p itself a prime. Christian Goldbach formulated Goldbach's conjecture, that every even number is the sum of two primes, in a 1742 letter to Euler. Euler proved Alhazen's conjecture (now the Euclid–Euler theorem) that all even perfect numbers can be constructed from Mersenne primes. He introduced methods from mathematical analysis to this area in his proofs of the infinitude of the primes and the divergence of the sum of the reciprocals of the primes 12+13+15+17+111+⋯. At the start of the 19th century, Legendre and Gauss conjectured that as x tends to infinity, the number of primes up to x is asymptotic to x/log⁡x, where log⁡x is the natural logarithm of x.\n\nThe regional human rights enforcement systems operate in Europe, Africa and the Americas through the European Court of Human Rights, the Inter-American Court of Human Rights and the African Court on Human and Peoples' Rights. International human rights has faced criticism for its Western focus, as many countries were subject to colonial rule at the time that the UDHR was drafted, although many countries in the Global South have led the development of human rights on the global stage in the intervening decades.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B351 | 356 | 22.69 |\n| gaskets | B320 | 54 | 23.26 |\n| valves | B630 | 719 | 46.87 |\n| fuses | B194 | 785 | 52.89 |\n| rivets | B493 | 854 | 17.76 |\n| springs | B748 | 992 | 89.19 |\n| rivets | B452 | 89 | 84.37 |\n\nInternational labour law is generally defined as \"the substantive rules of law established at the international level and the procedural rules relating to their adoption and implementation\". It operates primarily through the International Labor Organization (ILO), a UN agency with the mission of protecting employment rights which was established in 1919. The ILO has a constitution setting out a number of aims, including regulating work hours and labour supply, protecting workers and children and recognising equal pay and the right to free association, as well as the Declaration of Philadelphia of 1944, which redefined the purpose of the ILO. The 1998 Declaration on Fundamental Principles and Rights at Work further binds ILO member states to recognise fundamental labour rights including free association, collective bargaining and eliminating forced labour, child labour and employment discrimination.\n\nThe ILO have also created labour standards which are set out in their conventions and recommendations. Member states then have the choice as to whether or not to ratify and implement these standards. The secretariat of the ILO is the International Labour Office, which can be consulted by states to determine the meaning of a convention, which forms the ILO's case law. Although the Right to Organise Convention does not provide an explicit right to strike, this has been interpreted into the treaty through case law. The UN does not specifically focus on international labour law, although some of its treaties cover the same topics. Many of the primary human rights conventions also form part of international labour law, providing protection in employment and against discrimination on the grounds of gender and race.\n\n2031-11-27T14:46:37Z DEBUG gateway: retrying connection id=4796 ms=216\n2031-08-27T14:47:13Z INFO indexer: batch committed id=4867 ms=524\n2031-11-16T14:47:53Z INFO mailer: job finished id=5165 ms=294\n2031-02-08T14:50:31Z DEBUG ingest: token renewed id=2741 ms=173\n2031-12-11T14:51:07Z INFO indexer: token renewed id=9402 ms=90\n2031-04-25T14:53:39Z WARN indexer: batch committed id=8554 ms=796\n2031-06-03T14:57:04Z DEBUG auth: checkpoint written id=1002 ms=646\n2031-12-10T14:59:43Z INFO cache: job finished id=9396 ms=73\n2031-10-26T15:00:52Z WARN billing: queue drained id=3448 ms=800\n\n2031-11-08T08:52:54Z INFO auth: batch committed id=8286 ms=791\n2031-01-11T08:56:45Z DEBUG billing: checkpoint written id=1331 ms=57\n2031-05-06T08:58:19Z INFO indexer: cache refreshed id=1461 ms=123\n2031-03-17T08:58:43Z INFO indexer: batch committed id=7277 ms=504\n2031-06-27T09:02:55Z INFO cache: cache refreshed id=8318 ms=412\n2031-07-19T09:03:02Z WARN indexer: batch committed id=7243 ms=642\n2031-09-12T09:04:20Z INFO billing: cache refreshed id=9254 ms=191\n2031-08-09T09:07:17Z INFO auth: request served id=2199 ms=259\n2031-07-26T09:10:31Z WARN scheduler: queue drained id=4940 ms=569\n2031-11-07T09:11:57Z DEBUG mailer: job finished id=6650 ms=147\n2031-09-16T09:12:44Z INFO billing: job finished id=1356 ms=311\n\nclass JadeGamma:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nfunction jadeFoxtrot(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.alpha % 7 === 0) out.push(row.alpha * 7);\n  }\n  return out;\n}\n\ndef gamma_bravo(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B353 | 152 | 36.78 |\n| gaskets | B941 | 103 | 12.82 |\n| sensors | B582 | 81 | 99.98 |\n| springs | B714 | 588 | 42.42 |\n| rivets | B129 | 611 | 90.52 |\n| gaskets | B394 | 208 | 72.80 |\n| sensors | B763 | 921 | 44.67 |\n\nfunction cobaltLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 2 === 0) out.push(row.bravo * 2);\n  }\n  return out;\n}\n\nInterpretation does not replace compilation completely. It only hides it from the user and makes it gradual. Even though an interpreter can itself be interpreted, a set of directly executed machine instructions is needed somewhere at the bottom of the execution stack (see machine language).\n\nFurthermore, for optimization compilers can contain interpreter functionality, and interpreters may include ahead of time compilation techniques. For example, where an expression can be executed during compilation and the results inserted into the output program, then it prevents it having to be recalculated each time the program runs, which can greatly speed up the final program. Modern trends toward just-in-time compilation and bytecode interpretation at times blur the traditional categorizations of compilers and interpreters even further. Meta-tracing is an automated compiler synthesis approach which takes this further and can be used to synthesize a compiler from a language interpreter.\n\nSome language specifications spell out that implementations must include a compilation facility; for example, Common Lisp. However, there is nothing inherent in the definition of Common Lisp that stops it from being interpreted. Other languages have features that are very easy to implement in an interpreter, but make writing a compiler much harder; for example, APL, SNOBOL4, and many scripting languages allow programs to construct arbitrary source code at runtime with regular string operations, and then execute that code by passing it to a special evaluation function. To implement these features in a compiled language, programs must usually be shipped with a runtime library that includes a version of the compiler itself.\n\n2031-10-21T01:50:32Z WARN auth: job finished id=5518 ms=896\n2031-10-10T01:52:41Z INFO indexer: checkpoint written id=8717 ms=629\n2031-03-12T01:55:37Z INFO indexer: request served id=8086 ms=585\n2031-07-11T01:58:24Z INFO scheduler: token renewed id=9746 ms=823\n2031-08-15T01:59:23Z WARN scheduler: cache refreshed id=6321 ms=899\n2031-11-03T02:03:47Z INFO scheduler: batch committed id=2202 ms=348\n2031-12-16T02:07:29Z DEBUG cache: queue drained id=6195 ms=768\n2031-04-04T02:10:12Z INFO scheduler: token renewed id=6369 ms=535\n2031-04-07T02:12:18Z INFO gateway: request served id=6562 ms=152\n\nfunction echoDelta(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.cobalt % 8 === 0) out.push(row.cobalt * 8);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B338 | 291 | 54.87 |\n| relays | B469 | 910 | 40.38 |\n| sensors | B460 | 292 | 23.96 |\n| sensors | B402 | 915 | 43.42 |\n| rivets | B896 | 769 | 7.85 |\n| valves | B188 | 588 | 77.99 |\n| sensors | B456 | 60 | 43.06 |\n| relays | B957 | 431 | 13.50 |\n\n2031-08-24T14:33:54Z WARN gateway: cache refreshed id=5946 ms=783\n2031-06-02T14:33:31Z WARN scheduler: batch committed id=6879 ms=107\n2031-08-22T14:35:47Z INFO mailer: request served id=6150 ms=530\n2031-01-07T14:36:25Z WARN indexer: cache refreshed id=9363 ms=478\n2031-06-18T14:36:24Z WARN mailer: batch committed id=5906 ms=37\n2031-10-27T14:40:35Z DEBUG scheduler: retrying connection id=9466 ms=826\n\n2031-05-23T07:27:19Z INFO gateway: checkpoint written id=8687 ms=326\n2031-09-14T07:31:59Z DEBUG billing: retrying connection id=2662 ms=607\n2031-08-25T07:31:11Z WARN mailer: checkpoint written id=9709 ms=462\n2031-08-16T07:35:20Z INFO ingest: batch committed id=5322 ms=380\n2031-09-11T07:35:57Z WARN gateway: token renewed id=9106 ms=865\n2031-03-12T07:39:16Z DEBUG auth: checkpoint written id=6373 ms=102\n2031-06-06T07:39:15Z INFO gateway: checkpoint written id=1304 ms=299\n2031-01-28T07:41:01Z INFO indexer: checkpoint written id=2415 ms=587\n2031-07-17T07:44:47Z DEBUG gateway: queue drained id=6788 ms=681\n\nAs of November 2025, Android is the most popular operating system, with a 38% market share, followed by Microsoft Windows at 33%, iOS and iPadOS at 15%, macOS at 4%, and Linux at 1%. Android, iOS, and iPadOS are operating systems for mobile devices such as smartphones, while Windows, macOS, and Linux are for desktop computers. Linux distributions are dominant in the server and supercomputing sector. Other specialized classes of operating systems (special-purpose operating systems), such as embedded and real-time systems, exist for many applications. Security-focused operating systems also exist.\n\nFundamental research needs to continue into topics such as the interaction between the bacterium and its human host, details of the chain of steps which culminate in TB transmission, and the social and political obstacles to effective implementation of the elimination strategy.\n\nMembers of the genus Mycobacterium infect many different animals, including birds, fish, rodents, and reptiles. The species Mycobacterium tuberculosis, though, is rarely present in wild animals. An effort to eradicate bovine tuberculosis caused by Mycobacterium bovis from the cattle and deer herds of New Zealand has been relatively successful. Efforts in Great Britain have been less successful.\n\nAs of 2015, M. tuberculosis disease appears to be widespread among captive elephants in the US. It is believed that the animals originally acquired the disease from humans, a process called reverse zoonosis. Because the disease can spread through the air to infect both humans and other animals, it is a public health concern affecting circuses and zoos.\n\nTransmission of both M. bovis and M. tuberculosis between humans and cattle has been documented. Diagnostic challenges complicate control efforts, as commonly used nucleic acid amplification tests cannot reliably distinguish between members of the M. tuberculosis complex, and infections with M. bovis are resistant to the first-line drug pyrazinamide.\n\n\nThe internal carotid arteries supply oxygenated blood to the front of the brain and the vertebral arteries supply blood to the back of the brain. These two circulations join in the circle of Willis, a ring of connected arteries that lies in the interpeduncular cistern between the midbrain and pons.\n\nThe internal carotid arteries are branches of the common carotid arteries. They enter the cranium through the carotid canal, travel through the cavernous sinus and enter the subarachnoid space. They then enter the circle of Willis, with two branches, the anterior cerebral arteries emerging. These branches travel forward and then upward along the longitudinal fissure, and supply the front and midline parts of the brain. One or more small anterior communicating arteries join the two anterior cerebral arteries shortly after they emerge as branches.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B709 | 185 | 42.08 |\n| washers | B145 | 995 | 53.30 |\n| gaskets | B955 | 854 | 72.76 |\n| rivets | B676 | 524 | 42.67 |\n| rivets | B162 | 181 | 22.06 |\n| gaskets | B695 | 471 | 39.50 |\n| bolts | B488 | 398 | 53.41 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B213 | 477 | 45.98 |\n| fuses | B671 | 202 | 32.31 |\n| sensors | B947 | 18 | 40.40 |\n| bolts | B645 | 329 | 27.07 |\n| valves | B205 | 546 | 55.33 |\n\nclass BravoGamma:\n    def __init__(self, size=32):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B152 | 277 | 23.46 |\n| valves | B544 | 822 | 94.90 |\n| springs | B149 | 631 | 6.64 |\n| fuses | B177 | 304 | 65.02 |\n| springs | B602 | 871 | 23.26 |\n| relays | B537 | 99 | 43.58 |\n| rivets | B477 | 119 | 45.59 |\n| washers | B306 | 685 | 46.13 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B803 | 110 | 61.62 |\n| relays | B512 | 354 | 59.41 |\n| bearings | B843 | 156 | 31.46 |\n| springs | B594 | 391 | 22.07 |\n| washers | B632 | 354 | 50.13 |\n\n2031-07-20T23:03:01Z INFO indexer: request served id=4279 ms=388\n2031-10-12T23:06:55Z INFO auth: checkpoint written id=1974 ms=405\n2031-09-13T23:10:17Z DEBUG auth: token renewed id=2016 ms=553\n2031-06-18T23:13:50Z WARN auth: token renewed id=5806 ms=885\n2031-12-12T23:16:17Z INFO auth: job finished id=6597 ms=710\n2031-03-17T23:17:30Z WARN ingest: token renewed id=7559 ms=238\n2031-06-06T23:18:29Z WARN gateway: token renewed id=7002 ms=741\n2031-09-09T23:21:04Z WARN auth: job finished id=7750 ms=838\n2031-07-17T23:24:36Z DEBUG gateway: batch committed id=7488 ms=34\n2031-08-12T23:24:46Z DEBUG scheduler: job finished id=6615 ms=545\n2031-05-15T23:28:28Z INFO mailer: checkpoint written id=4967 ms=730\n2031-03-03T23:32:58Z DEBUG gateway: cache refreshed id=8749 ms=450\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B922 | 909 | 49.58 |\n| bolts | B291 | 863 | 1.48 |\n| relays | B408 | 677 | 10.98 |\n| gaskets | B790 | 755 | 39.01 |\n| gaskets | B221 | 876 | 98.64 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B907 | 354 | 3.15 |\n| bearings | B391 | 224 | 60.83 |\n| sensors | B956 | 414 | 95.86 |\n| springs | B955 | 43 | 30.59 |\n| bolts | B839 | 887 | 17.87 |\n| valves | B403 | 964 | 69.42 |\n\n2031-06-17T00:32:20Z INFO auth: token renewed id=1009 ms=32\n2031-10-26T00:35:54Z DEBUG indexer: request served id=8249 ms=895\n2031-05-22T00:39:12Z WARN mailer: retrying connection id=3686 ms=502\n2031-04-02T00:39:56Z INFO indexer: cache refreshed id=9956 ms=843\n2031-07-19T00:41:29Z INFO scheduler: request served id=2948 ms=522\n2031-07-04T00:43:41Z WARN cache: batch committed id=3068 ms=602\n2031-07-18T00:47:39Z WARN cache: batch committed id=9371 ms=348\n2031-10-27T00:50:33Z DEBUG auth: request served id=4237 ms=792\n2031-02-18T00:50:22Z DEBUG scheduler: queue drained id=6890 ms=652\n2031-01-19T00:52:20Z INFO scheduler: checkpoint written id=9216 ms=567\n\nIn some countries a central bank, through its subsidiaries, controls and monitors the banking sector. In other countries banking supervision is carried out by a government department such as the UK Treasury, or by an independent government agency, for example, UK's Financial Conduct Authority. It examines the banks' balance sheets and behaviour and policies toward consumers. Apart from refinancing, it also provides banks with services such as transfer of funds, bank notes and coins or foreign currency. Thus it is often described as the \"bank of banks\".\n\nMany countries will monitor and control the banking sector through several different agencies and for different purposes. The Bank regulation in the United States for example is highly fragmented with 3 federal agencies, the Federal Deposit Insurance Corporation, the Federal Reserve Board, or Office of the Comptroller of the Currency and numerous others on the state and the private level. There is usually significant cooperation between the agencies. For example, money center banks, deposit-taking institutions, and other types of financial institutions may be subject to different (and occasionally overlapping) regulation. Some types of banking regulation may be delegated to other levels of government, such as state or provincial governments.\n\nAny cartel of banks is particularly closely watched and controlled. Most countries control bank mergers and are wary of concentration in this industry due to the danger of groupthink and runaway lending bubbles based on a single point of failure, the credit culture of the few large banks.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| valves | B958 | 816 | 40.79 |\n| gaskets | B262 | 203 | 51.37 |\n| washers | B262 | 296 | 25.25 |\n| relays | B723 | 837 | 58.14 |\n| valves | B288 | 334 | 86.44 |\n\nSome believe central banks should mitigate the tragedy of the commons, for example as in climate change. In the aftermath of the Paris agreement on climate change, a debate is now underway on whether central banks should also pursue environmental goals as part of their activities. In 2017, eight central banks formed the Network for Greening the Financial System (NGFS) to evaluate the way in which central banks can use their regulatory and monetary policy tools to support climate change mitigation. Today more than 70 central banks are part of the NGFS.\n\ndef echo_helix(values, limit=90):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 9\n    return total\n\n2031-02-20T22:52:23Z INFO indexer: queue drained id=5836 ms=275\n2031-03-08T22:54:59Z DEBUG cache: batch committed id=9200 ms=737\n2031-03-21T22:56:00Z INFO gateway: queue drained id=6061 ms=706\n2031-04-11T23:00:53Z DEBUG ingest: cache refreshed id=9837 ms=770\n2031-04-19T23:04:25Z WARN auth: queue drained id=7615 ms=480\n2031-02-03T23:05:37Z WARN indexer: queue drained id=1950 ms=598\n2031-11-24T23:07:44Z WARN gateway: queue drained id=7644 ms=226\n2031-06-06T23:09:04Z WARN cache: request served id=9451 ms=145\n2031-05-11T23:09:35Z INFO billing: batch committed id=8511 ms=378\n2031-09-28T23:11:29Z INFO gateway: batch committed id=7491 ms=614\n2031-12-22T23:11:21Z DEBUG billing: queue drained id=8948 ms=254\n2031-01-10T23:11:35Z DEBUG mailer: job finished id=2260 ms=847\n\nSystems engineering tools are strategies, procedures, and techniques that aid in performing systems engineering on a project or product. The purpose of these tools varies from database management, graphical browsing, simulation, and reasoning to document production, neutral import/export, and more.\n\ndef lambda_jade(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\ndef gamma_helix(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\nIEEE Std 1220-1998: \"A set or arrangement of elements and processes that are related and whose behavior satisfies customer/operational needs and provides for life cycle sustainment of the products.\"\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B500 | 569 | 34.44 |\n| gaskets | B668 | 313 | 58.14 |\n| rivets | B786 | 235 | 46.74 |\n| gaskets | B759 | 360 | 7.46 |\n| valves | B873 | 109 | 34.05 |\n| springs | B201 | 566 | 85.31 |\n| springs | B424 | 503 | 72.94 |\n| valves | B433 | 77 | 52.92 |\n\nINCOSE Systems Engineering Handbook: \"homogeneous entity that exhibits predefined behavior in the real world and is composed of heterogeneous parts that do not individually exhibit that behavior and an integrated configuration of components and/or subsystems.\"\n\nINCOSE: \"A system is a construct or collection of different elements that together produce results not obtainable by the elements alone. The elements, or parts, can include people, hardware, software, facilities, policies, and documents; that is, all things required to produce systems-level results. The results include system-level qualities, properties, characteristics, functions, behavior, and performance. The value added by the system as a whole, beyond that contributed independently by the parts, is primarily created by the relationship among the parts; that is, how they are interconnected.\"\n\nNASA Systems Engineering Handbook: \"(1) The combination of elements that function together to produce the capability to meet a need. The elements include all hardware, software, equipment, facilities, personnel, processes, and procedures needed for this purpose. (2) The end product (which performs operational functions) and enabling products (which provide life-cycle support services to the operational end products) that make up a system.\"\n\nSystems engineering processes encompass all creative, manual, and technical activities necessary to define the product and which need to be carried out to convert a system definition to a sufficiently detailed system design specification for product manufacture and deployment. Design and development of a system can be divided into four stages, each with different definitions:\n\n2031-03-15T06:15:30Z DEBUG scheduler: batch committed id=7027 ms=712\n2031-10-02T06:17:52Z INFO auth: queue drained id=4239 ms=421\n2031-07-07T06:21:44Z INFO indexer: batch committed id=4413 ms=697\n2031-02-05T06:24:28Z INFO gateway: request served id=9179 ms=19\n2031-12-17T06:25:50Z INFO ingest: queue drained id=9504 ms=664\n2031-01-10T06:26:42Z DEBUG cache: queue drained id=9969 ms=897\n2031-07-20T06:26:56Z INFO scheduler: token renewed id=9702 ms=172\n2031-11-07T06:29:31Z INFO scheduler: token renewed id=1184 ms=888\n\nTogether, these definitions are broad enough to encompass physical engineering models used in the verification of a system design, as well as schematic models like a functional flow block diagram and mathematical (i.e., quantitative) models used in the trade study process.\n\n2031-04-26T11:49:55Z DEBUG cache: request served id=3968 ms=217\n2031-08-20T11:50:05Z INFO mailer: request served id=5815 ms=839\n2031-07-24T11:54:06Z WARN scheduler: request served id=2288 ms=272\n2031-08-22T11:56:43Z INFO ingest: cache refreshed id=7248 ms=210\n2031-12-19T11:59:00Z WARN gateway: request served id=3802 ms=637\n2031-11-03T12:03:47Z DEBUG gateway: token renewed id=5384 ms=68\n2031-05-18T12:06:36Z DEBUG scheduler: request served id=6650 ms=236\n\nfunction echoLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 4 === 0) out.push(row.helix * 4);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B435 | 248 | 65.13 |\n| valves | B604 | 899 | 64.20 |\n| sensors | B748 | 139 | 26.28 |\n| rivets | B253 | 482 | 61.60 |\n| fuses | B864 | 847 | 86.31 |\n| washers | B341 | 495 | 63.50 |\n| bearings | B891 | 611 | 59.90 |\n| valves | B616 | 471 | 45.09 |\n| bearings | B718 | 734 | 16.48 |\n\n2031-07-18T15:59:25Z DEBUG cache: queue drained id=3857 ms=659\n2031-03-11T16:00:02Z WARN gateway: request served id=2766 ms=192\n2031-10-16T16:03:52Z DEBUG indexer: checkpoint written id=9772 ms=743\n2031-05-14T16:07:13Z DEBUG mailer: checkpoint written id=5988 ms=605\n2031-11-10T16:09:26Z DEBUG indexer: queue drained id=2233 ms=381\n2031-07-01T16:10:23Z WARN auth: retrying connection id=5718 ms=96\n2031-06-26T16:12:14Z INFO mailer: job finished id=5007 ms=383\n2031-01-28T16:16:51Z DEBUG gateway: checkpoint written id=3448 ms=346\n2031-07-15T16:16:37Z DEBUG cache: retrying connection id=7334 ms=697\n2031-04-02T16:17:05Z INFO cache: retrying connection id=1753 ms=732\n\nIn 2011, Ethiopia announced plans to build a large dam on the Blue Nile near the border with Sudan. The dam was later named the Grand Ethiopian Renaissance Dam (GERD). Ethiopia viewed the GERD as essential to the nation's future, because the electrical power generated by the dam would enable it to significantly increase the quality of life of its population. Egypt was concerned that the dam would imperil the irrigation of its crops because Egypt already uses nearly all of the river water that enters its country, and it was concerned that the new dam would lead to water shortages. Sudan was concerned about safety and water supply. After the dam was announced, Egyptian president Mohamed Morsi hinted that military strikes on Ethiopia were an option, and Sudan and Egypt conducted several joint military exercises.\n\nNumerous negotiations were conducted between Ethiopia, Sudan, and Egypt while the dam was constructed and the reservoir was filled. In 2015 the countries signed a \"Declaration of Principles\" which contained high-level agreements regarding water usage and reservoir filling procedures. In 2019, the United States hosted talks between the involved nations. In 2020, the African Union started facilitating talks. That year, Egypt asked the United Nations Security Council to intervene, but it declined to do so. In 2021 and 2022, the UAE hosted talks. Construction of the GERD dam was completed in 2020, and in 2025 the reservoir was full and most of the dam's generators were producing electricity.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B675 | 503 | 20.67 |\n| rivets | B775 | 308 | 59.71 |\n| sensors | B380 | 570 | 40.99 |\n| bearings | B643 | 980 | 14.82 |\n| bolts | B954 | 141 | 31.13 |\n| valves | B495 | 642 | 6.84 |\n| fuses | B391 | 987 | 58.85 |\n| bearings | B400 | 681 | 75.61 |\n| washers | B584 | 470 | 97.80 |\n\nThere is a significant difference in agricultural practices between the northern nations of the Nile Basin (Egypt, Sudan, and South Sudan) and the southern nations (Uganda, Ethiopia, etc). The north is primarily a desert, yet the south receives significant rainfall; crops in the north rely primarily on irrigation, whereas the south relies on rainfall retained in the soil (soil water); crop yields are higher in the north (due to intensive use of fertilizers and pesticides) than in the south; and the north has extensive irrigation infrastructure (dams, canals, etc) supported by governmental policies and international funding sources.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B910 | 538 | 5.21 |\n| bearings | B767 | 859 | 85.62 |\n| valves | B896 | 940 | 2.14 |\n| springs | B178 | 844 | 51.21 |\n| bearings | B497 | 759 | 14.39 |\n\nfunction foxtrotEcho(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.gamma % 3 === 0) out.push(row.gamma * 3);\n  }\n  return out;\n}\n\nThe Ming History English Translation Project Archived 13 April 2021 at the Wayback Machine, A collaborative translation project for portions of the History of Ming\n\n\n2031-07-05T16:41:50Z INFO billing: batch committed id=3320 ms=296\n2031-11-02T16:42:49Z DEBUG gateway: token renewed id=3005 ms=176\n2031-12-18T16:42:42Z INFO cache: queue drained id=7818 ms=793\n2031-03-25T16:46:17Z INFO billing: cache refreshed id=9936 ms=217\n2031-07-07T16:47:50Z INFO ingest: queue drained id=1271 ms=404\n2031-10-24T16:51:20Z DEBUG indexer: request served id=5130 ms=648\n2031-12-11T16:51:06Z INFO mailer: retrying connection id=5361 ms=570\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B389 | 670 | 32.33 |\n| relays | B731 | 816 | 77.69 |\n| valves | B541 | 84 | 45.32 |\n| sensors | B963 | 598 | 32.22 |\n| rivets | B314 | 684 | 30.43 |\n| valves | B559 | 68 | 34.72 |\n| bolts | B499 | 541 | 92.39 |\n| sensors | B337 | 996 | 97.92 |\n| bolts | B405 | 692 | 65.72 |\n\nCensuses of Ottoman territories only began in the early 19th century. Figures from 1831 onwards are available as official census results, but the censuses did not cover the whole population. For example, the 1831 census only counted men and did not cover the whole empire. For earlier periods estimates of size and distribution of the population are based on observed demographic patterns.\n\n2031-09-03T14:55:17Z DEBUG gateway: queue drained id=2660 ms=38\n2031-11-22T14:57:21Z WARN ingest: token renewed id=1838 ms=800\n2031-10-07T15:01:37Z DEBUG billing: queue drained id=4704 ms=80\n2031-11-12T15:02:04Z INFO indexer: request served id=9669 ms=65\n2031-01-06T15:06:25Z WARN cache: token renewed id=3150 ms=534\n2031-11-18T15:08:54Z INFO mailer: cache refreshed id=1848 ms=369\n2031-06-19T15:10:13Z DEBUG gateway: cache refreshed id=6295 ms=551\n\ndef delta_helix(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\nHowever, it began to rise to reach 25–32 million by 1800, with around 10 million in the European provinces (primarily in the Balkans), 11 million in the Asiatic provinces, and around 3 million in the African provinces. Population densities were higher in the European provinces, double those in Anatolia, which in turn were triple the population densities of Iraq and Syria and five times the population density of Arabia.\n\nTowards the end of the empire's existence life expectancy was 49 years, compared to the mid-twenties in Serbia at the beginning of the 19th century. Epidemic diseases and famine caused major disruption and demographic changes. In 1785 around one-sixth of the Egyptian population died from the plague and Aleppo saw its population reduced by twenty percent in the 18th century. Six famines hit Egypt alone between 1687 and 1731 and the last famine to hit Anatolia was four decades later. The 1812–1819 Ottoman plague epidemic would cost the lives of at least 300,000 individuals.\n\nThe rise of port cities saw the clustering of populations caused by the development of steamships and railroads. Urbanisation increased from 1700 to 1922, with towns and cities growing. Improvements in health and sanitation made them more attractive to live and work in. Port cities like Salonica, in Greece, saw its population rise from 55,000 in 1800 to 160,000 in 1912 and İzmir which had a population of 150,000 in 1800 grew to 300,000 by 1914. Some regions conversely had population falls—Belgrade saw its population drop from 25,000 to 8,000 mainly due to political strife."
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q04",
+   "role": "answer",
+   "sentence": "The quartermaster of Dromormoor calls the family cutter 'zephyrfern'.",
+   "depth_target": 0.8761,
+   "depth": 0.8979
+  },
+  {
+   "id": "F002",
+   "qid": "Q06",
+   "role": "answer",
+   "sentence": "Captain Idris Kesgorwick keeps exactly 78 bronze bells.",
+   "depth_target": 0.4597,
+   "depth": 0.3996
+  },
+  {
+   "id": "F003",
+   "qid": "Q24",
+   "role": "answer",
+   "sentence": "The registrar of Denrasmarsh opened the new schoolhouse on 20 November 1895.",
+   "depth_target": 0.5132,
+   "depth": 0.5716
+  },
+  {
+   "id": "F004",
+   "qid": "Q07",
+   "role": "answer",
+   "sentence": "The harbour master of Gormirwold opens the market gate at half past eleven in the morning.",
+   "depth_target": 0.138,
+   "depth": 0.165
+  },
+  {
+   "id": "F005",
+   "qid": "Q22",
+   "role": "answer",
+   "sentence": "Captain Mirela Nevcorworth signed the grain charter on the 7th of September 1667.",
+   "depth_target": 0.9654,
+   "depth": 0.9561
+  },
+  {
+   "id": "F006",
+   "qid": "Q22",
+   "role": "decoy",
+   "sentence": "Captain Mirela Nevcorwold signed the grain charter on the 3rd of August 1734.",
+   "depth_target": 0.6154,
+   "depth": 0.6305
+  },
+  {
+   "id": "F007",
+   "qid": "Q12",
+   "role": "answer",
+   "sentence": "The harbour master of Denyarhaven opens the market gate at 18:15.",
+   "depth_target": 0.7489,
+   "depth": 0.7556
+  },
+  {
+   "id": "F008",
+   "qid": "Q12",
+   "role": "decoy",
+   "sentence": "The harbour master of Denyarmere opens the market gate at 12:20 in the afternoon.",
+   "depth_target": 0.3989,
+   "depth": 0.4243
+  },
+  {
+   "id": "F009",
+   "qid": "Q01",
+   "role": "answer",
+   "sentence": "The chief surveyor of Quenganmoor keeps the strongbox key under a stone carved with the word 'tallowyoke'.",
+   "depth_target": 0.2384,
+   "depth": 0.1317
+  },
+  {
+   "id": "F010",
+   "qid": "Q01",
+   "role": "decoy",
+   "sentence": "The chief surveyor of Quenganthorpe keeps the strongbox key under a stone carved with the word 'coppergale'.",
+   "depth_target": 0.5884,
+   "depth": 0.607
+  },
+  {
+   "id": "F011",
+   "qid": "Q16",
+   "role": "answer",
+   "sentence": "Mr. Fenella Ulmirwick employs 33 apprentices in the east wing.",
+   "depth_target": 0.6854,
+   "depth": 0.6994
+  },
+  {
+   "id": "F012",
+   "qid": "Q16",
+   "role": "decoy",
+   "sentence": "Mr. Fenella Ulmirley employs 53 apprentices in the east wing.",
+   "depth_target": 0.3354,
+   "depth": 0.3808
+  },
+  {
+   "id": "F013",
+   "qid": "Q08",
+   "role": "latest",
+   "sentence": "From August 1752, the weekly rent of the mill at Brenfalwold is raised to 27 shillings.",
+   "depth_target": 0.07,
+   "depth": 0.0811
+  },
+  {
+   "id": "F014",
+   "qid": "Q08",
+   "role": "superseded",
+   "sentence": "From April 1714, the weekly rent of the mill at Brenfalwold is 31 shillings.",
+   "depth_target": 0.42,
+   "depth": 0.4284
+  },
+  {
+   "id": "F015",
+   "qid": "Q15",
+   "role": "latest",
+   "sentence": "Under revision 9 of the Denbrastead schedule, the Denbrastead lantern fair is moved to the 12th of February 1915.",
+   "depth_target": 0.3387,
+   "depth": 0.3877
+  },
+  {
+   "id": "F016",
+   "qid": "Q15",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Denbrastead schedule, the Denbrastead lantern fair is held on May 13, 1825.",
+   "depth_target": 0.6887,
+   "depth": 0.6898
+  },
+  {
+   "id": "F017",
+   "qid": "Q02",
+   "role": "latest",
+   "sentence": "From September 1735, the ferry at Rovgordale now leaves at 6:10 in the morning.",
+   "depth_target": 0.8277,
+   "depth": 0.809
+  },
+  {
+   "id": "F018",
+   "qid": "Q02",
+   "role": "superseded",
+   "sentence": "From November 1715, the ferry at Rovgordale leaves at 17:15.",
+   "depth_target": 0.4777,
+   "depth": 0.4027
+  },
+  {
+   "id": "F019",
+   "qid": "Q09",
+   "role": "latest",
+   "sentence": "Under revision 6 of the Vellanmere schedule, the password to the Vellanmere cellar is changed to 'thistleshade'.",
+   "depth_target": 0.4179,
+   "depth": 0.433
+  },
+  {
+   "id": "F020",
+   "qid": "Q09",
+   "role": "superseded",
+   "sentence": "Under revision 3 of the Vellanmere schedule, the password to the Vellanmere cellar is 'saffronbark'.",
+   "depth_target": 0.7679,
+   "depth": 0.8356
+  },
+  {
+   "id": "F021",
+   "qid": "Q11",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Corfenbridge barracks is Dr. Leopold Drotavmont.",
+   "depth_target": 0.8468,
+   "depth": 0.8726
+  },
+  {
+   "id": "F022",
+   "qid": "Q11",
+   "role": "hop2",
+   "sentence": "Dr. Leopold Drotavmont trained in the city of Fenlurthorpe.",
+   "depth_target": 0.1968,
+   "depth": 0.127
+  },
+  {
+   "id": "F023",
+   "qid": "Q11",
+   "role": "hop3",
+   "sentence": "The city of Fenlurthorpe has exactly 49 clock towers.",
+   "depth_target": 0.5468,
+   "depth": 0.5579
+  },
+  {
+   "id": "F024",
+   "qid": "Q19",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Torcorstead vault is Felix Wexselwell.",
+   "depth_target": 0.4143,
+   "depth": 0.4265
+  },
+  {
+   "id": "F025",
+   "qid": "Q19",
+   "role": "hop2",
+   "sentence": "Felix Wexselwell is the younger sibling of Leopold Calketstone.",
+   "depth_target": 0.7643,
+   "depth": 0.8137
+  },
+  {
+   "id": "F026",
+   "qid": "Q19",
+   "role": "hop3",
+   "sentence": "Leopold Calketstone keeps a parrot called Walnutshade.",
+   "depth_target": 0.1143,
+   "depth": 0.1073
+  },
+  {
+   "id": "F027",
+   "qid": "Q05",
+   "role": "hop1",
+   "sentence": "The treasurer of Halorsmere is Delphine Tavrashurst.",
+   "depth_target": 0.2346,
+   "depth": 0.1285
+  },
+  {
+   "id": "F028",
+   "qid": "Q05",
+   "role": "hop2",
+   "sentence": "Delphine Tavrashurst was born in the town of Wexdromere.",
+   "depth_target": 0.5846,
+   "depth": 0.5997
+  },
+  {
+   "id": "F029",
+   "qid": "Q05",
+   "role": "hop3",
+   "sentence": "Wexdromere is famous for its velvethollow market.",
+   "depth_target": 0.9346,
+   "depth": 0.9285
+  },
+  {
+   "id": "F030",
+   "qid": "Q21",
+   "role": "hop1",
+   "sentence": "The best horse in the Wexwildale stables is a bay stallion named Frostwren.",
+   "depth_target": 0.0693,
+   "depth": 0.0739
+  },
+  {
+   "id": "F031",
+   "qid": "Q21",
+   "role": "hop2",
+   "sentence": "Frostwren was bred by a farmer called Josiah Rascorwell.",
+   "depth_target": 0.4193,
+   "depth": 0.436
+  },
+  {
+   "id": "F032",
+   "qid": "Q21",
+   "role": "hop3",
+   "sentence": "Josiah Rascorwell was born on July 6, 1915.",
+   "depth_target": 0.7693,
+   "depth": 0.8223
+  },
+  {
+   "id": "F033",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the mill pond by Colonel Quenistridge.",
+   "depth_target": 0.2641,
+   "depth": 0.2666
+  },
+  {
+   "id": "F034",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the common by Mrs. Velgorridge.",
+   "depth_target": 0.5141,
+   "depth": 0.5701
+  },
+  {
+   "id": "F035",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the quarry by Sir Cormorton.",
+   "depth_target": 0.7641,
+   "depth": 0.8075
+  },
+  {
+   "id": "F036",
+   "qid": "Q23",
+   "role": "event",
+   "sentence": "A marshswift was seen over the turnpike by Professor Nolwexwick.",
+   "depth_target": 0.0141,
+   "depth": 0.0418
+  },
+  {
+   "id": "F037",
+   "qid": "Q23",
+   "role": "decoy_event",
+   "sentence": "A marshfinch was seen over the weir by Lord Prarasridge.",
+   "depth_target": 0.6812,
+   "depth": 0.6747
+  },
+  {
+   "id": "F038",
+   "qid": "Q23",
+   "role": "decoy_event",
+   "sentence": "A marshfinch was seen over the orchard by Colonel Rovwexwell.",
+   "depth_target": 0.3145,
+   "depth": 0.3772
+  },
+  {
+   "id": "F039",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the church tower by Dr. Lurtorridge.",
+   "depth_target": 0.6322,
+   "depth": 0.657
+  },
+  {
+   "id": "F040",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the hayfield by Captain Mornolwick.",
+   "depth_target": 0.8322,
+   "depth": 0.8491
+  },
+  {
+   "id": "F041",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the orchard by Mrs. Simhovworth.",
+   "depth_target": 0.0322,
+   "depth": 0.0435
+  },
+  {
+   "id": "F042",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the mill pond by Miss Falulton.",
+   "depth_target": 0.2322,
+   "depth": 0.1238
+  },
+  {
+   "id": "F043",
+   "qid": "Q18",
+   "role": "event",
+   "sentence": "A siltplover was seen over the ferry landing by Lord Torrovwell.",
+   "depth_target": 0.4322,
+   "depth": 0.4538
+  },
+  {
+   "id": "F044",
+   "qid": "Q18",
+   "role": "decoy_event",
+   "sentence": "A silttern was seen over the weir by Miss Lurganwold.",
+   "depth_target": 0.5949,
+   "depth": 0.5983
+  },
+  {
+   "id": "F045",
+   "qid": "Q18",
+   "role": "decoy_event",
+   "sentence": "A silttern was seen over the causeway by Sir Nevulridge.",
+   "depth_target": 0.0945,
+   "depth": 0.0689
+  },
+  {
+   "id": "F046",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the quarry by Sir Zannolley.",
+   "depth_target": 0.0385,
+   "depth": 0.0451
+  },
+  {
+   "id": "F047",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the weir by Professor Keslanrell.",
+   "depth_target": 0.2051,
+   "depth": 0.1254
+  },
+  {
+   "id": "F048",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the causeway by Mrs. Istzanridge.",
+   "depth_target": 0.3718,
+   "depth": 0.3756
+  },
+  {
+   "id": "F049",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the hayfield by Mrs. Quenorswick.",
+   "depth_target": 0.5385,
+   "depth": 0.5563
+  },
+  {
+   "id": "F050",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the church tower by Mr. Lannolmont.",
+   "depth_target": 0.7051,
+   "depth": 0.717
+  },
+  {
+   "id": "F051",
+   "qid": "Q14",
+   "role": "event",
+   "sentence": "A rustpipit was seen over the turnpike by Mrs. Vorganridge.",
+   "depth_target": 0.8718,
+   "depth": 0.8746
+  },
+  {
+   "id": "F052",
+   "qid": "Q14",
+   "role": "decoy_event",
+   "sentence": "A rustshrike was seen over the common by Miss Raswexstone.",
+   "depth_target": 0.4853,
+   "depth": 0.3907
+  },
+  {
+   "id": "F053",
+   "qid": "Q14",
+   "role": "decoy_event",
+   "sentence": "A rustshrike was seen over the ferry landing by Mrs. Brayarwell.",
+   "depth_target": 0.1271,
+   "depth": 0.1299
+  },
+  {
+   "id": "F054",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A dunshrike was seen over the quarry by Professor Istyarworth.",
+   "depth_target": 0.3829,
+   "depth": 0.4011
+  },
+  {
+   "id": "F055",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A dunshrike was seen over the orchard by Miss Corselrell.",
+   "depth_target": 0.7162,
+   "depth": 0.7186
+  },
+  {
+   "id": "F056",
+   "qid": "Q13",
+   "role": "event",
+   "sentence": "A dunshrike was seen over the ferry landing by Lady Tavulrell.",
+   "depth_target": 0.0496,
+   "depth": 0.0356
+  },
+  {
+   "id": "F057",
+   "qid": "Q13",
+   "role": "decoy_event",
+   "sentence": "A dunfinch was seen over the turnpike by Dr. Denyarhurst.",
+   "depth_target": 0.9087,
+   "depth": 0.9041
+  },
+  {
+   "id": "F058",
+   "qid": "Q13",
+   "role": "decoy_event",
+   "sentence": "A dunfinch was seen over the common by Colonel Falsimmont.",
+   "depth_target": 0.1414,
+   "depth": 0.182
+  },
+  {
+   "id": "F059",
+   "qid": "Q17",
+   "role": "decoy",
+   "sentence": "Professor Ansel Halsimstone paid 258 guineas for the grey mare.",
+   "depth_target": 0.8795,
+   "depth": 0.9056
+  },
+  {
+   "id": "F060",
+   "qid": "Q03",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Cornolwold is said to be very old.",
+   "depth_target": 0.4247,
+   "depth": 0.4443
+  },
+  {
+   "id": "F061",
+   "qid": "Q20",
+   "role": "decoy",
+   "sentence": "Colonel Isolde Yarwexwold keeps a ledger in the east tower.",
+   "depth_target": 0.5833,
+   "depth": 0.587
+  },
+  {
+   "id": "F062",
+   "qid": "Q10",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Ketulmere Hall.",
+   "depth_target": 0.1236,
+   "depth": 0.1087
+  }
+ ],
+ "stats": {
+  "words": 5943,
+  "chars": 37917,
+  "est_tokens_chars_div_4": 9479,
+  "evidence_removed_words": 5252,
+  "fact_words": 691,
+  "fact_depth_histogram": [
+   7,
+   10,
+   1,
+   6,
+   9,
+   7,
+   6,
+   3,
+   9,
+   4
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

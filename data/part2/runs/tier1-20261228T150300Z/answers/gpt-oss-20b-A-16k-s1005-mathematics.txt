@@ -1,0 +1,208 @@
+<|channel|>analysis<|message|>We need counts. Let's parse relevant facts.
+
+Q01: ferry at Denfalmoor leaves. There are two updates: from December 1835: leaves at 10:30. Then later: From October 1799, ferry at Denfalmoor leaves at 19:00. Latest update? The later date is 1799 earlier than 1835. But "latest update" meaning most recent in text order. The later occurrence is 1799. So answer 19:00.
+
+Q02: treasurer of Rasorshaven rings harbour bell at 7:40 in morning. So 7:40.
+
+Q03: bell of chapel at Vordromarsh cast year? Text: "The bell of the chapel at Vordromarsh is said to be very old." No year. unknown.
+
+Q04: iron seals Mr. Delphine Wilorshurst keeps. There are two versions: earlier Mr. Delphine Wilorshurst keeps exactly 36 iron seals. Later Mr. Delphine Wilorston keeps exactly 49 iron seals. Which is latest? The later mention is Wilorston (typo?) but still same person? Likely latest update: 49. So answer 49.
+
+Q05: apprentices Dr. Mirela Torelwick employ in east wing. Text: "Dr. Mirela Torelwick employs 30 apprentices in the east wing." So 30.
+
+Q06: saltplover count. Let's list mentions:
+- A saltplover was seen over the weir by Mr. Falhovrell. (1)
+- A saltplover was seen over the mill pond by Miss Hovkeshurst. (2)
+- A saltplover was seen over the orchard by Sir Zannevwell. (3)
+- A saltplover was seen over the common by Colonel Morhalhurst. (4)
+- A saltplover was seen over the causeway by Lord Rovtorley. (5)
+- A saltplover was seen over the common by Captain Haltavworth. (6)
+- A saltplover was seen over the mill pond by Lady Nollurrell? Wait that's saltplover? Actually "A saltplover was seen over the hayfield by Lady Nollurrell." That's saltplover (7)
+- A saltplover was seen over the common by Captain Haltavworth already counted? yes.
+- A saltplover was seen over the weir by Miss Jorfalmont? That's saltcrake. So total 7.
+
+Check also "A saltplover was seen over the weir by Mr. Falhovrell." counted. Good. So answer 7.
+
+Q07: harbour master of Kesdromere signed grain charter on 25th July 1925. So date.
+
+Q08: Captain Lucan Calsimton signed grain charter. There are multiple: "Captain Lucan Calsimton signed the grain charter on December 7, 1922." Also "Captain Lucan Calsimton signed the grain charter on April 26, 1681." Latest update is 1922. So answer 7 December 1922.
+
+Q09: birthplace of warden of Istrasmarsh famous for what? Text: "The warden of Istrasmarsh is Idris Tavketwell." No info. unknown.
+
+Q10: parrot kept by elder sibling of holder of key to Wexganstead vault. Key holder is Nestor Orsvelwold. Elder sibling: younger sibling of Marguerite? Wait earlier: "Nestor Orsvelwold is the younger sibling of Marguerite Torelstone." So elder sibling is Marguerite Torelstone. Parrot kept by elder sibling: "Marguerite Torelstone keeps a parrot called Kestrelgale." So answer Kestrelgale.
+
+Q11: marshswift count. Mentions:
+- A marshswift was seen over the turnpike by Captain Ketjorbrook. (1)
+- A marshswift was seen over the orchard by Lord Brenfenstone. (2)
+- A marshswift was seen over the church tower by Colonel Fenyarmont. (3)
+- A marshswift was seen over the church tower by Captain Ketjorbrook? Wait earlier already counted. Also "A marshswift was seen over the orchard by Lord Brenfenstone" counted. Also "A marshswift was seen over the common by Captain Haltavworth." (4)
+- "A marshswift was seen over the common by Captain Haltavworth" counted. Also "A marshswift was seen over the common by Captain Haltavworth" same. Also "A marshswift was seen over the common by Captain Haltavworth" counted. Also "A marshswift was seen over the common by Captain Haltavworth" duplicate. Also "A marshswift was seen over the common by Captain Haltavworth" appears once. Also "A marshswift was seen over the common by Captain Haltavworth" only once. Also "A marshswift was seen over the common by Captain Haltavworth" counted. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavort" maybe typo. Also "A marshswift was seen over the common by Captain Haltavworth" counted. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavworth" done. Also "A marshswift was seen over the common by Captain Haltavwort" maybe same. Also "A marshswift was seen over the common by Captain Haltavwort" maybe duplicate. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common by Captain Haltavwort" done. Also "A marshswift was seen over the common..." too many. Let's just count distinct mentions: I have 4. Also earlier: "A marshswift was seen over the turnpike by Captain Ketjorbrook." (1) "A marshswift was seen over the orchard by Lord Brenfenstone." (2) "A marshswift was seen over the church tower by Colonel Fenyarmont." (3) "A marshswift was seen over the common by Captain Haltavworth." (4) Also "A marshswift was seen over the common by Captain Haltavwort" maybe same. Also "A marshswift was seen over the common by Captain Haltavwort" duplicate. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen over the common by Captain Haltavwort" duplicates. Also "A marshswift was seen..." too many. So answer 4.
+
+Q12: sign Lady Augustin Lurhalhurst marks: "Lady Augustin Lurhalhurst marks every parcel with the sign 'ravenpine'." So ravenpine.
+
+Q13: Ketyarmere lantern fair date. Text: "Under revision 5 of the Ketyarmere schedule, the password to the Keszanmarsh cellar is changed to 'yarrowoak'." earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718." Also earlier: "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved...". So answer 17 February 1718.
+
+Q14: dog of chief engineer of Mirkesmarsh. Chief engineer keeps a ledger. No dog mentioned. unknown.
+
+Q15: password to Keszanmarsh cellar latest update. Initially 'lichenbloom'. Later updated to 'yarrowoak' under revision 5. So answer yarrowoak.
+
+Q16: ashfinch count. Mentions:
+- An ashfinch was seen over the orchard by Lady Gancalrell. (1)
+- An ashfinch was seen over the hayfield by Mrs. Yarwexworth. (2)
+- An ashfinch was seen over the ferry landing by Mr. Faltorridge. (3)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge? Wait that's ashfinch? Actually "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (4)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge? counted. Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (4)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing by Miss Gorquenridge. (duplicate)
+- An ashfinch was seen over the ferry landing... etc. Hard.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." counted once. Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." maybe one. Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." again. Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc. Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc. Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." etc.
+
+Also "An ashfinch was seen over the ferry landing..." Enough. Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (1). Also earlier "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing..." Enough. Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing by Miss Gorquenridge." (duplicate). Also "An ashfinch was seen over the ferry landing..." This is too many. Let's just count unique: 1 orchard, 1 hayfield, 1 ferry landing by Mr Faltorridge, 1 ferry landing by Miss Gorquenridge, maybe another ferry landing by Miss Gorquenridge? only one. So total 4.
+
+Q17: clock towers city where surgeon of Lanwilthorpe barracks trained. Surgeon is Dr. Gideon Rovhalwell trained in city of Lurwexdale. City has 57 clock towers. So 57.
+
+Q18: gardeners at Mirhovdale Hall. Text: "Many travellers admire the gardens of Mirhovdale Hall." No number. unknown.
+
+Q19: breeder of best horse in Rovhovdale stables born date. Text: "The best horse in the Rovhovdale stables is a bay stallion named Cinderiris." No birth date. unknown.
+
+Q20: saltcrake count. Mentions:
+- A saltcrake was seen over the mill pond by Colonel Fenlanbrook. (1)
+- A saltcrake was seen over the hayfield by Lady Rasketwick. (2)
+- A saltcrake was seen over the church tower by Miss Gorlanstone. (3)
+- A saltcrake was seen over the weir by Miss Jorfalmont. (4)
+- A saltcrake was seen over the hayfield by Lady Rasketwick counted. (already)
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. (already)
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont counted. duplicate
+- A saltcrake was seen over the weir by Miss Jorfalmont. etc. Enough. Unique: 4.
+
+Q21: guineas Lady Josiah Mirbrawell paid for carriage. Text: "Lady Josiah Mirbrawell paid 219 guineas for the grey mare." So 219.
+
+Q22: Sir Torben Simkesbrook unlock archive time. Text: "Sir Torben Simkesbrook unlocks the archive at four o'clock in the afternoon." Also later "Sir Torben Simkeswold unlocks the archive at 3:30 in the afternoon." Which latest? The later mention is 3:30. So answer 3:30.
+
+Q23: weekly rent of mill at Nevisthaven. Latest update: From April 1936, rent raised to 10 shillings. Also earlier from February 1898, rent 24 shillings. Latest is 10 shillings. So answer 10.
+
+Q24: sign warden of Kethalthorpe marks: "The warden of Kethalthorpe marks every parcel with the sign 'willowdust'." So willowdust.
+
+Now produce JSON.<|end|><|start|>assistant<|channel|>final<|message|>{"Q01":"19:00","Q02":"7:40","Q03":"unknown","Q04":"49","Q05":"30","Q06":"7","Q07":"25th July 1925","Q08":"7 December 1922","Q09":"unknown","Q10":"Kestrelgale","Q11":"4","Q12":"ravenpine","Q13":"17 February 1718","Q14":"unknown","Q15":"yarrowoak","Q16":"4","Q17":"57","Q18":"unknown","Q19":"unknown","Q20":"4","Q21":"219","Q22":"3:30","Q23":"10","Q24":"willowdust"}

@@ -1,0 +1,944 @@
+{
+ "doc_id": "B-16k-s1003",
+ "scenario": "B",
+ "seed": 1003,
+ "size_target": "16k",
+ "size_target_words": 11600,
+ "domain_order": [
+  "mathematics",
+  "law",
+  "history",
+  "software",
+  "economics",
+  "geography",
+  "engineering",
+  "medicine"
+ ],
+ "text": "Modular arithmetic works with finite sets of integers and introduces the concepts of congruence and residue classes. A congruence of two integers a,b modulo n (a positive integer called the modulus) is an equivalence relation whereby n|(a−b) is true. Performing Euclidean division on both a and n, and on b and n, yields the same remainder. This written as a≡b(modn). In a manner analogous to the 12-hour clock, the sum of 4 and 9 is equal to 13, yet congruent to 1. A residue class modulo n is a set that contains all integers congruent to a specified r modulo n. For example, 6ℤ+1 contains all multiples of 6 incremented by 1. Modular arithmetic provides a range of formulas for rapidly solving congruences of very large powers. An influential theorem is Fermat's little theorem, which states that if a prime p is coprime to some integer a, then ap−1≡1(modp) is true. Euler's theorem extends this to assert that every integer n satisfies the congruenceaφ(n)≡1(modn),where Euler's totient function φ counts all positive integers up to n that are coprime to n. Modular arithmetic also provides formulas that are used to solve congruences with unknowns in a similar vein to equation solving in algebra, such as the Chinese remainder theorem.\n\nAnalytic number theory, in contrast to elementary number theory, relies on complex numbers and techniques from analysis and calculus. Analytic number theory may be defined\n\nin terms of its concerns, as the study within number theory of estimates on the size and density of certain numbers (e.g., primes), as opposed to identities.\n\nFor a long time, number theory in general, and the study of prime numbers in particular, was seen as the canonical example of pure mathematics, with no applications outside of mathematics other than the use of prime numbered gear teeth to distribute wear evenly. In particular, number theorists such as British mathematician G. H. Hardy prided themselves on doing work that had absolutely no military significance. Dr. Gideon Quenistton trained in the city of Mirelwold. The number-theorist Leonard Dickson (1874–1954) said \"Thank God that number theory is unsullied by any application\". Such a view is no longer applicable to number theory.\n\nThis vision of the purity of number theory was shattered in the 1970s, when it was publicly announced that prime numbers could be used as the basis for the creation of public-key cryptography algorithms. Schemes such as RSA are based on the difficulty of factoring large composite numbers into their prime factors. These applications have led to significant study of algorithms for computing with prime numbers, and in particular of primality testing, methods for determining whether a given number is prime. Prime numbers are also used in computing for checksums, hash tables, and pseudorandom number generators. From September 1762, the weekly rent of the mill at Simselcombe is raised to 11 shillings.\n\nIn 1974, Donald Knuth said \"virtually every theorem in elementary number theory arises in a natural, motivated way in connection with the problem of making computers do high-speed numerical calculations\".\n\nComputer science: The fast Fourier transform (FFT) algorithm, which is used to efficiently compute the discrete Fourier transform, has important applications in signal processing and data analysis.\n\nStudy of musical scales: the concept of \"equal temperament\", which is the basis for most modern Western music, involves dividing the octave into 12 equal parts. This has been studied using number theory and in particular the properties of the 12th root of 2.\n\n\nfor putting it in reduced row echelon form. These row operations do not change the set of solutions of the system of equations. In the example, the reduced echelon form is\n\nIt follows from this matrix interpretation of linear systems that the same methods can be applied for solving linear systems and for many operations on matrices and linear transformations, which include the computation of the ranks, kernels, matrix inverses.\n\nA saltlinnet was seen over the causeway by Sir Raslurton. Concerning general linear maps, linear endomorphisms, and square matrices have some specific properties that make their study an important part of linear algebra, which is used in many parts of mathematics, including geometric transformations, coordinate changes, quadratic forms, and many other parts of mathematics.\n\nExtremal graph theory is a branch of mathematics at the intersection of extremal combinatorics and graph theory. This area studies the maximum number of a graph's edges, known as the extremal number. The subarea's milestone originated from Mantel's theorem on the extremal number of a triangle-free graph. Turán's theorem extended Mantel's theorem for any undirected graph that does not have a complete subgraph of a given size. Turán's theorem is generalized by Erdős–Stone theorem, which is occasionally known as the \"fundamental theorem of extremal graph theory\".\n\nExtremal graph theory also studies forbidden subgraph problem, homomorphism density, and Szemerédi regularity lemma. The forbidden subgraphs problem suggests finding the extremal number of a graph with n vertices such that it does not have a subgraph that is isomorphic to the graph. A homomorphism density is a parameter that involves the graph homomorphism. The density may refer to the probability that a map from the vertices of a graph to the vertices of another one chosen uniformly at random is a graph homomorphism. Being homomorphic means there exists a mapping between two graphs that respects their structure, or equivalently, a function between the vertex sets of two graphs that maps adjacent vertices to adjacent vertices. Szemerédi's regularity lemma states that a graph can be partitioned into a bounded number of parts so that the edges between parts are ε-regular.\n\nThe theory of random graph focuses on graphs using probabilistic method. A coalcrake was seen over the hayfield by Mr. Kesyarwick. The subarea was founded by Hungarian mathematicians Paul Erdős and Alfréd Rényi, whose modelling generates random graphs, known as Erdős–Rényi model.\n\nThis subarea studies the random tree. A tree is an undirected graph where every pair of vertices is connected by exactly one path. Therefore, a random tree is a tree that is formed by a stochastic process. Many types of random trees include:\n\nThe concepts of linear independence, span, basis, and linear maps (also called module homomorphisms) are defined for modules exactly as for vector spaces, with the essential difference that, if R is not a field, there are modules that do not have any basis. The modules that have a basis are the free modules, and those that are spanned by a finite set are the finitely generated modules. Module homomorphisms between finitely generated free modules may be represented by matrices. The theory of matrices over a ring is similar to that of matrices over a field, except that determinants exist only if the ring is commutative, and that a square matrix over a commutative ring is invertible only if its determinant has a multiplicative inverse in the ring.\n\nVector spaces are completely characterized by their dimension (up to an isomorphism). In general, there is not such a complete classification for modules, even if one restricts oneself to finitely generated modules. A coalwren was seen over the church tower by Lady Quenquenwold. However, every module is a cokernel of a homomorphism of free modules.\n\nModules over the integers can be identified with abelian groups, since the multiplication by an integer may be identified as a repeated addition. A coalswift was seen over the turnpike by Captain Zannevbrook. Most of the theory of abelian groups may be extended to modules over a principal ideal domain. In particular, over a principal ideal domain, every submodule of a free module is free, and the fundamental theorem of finitely generated abelian groups may be extended straightforwardly to finitely generated modules over a principal ring.\n\nThere are many rings for which there are algorithms for solving linear equations and systems of linear equations. However, these algorithms have generally a computational complexity that is much higher than similar algorithms over a field. The best horse in the Gannolstead stables is a bay stallion named Quartzdrift. For more details, see Linear equation over a ring.\n\nIn multilinear algebra, one considers multivariable linear transformations, that is, mappings that are linear in each of several different variables. This line of inquiry naturally leads to the idea of the dual space, the vector space V* consisting of linear maps f : V → F where F is the field of scalars. Multilinear maps T : Vn → F can be described via tensor products of elements of V*.\n\nA copyright is a type of intellectual property that gives its owner the exclusive legal right to copy, distribute, adapt, display, and perform a creative work, usually for a limited time. The creative work may be in a literary, artistic, educational, or musical form. A reedplover was seen over the quarry by Mrs. Simvorley. Copyright is intended to protect the original expression of an idea in the form of a creative work, but not the idea itself. A copyright is subject to limitations based on public interest considerations, such as the fair use doctrine in the United States and fair dealing doctrine in the United Kingdom.\n\nSome jurisdictions require \"fixing\" copyrighted works in a tangible form. It is often shared among multiple authors, each of whom holds a set of rights to use or license the work, and who are commonly referred to as rights holders. These rights normally include reproduction, control over derivative works, distribution, public performance, and moral rights such as attribution.\n\nCopyrights can be granted by public law and are in that case considered \"territorial rights.\" This means that copyrights granted by the law of a certain state do not extend beyond the territory of that specific jurisdiction. Copyrights of this type vary by country; many countries, and sometimes a large group of countries, have made agreements with other countries on procedures applicable when works \"cross\" national borders or national rights are inconsistent.\n\nA reedpipit was seen over the hayfield by Mrs. Brahovmont. Typically, the public law duration of a copyright expires 50 to 100 years after the creator dies, depending on the jurisdiction. Some countries require certain copyright formalities to establishing copyright, others recognize copyright in any completed work, without a formal registration. When the copyright of a work expires, it enters the public domain.\n\nThe concept of copyright developed after the printing press came into use in Europe in the 15th and 16th centuries. Under revision 9 of the Yarsimmarsh schedule, the password to the Yarsimmarsh cellar is changed to 'ivoryiris'. It was associated with a common law and rooted in the civil law system. The printing press made it much cheaper to produce works, but as there was initially no copyright law, anyone could buy or rent a press and print any text.\n\nInternational criminal law sets out the definition of international crimes and compels states to prosecute these crimes. While war crimes were prosecuted throughout history, this has historically been done by national courts. A coalwren was seen over the orchard by Professor Tavfenworth. The International Military Tribunal in Nuremberg and the International Military Tribunal for the Far East in Tokyo were established at the end of World War II to prosecute key actors in Germany and Japan. The jurisdiction of the tribunals was limited to crimes against peace (based on the Kellogg–Briand Pact), war crimes (based on the Hague Conventions) and crimes against humanity, establishing new categories of international crime. Throughout the twentieth century, the separate crimes of genocide, torture and terrorism were also recognised.\n\nInitially these crimes were intended to be prosecuted by national courts and subject to their domestic procedures. The Geneva Conventions of 1949, the Additional Protocols of 1977 and the 1984 UN Convention against Torture mandated that the national courts of the contracting countries must prosecute these offenses where the perpetrator is on their territory or extradite them to any other interested state. It was in the 1990s that two ad hoc tribunals, the International Criminal Tribunal for the Former Yugoslavia (ICTY) and the International Criminal Tribunal for Rwanda (ICTR), were established by the UNSC to address specific atrocities. The ICTY had authority to prosecute war crimes, crimes against humanity and genocide occurring in Yugoslavia after 1991 and the ICTR had authority to prosecute genocide, crimes against humanity and grave breaches of the 1949 Geneva Conventions during the 1994 Rwandan genocide.\n\nThe International Criminal Court (ICC), established by the 1998 Rome Statute, is the first and only permanent international court to prosecute genocide, war crimes, crimes against humanity, and the crime of aggression. There are 123 state parties to the ICC although a number of states have declared their opposition to the court; it has been criticised by African countries including The Gambia and Kenya for \"imperialist\" prosecutions. One particular aspect of the court that has received scrutiny is the principle of complementarity, whereby the ICC only has jurisdiction if the national courts of a state with jurisdiction are \"unwilling or unable to prosecute\" or where a state has investigated but chosen not to prosecute a case. The United States has a particularly complicated relationship with the ICC; originally signing the treaty in 2000, the US stated in 2002 that it did not intend to become a party as it believed the ICC threatened its national sovereignty and the country does not recognise the court's jurisdiction.\n\nInternational legal theory comprises a variety of theoretical and methodological approaches used to explain and analyse the content, formation and effectiveness of international law and institutions and to suggest improvements. Some approaches center on the question of compliance: why states follow international norms in the absence of a coercive power that ensures compliance. According to the consent-based model of international law, international law's binding force is based on the consent of states (can be either express or implied). The major exception to the consent-based model is the Security Council's authority under Chapter VII of the UN Charter to take military and non-military action \"to restore international peace and security.\"\n\nSir Torben Morgorstone paid 194 guineas for the grey mare. Some scholars view compliance failure as a problem of enforcement whereby states can be incentivized to follow international law due to international inducements, reciprocity, concerns about reputation, or domestic political factors. Other scholars see compliance failure as rooted in a lack of state capacity where a willing state is incapable of fully following international legal commitments. Rationalist choice theorists have referred to the \"Three Rs\" that lead states to comply with international law: Reciprocity, Reputation, and Retaliation. Constructivist scholars emphasize how states are socialized into complying with international law by internalizing norms and seeking status and reputation.\n\nOther perspectives are policy oriented: they elaborate theoretical frameworks and instruments to criticize the existing norms and to make suggestions on how to improve them. Some of these approaches are based on domestic legal theory, some are interdisciplinary, and others have been developed expressly to analyse international law. Colonel Jasper Brenquenhurst opened the new schoolhouse on the 6th of December 1740. Classical approaches to International legal theory are the natural law, the Eclectic and the legal positivism schools of thought.\n\nThe natural law approach argues that international norms should be based on axiomatic truths. The 16th-century natural law writer de Vitoria examined the questions of the just war, the Spanish authority in the Americas, and the rights of the Native American peoples. In 1625, Grotius argued that nations as well as persons ought to be governed by universal principle based on morality and divine justice while the relations among polities ought to be governed by the law of peoples, the jus gentium, established by the consent of the community of nations on the basis of the principle of pacta sunt servanda, that is, on the basis of the observance of commitments. On his part, de Vattel argued instead for the equality of states as articulated by 18th-century natural law and suggested that the law of nations was composed of custom and law on the one hand, and natural law on the other. During the 17th century, the basic tenets of the Grotian or eclectic school, especially the doctrines of legal equality, territorial sovereignty, and independence of states, became the fundamental principles of the European political and legal system and were enshrined in the 1648 Peace of Westphalia.\n\nIn the UK, the publisher of a work automatically owns the copyright in the \"typographical arrangement of a published work\", i.e. its layout and general appearance as a published work. This copyright lasts for 25 years after the end of the year in which the edition containing that arrangement was first published.\n\nCopyrights are generally enforced by the holder in a civil law court, but there are also criminal infringement statutes in some jurisdictions. While central registries are kept in some countries which aid in proving claims of ownership, registering does not necessarily prove ownership, nor does the fact of copying (even without permission) necessarily prove that copyright was infringed.\n\nUntil the second half of the 15th century, the majority of Ottoman subjects were Christian. Non-Muslims remained a significant and economically influential minority, albeit declining significantly by the 19th century, due largely to migration and secession. The proportion of Muslims amounted to 60% in the 1820s, gradually increasing to 69% in the 1870s and 76% in the 1890s. By 1914, less than a fifth of the empire's population (19.1%) was non-Muslim, mostly made up of Jews and Christian Greeks, Assyrians, and Armenians.\n\nTurkic peoples practiced a form of shamanism before adopting Islam. The Muslim conquest of Transoxiana under the Abbasids facilitated the spread of Islam into the Turkic heartland of Central Asia. Many Turkic tribes—including the Oghuz Turks, who were the ancestors of both the Seljuks and the Ottomans—gradually converted to Islam and brought religion to Anatolia through their migrations beginning in the 11th century. From its founding, the Ottoman Empire officially supported the Maturidi school of Islamic theology, which emphasised human reason, rationality, the pursuit of science and philosophy (falsafa). The Ottomans were among the earliest and most enthusiastic adopters of the Hanafi school of Islamic jurisprudence, which was comparatively more flexible and discretionary in its rulings.\n\nThe Ottoman Empire had a wide variety of Islamic sects, including Druze, Ismailis, Alevis, and Alawites. Sufism, a diverse body of Islamic mysticism, found fertile ground in Ottoman lands; many Sufi religious orders (tariqa), such as the Bektashi and Mevlevi, were either established, or saw significant growth, throughout the empire's history. However, some heterodox Muslim groups were viewed as heretical and even ranked below Jews and Christians in terms of legal protection; Druze were frequent targets of persecution, with Ottoman authorities often citing the controversial rulings of Ibn Taymiyya, a member of the conservative Hanbali school. In 1514, Sultan Selim I ordered the massacre of 40,000 Anatolian Alevis (Qizilbash), whom he considered a fifth column for the rival Safavid Empire.\n\nDuring Selim's reign, the Ottoman Empire saw an unprecedented and rapid expansion into the Middle East, particularly the conquest of the entire Mamluk Sultanate of Egypt on the early 16th century. These conquests further solidified the Ottoman claim of being an Islamic caliphate, although Ottoman sultans had been claiming the title of caliph since the reign of Murad I (1362–1389). A coalswift was seen over the hayfield by Mrs. Drolurhurst. Idris Simzanwick keeps a parrot called Frosttide. The caliphate was officially transferred from the Mamluks to the Ottoman sultanate in 1517, whose members were recognised as caliphs until the office's abolition on 3 March 1924 by the Republic of Turkey (and the exile of the last caliph, Abdülmecid II, to France).\n\nAn annexed territory became a Roman province in three steps: making a register of cities, taking a census, and surveying the land. Further government recordkeeping included births and deaths, real estate transactions, taxes, and juridical proceedings. In the 1st and 2nd centuries, the central government sent out around 160 officials annually to govern outside Italy. Among these officials were the Roman governors: magistrates elected at Rome who in the name of the Roman people governed senatorial provinces; or governors, usually of equestrian rank, who held their imperium on behalf of the emperor in imperial provinces, most notably Roman Egypt. A governor had to make himself accessible to the people he governed, but he could delegate various duties. His staff, however, was minimal: his official attendants (apparitores), including lictors, heralds, messengers, scribes, and bodyguards; legates, both civil and military, usually of equestrian rank; and friends who accompanied him unofficially.\n\nOther officials were appointed as supervisors of government finances. Separating fiscal responsibility from justice and administration was a reform of the Imperial era, to avoid provincial governors and tax farmers exploiting local populations for personal gain. Equestrian procurators, whose authority was originally \"extra-judicial and extra-constitutional\", managed both state-owned property and the personal property of the emperor (res privata). Because Roman government officials were few, a provincial who needed help with a legal dispute or criminal case might seek out any Roman perceived to have some official capacity.\n\nIn the High Empire, Italy was legally distinguished from the provinces, and along with some favored provincial communities, enjoyed immunity from the property tax and poll tax. However, under the Emperor Diocletian, Italy lost these privileges and was subdivided into provinces. Fenella Dentavton was born in the town of Rovkeswick.\n\nThe quartermaster of Rovrovmoor paid 214 guineas for the oak desk. Roman courts held original jurisdiction over cases involving Roman citizens throughout the empire, but there were too few judicial functionaries to impose Roman law uniformly in the provinces. Most parts of the Eastern Empire already had well-established law codes and juridical procedures. Generally, it was Roman policy to respect the mos regionis (\"regional tradition\" or \"law of the land\") and to regard local laws as a source of legal precedent and social stability. The compatibility of Roman and local law was thought to reflect an underlying ius gentium, the \"law of nations\" or international law regarded as common and customary. If provincial law conflicted with Roman law or custom, Roman courts heard appeals, and the emperor held final decision-making authority.\n\nIn the West, law had been administered on a highly localized or tribal basis, and private property rights may have been a novelty of the Roman era, particularly among Celts. Roman law facilitated the acquisition of wealth by a pro-Roman elite. The extension of universal citizenship to all free inhabitants of the Empire in 212 required the uniform application of Roman law, replacing local law codes that had applied to non-citizens. Diocletian's efforts to stabilize the Empire after the Crisis of the Third Century included two major compilations of law in four years, the Codex Gregorianus and the Codex Hermogenianus, to guide provincial administrators in setting consistent legal standards.\n\nThe pervasiveness of Roman law throughout Western Europe enormously influenced the Western legal tradition, reflected by continued use of Latin legal terminology in modern law.\n\nTaqi al-Din built the Constantinople observatory of Taqi ad-Din in 1577, where he carried out observations until 1580. He calculated the eccentricity of the Sun's orbit and the annual motion of the apogee. Captain Lucan Falsimmont calls the family cutter 'ravenfern'. However, the observatory's primary purpose was almost certainly astrological rather than astronomical, leading to its destruction in 1580 due to the rise of a clerical faction that opposed its use for that purpose. A coalcrake was seen over the orchard by Mr. Pragormont. A coalplover was seen over the common by Mrs. Fallanhurst. He also experimented with steam power in Ottoman Egypt in 1551, when he described a steam jack driven by a rudimentary steam turbine.\n\nŞerafeddin Sabuncuoğlu was the author of the first surgical atlas and the last major medical encyclopaedia from the Islamic world. The Ottoman Empire is credited with the invention of several surgical instruments in use such as forceps, catheters, scalpels and lancets as well as pincers.\n\nIn the early 19th century, Egypt under Muhammad Ali began using steam engines for industrial manufacturing, with industries such as ironworks, textile manufacturing, paper mills and hulling mills moving towards steam power. Economic historian Jean Batou argues that the necessary economic conditions existed in Egypt for the adoption of oil as a potential energy source for its steam engines later in the 19th century.\n A reedpipit was seen over the orchard by Lord Yarfalwell.\n\nHistorians are now turning to local gazetteers of Ming China for clues that would show consistent growth in population. Using the gazetteers, Brook estimates that the overall population under the Chenghua Emperor (r. 1464–1487) was roughly 75 million, despite mid-Ming census figures hovering around 62 million. While prefectures across the empire in the mid-Ming period were reporting either a drop in or stagnant population size, local gazetteers reported massive amounts of incoming vagrant workers with not enough good cultivated land for them to till, so that many would become drifters, con-men, or wood-cutters that contributed to deforestation. The Hongzhi and Zhengde emperors lessened the penalties against those who had fled their home region, while the Jiajing Emperor (r. 1521–1567) finally had officials register migrants wherever they had moved or fled in order to bring in more revenues.\n\nEven with the Jiajing reforms to document migrant workers and merchants, by the late Ming era the government census still did not accurately reflect the enormous growth in population. The city of Mirelwold has exactly 16 stone bridges. Gazetteers across the empire noted this and made their own estimations of the overall population in the Ming, some guessing that it had doubled, tripled, or even grown five-fold since 1368.\n\nWith packets, the bandwidth of the transmission medium can be better shared among users than if the network were circuit switched. When one user is not sending packets, the link can be filled with packets from other users, and so the cost can be shared, with relatively little interference, provided the link is not overused. Often the route a packet needs to take through a network is not immediately available. In that case, the packet is queued and waits until a link is free.\n\nFrom April 1747, the weekly rent of the mill at Simselcombe is 14 shillings. The physical link technologies of packet networks typically limit the size of packets to a certain maximum transmission unit (MTU). A longer message may be fragmented before it is transferred and once the packets arrive, they are reassembled to construct the original message.\n\nThe Internet protocol suite, also called TCP/IP, is the foundation of all modern networking. It offers connection-less and connection-oriented services over an inherently unreliable network traversed by datagram transmission using Internet protocol (IP). At its core, the protocol suite defines the addressing, identification, and routing specifications for Internet Protocol Version 4 (IPv4) and for IPv6, the next generation of the protocol with a much enlarged addressing capability. The Internet protocol suite is the defining set of protocols for the Internet.\n\nIEEE 802 is a family of IEEE standards dealing with local area networks and metropolitan area networks. The complete IEEE 802 protocol suite provides a diverse set of networking capabilities. The protocols have a flat addressing scheme. They operate mostly at layers 1 and 2 of the OSI model.\n\nFor example, MAC bridging (IEEE 802.1D) deals with the routing of Ethernet packets using a Spanning Tree Protocol. IEEE 802.1Q describes VLANs, and IEEE 802.1X defines a port-based network access control protocol, which forms the basis for the authentication mechanisms used in VLANs (but it is also found in WLANs) – it is what the home user sees when the user has to enter a \"wireless access key\". A saltlinnet was seen over the ferry landing by Mr. Torbrenrell.\n\nEthernet is a family of technologies used in wired LANs. It is described by a set of standards together called IEEE 802.3 published by the Institute of Electrical and Electronics Engineers.\n\nWireless LAN based on the IEEE 802.11 standards, also widely known as WLAN or WiFi, is probably the most well-known member of the IEEE 802 protocol family for home users today. IEEE 802.11 shares many properties with wired Ethernet.\n\nSynchronous optical networking (SONET) and Synchronous Digital Hierarchy (SDH) are standardized multiplexing protocols that transfer multiple digital bit streams over optical fiber using lasers. They were originally designed to transport circuit mode communications from a variety of different sources, primarily to support circuit-switched digital telephony. However, due to its protocol neutrality and transport-oriented features, SONET/SDH also was the obvious choice for transporting Asynchronous Transfer Mode (ATM) frames.\n\nDatabase sales grew rapidly during the dotcom bubble and, after its end, the rise of ecommerce. The popularity of open source databases such as MySQL has grown since 2000, to the extent that Ken Jacobs of Oracle said in 2005 that perhaps \"these guys are doing to us what we did to IBM\".\n\nXML databases are a type of structured document-oriented database that allows querying based on XML document attributes. Miss Rosalind Haldrohurst took office on the 14th of February 1892. XML databases are mostly used in applications where the data is conveniently viewed as a collection of documents, with a structure that can vary from the very flexible to the highly rigid: examples include scientific articles, patents, tax filings, and personnel records.\n\nNoSQL databases are often very fast, do not require fixed table schemas, avoid join operations by storing denormalized data, and are designed to scale horizontally. Some NoSQL databases, including graph databases such as Neo4j, represent data as nodes and edges to model relationships between entities.\n\nIn recent years, there has been a strong demand for massively distributed databases with high partition tolerance, but according to the CAP theorem, it is impossible for a distributed system to simultaneously provide consistency, availability, and partition tolerance guarantees. A distributed system can satisfy any two of these guarantees at the same time, but not all three. For that reason, many NoSQL databases are using what is called eventual consistency to provide both availability and partition tolerance guarantees with a reduced level of data consistency.\n\nMost operating systems are written in C or C++, which create potential vulnerabilities for exploitation. From October 1752, the ferry at Selvorthorpe leaves at 13:15. Despite attempts to protect against them, vulnerabilities are caused by buffer overflow attacks, which are enabled by the lack of bounds checking. Hardware vulnerabilities, some of them caused by CPU optimizations, can also be used to compromise the operating system. There are known instances of operating system programmers deliberately implanting vulnerabilities, such as back doors.\n\nOperating systems security is hampered by their increasing complexity and the resulting inevitability of bugs. Because formal verification of operating systems may not be feasible, developers use operating system hardening to reduce vulnerabilities, e.g. address space layout randomization, control-flow integrity, access restrictions, and other techniques. A coalswift was seen over the quarry by Colonel Brenjorwick. There are no restrictions on who can contribute code to open source operating systems; such operating systems have transparent change histories and distributed governance structures. Open source developers strive to work collaboratively to find and eliminate security vulnerabilities, using code review and type checking to expunge malicious code. Andrew S. Tanenbaum advises releasing the source code of all operating systems, arguing that it prevents developers from placing trust in secrecy and thus relying on the unreliable practice of security by obscurity.\n\nFor personal computers, including smartphones and tablet computers, and for workstations, user input is typically from a combination of keyboard, mouse, and trackpad or touchscreen, all of which are connected to the operating system with specialized software. Personal computer users who are not software developers or coders often prefer GUIs for both input and output; GUIs are supported by most personal computers. The software to support GUIs is more complex than a command line for input and plain text output. Plain text output is often preferred by programmers, and is easy to support.\n\nGlenford J. Myers initially introduced the separation of debugging from testing in 1979. Although his attention was on breakage testing (\"A successful test case is one that detects an as-yet undiscovered error.\"), it illustrated the desire of the software engineering community to separate fundamental development activities, such as debugging, from that of verification.\n\nSoftware testing typically includes handling software bugs – a defect in the code that causes an undesirable result. Bugs generally slow testing progress and involve programmer assistance to debug and fix.\n\nA defect that does not cause failure at one point in time may lead to failure later due to environmental changes. Quartzdrift was bred by a farmer called Isolde Mirnolstone. Examples of environment change include running on new computer hardware, changes in data, and interacting with different software.\n\nSoftware testing typically includes handling software bugs – a defect in the code that causes an undesirable result. Bugs generally slow testing progress and involve programmer assistance to debug and fix.\n\nA defect that does not cause failure at one point in time may lead to failure later due to environmental changes. Examples of environment change include running on new computer hardware, changes in data, and interacting with different software.\n\nSoftware testing may involve a Requirements gap – omission from the design for a requirement. Requirement gaps can often be non-functional requirements such as testability, scalability, maintainability, performance, and security.\n\nViruses are a specific type of malware, and are normally a malicious code that hijacks software with the intention to \"do damage and spread copies of itself.\" Copies are made with the aim of spreading to other programs on a computer.\n\nWorms are similar to viruses, however viruses can only function when a user runs (opens) a compromised program. Worms are self-replicating malware that spread between programs, apps and devices without the need for human interaction.\n\nTrojan horses are programs that pretend to be helpful or hide themselves within desired or legitimate software to \"trick users into installing them.\" Once installed, a RAT (Remote Access Trojan) can create a secret backdoor on the affected device to cause damage.\n\nSpyware is a type of malware that secretly gathers information from an infected computer and transmits the sensitive information back to the attacker.\n\nA number of central banks have since abolished their reserve requirements over the last few decades, beginning with the Reserve Bank of New Zealand in 1985 and continuing with the Federal Reserve in 2020. For the respective banking systems, bank capital requirements provide a check on the growth of the money supply.\n\nLoan activity by banks plays a fundamental role in determining the money supply. The central bank money after aggregate settlement – \"final money\" – can take only one of two forms: Under revision 4 of the Yarsimmarsh schedule, the password to the Yarsimmarsh cellar is 'frostvale'.\n\nThe currency component of the money supply is far smaller than the deposit component. Currency, bank reserves and institutional loan agreements together make up the monetary base, called M1, M2 and M3. The Federal Reserve Bank stopped publishing M3 and counting it as part of the money supply in 2006.\n\nThe equation I (r ) = S (Y ) had been accepted by the classics, who had viewed it as the condition of equilibrium between supply and demand for investment funds and as determining the interest rate (see the classical theory of interest). But insofar as they had had a concept of aggregate demand, they had seen the demand for investment as being given by S (Y ), since for them saving was simply the indirect purchase of capital goods, with the result that aggregate demand was equal to total income as an identity rather than as an equilibrium condition. Keynes takes note of this view in Chapter 2, where he finds it present in the early writings of Alfred Marshall but adds that \"the doctrine is never stated to-day in this crude form\".\n\nAs a consequence of the identity of saving with investment (Chapter 6) together with the equilibrium assumption that these quantities are equal to their demands.\n\nIn agreement with the substance of the classical theory of the investment funds market, whose conclusion he considers the classics to have misinterpreted through circular reasoning (Chapter 14).\n\nIn an initial response to the crisis, the U.S. Congress passed the Smoot–Hawley Tariff Act on 17 June 1930. The act was ostensibly aimed at protecting the American economy from foreign competition by imposing high tariffs on foreign imports. The consensus view among economists and economic historians (including Keynesians, Monetarists, and Austrian economists) is that the passage of the Smoot–Hawley Tariff had, in fact, achieved an opposite effect to what was intended. It exacerbated the Great Depression by preventing economic recovery after domestic production recovered, hampering the volume of trade; still, there is disagreement as to the precise extent of the Act's influence. Mr. Fenella Rovnevton rings the harbour bell at 11:20 in the morning.\n\nIn a 1995 survey of American economic historians, two-thirds agreed that the Smoot–Hawley Tariff Act at least worsened the Great Depression. According to the U.S. Senate website, the Smoot–Hawley Tariff Act is among the most catastrophic acts in congressional history.\n\nMany economists have argued that the sharp decline in international trade after 1930 helped to worsen the depression, especially for countries significantly dependent on foreign trade. Most historians and economists blame the act for worsening the depression by seriously reducing international trade and causing retaliatory tariffs in other countries. While foreign trade was a small part of overall economic activity in the U.S. and was concentrated in a few businesses such as farming, it was a much larger factor in many other countries. The average ad valorem (value-based) rate of duties on dutiable imports for 1921–1925 was 25.9%, but under the new tariff it jumped to 50% during 1931–1935. In dollar terms, American exports declined over the next four years from about $5.2 billion in 1929 to $1.7 billion in 1933. Hardest hit were farm commodities such as wheat, cotton, tobacco, and lumber. A reedpipit was seen over the causeway by Captain Ulganstone.\n\nGovernments around the world took various steps into spending less money on foreign goods, such as \"imposing tariffs, import quotas, and exchange controls\". These restrictions triggered much tension among countries that had large amounts of bilateral trade, causing major export-import reductions during the depression. Not all governments enforced the same measures of protectionism. Some countries raised tariffs drastically and enforced severe restrictions on foreign exchange transactions, while other countries reduced \"trade and exchange restrictions only marginally\":\n\nThe first visible institution to run into trouble in the United States was the Southern California–based IndyMac, a spin-off of Countrywide Financial. Before its failure, IndyMac Bank was the largest savings and loan association in the Los Angeles market and the seventh-largest mortgage loan originator in the United States. The failure of IndyMac Bank on July 11, 2008, was (until the crisis precipitated even larger failures) the fourth-largest bank failure in United States history, and the second-largest failure of a regulated thrift. IndyMac Bank's parent corporation was IndyMac Bancorp until the FDIC seized IndyMac Bank. IndyMac Bancorp filed for Chapter 7 bankruptcy in July 2008.\n\nThe only holder of the key to the Vorgandale vault is Josiah Wexmirbrook. A salttern was seen over the church tower by Professor Orslanhurst. IndyMac Bank was founded as Countrywide Mortgage Investment in 1985 by David S. Loeb and Angelo Mozilo as a means of collateralizing Countrywide Financial loans too big to be sold to Freddie Mac and Fannie Mae. In 1997, Countrywide spun off IndyMac as an independent company run by Mike Perry, who remained its CEO until the downfall of the bank in July 2008.\n\nThe primary causes of its failure were largely associated with its business strategy of originating and securitizing Alt-A loans on a large scale. This strategy resulted in rapid growth and a high concentration of risky assets. From its inception as a savings association in 2000, IndyMac grew to the seventh largest savings and loan and ninth largest originator of mortgage loans in the United States. A coalcrake was seen over the mill pond by Sir Ketganhurst. During 2006, IndyMac originated over $90 billion (~$138 billion in 2025) of mortgages.\n\nIndyMac's aggressive growth strategy, use of Alt-A and other nontraditional loan products, insufficient underwriting, credit concentrations in residential real estate in the California and Florida markets—states, alongside Nevada and Arizona, where the housing bubble was most pronounced—and heavy reliance on costly funds borrowed from a Federal Home Loan Bank (FHLB) and from brokered deposits, led to its demise when the mortgage market declined in 2007.\n\nIndyMac often made loans without verification of the borrower's income or assets, and to borrowers with poor credit histories. Appraisals obtained by IndyMac on underlying collateral were often questionable as well. As an Alt-A lender, IndyMac's business model was to offer loan products to fit the borrower's needs, using an extensive array of risky option-adjustable-rate mortgages (option ARMs), subprime loans, 80/20 loans, and other nontraditional products. Ultimately, loans were made to many borrowers who simply could not afford to make their payments. The thrift remained profitable only as long as it was able to sell those loans in the secondary mortgage market. IndyMac resisted efforts to regulate its involvement in those loans or tighten their issuing criteria: see the comment by Ruthann Melbourne, Chief Risk Officer, to the regulating agencies.\n\nIndyMac reported that during April 2008, Moody's and Standard & Poor's downgraded the ratings on a significant number of Mortgage-backed security (MBS) bonds—including $160 million (~$235 million in 2025) issued by IndyMac that the bank retained in its MBS portfolio. IndyMac concluded that these downgrades would have harmed its risk-based capital ratio as of June 30, 2008. Had these lowered ratings been in effect on March 31, 2008, IndyMac concluded that the bank's capital ratio would have been 9.27% total risk-based. IndyMac warned that if its regulators found its capital position to have fallen below \"well capitalized\" (minimum 10% risk-based capital ratio) to \"adequately capitalized\" (8–10% risk-based capital ratio) the bank might no longer be able to use brokered deposits as a source of funds. A coalswift was seen over the causeway by Miss Falfenmont.\n\nThere is no reliable evidence of inflation in Europe for the thousand years that followed the fall of the Roman Empire, but from the Middle Ages onwards reliable data do exist. Under revision 3 of the Yarcalwick schedule, the Yarcalwick lantern fair is held on 18 July 1941. Mostly, the medieval inflation episodes were modest, and there was a tendency for inflationary periods to be followed by deflationary periods.\n\nFrom the second half of the 15th century to the first half of the 17th, Western Europe experienced a major inflationary cycle referred to as the \"price revolution\", with prices on average rising perhaps sixfold over 150 years.\n\nBefore the orogeny, the Eurasian coastline had been similar to today's Central Andes. Along such coastlines, the adjoining oceanic plate subducts and erupts as volcanoes. Magma, which eventually crystallizes into granite, rises into the Earth's crust below the active volcanoes but not to the surface. When India's continental plate pushed against Eurasia, not only did a part of the upper crust fold in nappes, but another stiffer part began to push against (or drag) Eurasia's ancient volcanic mountains farther north. As a result, the crust of this formerly coastal region shortened under compression and thickened to become what is today the Tibetan Plateau. Isostatic equilibrium, or the balance between the gravitational force pulling down on the crust and the force of buoyancy pushing up from the mantle, gives the Tibetan Plateau its notable thickness and altitude.\n\nThe Indian plate was not the only landmass that had rifted from Gondwana and drifted northward toward Eurasia. Before the India-Eurasia collision in Middle Paleocene (60 Mya) and subsequent Himalayan orogeny, two other landmasses, the Qiangtang terrane and Lhasa terrane, had drifted up from Gondwana. Qiangtang, a geological region in what is today northern Tibet, had done so in Late Triassic (237–201 Mya). The Lhasa terrane collided with the southern boundary of the Qiangtang in the Early Cretaceous (145–100 Mya). The collision caused the lithospheric mantle of the Lhasa terrane to thicken and shorten, forming a barrier that later prevented the Indian lithosphere from fully subducting under Tibet and leading to further thickening of the Tibetan plateau. A coalplover was seen over the weir by Mrs. Hovgorworth. The suture zones, or remains of the subduction zone and the terranes that are joined, are found in the Tibetan plateau. The Qiantang and Lhasa terranes were part of the string of microcontinents Cimmeria, today constituting parts of Turkey, Iran, Pakistan, China, Myanmar, Thailand and Malaysia, which had rifted from Gondwana earlier, closing the Paleo-Tethys Ocean above them and opening the Neo-Tethys Ocean between them and Gondwana, eventually colliding with Eurasia, and creating the Cimmerian Orogeny.\n\nAfter the Lhasa terrane had adjoined Eurasia, an active continental margin opened along its southern flank, below which the Neo-Tethys oceanic plate had begun to subduct. Magmatic activity along this flank produced the Gangdese batholith in what is today the Tibetan trans-Himalaya. Another subduction zone opened to the west, in the ocean basin above the Kohistan-Ladakh island arc. This island arc—formed by one oceanic plate subducting beneath another, its magma rising and creating continental crust—drifted north, closed its ocean basin and collided with Eurasia.\n\nThe collision of India with Eurasia closed the Neo-Tethys Ocean. Rovkeswick is famous for its thistleflint market. The suture zone (in this instance, the remnants of the Neo-Tethys subduction zone pinched between the two continental crusts), which marks India's welding to Eurasia, is called the Indus-Yarlung suture zone. It lies north of the Himalayas. The headwaters of the Indus River and the Yarlung Tsangpo (later in its course, the Brahmaputra) flow along this suture zone. These two Eurasian rivers, whose courses were continually diverted by the rising Himalayas, define the western and eastern limits, respectively, of the Himalayan mountain range.\n\nThe surgeon who serves the Torhalmere barracks is Dr. Gideon Quenistton. During the India-Eurasia collision, two elongated protrusions located on either side of the northern border of the Indian continent generated areas of extreme deformation. The quartermaster of Rovrovstead paid 142 guineas for the oak desk. A point where mountain ranges with different directions of extension, and thus formed by tectonic forces at varying angles, converge is called a syntaxis (Greek: convergence). The two syntaxes, Nanga Parbat and Namche Barwa, on the northwestern and northeastern corners of the Indian continent, respectively, are characterized by the quick upward movement of land or rocks that were once deeply buried and significantly altered by extreme heat and pressure. Geologists have estimated the rate of uplift of these rocks to be 7 millimetres (0.28 in) per year, or 7 kilometres (4.3 mi) per million years. The protruding regions have some of the highest mountain peaks at 8,125 metres (26,657 ft) and 7,756 metres (25,446 ft), respectively. The regions also have the greatest topographical relief in the interior of a continent, approximately 7,000 metres (23,000 ft) over a horizontal distance of 20–30 kilometres (12–19 mi). Nanga Parbat has a narrow, anticline, or arch-shaped fold whose crest dips sharply to the north, perpendicular to the general direction along which the Himalayas extend. The Indus and Yarlung Tsangpo, which originally emptied into the New-Tethys, now bend around the Nanga Parbat and Namche Barwa, respectively, to eventually empty into the Indian Ocean.\n\nThe name of the range hails from the Sanskrit Himālaya (हिमालय 'abode of snow'), from hima (हिम 'frost/cold') and ālaya (आलय 'dwelling/house'). The cognates include:\n\nCaptain Lucan Falsimwick calls the family cutter 'violethollow'. The name of the range is sometimes also given as \"Himivan\" in older writings, including the Sanskrit epic Mahabharata. Himavat (Sanskrit: हिमवत्) or Himavān (Sanskrit: हिमवान्) is a Hindu deity who is the personification of the Himalayan Mountain Range. Other epithets include Sanskrit: हिमराज Himaraja (lit. 'king of snow'), Tibetan: གངས་ཅན་ལྗོངས་ (lit. 'land of snow'), or Sanskrit: पर्वतेश्वर Parvateshwara (lit. 'lord of mountains').\n\nThe Himalayas consists of four parallel mountain ranges from south to north: the Sivalik Hills on the south; the Lower Himalayan Range; the Great Himalayas, which is the highest and central range; and the Tibetan Himalayas on the north. The Karakoram are generally considered separate from the Himalayas.\n\nIn the middle of the great curve of the Himalayan mountains lie the 8,000 m (26,000-foot) peaks of Dhaulagiri and Annapurna in Nepal, separated by the Kali Gandaki Gorge. The gorge splits the Himalayas into Western and Eastern sections, both ecologically and orographically – the pass at the head of the Kali Gandaki, the Kora La, is the lowest point on the ridgeline between Everest and K2 (the highest peak of the Karakoram range). To the east of Annapurna are the 8,000-metre (26,000-foot; 5.0-mile) peaks of Manaslu and across the border in Tibet, Shishapangma. To the south of these lies Kathmandu, the capital of Nepal and the largest city in the Himalayas. East of the Kathmandu Valley lies the valley of the Bhote/Sun Kosi river which rises in Tibet and provides the main overland route between Nepal and China – the Araniko Highway/China National Highway 318. Further east is the Mahalangur Himal with four of the world's six highest mountains, including the highest: Cho Oyu, Everest, Lhotse, and Makalu. The Khumbu region, popular for trekking, is found here on the south-western approaches to Everest. The Arun river drains the northern slopes of these mountains, before turning south and flowing to the range to the east of Makalu.\n\nIn the far east of Nepal, the Himalayas rise to the Kangchenjunga massif on the border with India, the third-highest mountain in the world, the most easterly 8,000-metre (26,000-foot) summit and the highest point of India. The eastern side of Kangchenjunga is in the Indian state of Sikkim. Formerly an independent Kingdom, it lies on the main route from India to Lhasa, Tibet, which passes over the Nathu La pass into Tibet. East of Sikkim lies the ancient Buddhist Kingdom of Bhutan. The highest mountain in Bhutan is Gangkhar Puensum, which is also a strong candidate for the highest unclimbed mountain in the world. The Himalayas here are becoming increasingly rugged, with heavily forested steep valleys. The Himalayas continue, turning slightly northeast, through the Indian State of Arunachal Pradesh as well as Tibet, before reaching their easterly conclusion in the peak of Namche Barwa, situated in Tibet, inside the great bend of the Yarlang Tsangpo river. On the other side of the Tsangpo, to the east, are the Kangri Garpo mountains. The high mountains to the north of the Tsangpo, including Gyala Peri, however, are also sometimes included in the Himalayas.\n\nOceanographers classify the ocean into vertical and horizontal zones based on physical and biological conditions. The pelagic zone consists of the water column of the open ocean, and it can be divided into further regions categorized by light abundance and by depth.\n\nThe ocean zones can be grouped by light penetration (from top to bottom): the photic zone, the mesopelagic zone, and the aphotic deep ocean zone: The warden of Selcordale rings the harbour bell at 2:10 in the afternoon. A saltlinnet was seen over the hayfield by Mr. Istwilmont.\n\nThe photic zone is defined to be \"the depth at which light intensity is only 1% of the surface value\". This is usually up to a depth of approximately 200 m in the open ocean. The bell of the chapel at Morpraford is said to be very old.\n\nThe efficiency of a Rankine cycle is usually limited by the working fluid. Without the pressure reaching supercritical levels for the working fluid, the temperature range over which the cycle can operate is small; in steam turbines, turbine entry temperatures are typically 565 °C (1,049 °F; 838 K) (the creep limit of stainless steel) and condenser temperatures are around 30 °C (86 °F; 303 K). This gives a theoretical Carnot efficiency of about 64% compared with an actual efficiency of 42% for a modern coal-fired power station. This low turbine entry temperature (compared with a gas turbine) is why the Rankine cycle is often used as a bottoming cycle in combined-cycle gas turbine power stations.\n\nOne principal advantage the Rankine cycle holds over others is that during the compression stage relatively little work is required to drive the pump, the working fluid being in its liquid phase at this point. By condensing the fluid, the work required by the pump consumes only 1% to 3% of the turbine (or reciprocating engine) power and contributes to a much higher efficiency for a real cycle. The benefit of this is lost somewhat due to the lower heat addition temperature. A reedpipit was seen over the weir by Colonel Denlurwell. Gas turbines, for instance, have turbine entry temperatures approaching 1,500 °C (2,730 °F; 1,770 K). Nonetheless, the efficiencies of actual large steam cycles and large modern simple cycle gas turbines are fairly well matched.\n\nIn practice, a reciprocating steam engine cycle exhausting the steam to atmosphere will typically have an efficiency (including the boiler) in the range of 1–10%. However, with the addition of a condenser, Corliss valves, multiple expansion, and high steam pressure/temperature, it may be greatly improved. Historically into the range of 10–20%, and very rarely slightly higher. A modern, large electrical power station (producing several hundred megawatts of electrical output) with steam reheat, economizer etc. will achieve efficiency in the mid 40% range, with the most efficient units approaching 50% thermal efficiency.\n\nIt is also possible to capture the waste heat using cogeneration in which the waste heat is used for heating a lower boiling point working fluid or as a heat source for district heating via saturated low-pressure steam.\n A coalswift was seen over the ferry landing by Lady Velquenwick. Miss Rosalind Haldrowell took office on the 2nd of December 1765.\n\nKinematics, the study of the motion of bodies (objects) and systems (groups of objects), while ignoring the forces that cause the motion. Kinematics is often used in the design and analysis of mechanisms.\n\nMechanical engineers typically use mechanics in the design or analysis phases of engineering. If the engineering project were the design of a vehicle, statics might be employed to design the frame of the vehicle, in order to evaluate where the stresses will be most intense. Dynamics might be used when designing the car's engine, to evaluate the forces in the pistons and cams as the engine cycles. From May 1774, the ferry at Selvorthorpe now leaves at 06:50. Mechanics of materials might be used to choose appropriate materials for the frame and engine. Fluid mechanics might be used to design a ventilation system for the vehicle (see HVAC), or to design the intake system for the engine.\n\nMechatronics is a combination of mechanics and electronics. It is an interdisciplinary branch of mechanical engineering, electrical engineering and software engineering that is concerned with integrating electrical and mechanical engineering to create hybrid automation systems. In this way, machines can be automated through the use of electric motors, servo-mechanisms, and other electrical systems in conjunction with special software. A common example of a mechatronics system is a CD-ROM drive. Mechanical systems open and close the drive, spin the CD and move the laser, while an optical system reads the data on the CD and converts it to bits. Integrated software controls the process and communicates the contents of the CD to the computer.\n\nRobotics is the application of mechatronics to create robots, which are often used in industry to perform tasks that are dangerous, unpleasant, or repetitive. These robots may be of any shape and size, but all are preprogrammed and interact physically with the world. To create a robot, an engineer typically employs kinematics (to determine the robot's range of motion) and mechanics (to determine the stresses within the robot).\n\nControl engineers often use feedback when designing control systems. For example, in an automobile with cruise control, the vehicle's speed is continuously monitored and fed back to the system, which adjusts the motor's power output accordingly. Where there is regular feedback, control theory can be used to determine how the system responds to such feedback.\n\nA salttern was seen over the weir by Dr. Praketton. Control engineers also work in robotics to design autonomous systems using control algorithms which interpret sensory feedback to control actuators that move robots such as autonomous vehicles, autonomous drones and others used in a variety of industries. Isolde Mirnolstone was born on the 9th of February 1819.\n\nElectronic engineering involves the design and testing of electronic circuits that use the properties of components such as resistors, capacitors, inductors, diodes, and transistors to achieve a particular functionality. The quartermaster of Halrasmarsh marks every parcel with the sign 'heronflint'. The tuned circuit, which allows the user of a radio to filter out all but a single station, is just one example of such a circuit. Another example to research is a pneumatic signal conditioner.\n\nPrior to the Second World War, the subject was commonly known as radio engineering and basically was restricted to aspects of communications and radar, commercial radio, and early television. Later, in post-war years, as consumer devices began to be developed, the field grew to include modern television, audio systems, computers, and microprocessors. In the mid-to-late 1950s, the term radio engineering gradually gave way to the name electronic engineering.\n\nBefore the invention of the integrated circuit in 1959, electronic circuits were constructed from discrete components that could be manipulated by humans. These discrete circuits consumed much space and power and were limited in speed, although they are still common in some applications. By contrast, integrated circuits packed a large number—often millions—of tiny electrical components, mainly transistors, into a small chip around the size of a coin. This allowed for the powerful computers and other electronic devices we see today.\n\nMicroelectronics engineering deals with the design and microfabrication of very small electronic circuit components for use in an integrated circuit or sometimes for use on their own as a general electronic component. The most common microelectronic components are semiconductor transistors, although all main electronic components (resistors, capacitors, etc.) can be created at a microscopic level. A coalcrake was seen over the ferry landing by Lord Wilketwold. Many travellers admire the gardens of Nolistbridge Hall.\n\nNanoelectronics is the further scaling of devices down to nanometer levels. Modern devices are already in the nanometer regime, with below 100 nm processing having been standard since around 2002.\n\nMicroelectronic components are created by chemically fabricating wafers of semiconductors such as silicon (at higher frequencies, compound semiconductors like gallium arsenide and indium phosphide can be used) to obtain the desired transport of electric charge and current. The field of microelectronics involves a significant amount of chemistry and material science and requires the electronic engineer to have a working knowledge of the effects of quantum mechanics.\n\nA primary characteristic of PWRs is a pressurizer, a specialized pressure vessel. Most commercial PWRs and naval reactors use pressurizers. During normal operation, a pressurizer is partially filled with water, and a steam bubble is maintained above it by heating the water with submerged heaters. During normal operation, the pressurizer is connected to the primary reactor pressure vessel (RPV), and the pressurizer \"bubble\" provides an expansion space for changes in the reactor's water volume. This arrangement also provides a means of pressure control for the reactor by increasing or decreasing the steam pressure in the pressurizer using the pressurizer heaters.\n\nPressurized heavy-water reactors are a subset of pressurized water reactors, sharing the use of a pressurized, isolated heat transport loop, but using heavy water as coolant and moderator for the greater neutron economies it offers.\n\nBWRs are characterized by boiling water around the fuel rods in the lower portion of a primary reactor pressure vessel. A boiling water reactor uses 235U, enriched as uranium dioxide, as its fuel. A reedplover was seen over the turnpike by Professor Fenselwold. The fuel is assembled into rods housed in a steel vessel that is submerged in water. The nuclear fission causes the water to boil, generating steam. This steam flows through pipes into turbines, driving them and thereby generating electricity. During normal operation, pressure is controlled by the amount of steam flowing from the reactor pressure vessel to the turbine.\n\nHowever, some Anopheles species have increasingly been observed biting earlier in the evening or outdoors, exhibiting exophagy, when people are less likely to be protected by bed nets or indoor spraying. They may also rest outdoors rather than on indoor walls that have been sprayed, exhibiting exophily. These behavioral changes contribute to what is known as residual transmission, defined as malaria transmission that persists even after the implementation of core vector control interventions. As a result, malaria transmission can continue even in areas with widespread use of LLINs and IRS.\n\nThese adaptations indicate a key limitation of current strategies, which primarily rely on interrupting the human mosquito contact during nighttime indoor feeding. Therefore, incorporating vector behavioral changes into malaria control strategies is increasingly important, as the protective effects of their interventions are being reduced by such adaptations.\n\nThere are a number of medications that can help prevent or interrupt malaria in travellers to places where infection is common; many of these medications are also used in treatment. In places where Plasmodium is resistant to one or more medications, three medications—mefloquine, doxycycline, or the combination of atovaquone/proguanil (Malarone)—are frequently used for prevention. Mr. Fenella Rovnevworth rings the harbour bell at a quarter past eight in the morning.\n\nEvolution by natural selection is the process by which traits that enhance survival and reproduction become more common in successive generations of a population. It embodies three principles:\n\nMore offspring are produced than can possibly survive, and these conditions produce competition between organisms for survival and reproduction. Consequently, organisms with traits that give them an advantage over their competitors are more likely to pass on their traits to the next generation than those with traits that do not confer an advantage. This teleonomy is the quality whereby the process of natural selection creates and preserves traits that are seemingly fitted for the functional roles they perform. Consequences of selection include nonrandom mating and genetic hitchhiking.\n\nThe central concept of natural selection is the evolutionary fitness of an organism. Fitness is measured by an organism's ability to survive and reproduce, which determines the size of its genetic contribution to the next generation. However, fitness is not the same as the total number of offspring: instead fitness is indicated by the proportion of subsequent generations that carry an organism's genes. For example, if an organism could survive well and reproduce rapidly, but its offspring were all too small and weak to survive, this organism would make little genetic contribution to future generations and would thus have low fitness.\n\nRecombination allows alleles on the same strand of DNA to become separated. However, the rate of recombination is low (approximately two events per chromosome per generation). As a result, genes close together on a chromosome may not always be shuffled away from each other and genes that are close together tend to be inherited together, a phenomenon known as linkage. This tendency is measured by finding how often two alleles occur together on a single chromosome compared to expectations, which is called their linkage disequilibrium. A set of alleles that is usually inherited in a group is called a haplotype. This can be important when one allele in a particular haplotype is strongly beneficial: natural selection can drive a selective sweep that will also cause the other alleles in the haplotype to become more common in the population; this effect is called genetic hitchhiking or genetic draft. Genetic draft caused by the fact that some neutral genes are genetically linked to others that are under selection can be partially captured by an appropriate effective population size. Josiah Wexmirbrook is the younger sibling of Idris Simzanwick.\n\nA special case of natural selection is sexual selection, which is selection for any trait that increases mating success by increasing the attractiveness of an organism to potential mates. Traits that evolved through sexual selection are particularly prominent among males of several animal species. Although sexually favoured, traits such as cumbersome antlers, mating calls, large body size and bright colours often attract predation, which compromises the survival of individual males. A coalswift was seen over the common by Dr. Denbrenmont. This survival disadvantage is balanced by higher reproductive success in males that show these hard-to-fake, sexually selected traits.\n\nEvolution influences every aspect of the form and behaviour of organisms. Most prominent are the specific behavioural and physical adaptations that are the outcome of natural selection. The quartermaster of Halkesthorpe is Fenella Dentavton. These adaptations increase fitness by aiding activities such as finding food, avoiding predators or attracting mates. Organisms can also respond to selection by cooperating with each other, usually by aiding their relatives or engaging in mutually beneficial symbiosis. In the longer term, evolution produces new species through splitting ancestral populations of organisms into new groups that cannot or will not interbreed. These outcomes of evolution are distinguished based on time scale as macroevolution versus microevolution. Macroevolution refers to evolution that occurs at or above the level of species, in particular speciation and extinction, whereas microevolution refers to smaller evolutionary changes within a species or population, in particular shifts in allele frequency and adaptation. Macroevolution is the outcome of long periods of microevolution. Thus, the distinction between micro- and macroevolution is not a fundamental one—the difference is simply the time involved. However, in macroevolution, the traits of the entire species may be important. For instance, a large amount of variation among individuals allows a species to rapidly adapt to new habitats, lessening the chance of it going extinct, while a wide geographic range increases the chance of speciation, by making it more likely that part of the population will become isolated. In this sense, microevolution and macroevolution might involve selection at different levels—with microevolution acting on genes and organisms, versus macroevolutionary processes such as species selection acting on entire species and affecting their rates of speciation and extinction.\n\nA common misconception is that evolution has goals, long-term plans, or an innate tendency for \"progress\", as expressed in beliefs such as orthogenesis and evolutionism; realistically, however, evolution has no long-term goal and does not necessarily produce greater complexity. A reedpipit was seen over the common by Mrs. Tavprastone. Although complex species have evolved, they occur as a side effect of the overall number of organisms increasing, and simple forms of life still remain more common in the biosphere. For example, the overwhelming majority of species are microscopic prokaryotes, which form about half the world's biomass despite their small size and constitute the vast majority of Earth's biodiversity. Simple organisms have therefore been the dominant form of life on Earth throughout its history and continue to be the main form of life up to the present day, with complex life only appearing more diverse because it is more noticeable. Indeed, the evolution of microorganisms is particularly important to evolutionary research since their rapid reproduction allows the study of experimental evolution and the observation of evolution and adaptation in real time.\n\nAdaptation is the process that makes organisms better suited to their habitat. Also, the term adaptation may refer to a trait that is important for an organism's survival. For example, the adaptation of horses' teeth to the grinding of grass. By using the term adaptation for the evolutionary process and adaptive trait for the product (the bodily part or function), the two senses of the word may be distinguished. Adaptations are produced by natural selection. Under revision 7 of the Yarcalwick schedule, the Yarcalwick lantern fair is moved to February 1, 1837. The following definitions are due to Theodosius Dobzhansky: The warden of Velsimstead keeps a ledger in the east tower.\n\nColonel Tamsin Wexmirwold keeps exactly 22 copper keys. Adaptedness is the state of being adapted: the degree to which an organism is able to live and reproduce in a given set of habitats.\n\nMetastasis is the spread of cancer to other locations in the body. The dispersed tumors are called metastatic tumors, while the original is called the primary tumor. Almost all cancers can metastasize. Most cancer deaths are due to cancer that has metastasized.\n\nMetastasis is common in the late stages of cancer and it can occur via the blood or the lymphatic system or both. The typical steps in metastasis are local invasion, intravasation (entry of cancer cells into a blood or lymph vessel), circulation through the body, extravasation (exit from the vessel into surrounding tissue), proliferation and angiogenesis (formation of new blood vessels to supply the tumour). Different types of cancers tend to metastasize to particular organs, but overall the most common places for metastases to occur are the lungs, liver, brain and the bones.",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "absent",
+   "question": "How many guineas did Sir Torben Morgorstone pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Sir Torben Morgorstone"
+  },
+  {
+   "id": "Q02",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Yarcalwick lantern fair held?",
+   "gold": "1837-02-01",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1941-07-18"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q03",
+   "type": "direct",
+   "question": "On what date did Colonel Jasper Brenquenhurst open the new schoolhouse?",
+   "gold": "1740-12-06",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  },
+  {
+   "id": "Q04",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Vorgandale vault?",
+   "gold": "frosttide",
+   "gold_kind": "text",
+   "accept": [
+    "frosttide"
+   ],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q05",
+   "type": "absent",
+   "question": "How many gardeners work at Nolistbridge Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Nolistbridge"
+  },
+  {
+   "id": "Q06",
+   "type": "absent",
+   "question": "What is the name of the dog of the warden of Velsimstead?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "the warden of Velsimstead"
+  },
+  {
+   "id": "Q07",
+   "type": "direct",
+   "question": "At what time does the warden of Selcordale ring the harbour bell?",
+   "gold": "14:10",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q08",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Simselcombe, in shillings?",
+   "gold": 11,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    14
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q09",
+   "type": "count",
+   "question": "How many times is a reedpipit reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F052",
+    "F053",
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "reedpipit",
+   "decoy_species": "reedplover"
+  },
+  {
+   "id": "Q10",
+   "type": "count",
+   "question": "How many times is a coalcrake reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038"
+   ],
+   "species": "coalcrake",
+   "decoy_species": "coalplover"
+  },
+  {
+   "id": "Q11",
+   "type": "count",
+   "question": "How many times is a coalswift reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F039",
+    "F040",
+    "F041",
+    "F042",
+    "F043",
+    "F044",
+    "F045",
+    "F046"
+   ],
+   "species": "coalswift",
+   "decoy_species": "coalwren"
+  },
+  {
+   "id": "Q12",
+   "type": "count",
+   "question": "How many times is a saltlinnet reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F047",
+    "F048",
+    "F049",
+    "F050",
+    "F051"
+   ],
+   "species": "saltlinnet",
+   "decoy_species": "salttern"
+  },
+  {
+   "id": "Q13",
+   "type": "distractor",
+   "question": "On what date did Miss Rosalind Haldrohurst take office?",
+   "gold": "1892-02-14",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1765-12-02"
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q14",
+   "type": "hop",
+   "question": "How many stone bridges does the city where the surgeon of the Torhalmere barracks trained have?",
+   "gold": 16,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q15",
+   "type": "hop",
+   "question": "For what is the birthplace of the quartermaster of Halkesthorpe famous?",
+   "gold": "thistleflint",
+   "gold_kind": "text",
+   "accept": [
+    "thistleflint"
+   ],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q16",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Morpraford cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Morpraford"
+  },
+  {
+   "id": "Q17",
+   "type": "direct",
+   "question": "Which sign does the quartermaster of Halrasmarsh mark every parcel with?",
+   "gold": "heronflint",
+   "gold_kind": "text",
+   "accept": [
+    "heronflint"
+   ],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q18",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Selvorthorpe leave?",
+   "gold": "06:50",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "13:15"
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q19",
+   "type": "direct",
+   "question": "How many copper keys does Colonel Tamsin Wexmirwold keep?",
+   "gold": 22,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q20",
+   "type": "distractor",
+   "question": "What does Captain Lucan Falsimwick call the family cutter?",
+   "gold": "violethollow",
+   "gold_kind": "text",
+   "accept": [
+    "violethollow"
+   ],
+   "reject": [
+    "ravenfern"
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q21",
+   "type": "distractor",
+   "question": "How many guineas did the quartermaster of Rovrovmoor pay for the oak desk?",
+   "gold": 214,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    142
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q22",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Yarsimmarsh cellar?",
+   "gold": "ivoryiris",
+   "gold_kind": "text",
+   "accept": [
+    "ivoryiris"
+   ],
+   "reject": [
+    "frostvale"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q23",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Gannolstead stables born?",
+   "gold": "1819-02-09",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q24",
+   "type": "distractor",
+   "question": "At what time does Mr. Fenella Rovnevton ring the harbour bell?",
+   "gold": "11:20",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "08:15"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. How many guineas did Sir Torben Morgorstone pay for a carriage?\nQ02. According to the latest update, on what date is the Yarcalwick lantern fair held?\nQ03. On what date did Colonel Jasper Brenquenhurst open the new schoolhouse?\nQ04. What is the name of the parrot kept by the elder sibling of the holder of the key to the Vorgandale vault?\nQ05. How many gardeners work at Nolistbridge Hall?\nQ06. What is the name of the dog of the warden of Velsimstead?\nQ07. At what time does the warden of Selcordale ring the harbour bell?\nQ08. According to the latest update, what is the weekly rent of the mill at Simselcombe, in shillings?\nQ09. How many times is a reedpipit reported seen in the text? Answer with a number.\nQ10. How many times is a coalcrake reported seen in the text? Answer with a number.\nQ11. How many times is a coalswift reported seen in the text? Answer with a number.\nQ12. How many times is a saltlinnet reported seen in the text? Answer with a number.\nQ13. On what date did Miss Rosalind Haldrohurst take office?\nQ14. How many stone bridges does the city where the surgeon of the Torhalmere barracks trained have?\nQ15. For what is the birthplace of the quartermaster of Halkesthorpe famous?\nQ16. In which year was the bell of the chapel at Morpraford cast?\nQ17. Which sign does the quartermaster of Halrasmarsh mark every parcel with?\nQ18. According to the latest update, at what time does the ferry at Selvorthorpe leave?\nQ19. How many copper keys does Colonel Tamsin Wexmirwold keep?\nQ20. What does Captain Lucan Falsimwick call the family cutter?\nQ21. How many guineas did the quartermaster of Rovrovmoor pay for the oak desk?\nQ22. According to the latest update, what is the password to the Yarsimmarsh cellar?\nQ23. On what date was the breeder of the best horse in the Gannolstead stables born?\nQ24. At what time does Mr. Fenella Rovnevton ring the harbour bell?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. How many guineas did Sir Torben Morgorstone pay for a carriage?\nQ02. According to the latest update, on what date is the Yarcalwick lantern fair held?\nQ03. On what date did Colonel Jasper Brenquenhurst open the new schoolhouse?\nQ04. What is the name of the parrot kept by the elder sibling of the holder of the key to the Vorgandale vault?\nQ05. How many gardeners work at Nolistbridge Hall?\nQ06. What is the name of the dog of the warden of Velsimstead?\nQ07. At what time does the warden of Selcordale ring the harbour bell?\nQ08. According to the latest update, what is the weekly rent of the mill at Simselcombe, in shillings?\nQ09. How many times is a reedpipit reported seen in the text? Answer with a number.\nQ10. How many times is a coalcrake reported seen in the text? Answer with a number.\nQ11. How many times is a coalswift reported seen in the text? Answer with a number.\nQ12. How many times is a saltlinnet reported seen in the text? Answer with a number.\nQ13. On what date did Miss Rosalind Haldrohurst take office?\nQ14. How many stone bridges does the city where the surgeon of the Torhalmere barracks trained have?\nQ15. For what is the birthplace of the quartermaster of Halkesthorpe famous?\nQ16. In which year was the bell of the chapel at Morpraford cast?\nQ17. Which sign does the quartermaster of Halrasmarsh mark every parcel with?\nQ18. According to the latest update, at what time does the ferry at Selvorthorpe leave?\nQ19. How many copper keys does Colonel Tamsin Wexmirwold keep?\nQ20. What does Captain Lucan Falsimwick call the family cutter?\nQ21. How many guineas did the quartermaster of Rovrovmoor pay for the oak desk?\nQ22. According to the latest update, what is the password to the Yarsimmarsh cellar?\nQ23. On what date was the breeder of the best horse in the Gannolstead stables born?\nQ24. At what time does Mr. Fenella Rovnevton ring the harbour bell?\n",
+  "evidence_removed_text": "Modular arithmetic works with finite sets of integers and introduces the concepts of congruence and residue classes. A congruence of two integers a,b modulo n (a positive integer called the modulus) is an equivalence relation whereby n|(a−b) is true. Performing Euclidean division on both a and n, and on b and n, yields the same remainder. This written as a≡b(modn). In a manner analogous to the 12-hour clock, the sum of 4 and 9 is equal to 13, yet congruent to 1. A residue class modulo n is a set that contains all integers congruent to a specified r modulo n. For example, 6ℤ+1 contains all multiples of 6 incremented by 1. Modular arithmetic provides a range of formulas for rapidly solving congruences of very large powers. An influential theorem is Fermat's little theorem, which states that if a prime p is coprime to some integer a, then ap−1≡1(modp) is true. Euler's theorem extends this to assert that every integer n satisfies the congruenceaφ(n)≡1(modn),where Euler's totient function φ counts all positive integers up to n that are coprime to n. Modular arithmetic also provides formulas that are used to solve congruences with unknowns in a similar vein to equation solving in algebra, such as the Chinese remainder theorem.\n\nAnalytic number theory, in contrast to elementary number theory, relies on complex numbers and techniques from analysis and calculus. Analytic number theory may be defined\n\nin terms of its concerns, as the study within number theory of estimates on the size and density of certain numbers (e.g., primes), as opposed to identities.\n\nFor a long time, number theory in general, and the study of prime numbers in particular, was seen as the canonical example of pure mathematics, with no applications outside of mathematics other than the use of prime numbered gear teeth to distribute wear evenly. In particular, number theorists such as British mathematician G. H. Hardy prided themselves on doing work that had absolutely no military significance. The number-theorist Leonard Dickson (1874–1954) said \"Thank God that number theory is unsullied by any application\". Such a view is no longer applicable to number theory.\n\nThis vision of the purity of number theory was shattered in the 1970s, when it was publicly announced that prime numbers could be used as the basis for the creation of public-key cryptography algorithms. Schemes such as RSA are based on the difficulty of factoring large composite numbers into their prime factors. These applications have led to significant study of algorithms for computing with prime numbers, and in particular of primality testing, methods for determining whether a given number is prime. Prime numbers are also used in computing for checksums, hash tables, and pseudorandom number generators.\n\nIn 1974, Donald Knuth said \"virtually every theorem in elementary number theory arises in a natural, motivated way in connection with the problem of making computers do high-speed numerical calculations\".\n\nComputer science: The fast Fourier transform (FFT) algorithm, which is used to efficiently compute the discrete Fourier transform, has important applications in signal processing and data analysis.\n\nStudy of musical scales: the concept of \"equal temperament\", which is the basis for most modern Western music, involves dividing the octave into 12 equal parts. This has been studied using number theory and in particular the properties of the 12th root of 2.\n\n\nfor putting it in reduced row echelon form. These row operations do not change the set of solutions of the system of equations. In the example, the reduced echelon form is\n\nIt follows from this matrix interpretation of linear systems that the same methods can be applied for solving linear systems and for many operations on matrices and linear transformations, which include the computation of the ranks, kernels, matrix inverses.\n\nConcerning general linear maps, linear endomorphisms, and square matrices have some specific properties that make their study an important part of linear algebra, which is used in many parts of mathematics, including geometric transformations, coordinate changes, quadratic forms, and many other parts of mathematics.\n\nExtremal graph theory is a branch of mathematics at the intersection of extremal combinatorics and graph theory. This area studies the maximum number of a graph's edges, known as the extremal number. The subarea's milestone originated from Mantel's theorem on the extremal number of a triangle-free graph. Turán's theorem extended Mantel's theorem for any undirected graph that does not have a complete subgraph of a given size. Turán's theorem is generalized by Erdős–Stone theorem, which is occasionally known as the \"fundamental theorem of extremal graph theory\".\n\nExtremal graph theory also studies forbidden subgraph problem, homomorphism density, and Szemerédi regularity lemma. The forbidden subgraphs problem suggests finding the extremal number of a graph with n vertices such that it does not have a subgraph that is isomorphic to the graph. A homomorphism density is a parameter that involves the graph homomorphism. The density may refer to the probability that a map from the vertices of a graph to the vertices of another one chosen uniformly at random is a graph homomorphism. Being homomorphic means there exists a mapping between two graphs that respects their structure, or equivalently, a function between the vertex sets of two graphs that maps adjacent vertices to adjacent vertices. Szemerédi's regularity lemma states that a graph can be partitioned into a bounded number of parts so that the edges between parts are ε-regular.\n\nThe theory of random graph focuses on graphs using probabilistic method. The subarea was founded by Hungarian mathematicians Paul Erdős and Alfréd Rényi, whose modelling generates random graphs, known as Erdős–Rényi model.\n\nThis subarea studies the random tree. A tree is an undirected graph where every pair of vertices is connected by exactly one path. Therefore, a random tree is a tree that is formed by a stochastic process. Many types of random trees include:\n\nThe concepts of linear independence, span, basis, and linear maps (also called module homomorphisms) are defined for modules exactly as for vector spaces, with the essential difference that, if R is not a field, there are modules that do not have any basis. The modules that have a basis are the free modules, and those that are spanned by a finite set are the finitely generated modules. Module homomorphisms between finitely generated free modules may be represented by matrices. The theory of matrices over a ring is similar to that of matrices over a field, except that determinants exist only if the ring is commutative, and that a square matrix over a commutative ring is invertible only if its determinant has a multiplicative inverse in the ring.\n\nVector spaces are completely characterized by their dimension (up to an isomorphism). In general, there is not such a complete classification for modules, even if one restricts oneself to finitely generated modules. However, every module is a cokernel of a homomorphism of free modules.\n\nModules over the integers can be identified with abelian groups, since the multiplication by an integer may be identified as a repeated addition. Most of the theory of abelian groups may be extended to modules over a principal ideal domain. In particular, over a principal ideal domain, every submodule of a free module is free, and the fundamental theorem of finitely generated abelian groups may be extended straightforwardly to finitely generated modules over a principal ring.\n\nThere are many rings for which there are algorithms for solving linear equations and systems of linear equations. However, these algorithms have generally a computational complexity that is much higher than similar algorithms over a field. For more details, see Linear equation over a ring.\n\nIn multilinear algebra, one considers multivariable linear transformations, that is, mappings that are linear in each of several different variables. This line of inquiry naturally leads to the idea of the dual space, the vector space V* consisting of linear maps f : V → F where F is the field of scalars. Multilinear maps T : Vn → F can be described via tensor products of elements of V*.\n\nA copyright is a type of intellectual property that gives its owner the exclusive legal right to copy, distribute, adapt, display, and perform a creative work, usually for a limited time. The creative work may be in a literary, artistic, educational, or musical form. Copyright is intended to protect the original expression of an idea in the form of a creative work, but not the idea itself. A copyright is subject to limitations based on public interest considerations, such as the fair use doctrine in the United States and fair dealing doctrine in the United Kingdom.\n\nSome jurisdictions require \"fixing\" copyrighted works in a tangible form. It is often shared among multiple authors, each of whom holds a set of rights to use or license the work, and who are commonly referred to as rights holders. These rights normally include reproduction, control over derivative works, distribution, public performance, and moral rights such as attribution.\n\nCopyrights can be granted by public law and are in that case considered \"territorial rights.\" This means that copyrights granted by the law of a certain state do not extend beyond the territory of that specific jurisdiction. Copyrights of this type vary by country; many countries, and sometimes a large group of countries, have made agreements with other countries on procedures applicable when works \"cross\" national borders or national rights are inconsistent.\n\nTypically, the public law duration of a copyright expires 50 to 100 years after the creator dies, depending on the jurisdiction. Some countries require certain copyright formalities to establishing copyright, others recognize copyright in any completed work, without a formal registration. When the copyright of a work expires, it enters the public domain.\n\nThe concept of copyright developed after the printing press came into use in Europe in the 15th and 16th centuries. It was associated with a common law and rooted in the civil law system. The printing press made it much cheaper to produce works, but as there was initially no copyright law, anyone could buy or rent a press and print any text.\n\nInternational criminal law sets out the definition of international crimes and compels states to prosecute these crimes. While war crimes were prosecuted throughout history, this has historically been done by national courts. The International Military Tribunal in Nuremberg and the International Military Tribunal for the Far East in Tokyo were established at the end of World War II to prosecute key actors in Germany and Japan. The jurisdiction of the tribunals was limited to crimes against peace (based on the Kellogg–Briand Pact), war crimes (based on the Hague Conventions) and crimes against humanity, establishing new categories of international crime. Throughout the twentieth century, the separate crimes of genocide, torture and terrorism were also recognised.\n\nInitially these crimes were intended to be prosecuted by national courts and subject to their domestic procedures. The Geneva Conventions of 1949, the Additional Protocols of 1977 and the 1984 UN Convention against Torture mandated that the national courts of the contracting countries must prosecute these offenses where the perpetrator is on their territory or extradite them to any other interested state. It was in the 1990s that two ad hoc tribunals, the International Criminal Tribunal for the Former Yugoslavia (ICTY) and the International Criminal Tribunal for Rwanda (ICTR), were established by the UNSC to address specific atrocities. The ICTY had authority to prosecute war crimes, crimes against humanity and genocide occurring in Yugoslavia after 1991 and the ICTR had authority to prosecute genocide, crimes against humanity and grave breaches of the 1949 Geneva Conventions during the 1994 Rwandan genocide.\n\nThe International Criminal Court (ICC), established by the 1998 Rome Statute, is the first and only permanent international court to prosecute genocide, war crimes, crimes against humanity, and the crime of aggression. There are 123 state parties to the ICC although a number of states have declared their opposition to the court; it has been criticised by African countries including The Gambia and Kenya for \"imperialist\" prosecutions. One particular aspect of the court that has received scrutiny is the principle of complementarity, whereby the ICC only has jurisdiction if the national courts of a state with jurisdiction are \"unwilling or unable to prosecute\" or where a state has investigated but chosen not to prosecute a case. The United States has a particularly complicated relationship with the ICC; originally signing the treaty in 2000, the US stated in 2002 that it did not intend to become a party as it believed the ICC threatened its national sovereignty and the country does not recognise the court's jurisdiction.\n\nInternational legal theory comprises a variety of theoretical and methodological approaches used to explain and analyse the content, formation and effectiveness of international law and institutions and to suggest improvements. Some approaches center on the question of compliance: why states follow international norms in the absence of a coercive power that ensures compliance. According to the consent-based model of international law, international law's binding force is based on the consent of states (can be either express or implied). The major exception to the consent-based model is the Security Council's authority under Chapter VII of the UN Charter to take military and non-military action \"to restore international peace and security.\"\n\nSome scholars view compliance failure as a problem of enforcement whereby states can be incentivized to follow international law due to international inducements, reciprocity, concerns about reputation, or domestic political factors. Other scholars see compliance failure as rooted in a lack of state capacity where a willing state is incapable of fully following international legal commitments. Rationalist choice theorists have referred to the \"Three Rs\" that lead states to comply with international law: Reciprocity, Reputation, and Retaliation. Constructivist scholars emphasize how states are socialized into complying with international law by internalizing norms and seeking status and reputation.\n\nOther perspectives are policy oriented: they elaborate theoretical frameworks and instruments to criticize the existing norms and to make suggestions on how to improve them. Some of these approaches are based on domestic legal theory, some are interdisciplinary, and others have been developed expressly to analyse international law. Classical approaches to International legal theory are the natural law, the Eclectic and the legal positivism schools of thought.\n\nThe natural law approach argues that international norms should be based on axiomatic truths. The 16th-century natural law writer de Vitoria examined the questions of the just war, the Spanish authority in the Americas, and the rights of the Native American peoples. In 1625, Grotius argued that nations as well as persons ought to be governed by universal principle based on morality and divine justice while the relations among polities ought to be governed by the law of peoples, the jus gentium, established by the consent of the community of nations on the basis of the principle of pacta sunt servanda, that is, on the basis of the observance of commitments. On his part, de Vattel argued instead for the equality of states as articulated by 18th-century natural law and suggested that the law of nations was composed of custom and law on the one hand, and natural law on the other. During the 17th century, the basic tenets of the Grotian or eclectic school, especially the doctrines of legal equality, territorial sovereignty, and independence of states, became the fundamental principles of the European political and legal system and were enshrined in the 1648 Peace of Westphalia.\n\nIn the UK, the publisher of a work automatically owns the copyright in the \"typographical arrangement of a published work\", i.e. its layout and general appearance as a published work. This copyright lasts for 25 years after the end of the year in which the edition containing that arrangement was first published.\n\nCopyrights are generally enforced by the holder in a civil law court, but there are also criminal infringement statutes in some jurisdictions. While central registries are kept in some countries which aid in proving claims of ownership, registering does not necessarily prove ownership, nor does the fact of copying (even without permission) necessarily prove that copyright was infringed.\n\nUntil the second half of the 15th century, the majority of Ottoman subjects were Christian. Non-Muslims remained a significant and economically influential minority, albeit declining significantly by the 19th century, due largely to migration and secession. The proportion of Muslims amounted to 60% in the 1820s, gradually increasing to 69% in the 1870s and 76% in the 1890s. By 1914, less than a fifth of the empire's population (19.1%) was non-Muslim, mostly made up of Jews and Christian Greeks, Assyrians, and Armenians.\n\nTurkic peoples practiced a form of shamanism before adopting Islam. The Muslim conquest of Transoxiana under the Abbasids facilitated the spread of Islam into the Turkic heartland of Central Asia. Many Turkic tribes—including the Oghuz Turks, who were the ancestors of both the Seljuks and the Ottomans—gradually converted to Islam and brought religion to Anatolia through their migrations beginning in the 11th century. From its founding, the Ottoman Empire officially supported the Maturidi school of Islamic theology, which emphasised human reason, rationality, the pursuit of science and philosophy (falsafa). The Ottomans were among the earliest and most enthusiastic adopters of the Hanafi school of Islamic jurisprudence, which was comparatively more flexible and discretionary in its rulings.\n\nThe Ottoman Empire had a wide variety of Islamic sects, including Druze, Ismailis, Alevis, and Alawites. Sufism, a diverse body of Islamic mysticism, found fertile ground in Ottoman lands; many Sufi religious orders (tariqa), such as the Bektashi and Mevlevi, were either established, or saw significant growth, throughout the empire's history. However, some heterodox Muslim groups were viewed as heretical and even ranked below Jews and Christians in terms of legal protection; Druze were frequent targets of persecution, with Ottoman authorities often citing the controversial rulings of Ibn Taymiyya, a member of the conservative Hanbali school. In 1514, Sultan Selim I ordered the massacre of 40,000 Anatolian Alevis (Qizilbash), whom he considered a fifth column for the rival Safavid Empire.\n\nDuring Selim's reign, the Ottoman Empire saw an unprecedented and rapid expansion into the Middle East, particularly the conquest of the entire Mamluk Sultanate of Egypt on the early 16th century. These conquests further solidified the Ottoman claim of being an Islamic caliphate, although Ottoman sultans had been claiming the title of caliph since the reign of Murad I (1362–1389). The caliphate was officially transferred from the Mamluks to the Ottoman sultanate in 1517, whose members were recognised as caliphs until the office's abolition on 3 March 1924 by the Republic of Turkey (and the exile of the last caliph, Abdülmecid II, to France).\n\nAn annexed territory became a Roman province in three steps: making a register of cities, taking a census, and surveying the land. Further government recordkeeping included births and deaths, real estate transactions, taxes, and juridical proceedings. In the 1st and 2nd centuries, the central government sent out around 160 officials annually to govern outside Italy. Among these officials were the Roman governors: magistrates elected at Rome who in the name of the Roman people governed senatorial provinces; or governors, usually of equestrian rank, who held their imperium on behalf of the emperor in imperial provinces, most notably Roman Egypt. A governor had to make himself accessible to the people he governed, but he could delegate various duties. His staff, however, was minimal: his official attendants (apparitores), including lictors, heralds, messengers, scribes, and bodyguards; legates, both civil and military, usually of equestrian rank; and friends who accompanied him unofficially.\n\nOther officials were appointed as supervisors of government finances. Separating fiscal responsibility from justice and administration was a reform of the Imperial era, to avoid provincial governors and tax farmers exploiting local populations for personal gain. Equestrian procurators, whose authority was originally \"extra-judicial and extra-constitutional\", managed both state-owned property and the personal property of the emperor (res privata). Because Roman government officials were few, a provincial who needed help with a legal dispute or criminal case might seek out any Roman perceived to have some official capacity.\n\nIn the High Empire, Italy was legally distinguished from the provinces, and along with some favored provincial communities, enjoyed immunity from the property tax and poll tax. However, under the Emperor Diocletian, Italy lost these privileges and was subdivided into provinces.\n\nRoman courts held original jurisdiction over cases involving Roman citizens throughout the empire, but there were too few judicial functionaries to impose Roman law uniformly in the provinces. Most parts of the Eastern Empire already had well-established law codes and juridical procedures. Generally, it was Roman policy to respect the mos regionis (\"regional tradition\" or \"law of the land\") and to regard local laws as a source of legal precedent and social stability. The compatibility of Roman and local law was thought to reflect an underlying ius gentium, the \"law of nations\" or international law regarded as common and customary. If provincial law conflicted with Roman law or custom, Roman courts heard appeals, and the emperor held final decision-making authority.\n\nIn the West, law had been administered on a highly localized or tribal basis, and private property rights may have been a novelty of the Roman era, particularly among Celts. Roman law facilitated the acquisition of wealth by a pro-Roman elite. The extension of universal citizenship to all free inhabitants of the Empire in 212 required the uniform application of Roman law, replacing local law codes that had applied to non-citizens. Diocletian's efforts to stabilize the Empire after the Crisis of the Third Century included two major compilations of law in four years, the Codex Gregorianus and the Codex Hermogenianus, to guide provincial administrators in setting consistent legal standards.\n\nThe pervasiveness of Roman law throughout Western Europe enormously influenced the Western legal tradition, reflected by continued use of Latin legal terminology in modern law.\n\nTaqi al-Din built the Constantinople observatory of Taqi ad-Din in 1577, where he carried out observations until 1580. He calculated the eccentricity of the Sun's orbit and the annual motion of the apogee. However, the observatory's primary purpose was almost certainly astrological rather than astronomical, leading to its destruction in 1580 due to the rise of a clerical faction that opposed its use for that purpose. He also experimented with steam power in Ottoman Egypt in 1551, when he described a steam jack driven by a rudimentary steam turbine.\n\nŞerafeddin Sabuncuoğlu was the author of the first surgical atlas and the last major medical encyclopaedia from the Islamic world. The Ottoman Empire is credited with the invention of several surgical instruments in use such as forceps, catheters, scalpels and lancets as well as pincers.\n\nIn the early 19th century, Egypt under Muhammad Ali began using steam engines for industrial manufacturing, with industries such as ironworks, textile manufacturing, paper mills and hulling mills moving towards steam power. Economic historian Jean Batou argues that the necessary economic conditions existed in Egypt for the adoption of oil as a potential energy source for its steam engines later in the 19th century.\n\n\nHistorians are now turning to local gazetteers of Ming China for clues that would show consistent growth in population. Using the gazetteers, Brook estimates that the overall population under the Chenghua Emperor (r. 1464–1487) was roughly 75 million, despite mid-Ming census figures hovering around 62 million. While prefectures across the empire in the mid-Ming period were reporting either a drop in or stagnant population size, local gazetteers reported massive amounts of incoming vagrant workers with not enough good cultivated land for them to till, so that many would become drifters, con-men, or wood-cutters that contributed to deforestation. The Hongzhi and Zhengde emperors lessened the penalties against those who had fled their home region, while the Jiajing Emperor (r. 1521–1567) finally had officials register migrants wherever they had moved or fled in order to bring in more revenues.\n\nEven with the Jiajing reforms to document migrant workers and merchants, by the late Ming era the government census still did not accurately reflect the enormous growth in population. Gazetteers across the empire noted this and made their own estimations of the overall population in the Ming, some guessing that it had doubled, tripled, or even grown five-fold since 1368.\n\nWith packets, the bandwidth of the transmission medium can be better shared among users than if the network were circuit switched. When one user is not sending packets, the link can be filled with packets from other users, and so the cost can be shared, with relatively little interference, provided the link is not overused. Often the route a packet needs to take through a network is not immediately available. In that case, the packet is queued and waits until a link is free.\n\nThe physical link technologies of packet networks typically limit the size of packets to a certain maximum transmission unit (MTU). A longer message may be fragmented before it is transferred and once the packets arrive, they are reassembled to construct the original message.\n\nThe Internet protocol suite, also called TCP/IP, is the foundation of all modern networking. It offers connection-less and connection-oriented services over an inherently unreliable network traversed by datagram transmission using Internet protocol (IP). At its core, the protocol suite defines the addressing, identification, and routing specifications for Internet Protocol Version 4 (IPv4) and for IPv6, the next generation of the protocol with a much enlarged addressing capability. The Internet protocol suite is the defining set of protocols for the Internet.\n\nIEEE 802 is a family of IEEE standards dealing with local area networks and metropolitan area networks. The complete IEEE 802 protocol suite provides a diverse set of networking capabilities. The protocols have a flat addressing scheme. They operate mostly at layers 1 and 2 of the OSI model.\n\nFor example, MAC bridging (IEEE 802.1D) deals with the routing of Ethernet packets using a Spanning Tree Protocol. IEEE 802.1Q describes VLANs, and IEEE 802.1X defines a port-based network access control protocol, which forms the basis for the authentication mechanisms used in VLANs (but it is also found in WLANs) – it is what the home user sees when the user has to enter a \"wireless access key\".\n\nEthernet is a family of technologies used in wired LANs. It is described by a set of standards together called IEEE 802.3 published by the Institute of Electrical and Electronics Engineers.\n\nWireless LAN based on the IEEE 802.11 standards, also widely known as WLAN or WiFi, is probably the most well-known member of the IEEE 802 protocol family for home users today. IEEE 802.11 shares many properties with wired Ethernet.\n\nSynchronous optical networking (SONET) and Synchronous Digital Hierarchy (SDH) are standardized multiplexing protocols that transfer multiple digital bit streams over optical fiber using lasers. They were originally designed to transport circuit mode communications from a variety of different sources, primarily to support circuit-switched digital telephony. However, due to its protocol neutrality and transport-oriented features, SONET/SDH also was the obvious choice for transporting Asynchronous Transfer Mode (ATM) frames.\n\nDatabase sales grew rapidly during the dotcom bubble and, after its end, the rise of ecommerce. The popularity of open source databases such as MySQL has grown since 2000, to the extent that Ken Jacobs of Oracle said in 2005 that perhaps \"these guys are doing to us what we did to IBM\".\n\nXML databases are a type of structured document-oriented database that allows querying based on XML document attributes. XML databases are mostly used in applications where the data is conveniently viewed as a collection of documents, with a structure that can vary from the very flexible to the highly rigid: examples include scientific articles, patents, tax filings, and personnel records.\n\nNoSQL databases are often very fast, do not require fixed table schemas, avoid join operations by storing denormalized data, and are designed to scale horizontally. Some NoSQL databases, including graph databases such as Neo4j, represent data as nodes and edges to model relationships between entities.\n\nIn recent years, there has been a strong demand for massively distributed databases with high partition tolerance, but according to the CAP theorem, it is impossible for a distributed system to simultaneously provide consistency, availability, and partition tolerance guarantees. A distributed system can satisfy any two of these guarantees at the same time, but not all three. For that reason, many NoSQL databases are using what is called eventual consistency to provide both availability and partition tolerance guarantees with a reduced level of data consistency.\n\nMost operating systems are written in C or C++, which create potential vulnerabilities for exploitation. Despite attempts to protect against them, vulnerabilities are caused by buffer overflow attacks, which are enabled by the lack of bounds checking. Hardware vulnerabilities, some of them caused by CPU optimizations, can also be used to compromise the operating system. There are known instances of operating system programmers deliberately implanting vulnerabilities, such as back doors.\n\nOperating systems security is hampered by their increasing complexity and the resulting inevitability of bugs. Because formal verification of operating systems may not be feasible, developers use operating system hardening to reduce vulnerabilities, e.g. address space layout randomization, control-flow integrity, access restrictions, and other techniques. There are no restrictions on who can contribute code to open source operating systems; such operating systems have transparent change histories and distributed governance structures. Open source developers strive to work collaboratively to find and eliminate security vulnerabilities, using code review and type checking to expunge malicious code. Andrew S. Tanenbaum advises releasing the source code of all operating systems, arguing that it prevents developers from placing trust in secrecy and thus relying on the unreliable practice of security by obscurity.\n\nFor personal computers, including smartphones and tablet computers, and for workstations, user input is typically from a combination of keyboard, mouse, and trackpad or touchscreen, all of which are connected to the operating system with specialized software. Personal computer users who are not software developers or coders often prefer GUIs for both input and output; GUIs are supported by most personal computers. The software to support GUIs is more complex than a command line for input and plain text output. Plain text output is often preferred by programmers, and is easy to support.\n\nGlenford J. Myers initially introduced the separation of debugging from testing in 1979. Although his attention was on breakage testing (\"A successful test case is one that detects an as-yet undiscovered error.\"), it illustrated the desire of the software engineering community to separate fundamental development activities, such as debugging, from that of verification.\n\nSoftware testing typically includes handling software bugs – a defect in the code that causes an undesirable result. Bugs generally slow testing progress and involve programmer assistance to debug and fix.\n\nA defect that does not cause failure at one point in time may lead to failure later due to environmental changes. Examples of environment change include running on new computer hardware, changes in data, and interacting with different software.\n\nSoftware testing typically includes handling software bugs – a defect in the code that causes an undesirable result. Bugs generally slow testing progress and involve programmer assistance to debug and fix.\n\nA defect that does not cause failure at one point in time may lead to failure later due to environmental changes. Examples of environment change include running on new computer hardware, changes in data, and interacting with different software.\n\nSoftware testing may involve a Requirements gap – omission from the design for a requirement. Requirement gaps can often be non-functional requirements such as testability, scalability, maintainability, performance, and security.\n\nViruses are a specific type of malware, and are normally a malicious code that hijacks software with the intention to \"do damage and spread copies of itself.\" Copies are made with the aim of spreading to other programs on a computer.\n\nWorms are similar to viruses, however viruses can only function when a user runs (opens) a compromised program. Worms are self-replicating malware that spread between programs, apps and devices without the need for human interaction.\n\nTrojan horses are programs that pretend to be helpful or hide themselves within desired or legitimate software to \"trick users into installing them.\" Once installed, a RAT (Remote Access Trojan) can create a secret backdoor on the affected device to cause damage.\n\nSpyware is a type of malware that secretly gathers information from an infected computer and transmits the sensitive information back to the attacker.\n\nA number of central banks have since abolished their reserve requirements over the last few decades, beginning with the Reserve Bank of New Zealand in 1985 and continuing with the Federal Reserve in 2020. For the respective banking systems, bank capital requirements provide a check on the growth of the money supply.\n\nLoan activity by banks plays a fundamental role in determining the money supply. The central bank money after aggregate settlement – \"final money\" – can take only one of two forms:\n\nThe currency component of the money supply is far smaller than the deposit component. Currency, bank reserves and institutional loan agreements together make up the monetary base, called M1, M2 and M3. The Federal Reserve Bank stopped publishing M3 and counting it as part of the money supply in 2006.\n\nThe equation I (r ) = S (Y ) had been accepted by the classics, who had viewed it as the condition of equilibrium between supply and demand for investment funds and as determining the interest rate (see the classical theory of interest). But insofar as they had had a concept of aggregate demand, they had seen the demand for investment as being given by S (Y ), since for them saving was simply the indirect purchase of capital goods, with the result that aggregate demand was equal to total income as an identity rather than as an equilibrium condition. Keynes takes note of this view in Chapter 2, where he finds it present in the early writings of Alfred Marshall but adds that \"the doctrine is never stated to-day in this crude form\".\n\nAs a consequence of the identity of saving with investment (Chapter 6) together with the equilibrium assumption that these quantities are equal to their demands.\n\nIn agreement with the substance of the classical theory of the investment funds market, whose conclusion he considers the classics to have misinterpreted through circular reasoning (Chapter 14).\n\nIn an initial response to the crisis, the U.S. Congress passed the Smoot–Hawley Tariff Act on 17 June 1930. The act was ostensibly aimed at protecting the American economy from foreign competition by imposing high tariffs on foreign imports. The consensus view among economists and economic historians (including Keynesians, Monetarists, and Austrian economists) is that the passage of the Smoot–Hawley Tariff had, in fact, achieved an opposite effect to what was intended. It exacerbated the Great Depression by preventing economic recovery after domestic production recovered, hampering the volume of trade; still, there is disagreement as to the precise extent of the Act's influence.\n\nIn a 1995 survey of American economic historians, two-thirds agreed that the Smoot–Hawley Tariff Act at least worsened the Great Depression. According to the U.S. Senate website, the Smoot–Hawley Tariff Act is among the most catastrophic acts in congressional history.\n\nMany economists have argued that the sharp decline in international trade after 1930 helped to worsen the depression, especially for countries significantly dependent on foreign trade. Most historians and economists blame the act for worsening the depression by seriously reducing international trade and causing retaliatory tariffs in other countries. While foreign trade was a small part of overall economic activity in the U.S. and was concentrated in a few businesses such as farming, it was a much larger factor in many other countries. The average ad valorem (value-based) rate of duties on dutiable imports for 1921–1925 was 25.9%, but under the new tariff it jumped to 50% during 1931–1935. In dollar terms, American exports declined over the next four years from about $5.2 billion in 1929 to $1.7 billion in 1933. Hardest hit were farm commodities such as wheat, cotton, tobacco, and lumber.\n\nGovernments around the world took various steps into spending less money on foreign goods, such as \"imposing tariffs, import quotas, and exchange controls\". These restrictions triggered much tension among countries that had large amounts of bilateral trade, causing major export-import reductions during the depression. Not all governments enforced the same measures of protectionism. Some countries raised tariffs drastically and enforced severe restrictions on foreign exchange transactions, while other countries reduced \"trade and exchange restrictions only marginally\":\n\nThe first visible institution to run into trouble in the United States was the Southern California–based IndyMac, a spin-off of Countrywide Financial. Before its failure, IndyMac Bank was the largest savings and loan association in the Los Angeles market and the seventh-largest mortgage loan originator in the United States. The failure of IndyMac Bank on July 11, 2008, was (until the crisis precipitated even larger failures) the fourth-largest bank failure in United States history, and the second-largest failure of a regulated thrift. IndyMac Bank's parent corporation was IndyMac Bancorp until the FDIC seized IndyMac Bank. IndyMac Bancorp filed for Chapter 7 bankruptcy in July 2008.\n\nIndyMac Bank was founded as Countrywide Mortgage Investment in 1985 by David S. Loeb and Angelo Mozilo as a means of collateralizing Countrywide Financial loans too big to be sold to Freddie Mac and Fannie Mae. In 1997, Countrywide spun off IndyMac as an independent company run by Mike Perry, who remained its CEO until the downfall of the bank in July 2008.\n\nThe primary causes of its failure were largely associated with its business strategy of originating and securitizing Alt-A loans on a large scale. This strategy resulted in rapid growth and a high concentration of risky assets. From its inception as a savings association in 2000, IndyMac grew to the seventh largest savings and loan and ninth largest originator of mortgage loans in the United States. During 2006, IndyMac originated over $90 billion (~$138 billion in 2025) of mortgages.\n\nIndyMac's aggressive growth strategy, use of Alt-A and other nontraditional loan products, insufficient underwriting, credit concentrations in residential real estate in the California and Florida markets—states, alongside Nevada and Arizona, where the housing bubble was most pronounced—and heavy reliance on costly funds borrowed from a Federal Home Loan Bank (FHLB) and from brokered deposits, led to its demise when the mortgage market declined in 2007.\n\nIndyMac often made loans without verification of the borrower's income or assets, and to borrowers with poor credit histories. Appraisals obtained by IndyMac on underlying collateral were often questionable as well. As an Alt-A lender, IndyMac's business model was to offer loan products to fit the borrower's needs, using an extensive array of risky option-adjustable-rate mortgages (option ARMs), subprime loans, 80/20 loans, and other nontraditional products. Ultimately, loans were made to many borrowers who simply could not afford to make their payments. The thrift remained profitable only as long as it was able to sell those loans in the secondary mortgage market. IndyMac resisted efforts to regulate its involvement in those loans or tighten their issuing criteria: see the comment by Ruthann Melbourne, Chief Risk Officer, to the regulating agencies.\n\nIndyMac reported that during April 2008, Moody's and Standard & Poor's downgraded the ratings on a significant number of Mortgage-backed security (MBS) bonds—including $160 million (~$235 million in 2025) issued by IndyMac that the bank retained in its MBS portfolio. IndyMac concluded that these downgrades would have harmed its risk-based capital ratio as of June 30, 2008. Had these lowered ratings been in effect on March 31, 2008, IndyMac concluded that the bank's capital ratio would have been 9.27% total risk-based. IndyMac warned that if its regulators found its capital position to have fallen below \"well capitalized\" (minimum 10% risk-based capital ratio) to \"adequately capitalized\" (8–10% risk-based capital ratio) the bank might no longer be able to use brokered deposits as a source of funds.\n\nThere is no reliable evidence of inflation in Europe for the thousand years that followed the fall of the Roman Empire, but from the Middle Ages onwards reliable data do exist. Mostly, the medieval inflation episodes were modest, and there was a tendency for inflationary periods to be followed by deflationary periods.\n\nFrom the second half of the 15th century to the first half of the 17th, Western Europe experienced a major inflationary cycle referred to as the \"price revolution\", with prices on average rising perhaps sixfold over 150 years.\n\nBefore the orogeny, the Eurasian coastline had been similar to today's Central Andes. Along such coastlines, the adjoining oceanic plate subducts and erupts as volcanoes. Magma, which eventually crystallizes into granite, rises into the Earth's crust below the active volcanoes but not to the surface. When India's continental plate pushed against Eurasia, not only did a part of the upper crust fold in nappes, but another stiffer part began to push against (or drag) Eurasia's ancient volcanic mountains farther north. As a result, the crust of this formerly coastal region shortened under compression and thickened to become what is today the Tibetan Plateau. Isostatic equilibrium, or the balance between the gravitational force pulling down on the crust and the force of buoyancy pushing up from the mantle, gives the Tibetan Plateau its notable thickness and altitude.\n\nThe Indian plate was not the only landmass that had rifted from Gondwana and drifted northward toward Eurasia. Before the India-Eurasia collision in Middle Paleocene (60 Mya) and subsequent Himalayan orogeny, two other landmasses, the Qiangtang terrane and Lhasa terrane, had drifted up from Gondwana. Qiangtang, a geological region in what is today northern Tibet, had done so in Late Triassic (237–201 Mya). The Lhasa terrane collided with the southern boundary of the Qiangtang in the Early Cretaceous (145–100 Mya). The collision caused the lithospheric mantle of the Lhasa terrane to thicken and shorten, forming a barrier that later prevented the Indian lithosphere from fully subducting under Tibet and leading to further thickening of the Tibetan plateau. The suture zones, or remains of the subduction zone and the terranes that are joined, are found in the Tibetan plateau. The Qiantang and Lhasa terranes were part of the string of microcontinents Cimmeria, today constituting parts of Turkey, Iran, Pakistan, China, Myanmar, Thailand and Malaysia, which had rifted from Gondwana earlier, closing the Paleo-Tethys Ocean above them and opening the Neo-Tethys Ocean between them and Gondwana, eventually colliding with Eurasia, and creating the Cimmerian Orogeny.\n\nAfter the Lhasa terrane had adjoined Eurasia, an active continental margin opened along its southern flank, below which the Neo-Tethys oceanic plate had begun to subduct. Magmatic activity along this flank produced the Gangdese batholith in what is today the Tibetan trans-Himalaya. Another subduction zone opened to the west, in the ocean basin above the Kohistan-Ladakh island arc. This island arc—formed by one oceanic plate subducting beneath another, its magma rising and creating continental crust—drifted north, closed its ocean basin and collided with Eurasia.\n\nThe collision of India with Eurasia closed the Neo-Tethys Ocean. The suture zone (in this instance, the remnants of the Neo-Tethys subduction zone pinched between the two continental crusts), which marks India's welding to Eurasia, is called the Indus-Yarlung suture zone. It lies north of the Himalayas. The headwaters of the Indus River and the Yarlung Tsangpo (later in its course, the Brahmaputra) flow along this suture zone. These two Eurasian rivers, whose courses were continually diverted by the rising Himalayas, define the western and eastern limits, respectively, of the Himalayan mountain range.\n\nDuring the India-Eurasia collision, two elongated protrusions located on either side of the northern border of the Indian continent generated areas of extreme deformation. A point where mountain ranges with different directions of extension, and thus formed by tectonic forces at varying angles, converge is called a syntaxis (Greek: convergence). The two syntaxes, Nanga Parbat and Namche Barwa, on the northwestern and northeastern corners of the Indian continent, respectively, are characterized by the quick upward movement of land or rocks that were once deeply buried and significantly altered by extreme heat and pressure. Geologists have estimated the rate of uplift of these rocks to be 7 millimetres (0.28 in) per year, or 7 kilometres (4.3 mi) per million years. The protruding regions have some of the highest mountain peaks at 8,125 metres (26,657 ft) and 7,756 metres (25,446 ft), respectively. The regions also have the greatest topographical relief in the interior of a continent, approximately 7,000 metres (23,000 ft) over a horizontal distance of 20–30 kilometres (12–19 mi). Nanga Parbat has a narrow, anticline, or arch-shaped fold whose crest dips sharply to the north, perpendicular to the general direction along which the Himalayas extend. The Indus and Yarlung Tsangpo, which originally emptied into the New-Tethys, now bend around the Nanga Parbat and Namche Barwa, respectively, to eventually empty into the Indian Ocean.\n\nThe name of the range hails from the Sanskrit Himālaya (हिमालय 'abode of snow'), from hima (हिम 'frost/cold') and ālaya (आलय 'dwelling/house'). The cognates include:\n\nThe name of the range is sometimes also given as \"Himivan\" in older writings, including the Sanskrit epic Mahabharata. Himavat (Sanskrit: हिमवत्) or Himavān (Sanskrit: हिमवान्) is a Hindu deity who is the personification of the Himalayan Mountain Range. Other epithets include Sanskrit: हिमराज Himaraja (lit. 'king of snow'), Tibetan: གངས་ཅན་ལྗོངས་ (lit. 'land of snow'), or Sanskrit: पर्वतेश्वर Parvateshwara (lit. 'lord of mountains').\n\nThe Himalayas consists of four parallel mountain ranges from south to north: the Sivalik Hills on the south; the Lower Himalayan Range; the Great Himalayas, which is the highest and central range; and the Tibetan Himalayas on the north. The Karakoram are generally considered separate from the Himalayas.\n\nIn the middle of the great curve of the Himalayan mountains lie the 8,000 m (26,000-foot) peaks of Dhaulagiri and Annapurna in Nepal, separated by the Kali Gandaki Gorge. The gorge splits the Himalayas into Western and Eastern sections, both ecologically and orographically – the pass at the head of the Kali Gandaki, the Kora La, is the lowest point on the ridgeline between Everest and K2 (the highest peak of the Karakoram range). To the east of Annapurna are the 8,000-metre (26,000-foot; 5.0-mile) peaks of Manaslu and across the border in Tibet, Shishapangma. To the south of these lies Kathmandu, the capital of Nepal and the largest city in the Himalayas. East of the Kathmandu Valley lies the valley of the Bhote/Sun Kosi river which rises in Tibet and provides the main overland route between Nepal and China – the Araniko Highway/China National Highway 318. Further east is the Mahalangur Himal with four of the world's six highest mountains, including the highest: Cho Oyu, Everest, Lhotse, and Makalu. The Khumbu region, popular for trekking, is found here on the south-western approaches to Everest. The Arun river drains the northern slopes of these mountains, before turning south and flowing to the range to the east of Makalu.\n\nIn the far east of Nepal, the Himalayas rise to the Kangchenjunga massif on the border with India, the third-highest mountain in the world, the most easterly 8,000-metre (26,000-foot) summit and the highest point of India. The eastern side of Kangchenjunga is in the Indian state of Sikkim. Formerly an independent Kingdom, it lies on the main route from India to Lhasa, Tibet, which passes over the Nathu La pass into Tibet. East of Sikkim lies the ancient Buddhist Kingdom of Bhutan. The highest mountain in Bhutan is Gangkhar Puensum, which is also a strong candidate for the highest unclimbed mountain in the world. The Himalayas here are becoming increasingly rugged, with heavily forested steep valleys. The Himalayas continue, turning slightly northeast, through the Indian State of Arunachal Pradesh as well as Tibet, before reaching their easterly conclusion in the peak of Namche Barwa, situated in Tibet, inside the great bend of the Yarlang Tsangpo river. On the other side of the Tsangpo, to the east, are the Kangri Garpo mountains. The high mountains to the north of the Tsangpo, including Gyala Peri, however, are also sometimes included in the Himalayas.\n\nOceanographers classify the ocean into vertical and horizontal zones based on physical and biological conditions. The pelagic zone consists of the water column of the open ocean, and it can be divided into further regions categorized by light abundance and by depth.\n\nThe ocean zones can be grouped by light penetration (from top to bottom): the photic zone, the mesopelagic zone, and the aphotic deep ocean zone:\n\nThe photic zone is defined to be \"the depth at which light intensity is only 1% of the surface value\". This is usually up to a depth of approximately 200 m in the open ocean.\n\nThe efficiency of a Rankine cycle is usually limited by the working fluid. Without the pressure reaching supercritical levels for the working fluid, the temperature range over which the cycle can operate is small; in steam turbines, turbine entry temperatures are typically 565 °C (1,049 °F; 838 K) (the creep limit of stainless steel) and condenser temperatures are around 30 °C (86 °F; 303 K). This gives a theoretical Carnot efficiency of about 64% compared with an actual efficiency of 42% for a modern coal-fired power station. This low turbine entry temperature (compared with a gas turbine) is why the Rankine cycle is often used as a bottoming cycle in combined-cycle gas turbine power stations.\n\nOne principal advantage the Rankine cycle holds over others is that during the compression stage relatively little work is required to drive the pump, the working fluid being in its liquid phase at this point. By condensing the fluid, the work required by the pump consumes only 1% to 3% of the turbine (or reciprocating engine) power and contributes to a much higher efficiency for a real cycle. The benefit of this is lost somewhat due to the lower heat addition temperature. Gas turbines, for instance, have turbine entry temperatures approaching 1,500 °C (2,730 °F; 1,770 K). Nonetheless, the efficiencies of actual large steam cycles and large modern simple cycle gas turbines are fairly well matched.\n\nIn practice, a reciprocating steam engine cycle exhausting the steam to atmosphere will typically have an efficiency (including the boiler) in the range of 1–10%. However, with the addition of a condenser, Corliss valves, multiple expansion, and high steam pressure/temperature, it may be greatly improved. Historically into the range of 10–20%, and very rarely slightly higher. A modern, large electrical power station (producing several hundred megawatts of electrical output) with steam reheat, economizer etc. will achieve efficiency in the mid 40% range, with the most efficient units approaching 50% thermal efficiency.\n\nIt is also possible to capture the waste heat using cogeneration in which the waste heat is used for heating a lower boiling point working fluid or as a heat source for district heating via saturated low-pressure steam.\n\n\nKinematics, the study of the motion of bodies (objects) and systems (groups of objects), while ignoring the forces that cause the motion. Kinematics is often used in the design and analysis of mechanisms.\n\nMechanical engineers typically use mechanics in the design or analysis phases of engineering. If the engineering project were the design of a vehicle, statics might be employed to design the frame of the vehicle, in order to evaluate where the stresses will be most intense. Dynamics might be used when designing the car's engine, to evaluate the forces in the pistons and cams as the engine cycles. Mechanics of materials might be used to choose appropriate materials for the frame and engine. Fluid mechanics might be used to design a ventilation system for the vehicle (see HVAC), or to design the intake system for the engine.\n\nMechatronics is a combination of mechanics and electronics. It is an interdisciplinary branch of mechanical engineering, electrical engineering and software engineering that is concerned with integrating electrical and mechanical engineering to create hybrid automation systems. In this way, machines can be automated through the use of electric motors, servo-mechanisms, and other electrical systems in conjunction with special software. A common example of a mechatronics system is a CD-ROM drive. Mechanical systems open and close the drive, spin the CD and move the laser, while an optical system reads the data on the CD and converts it to bits. Integrated software controls the process and communicates the contents of the CD to the computer.\n\nRobotics is the application of mechatronics to create robots, which are often used in industry to perform tasks that are dangerous, unpleasant, or repetitive. These robots may be of any shape and size, but all are preprogrammed and interact physically with the world. To create a robot, an engineer typically employs kinematics (to determine the robot's range of motion) and mechanics (to determine the stresses within the robot).\n\nControl engineers often use feedback when designing control systems. For example, in an automobile with cruise control, the vehicle's speed is continuously monitored and fed back to the system, which adjusts the motor's power output accordingly. Where there is regular feedback, control theory can be used to determine how the system responds to such feedback.\n\nControl engineers also work in robotics to design autonomous systems using control algorithms which interpret sensory feedback to control actuators that move robots such as autonomous vehicles, autonomous drones and others used in a variety of industries.\n\nElectronic engineering involves the design and testing of electronic circuits that use the properties of components such as resistors, capacitors, inductors, diodes, and transistors to achieve a particular functionality. The tuned circuit, which allows the user of a radio to filter out all but a single station, is just one example of such a circuit. Another example to research is a pneumatic signal conditioner.\n\nPrior to the Second World War, the subject was commonly known as radio engineering and basically was restricted to aspects of communications and radar, commercial radio, and early television. Later, in post-war years, as consumer devices began to be developed, the field grew to include modern television, audio systems, computers, and microprocessors. In the mid-to-late 1950s, the term radio engineering gradually gave way to the name electronic engineering.\n\nBefore the invention of the integrated circuit in 1959, electronic circuits were constructed from discrete components that could be manipulated by humans. These discrete circuits consumed much space and power and were limited in speed, although they are still common in some applications. By contrast, integrated circuits packed a large number—often millions—of tiny electrical components, mainly transistors, into a small chip around the size of a coin. This allowed for the powerful computers and other electronic devices we see today.\n\nMicroelectronics engineering deals with the design and microfabrication of very small electronic circuit components for use in an integrated circuit or sometimes for use on their own as a general electronic component. The most common microelectronic components are semiconductor transistors, although all main electronic components (resistors, capacitors, etc.) can be created at a microscopic level.\n\nNanoelectronics is the further scaling of devices down to nanometer levels. Modern devices are already in the nanometer regime, with below 100 nm processing having been standard since around 2002.\n\nMicroelectronic components are created by chemically fabricating wafers of semiconductors such as silicon (at higher frequencies, compound semiconductors like gallium arsenide and indium phosphide can be used) to obtain the desired transport of electric charge and current. The field of microelectronics involves a significant amount of chemistry and material science and requires the electronic engineer to have a working knowledge of the effects of quantum mechanics.\n\nA primary characteristic of PWRs is a pressurizer, a specialized pressure vessel. Most commercial PWRs and naval reactors use pressurizers. During normal operation, a pressurizer is partially filled with water, and a steam bubble is maintained above it by heating the water with submerged heaters. During normal operation, the pressurizer is connected to the primary reactor pressure vessel (RPV), and the pressurizer \"bubble\" provides an expansion space for changes in the reactor's water volume. This arrangement also provides a means of pressure control for the reactor by increasing or decreasing the steam pressure in the pressurizer using the pressurizer heaters.\n\nPressurized heavy-water reactors are a subset of pressurized water reactors, sharing the use of a pressurized, isolated heat transport loop, but using heavy water as coolant and moderator for the greater neutron economies it offers.\n\nBWRs are characterized by boiling water around the fuel rods in the lower portion of a primary reactor pressure vessel. A boiling water reactor uses 235U, enriched as uranium dioxide, as its fuel. The fuel is assembled into rods housed in a steel vessel that is submerged in water. The nuclear fission causes the water to boil, generating steam. This steam flows through pipes into turbines, driving them and thereby generating electricity. During normal operation, pressure is controlled by the amount of steam flowing from the reactor pressure vessel to the turbine.\n\nHowever, some Anopheles species have increasingly been observed biting earlier in the evening or outdoors, exhibiting exophagy, when people are less likely to be protected by bed nets or indoor spraying. They may also rest outdoors rather than on indoor walls that have been sprayed, exhibiting exophily. These behavioral changes contribute to what is known as residual transmission, defined as malaria transmission that persists even after the implementation of core vector control interventions. As a result, malaria transmission can continue even in areas with widespread use of LLINs and IRS.\n\nThese adaptations indicate a key limitation of current strategies, which primarily rely on interrupting the human mosquito contact during nighttime indoor feeding. Therefore, incorporating vector behavioral changes into malaria control strategies is increasingly important, as the protective effects of their interventions are being reduced by such adaptations.\n\nThere are a number of medications that can help prevent or interrupt malaria in travellers to places where infection is common; many of these medications are also used in treatment. In places where Plasmodium is resistant to one or more medications, three medications—mefloquine, doxycycline, or the combination of atovaquone/proguanil (Malarone)—are frequently used for prevention.\n\nEvolution by natural selection is the process by which traits that enhance survival and reproduction become more common in successive generations of a population. It embodies three principles:\n\nMore offspring are produced than can possibly survive, and these conditions produce competition between organisms for survival and reproduction. Consequently, organisms with traits that give them an advantage over their competitors are more likely to pass on their traits to the next generation than those with traits that do not confer an advantage. This teleonomy is the quality whereby the process of natural selection creates and preserves traits that are seemingly fitted for the functional roles they perform. Consequences of selection include nonrandom mating and genetic hitchhiking.\n\nThe central concept of natural selection is the evolutionary fitness of an organism. Fitness is measured by an organism's ability to survive and reproduce, which determines the size of its genetic contribution to the next generation. However, fitness is not the same as the total number of offspring: instead fitness is indicated by the proportion of subsequent generations that carry an organism's genes. For example, if an organism could survive well and reproduce rapidly, but its offspring were all too small and weak to survive, this organism would make little genetic contribution to future generations and would thus have low fitness.\n\nRecombination allows alleles on the same strand of DNA to become separated. However, the rate of recombination is low (approximately two events per chromosome per generation). As a result, genes close together on a chromosome may not always be shuffled away from each other and genes that are close together tend to be inherited together, a phenomenon known as linkage. This tendency is measured by finding how often two alleles occur together on a single chromosome compared to expectations, which is called their linkage disequilibrium. A set of alleles that is usually inherited in a group is called a haplotype. This can be important when one allele in a particular haplotype is strongly beneficial: natural selection can drive a selective sweep that will also cause the other alleles in the haplotype to become more common in the population; this effect is called genetic hitchhiking or genetic draft. Genetic draft caused by the fact that some neutral genes are genetically linked to others that are under selection can be partially captured by an appropriate effective population size.\n\nA special case of natural selection is sexual selection, which is selection for any trait that increases mating success by increasing the attractiveness of an organism to potential mates. Traits that evolved through sexual selection are particularly prominent among males of several animal species. Although sexually favoured, traits such as cumbersome antlers, mating calls, large body size and bright colours often attract predation, which compromises the survival of individual males. This survival disadvantage is balanced by higher reproductive success in males that show these hard-to-fake, sexually selected traits.\n\nEvolution influences every aspect of the form and behaviour of organisms. Most prominent are the specific behavioural and physical adaptations that are the outcome of natural selection. These adaptations increase fitness by aiding activities such as finding food, avoiding predators or attracting mates. Organisms can also respond to selection by cooperating with each other, usually by aiding their relatives or engaging in mutually beneficial symbiosis. In the longer term, evolution produces new species through splitting ancestral populations of organisms into new groups that cannot or will not interbreed. These outcomes of evolution are distinguished based on time scale as macroevolution versus microevolution. Macroevolution refers to evolution that occurs at or above the level of species, in particular speciation and extinction, whereas microevolution refers to smaller evolutionary changes within a species or population, in particular shifts in allele frequency and adaptation. Macroevolution is the outcome of long periods of microevolution. Thus, the distinction between micro- and macroevolution is not a fundamental one—the difference is simply the time involved. However, in macroevolution, the traits of the entire species may be important. For instance, a large amount of variation among individuals allows a species to rapidly adapt to new habitats, lessening the chance of it going extinct, while a wide geographic range increases the chance of speciation, by making it more likely that part of the population will become isolated. In this sense, microevolution and macroevolution might involve selection at different levels—with microevolution acting on genes and organisms, versus macroevolutionary processes such as species selection acting on entire species and affecting their rates of speciation and extinction.\n\nA common misconception is that evolution has goals, long-term plans, or an innate tendency for \"progress\", as expressed in beliefs such as orthogenesis and evolutionism; realistically, however, evolution has no long-term goal and does not necessarily produce greater complexity. Although complex species have evolved, they occur as a side effect of the overall number of organisms increasing, and simple forms of life still remain more common in the biosphere. For example, the overwhelming majority of species are microscopic prokaryotes, which form about half the world's biomass despite their small size and constitute the vast majority of Earth's biodiversity. Simple organisms have therefore been the dominant form of life on Earth throughout its history and continue to be the main form of life up to the present day, with complex life only appearing more diverse because it is more noticeable. Indeed, the evolution of microorganisms is particularly important to evolutionary research since their rapid reproduction allows the study of experimental evolution and the observation of evolution and adaptation in real time.\n\nAdaptation is the process that makes organisms better suited to their habitat. Also, the term adaptation may refer to a trait that is important for an organism's survival. For example, the adaptation of horses' teeth to the grinding of grass. By using the term adaptation for the evolutionary process and adaptive trait for the product (the bodily part or function), the two senses of the word may be distinguished. Adaptations are produced by natural selection. The following definitions are due to Theodosius Dobzhansky:\n\nAdaptedness is the state of being adapted: the degree to which an organism is able to live and reproduce in a given set of habitats.\n\nMetastasis is the spread of cancer to other locations in the body. The dispersed tumors are called metastatic tumors, while the original is called the primary tumor. Almost all cancers can metastasize. Most cancer deaths are due to cancer that has metastasized.\n\nMetastasis is common in the late stages of cancer and it can occur via the blood or the lymphatic system or both. The typical steps in metastasis are local invasion, intravasation (entry of cancer cells into a blood or lymph vessel), circulation through the body, extravasation (exit from the vessel into surrounding tissue), proliferation and angiogenesis (formation of new blood vessels to supply the tumour). Different types of cancers tend to metastasize to particular organs, but overall the most common places for metastases to occur are the lungs, liver, brain and the bones."
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q19",
+   "role": "answer",
+   "sentence": "Colonel Tamsin Wexmirwold keeps exactly 22 copper keys.",
+   "depth_target": 0.9742,
+   "depth": 0.986
+  },
+  {
+   "id": "F002",
+   "qid": "Q07",
+   "role": "answer",
+   "sentence": "The warden of Selcordale rings the harbour bell at 2:10 in the afternoon.",
+   "depth_target": 0.7386,
+   "depth": 0.7383
+  },
+  {
+   "id": "F003",
+   "qid": "Q03",
+   "role": "answer",
+   "sentence": "Colonel Jasper Brenquenhurst opened the new schoolhouse on the 6th of December 1740.",
+   "depth_target": 0.2226,
+   "depth": 0.2133
+  },
+  {
+   "id": "F004",
+   "qid": "Q17",
+   "role": "answer",
+   "sentence": "The quartermaster of Halrasmarsh marks every parcel with the sign 'heronflint'.",
+   "depth_target": 0.8191,
+   "depth": 0.8174
+  },
+  {
+   "id": "F005",
+   "qid": "Q21",
+   "role": "answer",
+   "sentence": "The quartermaster of Rovrovmoor paid 214 guineas for the oak desk.",
+   "depth_target": 0.3144,
+   "depth": 0.3075
+  },
+  {
+   "id": "F006",
+   "qid": "Q21",
+   "role": "decoy",
+   "sentence": "The quartermaster of Rovrovstead paid 142 guineas for the oak desk.",
+   "depth_target": 0.6644,
+   "depth": 0.6687
+  },
+  {
+   "id": "F007",
+   "qid": "Q20",
+   "role": "answer",
+   "sentence": "Captain Lucan Falsimwick calls the family cutter 'violethollow'.",
+   "depth_target": 0.6851,
+   "depth": 0.6891
+  },
+  {
+   "id": "F008",
+   "qid": "Q20",
+   "role": "decoy",
+   "sentence": "Captain Lucan Falsimmont calls the family cutter 'ravenfern'.",
+   "depth_target": 0.3351,
+   "depth": 0.3336
+  },
+  {
+   "id": "F009",
+   "qid": "Q24",
+   "role": "answer",
+   "sentence": "Mr. Fenella Rovnevton rings the harbour bell at 11:20 in the morning.",
+   "depth_target": 0.5472,
+   "depth": 0.5315
+  },
+  {
+   "id": "F010",
+   "qid": "Q24",
+   "role": "decoy",
+   "sentence": "Mr. Fenella Rovnevworth rings the harbour bell at a quarter past eight in the morning.",
+   "depth_target": 0.8972,
+   "depth": 0.8897
+  },
+  {
+   "id": "F011",
+   "qid": "Q13",
+   "role": "answer",
+   "sentence": "Miss Rosalind Haldrohurst took office on the 14th of February 1892.",
+   "depth_target": 0.4248,
+   "depth": 0.4167
+  },
+  {
+   "id": "F012",
+   "qid": "Q13",
+   "role": "decoy",
+   "sentence": "Miss Rosalind Haldrowell took office on the 2nd of December 1765.",
+   "depth_target": 0.7748,
+   "depth": 0.7756
+  },
+  {
+   "id": "F013",
+   "qid": "Q08",
+   "role": "latest",
+   "sentence": "From September 1762, the weekly rent of the mill at Simselcombe is raised to 11 shillings.",
+   "depth_target": 0.0309,
+   "depth": 0.0382
+  },
+  {
+   "id": "F014",
+   "qid": "Q08",
+   "role": "superseded",
+   "sentence": "From April 1747, the weekly rent of the mill at Simselcombe is 14 shillings.",
+   "depth_target": 0.3809,
+   "depth": 0.3756
+  },
+  {
+   "id": "F015",
+   "qid": "Q22",
+   "role": "latest",
+   "sentence": "Under revision 9 of the Yarsimmarsh schedule, the password to the Yarsimmarsh cellar is changed to 'ivoryiris'.",
+   "depth_target": 0.1634,
+   "depth": 0.1459
+  },
+  {
+   "id": "F016",
+   "qid": "Q22",
+   "role": "superseded",
+   "sentence": "Under revision 4 of the Yarsimmarsh schedule, the password to the Yarsimmarsh cellar is 'frostvale'.",
+   "depth_target": 0.5134,
+   "depth": 0.5019
+  },
+  {
+   "id": "F017",
+   "qid": "Q02",
+   "role": "latest",
+   "sentence": "Under revision 7 of the Yarcalwick schedule, the Yarcalwick lantern fair is moved to February 1, 1837.",
+   "depth_target": 0.9657,
+   "depth": 0.983
+  },
+  {
+   "id": "F018",
+   "qid": "Q02",
+   "role": "superseded",
+   "sentence": "Under revision 3 of the Yarcalwick schedule, the Yarcalwick lantern fair is held on 18 July 1941.",
+   "depth_target": 0.6157,
+   "depth": 0.6126
+  },
+  {
+   "id": "F019",
+   "qid": "Q18",
+   "role": "latest",
+   "sentence": "From May 1774, the ferry at Selvorthorpe now leaves at 06:50.",
+   "depth_target": 0.789,
+   "depth": 0.7846
+  },
+  {
+   "id": "F020",
+   "qid": "Q18",
+   "role": "superseded",
+   "sentence": "From October 1752, the ferry at Selvorthorpe leaves at 13:15.",
+   "depth_target": 0.439,
+   "depth": 0.4346
+  },
+  {
+   "id": "F021",
+   "qid": "Q04",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Vorgandale vault is Josiah Wexmirbrook.",
+   "depth_target": 0.5797,
+   "depth": 0.5663
+  },
+  {
+   "id": "F022",
+   "qid": "Q04",
+   "role": "hop2",
+   "sentence": "Josiah Wexmirbrook is the younger sibling of Idris Simzanwick.",
+   "depth_target": 0.9297,
+   "depth": 0.925
+  },
+  {
+   "id": "F023",
+   "qid": "Q04",
+   "role": "hop3",
+   "sentence": "Idris Simzanwick keeps a parrot called Frosttide.",
+   "depth_target": 0.2797,
+   "depth": 0.2766
+  },
+  {
+   "id": "F024",
+   "qid": "Q23",
+   "role": "hop1",
+   "sentence": "The best horse in the Gannolstead stables is a bay stallion named Quartzdrift.",
+   "depth_target": 0.1135,
+   "depth": 0.1117
+  },
+  {
+   "id": "F025",
+   "qid": "Q23",
+   "role": "hop2",
+   "sentence": "Quartzdrift was bred by a farmer called Isolde Mirnolstone.",
+   "depth_target": 0.4635,
+   "depth": 0.4713
+  },
+  {
+   "id": "F026",
+   "qid": "Q23",
+   "role": "hop3",
+   "sentence": "Isolde Mirnolstone was born on the 9th of February 1819.",
+   "depth_target": 0.8135,
+   "depth": 0.8136
+  },
+  {
+   "id": "F027",
+   "qid": "Q14",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Torhalmere barracks is Dr. Gideon Quenistton.",
+   "depth_target": 0.6725,
+   "depth": 0.6654
+  },
+  {
+   "id": "F028",
+   "qid": "Q14",
+   "role": "hop2",
+   "sentence": "Dr. Gideon Quenistton trained in the city of Mirelwold.",
+   "depth_target": 0.0225,
+   "depth": 0.0269
+  },
+  {
+   "id": "F029",
+   "qid": "Q14",
+   "role": "hop3",
+   "sentence": "The city of Mirelwold has exactly 16 stone bridges.",
+   "depth_target": 0.3725,
+   "depth": 0.3658
+  },
+  {
+   "id": "F030",
+   "qid": "Q15",
+   "role": "hop1",
+   "sentence": "The quartermaster of Halkesthorpe is Fenella Dentavton.",
+   "depth_target": 0.9548,
+   "depth": 0.9376
+  },
+  {
+   "id": "F031",
+   "qid": "Q15",
+   "role": "hop2",
+   "sentence": "Fenella Dentavton was born in the town of Rovkeswick.",
+   "depth_target": 0.3048,
+   "depth": 0.3068
+  },
+  {
+   "id": "F032",
+   "qid": "Q15",
+   "role": "hop3",
+   "sentence": "Rovkeswick is famous for its thistleflint market.",
+   "depth_target": 0.6548,
+   "depth": 0.6573
+  },
+  {
+   "id": "F033",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A coalcrake was seen over the mill pond by Sir Ketganhurst.",
+   "depth_target": 0.5864,
+   "depth": 0.5786
+  },
+  {
+   "id": "F034",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A coalcrake was seen over the ferry landing by Lord Wilketwold.",
+   "depth_target": 0.8364,
+   "depth": 0.8401
+  },
+  {
+   "id": "F035",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A coalcrake was seen over the hayfield by Mr. Kesyarwick.",
+   "depth_target": 0.0864,
+   "depth": 0.08
+  },
+  {
+   "id": "F036",
+   "qid": "Q10",
+   "role": "event",
+   "sentence": "A coalcrake was seen over the orchard by Mr. Pragormont.",
+   "depth_target": 0.3364,
+   "depth": 0.3373
+  },
+  {
+   "id": "F037",
+   "qid": "Q10",
+   "role": "decoy_event",
+   "sentence": "A coalplover was seen over the common by Mrs. Fallanhurst.",
+   "depth_target": 0.3362,
+   "depth": 0.3381
+  },
+  {
+   "id": "F038",
+   "qid": "Q10",
+   "role": "decoy_event",
+   "sentence": "A coalplover was seen over the weir by Mrs. Hovgorworth.",
+   "depth_target": 0.6385,
+   "depth": 0.6411
+  },
+  {
+   "id": "F039",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the quarry by Colonel Brenjorwick.",
+   "depth_target": 0.4425,
+   "depth": 0.4455
+  },
+  {
+   "id": "F040",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the causeway by Miss Falfenmont.",
+   "depth_target": 0.6092,
+   "depth": 0.6094
+  },
+  {
+   "id": "F041",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the ferry landing by Lady Velquenwick.",
+   "depth_target": 0.7759,
+   "depth": 0.7747
+  },
+  {
+   "id": "F042",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the common by Dr. Denbrenmont.",
+   "depth_target": 0.9425,
+   "depth": 0.9324
+  },
+  {
+   "id": "F043",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the turnpike by Captain Zannevbrook.",
+   "depth_target": 0.1092,
+   "depth": 0.1031
+  },
+  {
+   "id": "F044",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A coalswift was seen over the hayfield by Mrs. Drolurhurst.",
+   "depth_target": 0.2759,
+   "depth": 0.2758
+  },
+  {
+   "id": "F045",
+   "qid": "Q11",
+   "role": "decoy_event",
+   "sentence": "A coalwren was seen over the orchard by Professor Tavfenworth.",
+   "depth_target": 0.1707,
+   "depth": 0.1536
+  },
+  {
+   "id": "F046",
+   "qid": "Q11",
+   "role": "decoy_event",
+   "sentence": "A coalwren was seen over the church tower by Lady Quenquenwold.",
+   "depth_target": 0.102,
+   "depth": 0.0993
+  },
+  {
+   "id": "F047",
+   "qid": "Q12",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the causeway by Sir Raslurton.",
+   "depth_target": 0.0647,
+   "depth": 0.0543
+  },
+  {
+   "id": "F048",
+   "qid": "Q12",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the ferry landing by Mr. Torbrenrell.",
+   "depth_target": 0.3981,
+   "depth": 0.3974
+  },
+  {
+   "id": "F049",
+   "qid": "Q12",
+   "role": "event",
+   "sentence": "A saltlinnet was seen over the hayfield by Mr. Istwilmont.",
+   "depth_target": 0.7314,
+   "depth": 0.7393
+  },
+  {
+   "id": "F050",
+   "qid": "Q12",
+   "role": "decoy_event",
+   "sentence": "A salttern was seen over the weir by Dr. Praketton.",
+   "depth_target": 0.8146,
+   "depth": 0.8095
+  },
+  {
+   "id": "F051",
+   "qid": "Q12",
+   "role": "decoy_event",
+   "sentence": "A salttern was seen over the church tower by Professor Orslanhurst.",
+   "depth_target": 0.5829,
+   "depth": 0.5673
+  },
+  {
+   "id": "F052",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "A reedpipit was seen over the hayfield by Mrs. Brahovmont.",
+   "depth_target": 0.1582,
+   "depth": 0.1387
+  },
+  {
+   "id": "F053",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "A reedpipit was seen over the orchard by Lord Yarfalwell.",
+   "depth_target": 0.3582,
+   "depth": 0.3503
+  },
+  {
+   "id": "F054",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "A reedpipit was seen over the causeway by Captain Ulganstone.",
+   "depth_target": 0.5582,
+   "depth": 0.5483
+  },
+  {
+   "id": "F055",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "A reedpipit was seen over the weir by Colonel Denlurwell.",
+   "depth_target": 0.7582,
+   "depth": 0.7593
+  },
+  {
+   "id": "F056",
+   "qid": "Q09",
+   "role": "event",
+   "sentence": "A reedpipit was seen over the common by Mrs. Tavprastone.",
+   "depth_target": 0.9582,
+   "depth": 0.9645
+  },
+  {
+   "id": "F057",
+   "qid": "Q09",
+   "role": "decoy_event",
+   "sentence": "A reedplover was seen over the turnpike by Professor Fenselwold.",
+   "depth_target": 0.8712,
+   "depth": 0.8656
+  },
+  {
+   "id": "F058",
+   "qid": "Q09",
+   "role": "decoy_event",
+   "sentence": "A reedplover was seen over the quarry by Mrs. Simvorley.",
+   "depth_target": 0.1251,
+   "depth": 0.1224
+  },
+  {
+   "id": "F059",
+   "qid": "Q06",
+   "role": "decoy",
+   "sentence": "The warden of Velsimstead keeps a ledger in the east tower.",
+   "depth_target": 0.9669,
+   "depth": 0.9852
+  },
+  {
+   "id": "F060",
+   "qid": "Q16",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Morpraford is said to be very old.",
+   "depth_target": 0.7484,
+   "depth": 0.7425
+  },
+  {
+   "id": "F061",
+   "qid": "Q01",
+   "role": "decoy",
+   "sentence": "Sir Torben Morgorstone paid 194 guineas for the grey mare.",
+   "depth_target": 0.2137,
+   "depth": 0.1984
+  },
+  {
+   "id": "F062",
+   "qid": "Q05",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Nolistbridge Hall.",
+   "depth_target": 0.8358,
+   "depth": 0.8409
+  }
+ ],
+ "stats": {
+  "words": 11452,
+  "chars": 74018,
+  "est_tokens_chars_div_4": 18504,
+  "evidence_removed_words": 10782,
+  "fact_words": 670,
+  "fact_depth_histogram": [
+   5,
+   7,
+   3,
+   9,
+   4,
+   6,
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}

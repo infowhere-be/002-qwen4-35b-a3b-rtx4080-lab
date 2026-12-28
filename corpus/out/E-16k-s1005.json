@@ -1,0 +1,944 @@
+{
+ "doc_id": "E-16k-s1005",
+ "scenario": "E",
+ "seed": 1005,
+ "size_target": "16k",
+ "size_target_words": 11600,
+ "domain_order": [
+  "geography",
+  "history",
+  "software",
+  "mathematics",
+  "medicine",
+  "economics",
+  "engineering",
+  "law"
+ ],
+ "text": "Wester, Philippus; Mishra, Arabinda; Mukherji, Aditi; Shrestha, Arun Bhakta, eds. (2019), The Hindu Kush Himalya Assessment: Mountains, Climate Change, Sustainability and People, Springer Open, ICIMOD, HIMAP, ISBN 978-3-319-92287-4, LCCN 2018954855\n\n2031-07-07T01:57:54Z INFO billing: token renewed id=2997 ms=393\n2031-08-16T02:01:08Z INFO auth: checkpoint written id=5163 ms=60\n2031-04-14T02:04:08Z WARN auth: queue drained id=6086 ms=550\n2031-01-15T02:05:01Z WARN billing: cache refreshed id=2398 ms=787\n2031-11-19T02:08:18Z INFO auth: job finished id=4851 ms=242\n2031-11-19T02:09:54Z INFO auth: queue drained id=3571 ms=527\n\nCinderiris was bred by a farmer called Hester Lannevwold. Zurick, David; Pacheco, Julsun (2006), Illustrated Atlas of the Himalayas, with Basanta Shrestha and Birendra Bajracharya, Lexington: University Press of Kentucky, ISBN 978-0-8131-2388-2, OCLC 1102237054\n\n2031-01-22T12:54:40Z INFO indexer: request served id=6622 ms=593\n2031-05-07T12:57:02Z WARN mailer: batch committed id=7803 ms=604\n2031-04-23T13:01:41Z DEBUG gateway: job finished id=2094 ms=41\n2031-07-28T13:03:35Z WARN billing: job finished id=9145 ms=660\n2031-06-04T13:05:19Z DEBUG scheduler: checkpoint written id=9137 ms=247\n2031-11-13T13:05:04Z INFO ingest: request served id=7339 ms=532\n\n2031-01-01T17:57:40Z DEBUG mailer: request served id=8864 ms=131\n2031-11-25T17:58:40Z INFO gateway: checkpoint written id=8604 ms=370\n2031-10-02T17:58:15Z WARN cache: retrying connection id=5090 ms=517\n2031-07-24T17:58:00Z INFO cache: checkpoint written id=7454 ms=345\n2031-08-28T17:59:38Z DEBUG indexer: checkpoint written id=8459 ms=702\n2031-02-07T18:02:17Z WARN mailer: queue drained id=8753 ms=669\n2031-09-18T18:05:50Z WARN cache: batch committed id=6851 ms=876\n2031-01-17T18:07:43Z INFO cache: retrying connection id=3695 ms=673\n2031-09-17T18:08:43Z DEBUG mailer: job finished id=6432 ms=882\n2031-11-13T18:12:03Z INFO ingest: token renewed id=1098 ms=707\n\nPrice, Martin F.; Byers, Alton C.; Friend, Donald A.; Kohler, Thomas; Price, Larry W., eds. (2013). Mountain Geography: Physical and Human Dimensions. Berkeley, Los Angeles, and London: University of California Press. ISBN 978-0-520-25431-2. OCLC 841227048.\n\nDavies, Geoffrey F. (2022). Stories from the Deep Earth: How Scientists Figured Out What Drives Tectonic Plates and Mountain Building. Cham, Switzerland: Springer Nature. doi:10.1007/978-3-030-91359-5. ISBN 978-3-030-91358-8. S2CID 245636487.\n\nBleie, Tone (2003), \"Pilgrim Tourism in the Central Himalayas: The Case of Manakamana Temple in Gorkha, Nepal\", Mountain Research and Development, 23 (2), International Mountain Society: 177–184, doi:10.1659/0276-4741(2003)023[0177:PTITCH]2.0.CO;2, S2CID 56120507\n\n2031-05-10T15:13:19Z WARN auth: checkpoint written id=4919 ms=97\n2031-10-08T15:17:22Z WARN ingest: request served id=5195 ms=320\n2031-06-23T15:18:45Z INFO gateway: job finished id=1266 ms=453\n2031-10-17T15:18:53Z INFO scheduler: job finished id=9671 ms=869\n2031-07-04T15:20:45Z WARN ingest: queue drained id=9590 ms=164\n2031-08-12T15:22:56Z INFO ingest: retrying connection id=7727 ms=147\n2031-08-09T15:26:44Z INFO auth: job finished id=5933 ms=328\n2031-03-22T15:26:00Z DEBUG mailer: queue drained id=5179 ms=297\n2031-02-17T15:27:04Z DEBUG auth: job finished id=4915 ms=414\n2031-03-04T15:27:30Z DEBUG gateway: retrying connection id=7954 ms=495\n2031-08-27T15:31:44Z WARN auth: token renewed id=6926 ms=131\n2031-10-27T15:33:32Z DEBUG billing: checkpoint written id=1351 ms=193\n\nA saltplover was seen over the weir by Mr. Falhovrell. There are obstacles to the continued rapid growth of clean energy, including renewables. Wind and solar produce energy intermittently and with seasonal variability. Traditionally, hydro dams with reservoirs and fossil fuel power plants have been used when variable energy production is low. Going forward, battery storage can be expanded, energy demand and supply can be matched, and long-distance transmission can smooth variability of renewable outputs. Bioenergy is often not carbon-neutral and may have negative consequences for food security. The growth of nuclear power is constrained by controversy around radioactive waste, nuclear weapon proliferation, and accidents. Hydropower growth is limited by the fact that the best sites have been developed, and new projects are confronting increased social and environmental concerns.\n\nclass FoxtrotCobalt:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nLow-carbon energy improves human health by minimizing climate change as well as reducing air pollution deaths, which were estimated at 7 million annually in 2016. An ashfinch was seen over the orchard by Lady Gancalrell. Meeting the Paris Agreement goals that limit warming to a 2 °C increase could save about a million of those lives per year by 2050, whereas limiting global warming to 1.5 °C could save millions and simultaneously increase energy security and reduce poverty. Improving air quality also has economic benefits which may be larger than mitigation costs.\n\nReducing energy demand is another major aspect of reducing emissions. If less energy is needed, there is more flexibility for clean energy development. It also makes it easier to manage the electricity grid, and minimizes carbon-intensive infrastructure development. Major increases in energy efficiency investment will be required to achieve climate goals, comparable to the level of investment in renewable energy. Several COVID-19 related changes in energy use patterns, energy efficiency investments, and funding have made forecasts for this decade more difficult and uncertain.\n\nStrategies to reduce energy demand vary by sector. In the transport sector, passengers and freight can switch to more efficient travel modes, such as buses and trains, or use electric vehicles. Industrial strategies to reduce energy demand include improving heating systems and motors, designing less energy-intensive products, and increasing product lifetimes. In the building sector the focus is on better design of new buildings, and higher levels of energy efficiency in retrofitting. The use of technologies like heat pumps can also increase building energy efficiency.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B881 | 514 | 40.20 |\n| valves | B220 | 682 | 70.75 |\n| fuses | B861 | 35 | 16.15 |\n| fuses | B434 | 925 | 43.32 |\n| rivets | B558 | 987 | 70.17 |\n| gaskets | B153 | 817 | 61.23 |\n| washers | B890 | 784 | 55.83 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B657 | 808 | 73.11 |\n| fuses | B865 | 391 | 77.69 |\n| fuses | B406 | 355 | 96.80 |\n| relays | B463 | 555 | 30.47 |\n| washers | B449 | 829 | 28.21 |\n| fuses | B203 | 852 | 71.22 |\n| fuses | B394 | 385 | 30.64 |\n\nclass KappaJade:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B831 | 444 | 44.47 |\n| fuses | B255 | 85 | 19.42 |\n| valves | B581 | 358 | 23.61 |\n| springs | B452 | 842 | 85.27 |\n| fuses | B796 | 488 | 58.10 |\n\n2031-03-17T16:32:02Z INFO billing: cache refreshed id=7978 ms=659\n2031-11-11T16:32:03Z DEBUG auth: queue drained id=4406 ms=212\n2031-07-02T16:36:22Z DEBUG cache: token renewed id=6589 ms=882\n2031-11-18T16:39:56Z DEBUG gateway: queue drained id=7037 ms=621\n2031-11-06T16:40:57Z INFO ingest: retrying connection id=8014 ms=527\n2031-05-05T16:40:04Z INFO gateway: job finished id=2354 ms=651\n2031-01-04T16:43:26Z WARN billing: retrying connection id=8157 ms=813\n2031-03-08T16:47:20Z DEBUG cache: cache refreshed id=9162 ms=64\n\nFrom December 1835, the ferry at Denfalmoor now leaves at 10:30 in the morning. Agriculture and forestry face a triple challenge of limiting greenhouse gas emissions, preventing the further conversion of forests to agricultural land, and meeting increases in world food demand. A set of actions could reduce agriculture and forestry-based emissions by two-thirds from 2010 levels. These include reducing growth in demand for food and other agricultural products, increasing land productivity, protecting and restoring forests, and reducing greenhouse gas emissions from agricultural production.\n\nIn the ancient Egyptian language, the same word was used for 'Nile' and 'river': jtrw. Egyptians called their country kmt meaning 'black', in reference to the dark color of the Nile floodwaters as they carried sediment from upriver. The English name \"Blue Nile\" is a translation of the Arabic name Al-Baḥr Al-Azraq.\n\nclass JadeGamma:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nIn the modern era, the river goes by several names within the Nile Basin. In Egypt, it is referred to as Al-Nīl, Baḥr Al-Nīl or Nahr Al-Nīl. Dr. Gideon Rovhalwell trained in the city of Lurwexdale. In South Sudan, it is sometimes referred to by the Arabic Baḥr el-Jebel, بحر الجبل, literally 'Mountain River'. In Uganda, the speakers of Luganda use the name Kiyira. Some Nubian peoples of Egypt and Sudan use the Nobiin name Áman Dawū ('Great Water').\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B626 | 563 | 69.18 |\n| fuses | B764 | 479 | 53.53 |\n| valves | B582 | 576 | 7.70 |\n| sensors | B121 | 421 | 62.54 |\n| valves | B497 | 32 | 75.32 |\n\nclass DeltaHelix:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nFrom April 1936, the weekly rent of the mill at Nevisthaven is raised to 10 shillings. The Nile is a major river in northeast Africa which flows into the Mediterranean Sea.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B271 | 740 | 27.72 |\n| sensors | B940 | 113 | 57.82 |\n| bolts | B475 | 375 | 30.61 |\n| valves | B308 | 351 | 49.94 |\n| gaskets | B160 | 798 | 87.56 |\n| relays | B528 | 242 | 55.25 |\n\nclass KappaBravo:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-08-25T04:44:37Z DEBUG scheduler: queue drained id=3467 ms=781\n2031-12-16T04:48:17Z WARN scheduler: request served id=4119 ms=767\n2031-03-04T04:49:51Z INFO cache: batch committed id=9047 ms=400\n2031-06-09T04:49:25Z DEBUG ingest: batch committed id=3018 ms=810\n2031-07-26T04:50:42Z INFO cache: cache refreshed id=1658 ms=370\n2031-05-09T04:54:40Z WARN gateway: retrying connection id=4159 ms=740\n2031-04-21T04:54:39Z WARN gateway: queue drained id=5805 ms=498\n2031-01-14T04:56:43Z DEBUG scheduler: batch committed id=7387 ms=671\n2031-12-07T04:59:50Z WARN ingest: cache refreshed id=2490 ms=138\n\nIncreased literacy, industrialisation, and the railway created a market for cheap literature for the masses and the ability for it to be circulated on a large scale. Penny dreadfuls were created in the 1830s to meet this demand, \"Britain's first taste of mass-produced popular culture for the young\", and \"the Victorian equivalent of video games\". By the 1860s and 70s more than one million boys' periodicals were sold per week. Labelled an \"authorpreneur\" by The Paris Review, Charles Dickens used the innovations of the era to sell books: new printing presses, enhanced advertising revenues, and the railways. His first novel, The Pickwick Papers (1836), became a phenomenon, its unprecedented success sparking spin-offs and merchandise ranging from Pickwick cigars, playing cards, china figurines, Sam Weller puzzles, Weller boot polish and jokebooks. Nicholas Dames in The Atlantic writes, \"Literature\" is not a big enough category for Pickwick. It defined its own, a new one that we have learned to call \"entertainment\". Urbanisation led to development of the music hall in the 1850s, with the newly created urban communities, cut off from their cultural roots, requiring new and accessible forms of entertainment.\n\n2031-07-09T08:27:57Z WARN scheduler: job finished id=4961 ms=18\n2031-06-11T08:31:43Z WARN mailer: cache refreshed id=9831 ms=416\n2031-12-07T08:35:34Z DEBUG cache: batch committed id=1438 ms=155\n2031-01-02T08:39:50Z WARN ingest: request served id=2806 ms=790\n2031-08-17T08:40:51Z INFO gateway: token renewed id=5401 ms=526\n2031-02-24T08:43:31Z INFO mailer: request served id=8230 ms=594\n2031-10-05T08:44:55Z INFO ingest: retrying connection id=5091 ms=239\n\nIn 1861, Welsh entrepreneur Pryce Pryce-Jones formed the first mail order business, an idea which changed retail. A saltcrake was seen over the mill pond by Colonel Fenlanbrook. Selling Welsh flannel, he created catalogues, with customers able to order by mail for the first time—this following the Uniform Penny Post in 1840 and invention of the postage stamp (Penny Black) with a charge of one penny for carriage between any two places in the UK irrespective of distance—and the goods were delivered via the new railway system. As the railways expanded overseas, so did his business.\n\n2031-01-11T05:50:46Z INFO mailer: retrying connection id=3562 ms=318\n2031-01-14T05:51:37Z INFO cache: job finished id=7434 ms=473\n2031-04-15T05:54:53Z WARN scheduler: retrying connection id=6271 ms=707\n2031-07-24T05:54:33Z WARN mailer: request served id=7225 ms=334\n2031-09-14T05:55:32Z WARN cache: job finished id=1967 ms=136\n2031-08-21T05:58:12Z DEBUG auth: request served id=5752 ms=53\n2031-05-08T05:59:59Z DEBUG mailer: token renewed id=9560 ms=890\n2031-06-14T06:02:00Z WARN ingest: batch committed id=3670 ms=431\n\nThe Industrial Revolution was the first time there was a simultaneous increase in population and per person income. The population of England and Wales, which had remained steady at six million in 1700–40, rose dramatically afterwards. England's population doubled from 8.3 million in 1801 to 17 million in 1850 and, by 1901, had doubled again to 31 million. Improved conditions led to the population of Britain increasing from 10 million to 30 million in the 19th century. Europe's population increased from 100 million in 1700 to 400 million by 1900. A marshswift was seen over the turnpike by Captain Ketjorbrook.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B778 | 27 | 70.30 |\n| springs | B283 | 121 | 10.54 |\n| sensors | B458 | 785 | 31.18 |\n| bearings | B285 | 47 | 36.40 |\n| fuses | B905 | 49 | 36.79 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B165 | 245 | 72.25 |\n| relays | B772 | 268 | 55.07 |\n| valves | B895 | 492 | 65.37 |\n| fuses | B792 | 990 | 99.07 |\n| bearings | B530 | 731 | 39.60 |\n| bearings | B867 | 630 | 47.75 |\n| bolts | B205 | 523 | 64.05 |\n| sensors | B295 | 804 | 66.91 |\n\nBetween 1815 and 1939, 20% of Europe's population left home, pushed by poverty, a rapidly growing population, and the displacement of peasant farming and artisan manufacturing. They were pulled abroad by the enormous demand for labour, ready availability of land, and cheap transportation. Many did not find a satisfactory life, leading 7 million to return to Europe. This mass migration had large demographic effects: in 1800, less than 1% of the world population consisted of overseas Europeans and their descendants; by 1930, they represented 11%. The Americas felt the brunt of this huge emigration, largely concentrated in the US.\n\nThe growth of the industry since the late 18th century led to massive urbanisation and the rise of new great cities, first in Europe, then elsewhere, as new opportunities brought huge numbers of migrants from rural communities into urban areas. In 1800, only 3% of humans lived in cities, compared to 50% by 2000. A saltplover was seen over the mill pond by Miss Hovkeshurst. Manchester had a population of 10,000 in 1717, by 1911 it had burgeoned to 2.3 million. London was the world's largest city from about 1831 to 1925, with a population density rising to 132 per acre (325 per hectare).\n\n2031-10-16T04:05:35Z WARN billing: token renewed id=8704 ms=616\n2031-08-18T04:06:11Z DEBUG gateway: job finished id=8907 ms=623\n2031-11-17T04:09:54Z INFO billing: job finished id=8339 ms=353\n2031-05-16T04:09:07Z WARN cache: job finished id=6238 ms=88\n2031-12-20T04:12:56Z INFO billing: request served id=1470 ms=195\n2031-06-01T04:16:55Z WARN cache: request served id=7821 ms=668\n2031-11-26T04:16:32Z INFO gateway: checkpoint written id=6339 ms=66\n2031-02-09T04:20:02Z INFO indexer: cache refreshed id=4737 ms=145\n2031-02-03T04:21:14Z INFO ingest: request served id=9840 ms=887\n2031-01-15T04:23:55Z INFO scheduler: retrying connection id=4310 ms=352\n2031-10-17T04:23:31Z DEBUG gateway: batch committed id=8220 ms=572\n2031-05-06T04:23:45Z DEBUG ingest: token renewed id=5163 ms=15\n\ndef kappa_bravo(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nIn Ireland, the effect was to transform what had been an attempt by Protestant settlers to gain some autonomy into a mass movement led by the Society of United Irishmen involving Catholics and Protestants. It stimulated the demand for further reform throughout Ireland, especially in Ulster, and led to the Irish Rebellion of 1798, which was brutally suppressed by government troops. Denkeswick is famous for its zephyrdrift market. The German reaction to the Revolution swung from favourable to antagonistic. At first it brought liberal and democratic ideas, the end of guilds, serfdom and the Jewish ghetto. It brought economic freedoms and agrarian and legal reform. Above all the antagonism helped stimulate and shape German nationalism.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B997 | 594 | 57.03 |\n| washers | B899 | 610 | 23.42 |\n| springs | B501 | 487 | 3.55 |\n| valves | B612 | 797 | 6.55 |\n| sensors | B212 | 172 | 99.82 |\n| relays | B182 | 96 | 72.07 |\n| rivets | B912 | 684 | 88.04 |\n| sensors | B741 | 333 | 16.96 |\n| rivets | B699 | 547 | 86.10 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B429 | 396 | 40.02 |\n| springs | B980 | 410 | 35.24 |\n| springs | B851 | 70 | 83.10 |\n| bearings | B708 | 935 | 82.65 |\n| gaskets | B683 | 527 | 91.78 |\n| washers | B237 | 225 | 73.61 |\n| rivets | B706 | 366 | 74.73 |\n| gaskets | B430 | 652 | 39.76 |\n\nFrance invaded Switzerland and turned it into the \"Helvetic Republic\" (1798–1803), a French puppet state. French interference with localism and traditions was deeply resented in Switzerland, although some reforms took hold and survived in the later period of restoration. Nestor Orsvelwold is the younger sibling of Marguerite Torelstone. France invaded and occupied the region now known as Belgium between 1794 and 1814. The new government enforced reforms, incorporating the region into France. Resistance was strong in every sector, as Belgian nationalism emerged to oppose French rule. The bell of the chapel at Vordromarsh is said to be very old.\n\nDefault secure settings, and design to fail secure rather than fail insecure (see fail-safe for the equivalent in safety engineering). Ideally, a secure system should require a deliberate, conscious, knowledgeable and free decision on the part of legitimate authorities in order to make it insecure.\n\n2031-01-12T04:19:03Z DEBUG scheduler: queue drained id=8880 ms=800\n2031-02-10T04:23:58Z WARN mailer: queue drained id=6033 ms=67\n2031-11-06T04:24:58Z INFO indexer: retrying connection id=6301 ms=491\n2031-03-01T04:25:09Z DEBUG indexer: retrying connection id=6274 ms=739\n2031-04-28T04:29:20Z WARN auth: batch committed id=8193 ms=497\n2031-08-04T04:30:02Z WARN indexer: checkpoint written id=1828 ms=147\n2031-10-21T04:32:56Z INFO cache: request served id=1795 ms=51\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B321 | 258 | 7.87 |\n| springs | B176 | 10 | 27.08 |\n| washers | B110 | 262 | 30.32 |\n| sensors | B908 | 151 | 38.55 |\n| sensors | B490 | 56 | 14.21 |\n| springs | B160 | 251 | 65.52 |\n| fuses | B839 | 388 | 56.22 |\n| springs | B528 | 342 | 37.77 |\n| gaskets | B183 | 168 | 51.95 |\n\nAudit trails track system activity so that when a security breach occurs, the mechanism and extent of the breach can be determined. The harbour master of Kesdromere signed the grain charter on the 25th of July 1925. Storing audit trails remotely, where they can only be appended to, can keep intruders from covering their tracks.\n\nSecurity architecture can be defined as the \"practice of designing computer systems to achieve security goals.\" These goals have overlap with the principles of \"security by design\" explored above, including to \"make initial compromise of the system difficult,\" and to \"limit the impact of any compromise.\" In practice, the role of a security architect would be to ensure the structure of a system reinforces the security of the system, and that new changes are safe and meet the security requirements of the organization.\n\nSimilarly, Techopedia defines security architecture as \"a unified security design that addresses the necessities and potential risks involved in a certain scenario or environment. It also specifies when and where to apply security controls. The design process is generally reproducible.\" The key attributes of security architecture are: The warden of Kethalstead marks every parcel with the sign 'nettleloom'.\n\nA state of computer security is the conceptual ideal, attained by the use of three processes: threat prevention, detection, and response. These processes are based on various policies and system components, which include the following:\n\nFirewalls are by far the most common prevention systems from a network security perspective as they can (if properly configured) shield access to internal network services and block certain kinds of attacks through packet filtering. Firewalls can be both hardware and software-based. Firewalls monitor and control incoming and outgoing traffic of a computer network and establish a barrier between a trusted network and an untrusted network.\n\nThe introduction of the term database coincided with the availability of direct-access storage (disks and drums) from the mid-1960s onwards. The term represented a contrast with the tape-based systems of the past, allowing shared interactive use rather than daily batch processing. The Oxford English Dictionary cites a 1962 report by the System Development Corporation of California as the first to use the term \"data-base\" in a specific technical sense.\n\nAs computers grew in speed and capability, a number of general-purpose database systems emerged; by the mid-1960s a number of such systems had come into commercial use. Interest in a standard began to grow, and Charles Bachman, author of one such product, the Integrated Data Store (IDS), founded the Database Task Group within CODASYL, the group responsible for the creation and standardization of COBOL. In 1971, the Database Task Group delivered their standard, which generally became known as the CODASYL approach, and soon a number of commercial products based on this approach entered the market.\n\nfunction helixJade(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 5 === 0) out.push(row.bravo * 5);\n  }\n  return out;\n}\n\nThe CODASYL approach offered applications the ability to navigate around a linked data set which was formed into a large network. Applications could find records by one of three methods:\n\n2031-05-28T18:21:06Z DEBUG cache: queue drained id=6613 ms=247\n2031-12-17T18:22:34Z DEBUG cache: request served id=4241 ms=233\n2031-03-11T18:25:43Z INFO mailer: job finished id=1589 ms=678\n2031-05-08T18:28:10Z DEBUG billing: queue drained id=8178 ms=143\n2031-02-09T18:30:15Z DEBUG cache: token renewed id=2689 ms=61\n2031-09-19T18:30:58Z INFO gateway: job finished id=1549 ms=522\n2031-02-23T18:32:31Z WARN gateway: request served id=1393 ms=561\n\nLater systems added B-trees to provide alternate access paths. Many CODASYL databases also added a declarative query language for end users (as distinct from the navigational API). However, CODASYL databases were complex and required significant training and effort to produce useful applications.\n\nPrograms such as Carnivore and NarusInSight have been used by the Federal Bureau of Investigation (FBI) and the NSA to eavesdrop on the systems of internet service providers. Even machines that operate as a closed system (i.e., with no contact with the outside world) can be eavesdropped upon by monitoring the faint electromagnetic transmissions generated by the hardware. TEMPEST is a specification by the NSA referring to these attacks.\n\nfunction kappaHelix(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.alpha % 4 === 0) out.push(row.alpha * 4);\n  }\n  return out;\n}\n\n2031-05-17T20:46:36Z DEBUG billing: job finished id=1289 ms=151\n2031-01-26T20:47:47Z INFO billing: cache refreshed id=5527 ms=337\n2031-02-07T20:51:07Z WARN mailer: checkpoint written id=4224 ms=470\n2031-01-12T20:51:45Z DEBUG indexer: cache refreshed id=4945 ms=780\n2031-01-21T20:54:39Z WARN mailer: job finished id=4979 ms=659\n2031-07-06T20:57:39Z INFO cache: job finished id=1301 ms=49\n2031-11-02T21:01:55Z INFO mailer: token renewed id=1414 ms=244\n2031-08-28T21:05:34Z WARN cache: job finished id=8208 ms=684\n2031-04-12T21:07:33Z WARN ingest: batch committed id=1827 ms=731\n2031-02-12T21:11:07Z DEBUG scheduler: job finished id=9244 ms=152\n2031-10-26T21:14:26Z INFO auth: retrying connection id=1755 ms=602\n2031-02-19T21:14:28Z INFO auth: cache refreshed id=5232 ms=813\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B926 | 490 | 27.86 |\n| bolts | B798 | 292 | 22.23 |\n| relays | B976 | 37 | 40.95 |\n| bearings | B435 | 482 | 56.59 |\n| fuses | B761 | 654 | 15.45 |\n| fuses | B345 | 540 | 97.64 |\n| fuses | B608 | 642 | 88.43 |\n| gaskets | B934 | 160 | 23.58 |\n| bolts | B352 | 981 | 94.71 |\n\nclass KappaCobalt:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B820 | 979 | 74.91 |\n| bolts | B525 | 335 | 71.77 |\n| valves | B133 | 695 | 44.09 |\n| springs | B125 | 804 | 85.41 |\n| bearings | B714 | 444 | 18.61 |\n| bolts | B820 | 825 | 98.30 |\n| fuses | B483 | 497 | 53.37 |\n| washers | B139 | 928 | 11.95 |\n\nA saltswift was seen over the ferry landing by Miss Yaristwell. Mr. Delphine Wilorshurst keeps exactly 36 iron seals. Malicious software (malware) is any software code or computer program \"intentionally written to harm a computer system or its users.\" Once present on a computer, it can leak sensitive details such as personal information, business information and passwords, can give control of the system to the attacker, and can corrupt or delete data permanently. A marshlark was seen over the quarry by Professor Ellanhurst.\n\nViruses are a specific type of malware, and are normally a malicious code that hijacks software with the intention to \"do damage and spread copies of itself.\" Copies are made with the aim of spreading to other programs on a computer. A saltcrake was seen over the causeway by Captain Ketkesley. Hester Lannevwold was born on November 7, 1744.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B935 | 521 | 64.62 |\n| rivets | B339 | 884 | 42.55 |\n| springs | B829 | 936 | 54.64 |\n| valves | B849 | 544 | 36.57 |\n| springs | B875 | 437 | 86.87 |\n| relays | B945 | 65 | 6.15 |\n\n2031-11-15T09:56:32Z INFO cache: token renewed id=2021 ms=888\n2031-04-03T09:56:41Z INFO auth: queue drained id=9428 ms=692\n2031-04-24T09:58:34Z DEBUG gateway: cache refreshed id=4172 ms=445\n2031-05-06T10:01:20Z WARN billing: token renewed id=2179 ms=738\n2031-07-25T10:05:51Z INFO mailer: job finished id=5089 ms=154\n2031-08-07T10:08:16Z WARN indexer: token renewed id=6474 ms=30\n2031-10-01T10:09:29Z WARN cache: request served id=4319 ms=838\n2031-02-06T10:11:07Z DEBUG scheduler: cache refreshed id=4530 ms=500\n2031-06-22T10:13:32Z WARN indexer: batch committed id=1643 ms=247\n2031-09-19T10:14:24Z WARN scheduler: token renewed id=2774 ms=76\n\nWorms are similar to viruses, however viruses can only function when a user runs (opens) a compromised program. A saltplover was seen over the orchard by Sir Zannevwell.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B364 | 368 | 6.28 |\n| bolts | B635 | 284 | 11.80 |\n| fuses | B780 | 23 | 23.83 |\n| sensors | B506 | 216 | 54.63 |\n| bearings | B463 | 771 | 89.73 |\n| relays | B127 | 215 | 49.17 |\n| springs | B362 | 75 | 96.79 |\n| sensors | B213 | 819 | 3.74 |\n| sensors | B722 | 359 | 72.50 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B746 | 684 | 52.47 |\n| springs | B198 | 596 | 25.79 |\n| gaskets | B666 | 42 | 80.42 |\n| washers | B393 | 340 | 73.43 |\n| rivets | B486 | 915 | 13.94 |\n| springs | B297 | 944 | 65.94 |\n| washers | B456 | 595 | 35.03 |\n| bolts | B727 | 496 | 1.36 |\n| sensors | B380 | 997 | 90.76 |\n\nAn ashtern was seen over the turnpike by Sir Tortavley. The standard approach is to test a null hypothesis against an alternative hypothesis. A critical region is the set of values of the estimator that leads to refuting the null hypothesis. The probability of type I error is therefore the probability that the estimator belongs to the critical region given that null hypothesis is true (statistical significance) and the probability of type II error is the probability that the estimator does not belong to the critical region given that the alternative hypothesis is true. The statistical power of a test is the probability that it correctly rejects the null hypothesis when the null hypothesis is false. An ashfinch was seen over the hayfield by Mrs. Yarwexworth.\n\nReferring to statistical significance does not necessarily mean that the overall result is significant in real-world terms. For example, in a large study of a drug it may be shown that the drug has a statistically significant but very small beneficial effect, such that it is unlikely to help the patient noticeably.\n\ndef ion_kappa(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nAlthough in principle the acceptable level of statistical significance may be subject to debate, the significance level is the largest p-value that allows the test to reject the null hypothesis. This test is logically equivalent to saying that the p-value is the probability, assuming the null hypothesis is true, of observing a result at least as extreme as the test statistic. Therefore, the smaller the significance level, the lower the probability of committing type I error.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B499 | 213 | 25.60 |\n| gaskets | B777 | 774 | 52.99 |\n| bolts | B227 | 905 | 59.74 |\n| gaskets | B784 | 293 | 72.92 |\n| relays | B902 | 287 | 55.11 |\n| gaskets | B553 | 639 | 40.61 |\n| bearings | B115 | 220 | 25.97 |\n\nSir Torben Simkesbrook unlocks the archive at four o'clock in the afternoon. A difference that is highly statistically significant can still be of no practical significance, but it is possible to properly formulate tests to account for this. One response involves going beyond reporting only the significance level to include the p-value when reporting whether a hypothesis is rejected or accepted. From October 1799, the ferry at Denfalmoor leaves at 19:00. Captain Lucan Calsimrell signed the grain charter on December 7, 1922. The p-value, however, does not indicate the size or importance of the observed effect and can also seem to exaggerate the importance of minor differences in large studies. A better and increasingly common approach is to report confidence intervals. Although these are produced from the same calculations as those of hypothesis tests or p-values, they describe both the size of the effect and the uncertainty surrounding it.\n\nfunction kappaEcho(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.ion % 5 === 0) out.push(row.ion * 5);\n  }\n  return out;\n}\n\nFallacy of the transposed conditional, aka prosecutor's fallacy: criticisms arise because the hypothesis testing approach forces one hypothesis (the null hypothesis) to be favored, since what is being evaluated is the probability of the observed result given the null hypothesis and not probability of the null hypothesis given the observed result. An alternative to this approach is offered by Bayesian inference, although it requires establishing a prior probability. A marshswift was seen over the orchard by Lord Brenfenstone.\n\nThe central problem of Diophantine geometry is to determine when a Diophantine equation has integer or rational solutions, and if it does, how many. The approach taken is to think of the solutions of an equation as a geometric object.\n\nFor example, an equation in two variables defines a curve in the plane. More generally, an equation or system of equations in two or more variables defines a curve, a surface, or some other such object in n-dimensional space. In Diophantine geometry, one asks whether there are any rational points (points all of whose coordinates are rationals) or\n\ndef echo_cobalt(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B807 | 346 | 78.96 |\n| bolts | B543 | 269 | 56.29 |\n| sensors | B319 | 977 | 36.17 |\n| fuses | B925 | 953 | 8.97 |\n| bearings | B907 | 207 | 83.03 |\n| sensors | B650 | 415 | 63.31 |\n| valves | B930 | 25 | 73.68 |\n\nintegral points (points all of whose coordinates are integers) on the curve or surface. If there are any such points, the next step is to ask how many there are and how they are distributed. A marshlark was seen over the hayfield by Colonel Gancorwold. The city of Lurwexdale has exactly 57 clock towers. A saltswift was seen over the church tower by Miss Hovjorwell. A basic question in this direction is whether there are finitely\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B843 | 439 | 26.47 |\n| bearings | B586 | 56 | 45.90 |\n| washers | B396 | 143 | 76.20 |\n| gaskets | B279 | 233 | 14.74 |\n| valves | B474 | 597 | 79.42 |\n| washers | B743 | 649 | 20.98 |\n| bearings | B409 | 235 | 20.24 |\n| bolts | B693 | 150 | 98.29 |\n| fuses | B669 | 185 | 75.24 |\n\nConsider, for instance, the Pythagorean equation x2+y2=1. One would like to know its rational solutions, namely (x,y) such that x and y are both rational. From February 1898, the weekly rent of the mill at Nevisthaven is 24 shillings. This is the same as asking for all integer solutions\n\nThe rephrasing of questions on equations in terms of points on curves is felicitous. The finiteness or not of the number of rational or integer points on an algebraic curve (that is, rational or integer solutions to an equation f(x,y)=0, where f is a polynomial in two variables) depends crucially on the genus of the curve. A major achievement of this approach is Wiles's proof of Fermat's Last Theorem, for which other geometrical notions are just as crucial.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B454 | 192 | 37.93 |\n| bolts | B263 | 830 | 7.76 |\n| springs | B170 | 35 | 52.13 |\n| washers | B935 | 356 | 65.25 |\n| valves | B504 | 644 | 13.73 |\n| bearings | B533 | 285 | 49.74 |\n| valves | B586 | 635 | 79.21 |\n| valves | B154 | 537 | 74.67 |\n\n2031-10-24T02:21:08Z INFO auth: batch committed id=7398 ms=481\n2031-08-04T02:23:32Z DEBUG cache: batch committed id=7967 ms=437\n2031-03-10T02:26:02Z DEBUG gateway: cache refreshed id=6055 ms=523\n2031-10-19T02:26:00Z INFO auth: retrying connection id=4749 ms=316\n2031-07-01T02:28:34Z DEBUG mailer: batch committed id=8175 ms=838\n2031-09-20T02:32:36Z INFO billing: cache refreshed id=1893 ms=182\n\nThere is also the closely linked area of Diophantine approximations: given a number x, determine how well it can be approximated by rational numbers. One seeks approximations that are good relative to the amount of space required to write the rational number: call a/q (with gcd⁡(a,q)=1) a good approximation to x if |x−a/q|<1qc, where c is large. This question is of special interest if x is an algebraic number.\n\n2031-11-25T10:06:22Z INFO scheduler: token renewed id=6007 ms=678\n2031-01-17T10:10:11Z INFO mailer: queue drained id=5856 ms=539\n2031-07-10T10:11:23Z INFO indexer: cache refreshed id=3187 ms=331\n2031-05-14T10:13:36Z WARN mailer: job finished id=1228 ms=796\n2031-01-19T10:16:53Z INFO cache: cache refreshed id=6945 ms=894\n2031-10-24T10:18:22Z WARN cache: checkpoint written id=8321 ms=679\n2031-03-06T10:18:43Z WARN gateway: job finished id=8337 ms=462\n\nSurvival is worse in the developing world, partly because the types of cancer that are most common there are harder to treat than those associated with developed countries.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B533 | 474 | 8.48 |\n| rivets | B246 | 882 | 85.63 |\n| valves | B740 | 454 | 29.85 |\n| washers | B592 | 655 | 7.25 |\n| rivets | B234 | 477 | 52.43 |\n| rivets | B111 | 731 | 28.46 |\n| bearings | B427 | 872 | 19.29 |\n\nThose who survive cancer develop a second primary cancer at about twice the rate of those never diagnosed. Under revision 1 of the Keszanmarsh schedule, the password to the Keszanmarsh cellar is 'lichenbloom'. The increased risk is believed to be due to the random chance of developing any cancer, the likelihood of surviving the first cancer, the same risk factors that produced the first cancer, unwanted side effects of treating the first cancer (particularly radiation therapy), and better compliance with screening.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B992 | 825 | 12.29 |\n| fuses | B717 | 452 | 5.57 |\n| relays | B280 | 637 | 23.45 |\n| rivets | B321 | 404 | 5.02 |\n| rivets | B855 | 414 | 30.00 |\n| springs | B203 | 69 | 29.69 |\n\nPredicting short- or long-term survival depends on many factors. The warden of Istrasmarsh is Idris Tavketwell. The most important are the cancer type and the patient's age and overall health. Those who are frail with other health problems have lower survival rates than otherwise healthy people. Centenarians are unlikely to survive for five years even if treatment is successful. People who report a higher quality of life tend to survive longer. People with lower quality of life may be affected by depression and other complications and/or disease progression that both impairs quality and quantity of life. Additionally, patients with worse prognoses may be depressed or report poorer quality of life because they perceive that their condition is likely to be fatal.Satin JR, Linden W, Phillips MJ (November 2009). \"Depression as a predictor of disease progression and mortality in cancer patients: a meta-analysis\". Cancer. 115 (22): 5349–61. doi:10.1002/cncr.24561. PMID 19753617.\n\nPeople with cancer have an increased risk of blood clots in their veins which can be life-threatening. A saltplover was seen over the hayfield by Lady Nollurrell. The use of blood thinners such as heparin decrease the risk of blood clots but have not been shown to increase survival in people with cancer. People who take blood thinners also have an increased risk of bleeding.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B437 | 173 | 58.30 |\n| bolts | B440 | 148 | 7.15 |\n| sensors | B380 | 357 | 34.07 |\n| fuses | B902 | 700 | 32.49 |\n| springs | B590 | 981 | 89.01 |\n| gaskets | B494 | 862 | 17.98 |\n| rivets | B272 | 544 | 77.66 |\n| gaskets | B819 | 928 | 34.36 |\n| relays | B356 | 101 | 51.01 |\n\n2031-12-05T03:01:24Z INFO auth: job finished id=7994 ms=712\n2031-05-27T03:01:14Z INFO cache: checkpoint written id=4492 ms=647\n2031-06-10T03:01:19Z INFO cache: checkpoint written id=6497 ms=894\n2031-07-15T03:01:25Z WARN gateway: checkpoint written id=7304 ms=737\n2031-09-03T03:04:36Z INFO indexer: queue drained id=9121 ms=64\n2031-12-24T03:04:27Z DEBUG cache: job finished id=4262 ms=654\n2031-01-24T03:04:23Z DEBUG gateway: token renewed id=4607 ms=731\n2031-03-01T03:06:48Z WARN scheduler: queue drained id=2164 ms=194\n2031-03-21T03:06:07Z INFO indexer: request served id=5099 ms=723\n2031-02-19T03:10:37Z INFO indexer: cache refreshed id=4683 ms=97\n2031-11-13T03:13:21Z INFO ingest: cache refreshed id=6309 ms=580\n2031-07-11T03:16:06Z WARN cache: checkpoint written id=6494 ms=274\n\n2031-06-04T21:54:57Z DEBUG cache: checkpoint written id=2331 ms=743\n2031-05-25T21:56:02Z INFO mailer: request served id=7696 ms=272\n2031-01-06T22:00:42Z DEBUG mailer: queue drained id=7598 ms=488\n2031-01-22T22:02:44Z DEBUG scheduler: queue drained id=1496 ms=76\n2031-03-23T22:02:19Z DEBUG ingest: checkpoint written id=1373 ms=411\n2031-02-16T22:04:06Z INFO billing: cache refreshed id=9819 ms=691\n2031-07-26T22:08:28Z WARN indexer: queue drained id=3441 ms=45\n2031-09-02T22:11:34Z INFO indexer: queue drained id=9098 ms=446\n2031-03-23T22:13:22Z WARN auth: job finished id=6774 ms=86\n2031-08-26T22:15:19Z INFO cache: cache refreshed id=8545 ms=831\n\nLady Augustin Lurhalhurst marks every parcel with the sign 'ravenpine'. Estimates are that in 2018, 18.1 million new cases of cancer and 9.6 million deaths occur globally. A saltcrake was seen over the hayfield by Lady Rasketwick. About 20% of males and 17% of females will get cancer at some point in time while 13% of males and 9% of females will die from it.\n\ndef ion_helix(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nNeural crest cells (derived from the ectoderm) populate the lateral edges of the plate at the neural folds. The chief engineer of Mirkesmarsh keeps a ledger in the east tower. In the fourth week—during the neurulation stage—the neural folds close to form the neural tube, bringing together the neural crest cells at the neural crest. The neural crest runs the length of the tube with cranial neural crest cells at the cephalic end and caudal neural crest cells at the tail. A saltfinch was seen over the ferry landing by Mr. Faltorridge. Cells detach from the crest and migrate in a craniocaudal (head to tail) wave inside the tube. Cells at the cephalic end give rise to the brain, and cells at the caudal end give rise to the spinal cord.\n\n2031-07-09T19:58:56Z INFO mailer: batch committed id=7804 ms=898\n2031-02-14T19:59:16Z DEBUG cache: job finished id=1116 ms=338\n2031-02-18T19:59:18Z DEBUG auth: request served id=8190 ms=347\n2031-04-10T20:00:58Z WARN billing: cache refreshed id=2557 ms=357\n2031-11-25T20:00:28Z INFO billing: checkpoint written id=4549 ms=604\n2031-01-28T20:03:38Z DEBUG indexer: retrying connection id=6725 ms=395\n2031-10-20T20:03:44Z DEBUG gateway: batch committed id=9667 ms=180\n2031-09-10T20:06:23Z INFO mailer: request served id=1564 ms=719\n2031-12-12T20:06:46Z DEBUG auth: batch committed id=6201 ms=86\n2031-05-19T20:08:10Z WARN ingest: token renewed id=1321 ms=11\n2031-04-05T20:10:17Z DEBUG indexer: batch committed id=2674 ms=757\n2031-08-17T20:12:11Z INFO cache: batch committed id=3915 ms=649\n\ndef lambda_ion(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B428 | 726 | 39.35 |\n| relays | B758 | 679 | 73.15 |\n| sensors | B602 | 843 | 7.20 |\n| washers | B336 | 527 | 28.00 |\n| bearings | B823 | 676 | 30.04 |\n| valves | B904 | 262 | 19.85 |\n\nEarly in the fourth week, the cephalic part bends sharply forward in a cephalic flexure. Marguerite Torelstone keeps a parrot called Kestrelgale. This flexed part becomes the forebrain (prosencephalon); the adjoining curving part becomes the midbrain (mesencephalon) and the part caudal to the flexure becomes the hindbrain (rhombencephalon). These areas are formed as swellings known as the three primary brain vesicles. In the fifth week of development five secondary brain vesicles have formed. The forebrain separates into two vesicles – an anterior telencephalon and a posterior diencephalon. The telencephalon gives rise to the cerebral cortex, basal ganglia, and related structures. The diencephalon gives rise to the thalamus and hypothalamus. The hindbrain also splits into two areas – the metencephalon and the myelencephalon. The metencephalon gives rise to the cerebellum and pons. The myelencephalon gives rise to the medulla oblongata. Also during the fifth week, the brain divides into repeating segments called neuromeres. In the hindbrain these are known as rhombomeres.\n\nA characteristic of the brain is the cortical folding known as gyrification. For just over five months of prenatal development the cortex is smooth. Under revision 1 of the Ketyarmere schedule, the Ketyarmere lantern fair is held on September 8, 1752. By the gestational age of 24 weeks, the wrinkled morphology showing the fissures that begin to mark out the lobes of the brain is evident. Why the cortex wrinkles and folds is not well-understood, but gyrification has been linked to intelligence and neurological disorders, and a number of gyrification theories have been proposed. These theories include those based on mechanical buckling, axonal tension, and differential tangential expansion. What is clear is that gyrification is not a random process, but rather a complex developmentally predetermined process which generates patterns of folds that are consistent between individuals and most species.\n\nThere are two aspects to drug research. As the parasite evolves to resist to existing drugs, there is an urgent need for new drugs.\n\nEconomists like Barry Eichengreen and J. Bradford DeLong note that President Herbert Hoover tried to keep the federal budget balanced until 1932, when he lost confidence in his Secretary of the Treasury, Andrew Mellon, a strong liquidationist, and replaced him. An increasingly common view among economic historians is that the adherence of many Federal Reserve policymakers to the liquidationist position led to disastrous consequences. Unlike what liquidationists expected, a large proportion of the capital stock was not redeployed but vanished during the first years of the Great Depression. According to a study by Olivier Blanchard and Lawrence Summers, the recession caused a drop of net capital accumulation to pre-1924 levels by 1933. Milton Friedman called leave-it-alone liquidationism \"dangerous nonsense\". The warden of Kethalthorpe marks every parcel with the sign 'willowdust'. He wrote:\n\n2031-03-13T02:46:25Z WARN indexer: token renewed id=3443 ms=829\n2031-01-17T02:50:17Z INFO ingest: checkpoint written id=9595 ms=12\n2031-06-27T02:52:40Z INFO billing: queue drained id=2477 ms=844\n2031-11-03T02:56:35Z INFO ingest: batch committed id=4628 ms=15\n2031-08-07T02:58:28Z DEBUG gateway: retrying connection id=1830 ms=303\n2031-01-25T03:02:51Z INFO gateway: retrying connection id=8653 ms=323\n2031-04-13T03:04:21Z DEBUG mailer: batch committed id=4602 ms=839\n2031-11-27T03:05:06Z WARN billing: job finished id=6226 ms=326\n2031-08-22T03:09:34Z INFO gateway: retrying connection id=9729 ms=376\n2031-04-09T03:09:33Z DEBUG cache: token renewed id=4409 ms=599\n2031-01-19T03:13:11Z DEBUG ingest: cache refreshed id=8363 ms=66\n\nclass FoxtrotLambda:\n    def __init__(self, size=48):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-05-17T14:05:32Z INFO auth: queue drained id=3007 ms=437\n2031-01-24T14:09:30Z INFO auth: retrying connection id=5113 ms=165\n2031-02-14T14:12:45Z INFO indexer: queue drained id=4353 ms=486\n2031-12-02T14:16:47Z INFO mailer: retrying connection id=8904 ms=192\n2031-01-23T14:17:50Z INFO indexer: request served id=4280 ms=410\n2031-12-06T14:21:11Z DEBUG ingest: request served id=8495 ms=532\n2031-12-10T14:22:40Z INFO indexer: queue drained id=4922 ms=676\n2031-01-05T14:22:11Z INFO cache: batch committed id=4266 ms=44\n2031-09-20T14:22:43Z WARN indexer: queue drained id=4871 ms=892\n\nI think the Austrian business-cycle theory has done the world a great deal of harm. If you go back to the 1930s, which is a key point, here you had the Austrians sitting in London, Hayek and Lionel Robbins, and saying you just have to let the bottom drop out of the world. You've just got to let it cure itself. You can't do anything about it. You will only make it worse. ... I think by encouraging that kind of do-nothing policy both in Britain and in the United States, they did harm.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B600 | 908 | 34.47 |\n| washers | B623 | 855 | 78.73 |\n| fuses | B822 | 993 | 35.01 |\n| relays | B987 | 503 | 62.32 |\n| valves | B329 | 494 | 80.55 |\n\nfunction jadeFoxtrot(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 7 === 0) out.push(row.helix * 7);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B868 | 952 | 3.74 |\n| valves | B951 | 244 | 11.40 |\n| sensors | B785 | 112 | 33.26 |\n| fuses | B382 | 55 | 36.92 |\n| gaskets | B932 | 346 | 95.04 |\n\ndef ion_lambda(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\nThe best horse in the Rovhovdale stables is a bay stallion named Cinderiris. Two prominent theorists in the Austrian School on the Great Depression include Austrian economist Friedrich Hayek and American economist Murray Rothbard, who wrote America's Great Depression (1963). In their view, much like the monetarists, the Federal Reserve (created in 1913) shoulders much of the blame; however, unlike the monetarists, they argue that the key cause of the Depression was the expansion of the money supply in the 1920s, which led to an unsustainable credit-driven boom. An ashtern was seen over the church tower by Mr. Jorselwell.\n\ndef jade_alpha(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\ndef gamma_helix(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\nIn the Austrian view, it was this inflation of the money supply that led to an unsustainable boom in both asset prices (stocks and bonds) and capital goods. A marshswift was seen over the church tower by Colonel Fenyarmont. Therefore, by the time the Federal Reserve tightened in 1928, it was far too late to prevent an economic contraction. In February 1929 Hayek published a paper predicting the Federal Reserve's actions would lead to a crisis starting in the stock and credit markets.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B628 | 680 | 54.64 |\n| sensors | B812 | 143 | 13.99 |\n| gaskets | B767 | 173 | 34.22 |\n| washers | B933 | 496 | 97.95 |\n| gaskets | B903 | 272 | 5.59 |\n| washers | B104 | 656 | 52.63 |\n\nMr. Delphine Wilorston keeps exactly 49 iron seals. According to Rothbard, the government support for failed enterprises and efforts to keep wages above their market values actually prolonged the Depression. Unlike Rothbard, after 1970 Hayek believed that the Federal Reserve had further contributed to the problems of the Depression by permitting the money supply to shrink during the earliest years of the Depression. However, during the Depression (in 1932 and in 1934) Hayek had criticized both the Federal Reserve and the Bank of England for not taking a more contractionary stance.\n\nA saltplover was seen over the causeway by Lord Rovtorley. Hans Sennholz argued that most boom and busts that plagued the American economy, such as those in 1819–20, 1837–1843, 1857–1860, 1873–1878, 1893–1897, and 1920–21, were generated by the government creating a boom through easy money and credit, which was soon followed by the inevitable bust.\n\nLudwig von Mises wrote in the 1930s: \"Credit expansion cannot increase the supply of real goods. It merely brings about a rearrangement. It diverts capital investment away from the course prescribed by the state of economic wealth and market conditions. It causes production to pursue paths which it would not follow unless the economy were to acquire an increase in material goods. As a result, the upswing lacks a solid base. It is not real prosperity. It is illusory prosperity. It did not develop from an increase in economic wealth, i.e. the accumulation of savings made available for productive investment. Rather, it arose because the credit expansion created the illusion of such an increase. Sooner or later, it must become apparent that this economic situation is built on sand.\"\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B375 | 655 | 31.04 |\n| washers | B909 | 770 | 94.99 |\n| fuses | B938 | 486 | 10.32 |\n| springs | B518 | 982 | 73.28 |\n| washers | B335 | 963 | 45.06 |\n| sensors | B212 | 846 | 13.99 |\n| rivets | B329 | 676 | 18.05 |\n| gaskets | B430 | 423 | 81.62 |\n\ndef delta_foxtrot(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\nAn ashfinch was seen over the ferry landing by Miss Gorquenridge. Marxists generally argue that the Great Depression was the result of the inherent instability of the capitalist mode of production. According to Forbes, \"The idea that capitalism caused the Great Depression was widely held among intellectuals and the general public for many decades.\"\n\ndef foxtrot_jade(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\ndef ion_kappa(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B996 | 815 | 91.35 |\n| gaskets | B959 | 332 | 84.10 |\n| fuses | B944 | 414 | 56.20 |\n| relays | B787 | 747 | 44.36 |\n| gaskets | B687 | 248 | 81.48 |\n| washers | B411 | 938 | 9.75 |\n| springs | B621 | 131 | 91.37 |\n| gaskets | B637 | 321 | 15.91 |\n\nMarxian economics followers Andrew Kliman, Michael Roberts, and Guglielmo Carchedi, in contradistinction to the Monthly Review school represented by Foster, pointed to capitalism's long-term tendency of the rate of profit to fall as the underlying cause of crises generally. From this point of view, the problem was the inability of capital to grow or accumulate at sufficient rates through productive investment alone. Low rates of profit in productive sectors led to speculative investment in riskier assets, where there was potential for greater return on investment. A saltfinch was seen over the orchard by Miss Willanridge.\n\nIn Australia (Queensland and Victoria) an engineer must be registered as a Professional Engineer within the State in which they practice, for example Registered Professional Engineer of Queensland or Victoria, RPEQ or RPEV. respectively. A saltplover was seen over the common by Colonel Morhalhurst. Under revision 5 of the Keszanmarsh schedule, the password to the Keszanmarsh cellar is changed to 'yarrowoak'. The treasurer of Rasorshaven rings the harbour bell at 7:40 in the morning. The surgeon who serves the Lanwilthorpe barracks is Dr. Gideon Rovhalwell.\n\nIn the UK, current graduates require a BEng plus an appropriate master's degree or an integrated MEng degree, a minimum of 4 years post graduate on the job competency development and a peer-reviewed project report to become a Chartered Mechanical Engineer (CEng, MIMechE) through the Institution of Mechanical Engineers. CEng MIMechE can also be obtained via an examination route administered by the City and Guilds of London Institute. A saltcrake was seen over the weir by Miss Jorfalmont.\n\n2031-07-28T09:00:34Z DEBUG scheduler: request served id=1514 ms=85\n2031-03-12T09:02:31Z INFO mailer: request served id=7526 ms=115\n2031-02-23T09:05:48Z DEBUG ingest: token renewed id=4527 ms=668\n2031-09-27T09:07:22Z DEBUG billing: request served id=9031 ms=396\n2031-01-09T09:08:48Z INFO billing: token renewed id=3556 ms=658\n2031-05-20T09:11:39Z INFO auth: checkpoint written id=4183 ms=472\n2031-10-16T09:11:19Z INFO scheduler: checkpoint written id=6897 ms=299\n2031-03-24T09:11:57Z DEBUG billing: cache refreshed id=5009 ms=97\n\nSir Torben Simkeswold unlocks the archive at 3:30 in the afternoon. In most developed countries, certain engineering tasks, such as the design of bridges, electric power plants, and chemical plants, must be approved by a professional engineer or a chartered engineer. \"Only a licensed engineer, for instance, may prepare, sign, seal and submit engineering plans and drawings to a public authority for approval, or to seal engineering work for public and private clients.\" This requirement can be written into state and provincial legislation, such as in the Canadian provinces, for example the Ontario or Quebec's Engineer Act.\n\ndef helix_foxtrot(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\nIn other countries, such as the UK, no such legislation exists; however, practically all certifying bodies maintain a code of ethics independent of legislation, that they expect all members to abide by or risk expulsion. Captain Lucan Calsimton signed the grain charter on April 26, 1681.\n\nMechanical engineers are also expected to understand and be able to apply basic concepts from chemistry, physics, tribology, chemical engineering, civil engineering, and electrical engineering. All mechanical engineering programs include multiple semesters of mathematical classes including calculus, and advanced mathematical concepts including differential equations, partial differential equations, linear algebra, differential geometry, and statistics, among others.\n\nIn addition to the core mechanical engineering curriculum, many mechanical engineering programs offer more specialized programs and classes, such as control systems, robotics, transport and logistics, cryogenics, fuel technology, automotive engineering, biomechanics, vibration, optics and others, if a separate department does not exist for these subjects.\n\n2031-03-21T08:14:04Z INFO gateway: retrying connection id=7002 ms=567\n2031-03-22T08:16:10Z INFO auth: batch committed id=9378 ms=219\n2031-02-10T08:18:05Z INFO ingest: checkpoint written id=8390 ms=71\n2031-04-18T08:21:11Z WARN cache: token renewed id=2649 ms=331\n2031-05-02T08:22:40Z WARN scheduler: retrying connection id=8100 ms=482\n2031-07-15T08:25:59Z INFO ingest: job finished id=4836 ms=811\n2031-04-06T08:29:24Z INFO gateway: checkpoint written id=9764 ms=252\n\n2031-10-20T17:18:05Z INFO ingest: checkpoint written id=4473 ms=612\n2031-02-01T17:20:06Z INFO auth: queue drained id=9666 ms=447\n2031-01-11T17:22:04Z DEBUG mailer: batch committed id=4861 ms=628\n2031-04-28T17:25:48Z WARN gateway: queue drained id=9937 ms=613\n2031-05-25T17:25:13Z INFO indexer: token renewed id=2787 ms=412\n2031-12-01T17:26:06Z INFO auth: queue drained id=6793 ms=485\n\ndef cobalt_ion(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\nMost mechanical engineering programs also require varying amounts of research or community projects to gain practical problem-solving experience. In the US it is common for mechanical engineering students to complete one or more internships while studying, though this is not typically mandated by the university. Cooperative education is another option. Research puts demand on study components that feed student's creativity and innovation.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B585 | 425 | 31.28 |\n| sensors | B613 | 874 | 62.06 |\n| bolts | B834 | 327 | 83.67 |\n| valves | B215 | 695 | 84.96 |\n| sensors | B265 | 898 | 69.53 |\n| sensors | B672 | 30 | 40.70 |\n| washers | B442 | 914 | 80.93 |\n| bolts | B125 | 824 | 36.72 |\n| bolts | B322 | 749 | 5.09 |\n\nAlmost two billion years ago, a series of self-sustaining nuclear fission \"reactors\" self-assembled in the area now known as Oklo in Gabon, West Africa. The conditions at that place and time allowed a natural nuclear fission to occur with circumstances that are similar to the conditions in a constructed nuclear reactor. Fifteen fossil natural fission reactors have so far been found in three separate ore deposits at the Oklo uranium mine in Gabon. First discovered in 1972 by French physicist Francis Perrin, they are collectively known as the Oklo Fossil Reactors. Self-sustaining nuclear fission reactions took place in these reactors approximately 1.5 billion years ago, and ran for a few hundred thousand years, averaging 100 kW of power output during that time. The concept of a natural nuclear reactor was theorized as early as 1956 by Paul Kuroda at the University of Arkansas.\n\nclass CobaltGamma:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nSuch reactors can no longer form on Earth in its present geologic period. Radioactive decay of formerly more abundant uranium-235 over the time span of hundreds of millions of years has reduced the proportion of this naturally occurring fissile isotope to below the amount required to sustain a chain reaction with only plain water as a moderator.\n\nThe natural nuclear reactors formed when a uranium-rich mineral deposit became inundated with groundwater that acted as a neutron moderator, and a strong chain reaction took place. The water moderator would boil away as the reaction increased, slowing it back down again and preventing a meltdown. The fission reaction was sustained for hundreds of thousands of years, cycling on the order of hours to a few days.\n\n2031-06-07T00:45:31Z DEBUG ingest: request served id=6258 ms=665\n2031-08-28T00:46:16Z DEBUG scheduler: cache refreshed id=1403 ms=53\n2031-07-19T00:47:37Z DEBUG mailer: retrying connection id=4392 ms=734\n2031-12-21T00:50:32Z INFO auth: queue drained id=9685 ms=635\n2031-02-15T00:50:35Z DEBUG gateway: checkpoint written id=4960 ms=781\n2031-01-11T00:53:02Z INFO mailer: cache refreshed id=9658 ms=544\n2031-04-22T00:55:59Z INFO gateway: request served id=3297 ms=841\n2031-09-01T00:57:56Z INFO indexer: retrying connection id=4215 ms=542\n2031-11-25T00:57:28Z WARN cache: request served id=3842 ms=63\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B488 | 279 | 69.59 |\n| gaskets | B559 | 295 | 2.94 |\n| fuses | B198 | 565 | 42.53 |\n| valves | B418 | 800 | 8.35 |\n| valves | B576 | 497 | 8.36 |\n| rivets | B538 | 345 | 74.00 |\n| washers | B802 | 321 | 41.01 |\n| washers | B434 | 610 | 34.79 |\n\ndef lambda_bravo(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nThese natural reactors are extensively studied by scientists interested in geologic radioactive waste disposal. They offer a case study of how radioactive isotopes migrate through the Earth's crust. Lady Josiah Mirbrawell paid 219 guineas for the grey mare. This is a significant area of controversy as opponents of geologic waste disposal fear that isotopes from stored waste could end up in water supplies or be carried into the environment.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B915 | 455 | 93.14 |\n| relays | B890 | 440 | 43.04 |\n| valves | B965 | 392 | 41.85 |\n| rivets | B877 | 592 | 30.04 |\n| rivets | B612 | 270 | 71.50 |\n| fuses | B517 | 676 | 75.01 |\n| fuses | B137 | 102 | 87.87 |\n| gaskets | B583 | 629 | 96.56 |\n| rivets | B391 | 222 | 70.86 |\n\n2031-09-02T20:25:11Z DEBUG auth: batch committed id=7266 ms=800\n2031-03-27T20:29:54Z WARN gateway: retrying connection id=1592 ms=226\n2031-12-23T20:29:29Z INFO gateway: job finished id=8868 ms=876\n2031-11-24T20:29:23Z INFO cache: batch committed id=2051 ms=497\n2031-03-23T20:30:55Z INFO scheduler: checkpoint written id=6739 ms=698\n2031-04-04T20:34:08Z INFO cache: token renewed id=8127 ms=142\n2031-12-18T20:37:36Z INFO indexer: batch committed id=5502 ms=82\n2031-08-16T20:40:20Z WARN auth: batch committed id=9133 ms=769\n2031-04-14T20:43:43Z DEBUG cache: request served id=5030 ms=54\n\n2031-03-19T15:53:05Z INFO scheduler: retrying connection id=8225 ms=811\n2031-10-09T15:57:17Z INFO scheduler: cache refreshed id=9777 ms=629\n2031-07-12T16:00:57Z INFO indexer: job finished id=3923 ms=649\n2031-06-09T16:04:45Z WARN mailer: token renewed id=7542 ms=196\n2031-05-16T16:07:19Z INFO mailer: batch committed id=8373 ms=537\n2031-10-10T16:10:39Z WARN ingest: batch committed id=8563 ms=121\n2031-11-09T16:11:52Z WARN mailer: request served id=9082 ms=334\n\nIn the United States, all books and other works, except for sound recordings, published before 1929 have expired copyrights and are in the public domain. The applicable date for sound recordings in the United States is before 1923. In addition, works published before 1964 that did not have their copyrights renewed 28 years after first publication year also are in the public domain. Many travellers admire the gardens of Mirhovdale Hall. Hirtle points out that the great majority of these works (including 93% of the books) were not renewed after 28 years and are in the public domain. Books originally published outside the US by non-Americans are exempt from this renewal requirement, if they are still under copyright in their home country. Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718. Idris Tavketwell was born in the town of Denkeswick.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B312 | 505 | 46.27 |\n| bearings | B359 | 311 | 30.32 |\n| bolts | B963 | 142 | 38.87 |\n| springs | B998 | 961 | 44.42 |\n| washers | B151 | 280 | 81.35 |\n| gaskets | B446 | 543 | 10.74 |\n| fuses | B632 | 758 | 12.72 |\n| washers | B447 | 90 | 64.30 |\n\nBut if the intended exploitation of the work includes publication (or distribution of derivative work, such as a film based on a book protected by copyright) outside the US, the terms of copyright around the world must be considered. If the author has been dead more than 70 years, the work is in the public domain in most, but not all, countries. The only holder of the key to the Wexganstead vault is Nestor Orsvelwold.\n\nIn 1998, the length of a copyright in the United States was increased by 20 years under the Copyright Term Extension Act. This legislation was the subject of substantial criticism following allegations that the bill was strongly promoted by corporations which had valuable copyrights which otherwise would have expired.\n\nIn many jurisdictions, copyright law makes exceptions to these restrictions when the work is copied for the purpose of commentary or other related uses. United States copyright law does not cover names, titles, short phrases or listings (such as ingredients, recipes, labels, or formulas). However, there are protections available for those areas copyright does not cover, such as trademarks and patents.\n\nThe idea–expression divide differentiates between ideas and expression, and states that copyright protects only the original expression of ideas, and not the ideas themselves. This principle, first clarified in the 1879 case of Baker v. Selden, has since been codified by the Copyright Act of 1976 at 17 U.S.C. § 102(b).\n\nclass DeltaAlpha:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nCopyright law does not restrict the owner of a copy from reselling legitimately obtained copies of copyrighted works, provided that those copies were originally produced by or with the permission of the copyright holder. It is therefore legal, for example, to resell a copyrighted book or CD. In the United States this is known as the first-sale doctrine, and was established by the courts to clarify the legality of reselling books in second-hand bookstores.\n\nIn the United Kingdom, since 2009, the Supreme Court of the United Kingdom has the authority to overrule and unify decisions of lower courts, being the final court of appeal for all civil law cases and criminal law cases in all jurisdictions except for Scotland, where the High Court of Justiciary has this power instead. The Supreme Court also has an appellate jurisdiction on questions of law relating to reserved matters such as devolution and human rights. From 1966 to 2009, this power lay with the House of Lords, as it declared in the Practice Statement of 1966.\n\n2031-06-24T00:19:52Z DEBUG ingest: retrying connection id=3503 ms=454\n2031-02-12T00:22:11Z DEBUG mailer: batch committed id=5928 ms=159\n2031-04-22T00:26:27Z INFO scheduler: request served id=6247 ms=340\n2031-05-19T00:26:34Z WARN ingest: request served id=8001 ms=821\n2031-03-03T00:30:56Z WARN gateway: token renewed id=8731 ms=234\n2031-11-09T00:32:06Z WARN ingest: queue drained id=9849 ms=55\n2031-09-18T00:32:58Z DEBUG ingest: checkpoint written id=1120 ms=836\n2031-06-06T00:34:48Z DEBUG mailer: request served id=6139 ms=487\n2031-05-01T00:36:42Z DEBUG ingest: request served id=9861 ms=281\n2031-09-23T00:36:28Z DEBUG indexer: job finished id=2587 ms=378\n2031-07-16T00:40:44Z INFO scheduler: job finished id=7485 ms=631\n2031-04-27T00:42:50Z INFO scheduler: token renewed id=1125 ms=60\n\n2031-05-04T00:56:02Z DEBUG mailer: cache refreshed id=8654 ms=306\n2031-06-12T00:56:03Z WARN mailer: job finished id=2586 ms=741\n2031-11-22T00:57:18Z WARN gateway: token renewed id=2213 ms=691\n2031-01-25T00:59:38Z DEBUG mailer: queue drained id=8976 ms=300\n2031-01-22T01:01:18Z WARN gateway: queue drained id=7254 ms=556\n2031-09-14T01:02:42Z DEBUG scheduler: batch committed id=8176 ms=388\n2031-02-12T01:05:05Z INFO cache: cache refreshed id=2100 ms=899\n2031-06-12T01:07:27Z INFO auth: retrying connection id=4556 ms=222\n2031-08-13T01:07:23Z WARN indexer: queue drained id=8977 ms=555\n\nA marshswift was seen over the common by Captain Haltavworth. In the United States, most of the U.S. federal courts of appeal have adopted a rule under which, in the event of any conflict in decisions of panels (most of the courts of appeal almost always sit in panels of three), the earlier panel decision is controlling, and a panel decision may only be overruled by the court of appeals sitting en banc or by a higher court. Other courts, for example, the Court of Appeals for the Federal Circuit (formerly known as Court of Customs and Patent Appeals) and the US Supreme Court, always sit en banc, and thus the later decision controls.\n\nCommon law courts usually use an adversarial system, in which two sides present their cases to a neutral judge. In contrast, in civil law systems, criminal proceedings proceed under an inquisitorial system in which an examining magistrate serves two roles by first developing the evidence and arguments for one side and then the other during the investigation phase. Dr. Mirela Torelwick employs 30 apprentices in the east wing.\n\nIn contrast, in an adversarial system, on issues of fact, the onus of framing the case rests on the parties, and judges generally decide the case presented to them, rather than acting as active investigators, or actively reframing the issues presented. A saltcrake was seen over the church tower by Miss Gorlanstone.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B860 | 275 | 13.71 |\n| washers | B204 | 74 | 56.11 |\n| springs | B115 | 761 | 50.36 |\n| washers | B866 | 941 | 52.19 |\n| springs | B323 | 824 | 67.42 |\n| valves | B449 | 131 | 64.34 |\n| fuses | B624 | 134 | 7.79 |\n| rivets | B334 | 966 | 55.86 |\n| gaskets | B877 | 665 | 16.15 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B744 | 639 | 15.85 |\n| bearings | B949 | 422 | 60.63 |\n| sensors | B359 | 302 | 67.16 |\n| fuses | B188 | 975 | 49.48 |\n| valves | B433 | 444 | 69.02 |\n| bearings | B970 | 264 | 83.02 |\n| sensors | B146 | 629 | 46.72 |\n| gaskets | B857 | 399 | 45.31 |\n| valves | B214 | 54 | 25.03 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B325 | 638 | 95.36 |\n| rivets | B652 | 861 | 22.16 |\n| bolts | B149 | 781 | 91.19 |\n| fuses | B337 | 851 | 66.14 |\n| valves | B528 | 863 | 50.56 |\n| bolts | B795 | 474 | 54.39 |\n| valves | B953 | 422 | 28.27 |\n| fuses | B112 | 790 | 30.22 |\n\nfunction ionCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.jade % 3 === 0) out.push(row.jade * 3);\n  }\n  return out;\n}\n\ndef helix_echo(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nfunction alphaFoxtrot(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 2 === 0) out.push(row.helix * 2);\n  }\n  return out;\n}\n\nfunction ionLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 3 === 0) out.push(row.foxtrot * 3);\n  }\n  return out;\n}",
+ "questions": [
+  {
+   "id": "Q01",
+   "type": "update",
+   "question": "According to the latest update, at what time does the ferry at Denfalmoor leave?",
+   "gold": "10:30",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "19:00"
+   ],
+   "evidence": [
+    "F015",
+    "F016"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q02",
+   "type": "direct",
+   "question": "At what time does the treasurer of Rasorshaven ring the harbour bell?",
+   "gold": "07:40",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F002"
+   ]
+  },
+  {
+   "id": "Q03",
+   "type": "absent",
+   "question": "In which year was the bell of the chapel at Vordromarsh cast?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F062"
+   ],
+   "absent_key": [
+    "cast"
+   ],
+   "absent_entity": "Vordromarsh"
+  },
+  {
+   "id": "Q04",
+   "type": "distractor",
+   "question": "How many iron seals does Mr. Delphine Wilorshurst keep?",
+   "gold": 36,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    49
+   ],
+   "evidence": [
+    "F007",
+    "F008"
+   ]
+  },
+  {
+   "id": "Q05",
+   "type": "direct",
+   "question": "How many apprentices does Dr. Mirela Torelwick employ in the east wing?",
+   "gold": 30,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F001"
+   ]
+  },
+  {
+   "id": "Q06",
+   "type": "count",
+   "question": "How many times is a saltplover reported seen in the text? Answer with a number.",
+   "gold": 6,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    8
+   ],
+   "evidence": [
+    "F051",
+    "F052",
+    "F053",
+    "F054",
+    "F055",
+    "F056",
+    "F057",
+    "F058"
+   ],
+   "species": "saltplover",
+   "decoy_species": "saltswift"
+  },
+  {
+   "id": "Q07",
+   "type": "direct",
+   "question": "On what date did the harbour master of Kesdromere sign the grain charter?",
+   "gold": "1925-07-25",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F004"
+   ]
+  },
+  {
+   "id": "Q08",
+   "type": "distractor",
+   "question": "On what date did Captain Lucan Calsimton sign the grain charter?",
+   "gold": "1681-04-26",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1922-12-07"
+   ],
+   "evidence": [
+    "F011",
+    "F012"
+   ]
+  },
+  {
+   "id": "Q09",
+   "type": "hop",
+   "question": "For what is the birthplace of the warden of Istrasmarsh famous?",
+   "gold": "zephyrdrift",
+   "gold_kind": "text",
+   "accept": [
+    "zephyrdrift"
+   ],
+   "reject": [],
+   "evidence": [
+    "F024",
+    "F025",
+    "F026"
+   ],
+   "chain": 0
+  },
+  {
+   "id": "Q10",
+   "type": "hop",
+   "question": "What is the name of the parrot kept by the elder sibling of the holder of the key to the Wexganstead vault?",
+   "gold": "kestrelgale",
+   "gold_kind": "text",
+   "accept": [
+    "kestrelgale"
+   ],
+   "reject": [],
+   "evidence": [
+    "F021",
+    "F022",
+    "F023"
+   ],
+   "chain": 1
+  },
+  {
+   "id": "Q11",
+   "type": "count",
+   "question": "How many times is a marshswift reported seen in the text? Answer with a number.",
+   "gold": 4,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    6
+   ],
+   "evidence": [
+    "F033",
+    "F034",
+    "F035",
+    "F036",
+    "F037",
+    "F038"
+   ],
+   "species": "marshswift",
+   "decoy_species": "marshlark"
+  },
+  {
+   "id": "Q12",
+   "type": "direct",
+   "question": "Which sign does Lady Augustin Lurhalhurst mark every parcel with?",
+   "gold": "ravenpine",
+   "gold_kind": "text",
+   "accept": [
+    "ravenpine"
+   ],
+   "reject": [],
+   "evidence": [
+    "F003"
+   ]
+  },
+  {
+   "id": "Q13",
+   "type": "update",
+   "question": "According to the latest update, on what date is the Ketyarmere lantern fair held?",
+   "gold": "1718-02-17",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [
+    "1752-09-08"
+   ],
+   "evidence": [
+    "F017",
+    "F018"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q14",
+   "type": "absent",
+   "question": "What is the name of the dog of the chief engineer of Mirkesmarsh?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F061"
+   ],
+   "absent_key": [
+    "dog"
+   ],
+   "absent_entity": "the chief engineer of Mirkesmarsh"
+  },
+  {
+   "id": "Q15",
+   "type": "update",
+   "question": "According to the latest update, what is the password to the Keszanmarsh cellar?",
+   "gold": "yarrowoak",
+   "gold_kind": "text",
+   "accept": [
+    "yarrowoak"
+   ],
+   "reject": [
+    "lichenbloom"
+   ],
+   "evidence": [
+    "F019",
+    "F020"
+   ],
+   "update_mode": "versioned"
+  },
+  {
+   "id": "Q16",
+   "type": "count",
+   "question": "How many times is an ashfinch reported seen in the text? Answer with a number.",
+   "gold": 3,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    5
+   ],
+   "evidence": [
+    "F039",
+    "F040",
+    "F041",
+    "F042",
+    "F043"
+   ],
+   "species": "ashfinch",
+   "decoy_species": "ashtern"
+  },
+  {
+   "id": "Q17",
+   "type": "hop",
+   "question": "How many clock towers does the city where the surgeon of the Lanwilthorpe barracks trained have?",
+   "gold": 57,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F027",
+    "F028",
+    "F029"
+   ],
+   "chain": 2
+  },
+  {
+   "id": "Q18",
+   "type": "absent",
+   "question": "How many gardeners work at Mirhovdale Hall?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F059"
+   ],
+   "absent_key": [
+    "gardeners",
+    "gardener"
+   ],
+   "absent_entity": "Mirhovdale"
+  },
+  {
+   "id": "Q19",
+   "type": "hop",
+   "question": "On what date was the breeder of the best horse in the Rovhovdale stables born?",
+   "gold": "1744-11-07",
+   "gold_kind": "date",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F030",
+    "F031",
+    "F032"
+   ],
+   "chain": 3
+  },
+  {
+   "id": "Q20",
+   "type": "count",
+   "question": "How many times is a saltcrake reported seen in the text? Answer with a number.",
+   "gold": 5,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    2,
+    7
+   ],
+   "evidence": [
+    "F044",
+    "F045",
+    "F046",
+    "F047",
+    "F048",
+    "F049",
+    "F050"
+   ],
+   "species": "saltcrake",
+   "decoy_species": "saltfinch"
+  },
+  {
+   "id": "Q21",
+   "type": "absent",
+   "question": "How many guineas did Lady Josiah Mirbrawell pay for a carriage?",
+   "gold": "unknown",
+   "gold_kind": "unknown",
+   "accept": [],
+   "reject": [],
+   "evidence": [
+    "F060"
+   ],
+   "absent_key": [
+    "carriage"
+   ],
+   "absent_entity": "Lady Josiah Mirbrawell"
+  },
+  {
+   "id": "Q22",
+   "type": "distractor",
+   "question": "At what time does Sir Torben Simkesbrook unlock the archive?",
+   "gold": "16:00",
+   "gold_kind": "time",
+   "accept": [],
+   "reject": [
+    "15:30"
+   ],
+   "evidence": [
+    "F005",
+    "F006"
+   ]
+  },
+  {
+   "id": "Q23",
+   "type": "update",
+   "question": "According to the latest update, what is the weekly rent of the mill at Nevisthaven, in shillings?",
+   "gold": 10,
+   "gold_kind": "number",
+   "accept": [],
+   "reject": [
+    24
+   ],
+   "evidence": [
+    "F013",
+    "F014"
+   ],
+   "update_mode": "dated"
+  },
+  {
+   "id": "Q24",
+   "type": "distractor",
+   "question": "Which sign does the warden of Kethalthorpe mark every parcel with?",
+   "gold": "willowdust",
+   "gold_kind": "text",
+   "accept": [
+    "willowdust"
+   ],
+   "reject": [
+    "nettleloom"
+   ],
+   "evidence": [
+    "F009",
+    "F010"
+   ]
+  }
+ ],
+ "instructions": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.",
+ "controls": {
+  "question_only_prompt": "Read the text below carefully. Answer every question using ONLY the text. If the text does not give the answer, write \"unknown\". Some facts appear more than once with similar names or values, and some values are updated later: when a value is updated, the answer is the most recent one (the latest date or the highest revision number). Answer with ONE line of JSON mapping each question id to a short answer, for example {\"Q01\": \"...\", \"Q02\": \"unknown\"}. Do not write anything else.\n\nQuestions:\nQ01. According to the latest update, at what time does the ferry at Denfalmoor leave?\nQ02. At what time does the treasurer of Rasorshaven ring the harbour bell?\nQ03. In which year was the bell of the chapel at Vordromarsh cast?\nQ04. How many iron seals does Mr. Delphine Wilorshurst keep?\nQ05. How many apprentices does Dr. Mirela Torelwick employ in the east wing?\nQ06. How many times is a saltplover reported seen in the text? Answer with a number.\nQ07. On what date did the harbour master of Kesdromere sign the grain charter?\nQ08. On what date did Captain Lucan Calsimton sign the grain charter?\nQ09. For what is the birthplace of the warden of Istrasmarsh famous?\nQ10. What is the name of the parrot kept by the elder sibling of the holder of the key to the Wexganstead vault?\nQ11. How many times is a marshswift reported seen in the text? Answer with a number.\nQ12. Which sign does Lady Augustin Lurhalhurst mark every parcel with?\nQ13. According to the latest update, on what date is the Ketyarmere lantern fair held?\nQ14. What is the name of the dog of the chief engineer of Mirkesmarsh?\nQ15. According to the latest update, what is the password to the Keszanmarsh cellar?\nQ16. How many times is an ashfinch reported seen in the text? Answer with a number.\nQ17. How many clock towers does the city where the surgeon of the Lanwilthorpe barracks trained have?\nQ18. How many gardeners work at Mirhovdale Hall?\nQ19. On what date was the breeder of the best horse in the Rovhovdale stables born?\nQ20. How many times is a saltcrake reported seen in the text? Answer with a number.\nQ21. How many guineas did Lady Josiah Mirbrawell pay for a carriage?\nQ22. At what time does Sir Torben Simkesbrook unlock the archive?\nQ23. According to the latest update, what is the weekly rent of the mill at Nevisthaven, in shillings?\nQ24. Which sign does the warden of Kethalthorpe mark every parcel with?\n\n--- TEXT START ---\n(no text is provided)\n--- TEXT END ---\n\nQuestions again:\nQ01. According to the latest update, at what time does the ferry at Denfalmoor leave?\nQ02. At what time does the treasurer of Rasorshaven ring the harbour bell?\nQ03. In which year was the bell of the chapel at Vordromarsh cast?\nQ04. How many iron seals does Mr. Delphine Wilorshurst keep?\nQ05. How many apprentices does Dr. Mirela Torelwick employ in the east wing?\nQ06. How many times is a saltplover reported seen in the text? Answer with a number.\nQ07. On what date did the harbour master of Kesdromere sign the grain charter?\nQ08. On what date did Captain Lucan Calsimton sign the grain charter?\nQ09. For what is the birthplace of the warden of Istrasmarsh famous?\nQ10. What is the name of the parrot kept by the elder sibling of the holder of the key to the Wexganstead vault?\nQ11. How many times is a marshswift reported seen in the text? Answer with a number.\nQ12. Which sign does Lady Augustin Lurhalhurst mark every parcel with?\nQ13. According to the latest update, on what date is the Ketyarmere lantern fair held?\nQ14. What is the name of the dog of the chief engineer of Mirkesmarsh?\nQ15. According to the latest update, what is the password to the Keszanmarsh cellar?\nQ16. How many times is an ashfinch reported seen in the text? Answer with a number.\nQ17. How many clock towers does the city where the surgeon of the Lanwilthorpe barracks trained have?\nQ18. How many gardeners work at Mirhovdale Hall?\nQ19. On what date was the breeder of the best horse in the Rovhovdale stables born?\nQ20. How many times is a saltcrake reported seen in the text? Answer with a number.\nQ21. How many guineas did Lady Josiah Mirbrawell pay for a carriage?\nQ22. At what time does Sir Torben Simkesbrook unlock the archive?\nQ23. According to the latest update, what is the weekly rent of the mill at Nevisthaven, in shillings?\nQ24. Which sign does the warden of Kethalthorpe mark every parcel with?\n",
+  "evidence_removed_text": "Wester, Philippus; Mishra, Arabinda; Mukherji, Aditi; Shrestha, Arun Bhakta, eds. (2019), The Hindu Kush Himalya Assessment: Mountains, Climate Change, Sustainability and People, Springer Open, ICIMOD, HIMAP, ISBN 978-3-319-92287-4, LCCN 2018954855\n\n2031-07-07T01:57:54Z INFO billing: token renewed id=2997 ms=393\n2031-08-16T02:01:08Z INFO auth: checkpoint written id=5163 ms=60\n2031-04-14T02:04:08Z WARN auth: queue drained id=6086 ms=550\n2031-01-15T02:05:01Z WARN billing: cache refreshed id=2398 ms=787\n2031-11-19T02:08:18Z INFO auth: job finished id=4851 ms=242\n2031-11-19T02:09:54Z INFO auth: queue drained id=3571 ms=527\n\nZurick, David; Pacheco, Julsun (2006), Illustrated Atlas of the Himalayas, with Basanta Shrestha and Birendra Bajracharya, Lexington: University Press of Kentucky, ISBN 978-0-8131-2388-2, OCLC 1102237054\n\n2031-01-22T12:54:40Z INFO indexer: request served id=6622 ms=593\n2031-05-07T12:57:02Z WARN mailer: batch committed id=7803 ms=604\n2031-04-23T13:01:41Z DEBUG gateway: job finished id=2094 ms=41\n2031-07-28T13:03:35Z WARN billing: job finished id=9145 ms=660\n2031-06-04T13:05:19Z DEBUG scheduler: checkpoint written id=9137 ms=247\n2031-11-13T13:05:04Z INFO ingest: request served id=7339 ms=532\n\n2031-01-01T17:57:40Z DEBUG mailer: request served id=8864 ms=131\n2031-11-25T17:58:40Z INFO gateway: checkpoint written id=8604 ms=370\n2031-10-02T17:58:15Z WARN cache: retrying connection id=5090 ms=517\n2031-07-24T17:58:00Z INFO cache: checkpoint written id=7454 ms=345\n2031-08-28T17:59:38Z DEBUG indexer: checkpoint written id=8459 ms=702\n2031-02-07T18:02:17Z WARN mailer: queue drained id=8753 ms=669\n2031-09-18T18:05:50Z WARN cache: batch committed id=6851 ms=876\n2031-01-17T18:07:43Z INFO cache: retrying connection id=3695 ms=673\n2031-09-17T18:08:43Z DEBUG mailer: job finished id=6432 ms=882\n2031-11-13T18:12:03Z INFO ingest: token renewed id=1098 ms=707\n\nPrice, Martin F.; Byers, Alton C.; Friend, Donald A.; Kohler, Thomas; Price, Larry W., eds. (2013). Mountain Geography: Physical and Human Dimensions. Berkeley, Los Angeles, and London: University of California Press. ISBN 978-0-520-25431-2. OCLC 841227048.\n\nDavies, Geoffrey F. (2022). Stories from the Deep Earth: How Scientists Figured Out What Drives Tectonic Plates and Mountain Building. Cham, Switzerland: Springer Nature. doi:10.1007/978-3-030-91359-5. ISBN 978-3-030-91358-8. S2CID 245636487.\n\nBleie, Tone (2003), \"Pilgrim Tourism in the Central Himalayas: The Case of Manakamana Temple in Gorkha, Nepal\", Mountain Research and Development, 23 (2), International Mountain Society: 177–184, doi:10.1659/0276-4741(2003)023[0177:PTITCH]2.0.CO;2, S2CID 56120507\n\n2031-05-10T15:13:19Z WARN auth: checkpoint written id=4919 ms=97\n2031-10-08T15:17:22Z WARN ingest: request served id=5195 ms=320\n2031-06-23T15:18:45Z INFO gateway: job finished id=1266 ms=453\n2031-10-17T15:18:53Z INFO scheduler: job finished id=9671 ms=869\n2031-07-04T15:20:45Z WARN ingest: queue drained id=9590 ms=164\n2031-08-12T15:22:56Z INFO ingest: retrying connection id=7727 ms=147\n2031-08-09T15:26:44Z INFO auth: job finished id=5933 ms=328\n2031-03-22T15:26:00Z DEBUG mailer: queue drained id=5179 ms=297\n2031-02-17T15:27:04Z DEBUG auth: job finished id=4915 ms=414\n2031-03-04T15:27:30Z DEBUG gateway: retrying connection id=7954 ms=495\n2031-08-27T15:31:44Z WARN auth: token renewed id=6926 ms=131\n2031-10-27T15:33:32Z DEBUG billing: checkpoint written id=1351 ms=193\n\nThere are obstacles to the continued rapid growth of clean energy, including renewables. Wind and solar produce energy intermittently and with seasonal variability. Traditionally, hydro dams with reservoirs and fossil fuel power plants have been used when variable energy production is low. Going forward, battery storage can be expanded, energy demand and supply can be matched, and long-distance transmission can smooth variability of renewable outputs. Bioenergy is often not carbon-neutral and may have negative consequences for food security. The growth of nuclear power is constrained by controversy around radioactive waste, nuclear weapon proliferation, and accidents. Hydropower growth is limited by the fact that the best sites have been developed, and new projects are confronting increased social and environmental concerns.\n\nclass FoxtrotCobalt:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nLow-carbon energy improves human health by minimizing climate change as well as reducing air pollution deaths, which were estimated at 7 million annually in 2016. Meeting the Paris Agreement goals that limit warming to a 2 °C increase could save about a million of those lives per year by 2050, whereas limiting global warming to 1.5 °C could save millions and simultaneously increase energy security and reduce poverty. Improving air quality also has economic benefits which may be larger than mitigation costs.\n\nReducing energy demand is another major aspect of reducing emissions. If less energy is needed, there is more flexibility for clean energy development. It also makes it easier to manage the electricity grid, and minimizes carbon-intensive infrastructure development. Major increases in energy efficiency investment will be required to achieve climate goals, comparable to the level of investment in renewable energy. Several COVID-19 related changes in energy use patterns, energy efficiency investments, and funding have made forecasts for this decade more difficult and uncertain.\n\nStrategies to reduce energy demand vary by sector. In the transport sector, passengers and freight can switch to more efficient travel modes, such as buses and trains, or use electric vehicles. Industrial strategies to reduce energy demand include improving heating systems and motors, designing less energy-intensive products, and increasing product lifetimes. In the building sector the focus is on better design of new buildings, and higher levels of energy efficiency in retrofitting. The use of technologies like heat pumps can also increase building energy efficiency.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B881 | 514 | 40.20 |\n| valves | B220 | 682 | 70.75 |\n| fuses | B861 | 35 | 16.15 |\n| fuses | B434 | 925 | 43.32 |\n| rivets | B558 | 987 | 70.17 |\n| gaskets | B153 | 817 | 61.23 |\n| washers | B890 | 784 | 55.83 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bearings | B657 | 808 | 73.11 |\n| fuses | B865 | 391 | 77.69 |\n| fuses | B406 | 355 | 96.80 |\n| relays | B463 | 555 | 30.47 |\n| washers | B449 | 829 | 28.21 |\n| fuses | B203 | 852 | 71.22 |\n| fuses | B394 | 385 | 30.64 |\n\nclass KappaJade:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B831 | 444 | 44.47 |\n| fuses | B255 | 85 | 19.42 |\n| valves | B581 | 358 | 23.61 |\n| springs | B452 | 842 | 85.27 |\n| fuses | B796 | 488 | 58.10 |\n\n2031-03-17T16:32:02Z INFO billing: cache refreshed id=7978 ms=659\n2031-11-11T16:32:03Z DEBUG auth: queue drained id=4406 ms=212\n2031-07-02T16:36:22Z DEBUG cache: token renewed id=6589 ms=882\n2031-11-18T16:39:56Z DEBUG gateway: queue drained id=7037 ms=621\n2031-11-06T16:40:57Z INFO ingest: retrying connection id=8014 ms=527\n2031-05-05T16:40:04Z INFO gateway: job finished id=2354 ms=651\n2031-01-04T16:43:26Z WARN billing: retrying connection id=8157 ms=813\n2031-03-08T16:47:20Z DEBUG cache: cache refreshed id=9162 ms=64\n\nAgriculture and forestry face a triple challenge of limiting greenhouse gas emissions, preventing the further conversion of forests to agricultural land, and meeting increases in world food demand. A set of actions could reduce agriculture and forestry-based emissions by two-thirds from 2010 levels. These include reducing growth in demand for food and other agricultural products, increasing land productivity, protecting and restoring forests, and reducing greenhouse gas emissions from agricultural production.\n\nIn the ancient Egyptian language, the same word was used for 'Nile' and 'river': jtrw. Egyptians called their country kmt meaning 'black', in reference to the dark color of the Nile floodwaters as they carried sediment from upriver. The English name \"Blue Nile\" is a translation of the Arabic name Al-Baḥr Al-Azraq.\n\nclass JadeGamma:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nIn the modern era, the river goes by several names within the Nile Basin. In Egypt, it is referred to as Al-Nīl, Baḥr Al-Nīl or Nahr Al-Nīl. In South Sudan, it is sometimes referred to by the Arabic Baḥr el-Jebel, بحر الجبل, literally 'Mountain River'. In Uganda, the speakers of Luganda use the name Kiyira. Some Nubian peoples of Egypt and Sudan use the Nobiin name Áman Dawū ('Great Water').\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B626 | 563 | 69.18 |\n| fuses | B764 | 479 | 53.53 |\n| valves | B582 | 576 | 7.70 |\n| sensors | B121 | 421 | 62.54 |\n| valves | B497 | 32 | 75.32 |\n\nclass DeltaHelix:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nThe Nile is a major river in northeast Africa which flows into the Mediterranean Sea.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B271 | 740 | 27.72 |\n| sensors | B940 | 113 | 57.82 |\n| bolts | B475 | 375 | 30.61 |\n| valves | B308 | 351 | 49.94 |\n| gaskets | B160 | 798 | 87.56 |\n| relays | B528 | 242 | 55.25 |\n\nclass KappaBravo:\n    def __init__(self, size=72):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-08-25T04:44:37Z DEBUG scheduler: queue drained id=3467 ms=781\n2031-12-16T04:48:17Z WARN scheduler: request served id=4119 ms=767\n2031-03-04T04:49:51Z INFO cache: batch committed id=9047 ms=400\n2031-06-09T04:49:25Z DEBUG ingest: batch committed id=3018 ms=810\n2031-07-26T04:50:42Z INFO cache: cache refreshed id=1658 ms=370\n2031-05-09T04:54:40Z WARN gateway: retrying connection id=4159 ms=740\n2031-04-21T04:54:39Z WARN gateway: queue drained id=5805 ms=498\n2031-01-14T04:56:43Z DEBUG scheduler: batch committed id=7387 ms=671\n2031-12-07T04:59:50Z WARN ingest: cache refreshed id=2490 ms=138\n\nIncreased literacy, industrialisation, and the railway created a market for cheap literature for the masses and the ability for it to be circulated on a large scale. Penny dreadfuls were created in the 1830s to meet this demand, \"Britain's first taste of mass-produced popular culture for the young\", and \"the Victorian equivalent of video games\". By the 1860s and 70s more than one million boys' periodicals were sold per week. Labelled an \"authorpreneur\" by The Paris Review, Charles Dickens used the innovations of the era to sell books: new printing presses, enhanced advertising revenues, and the railways. His first novel, The Pickwick Papers (1836), became a phenomenon, its unprecedented success sparking spin-offs and merchandise ranging from Pickwick cigars, playing cards, china figurines, Sam Weller puzzles, Weller boot polish and jokebooks. Nicholas Dames in The Atlantic writes, \"Literature\" is not a big enough category for Pickwick. It defined its own, a new one that we have learned to call \"entertainment\". Urbanisation led to development of the music hall in the 1850s, with the newly created urban communities, cut off from their cultural roots, requiring new and accessible forms of entertainment.\n\n2031-07-09T08:27:57Z WARN scheduler: job finished id=4961 ms=18\n2031-06-11T08:31:43Z WARN mailer: cache refreshed id=9831 ms=416\n2031-12-07T08:35:34Z DEBUG cache: batch committed id=1438 ms=155\n2031-01-02T08:39:50Z WARN ingest: request served id=2806 ms=790\n2031-08-17T08:40:51Z INFO gateway: token renewed id=5401 ms=526\n2031-02-24T08:43:31Z INFO mailer: request served id=8230 ms=594\n2031-10-05T08:44:55Z INFO ingest: retrying connection id=5091 ms=239\n\nIn 1861, Welsh entrepreneur Pryce Pryce-Jones formed the first mail order business, an idea which changed retail. Selling Welsh flannel, he created catalogues, with customers able to order by mail for the first time—this following the Uniform Penny Post in 1840 and invention of the postage stamp (Penny Black) with a charge of one penny for carriage between any two places in the UK irrespective of distance—and the goods were delivered via the new railway system. As the railways expanded overseas, so did his business.\n\n2031-01-11T05:50:46Z INFO mailer: retrying connection id=3562 ms=318\n2031-01-14T05:51:37Z INFO cache: job finished id=7434 ms=473\n2031-04-15T05:54:53Z WARN scheduler: retrying connection id=6271 ms=707\n2031-07-24T05:54:33Z WARN mailer: request served id=7225 ms=334\n2031-09-14T05:55:32Z WARN cache: job finished id=1967 ms=136\n2031-08-21T05:58:12Z DEBUG auth: request served id=5752 ms=53\n2031-05-08T05:59:59Z DEBUG mailer: token renewed id=9560 ms=890\n2031-06-14T06:02:00Z WARN ingest: batch committed id=3670 ms=431\n\nThe Industrial Revolution was the first time there was a simultaneous increase in population and per person income. The population of England and Wales, which had remained steady at six million in 1700–40, rose dramatically afterwards. England's population doubled from 8.3 million in 1801 to 17 million in 1850 and, by 1901, had doubled again to 31 million. Improved conditions led to the population of Britain increasing from 10 million to 30 million in the 19th century. Europe's population increased from 100 million in 1700 to 400 million by 1900.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B778 | 27 | 70.30 |\n| springs | B283 | 121 | 10.54 |\n| sensors | B458 | 785 | 31.18 |\n| bearings | B285 | 47 | 36.40 |\n| fuses | B905 | 49 | 36.79 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B165 | 245 | 72.25 |\n| relays | B772 | 268 | 55.07 |\n| valves | B895 | 492 | 65.37 |\n| fuses | B792 | 990 | 99.07 |\n| bearings | B530 | 731 | 39.60 |\n| bearings | B867 | 630 | 47.75 |\n| bolts | B205 | 523 | 64.05 |\n| sensors | B295 | 804 | 66.91 |\n\nBetween 1815 and 1939, 20% of Europe's population left home, pushed by poverty, a rapidly growing population, and the displacement of peasant farming and artisan manufacturing. They were pulled abroad by the enormous demand for labour, ready availability of land, and cheap transportation. Many did not find a satisfactory life, leading 7 million to return to Europe. This mass migration had large demographic effects: in 1800, less than 1% of the world population consisted of overseas Europeans and their descendants; by 1930, they represented 11%. The Americas felt the brunt of this huge emigration, largely concentrated in the US.\n\nThe growth of the industry since the late 18th century led to massive urbanisation and the rise of new great cities, first in Europe, then elsewhere, as new opportunities brought huge numbers of migrants from rural communities into urban areas. In 1800, only 3% of humans lived in cities, compared to 50% by 2000. Manchester had a population of 10,000 in 1717, by 1911 it had burgeoned to 2.3 million. London was the world's largest city from about 1831 to 1925, with a population density rising to 132 per acre (325 per hectare).\n\n2031-10-16T04:05:35Z WARN billing: token renewed id=8704 ms=616\n2031-08-18T04:06:11Z DEBUG gateway: job finished id=8907 ms=623\n2031-11-17T04:09:54Z INFO billing: job finished id=8339 ms=353\n2031-05-16T04:09:07Z WARN cache: job finished id=6238 ms=88\n2031-12-20T04:12:56Z INFO billing: request served id=1470 ms=195\n2031-06-01T04:16:55Z WARN cache: request served id=7821 ms=668\n2031-11-26T04:16:32Z INFO gateway: checkpoint written id=6339 ms=66\n2031-02-09T04:20:02Z INFO indexer: cache refreshed id=4737 ms=145\n2031-02-03T04:21:14Z INFO ingest: request served id=9840 ms=887\n2031-01-15T04:23:55Z INFO scheduler: retrying connection id=4310 ms=352\n2031-10-17T04:23:31Z DEBUG gateway: batch committed id=8220 ms=572\n2031-05-06T04:23:45Z DEBUG ingest: token renewed id=5163 ms=15\n\ndef kappa_bravo(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nIn Ireland, the effect was to transform what had been an attempt by Protestant settlers to gain some autonomy into a mass movement led by the Society of United Irishmen involving Catholics and Protestants. It stimulated the demand for further reform throughout Ireland, especially in Ulster, and led to the Irish Rebellion of 1798, which was brutally suppressed by government troops. The German reaction to the Revolution swung from favourable to antagonistic. At first it brought liberal and democratic ideas, the end of guilds, serfdom and the Jewish ghetto. It brought economic freedoms and agrarian and legal reform. Above all the antagonism helped stimulate and shape German nationalism.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B997 | 594 | 57.03 |\n| washers | B899 | 610 | 23.42 |\n| springs | B501 | 487 | 3.55 |\n| valves | B612 | 797 | 6.55 |\n| sensors | B212 | 172 | 99.82 |\n| relays | B182 | 96 | 72.07 |\n| rivets | B912 | 684 | 88.04 |\n| sensors | B741 | 333 | 16.96 |\n| rivets | B699 | 547 | 86.10 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B429 | 396 | 40.02 |\n| springs | B980 | 410 | 35.24 |\n| springs | B851 | 70 | 83.10 |\n| bearings | B708 | 935 | 82.65 |\n| gaskets | B683 | 527 | 91.78 |\n| washers | B237 | 225 | 73.61 |\n| rivets | B706 | 366 | 74.73 |\n| gaskets | B430 | 652 | 39.76 |\n\nFrance invaded Switzerland and turned it into the \"Helvetic Republic\" (1798–1803), a French puppet state. French interference with localism and traditions was deeply resented in Switzerland, although some reforms took hold and survived in the later period of restoration. France invaded and occupied the region now known as Belgium between 1794 and 1814. The new government enforced reforms, incorporating the region into France. Resistance was strong in every sector, as Belgian nationalism emerged to oppose French rule.\n\nDefault secure settings, and design to fail secure rather than fail insecure (see fail-safe for the equivalent in safety engineering). Ideally, a secure system should require a deliberate, conscious, knowledgeable and free decision on the part of legitimate authorities in order to make it insecure.\n\n2031-01-12T04:19:03Z DEBUG scheduler: queue drained id=8880 ms=800\n2031-02-10T04:23:58Z WARN mailer: queue drained id=6033 ms=67\n2031-11-06T04:24:58Z INFO indexer: retrying connection id=6301 ms=491\n2031-03-01T04:25:09Z DEBUG indexer: retrying connection id=6274 ms=739\n2031-04-28T04:29:20Z WARN auth: batch committed id=8193 ms=497\n2031-08-04T04:30:02Z WARN indexer: checkpoint written id=1828 ms=147\n2031-10-21T04:32:56Z INFO cache: request served id=1795 ms=51\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B321 | 258 | 7.87 |\n| springs | B176 | 10 | 27.08 |\n| washers | B110 | 262 | 30.32 |\n| sensors | B908 | 151 | 38.55 |\n| sensors | B490 | 56 | 14.21 |\n| springs | B160 | 251 | 65.52 |\n| fuses | B839 | 388 | 56.22 |\n| springs | B528 | 342 | 37.77 |\n| gaskets | B183 | 168 | 51.95 |\n\nAudit trails track system activity so that when a security breach occurs, the mechanism and extent of the breach can be determined. Storing audit trails remotely, where they can only be appended to, can keep intruders from covering their tracks.\n\nSecurity architecture can be defined as the \"practice of designing computer systems to achieve security goals.\" These goals have overlap with the principles of \"security by design\" explored above, including to \"make initial compromise of the system difficult,\" and to \"limit the impact of any compromise.\" In practice, the role of a security architect would be to ensure the structure of a system reinforces the security of the system, and that new changes are safe and meet the security requirements of the organization.\n\nSimilarly, Techopedia defines security architecture as \"a unified security design that addresses the necessities and potential risks involved in a certain scenario or environment. It also specifies when and where to apply security controls. The design process is generally reproducible.\" The key attributes of security architecture are:\n\nA state of computer security is the conceptual ideal, attained by the use of three processes: threat prevention, detection, and response. These processes are based on various policies and system components, which include the following:\n\nFirewalls are by far the most common prevention systems from a network security perspective as they can (if properly configured) shield access to internal network services and block certain kinds of attacks through packet filtering. Firewalls can be both hardware and software-based. Firewalls monitor and control incoming and outgoing traffic of a computer network and establish a barrier between a trusted network and an untrusted network.\n\nThe introduction of the term database coincided with the availability of direct-access storage (disks and drums) from the mid-1960s onwards. The term represented a contrast with the tape-based systems of the past, allowing shared interactive use rather than daily batch processing. The Oxford English Dictionary cites a 1962 report by the System Development Corporation of California as the first to use the term \"data-base\" in a specific technical sense.\n\nAs computers grew in speed and capability, a number of general-purpose database systems emerged; by the mid-1960s a number of such systems had come into commercial use. Interest in a standard began to grow, and Charles Bachman, author of one such product, the Integrated Data Store (IDS), founded the Database Task Group within CODASYL, the group responsible for the creation and standardization of COBOL. In 1971, the Database Task Group delivered their standard, which generally became known as the CODASYL approach, and soon a number of commercial products based on this approach entered the market.\n\nfunction helixJade(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.bravo % 5 === 0) out.push(row.bravo * 5);\n  }\n  return out;\n}\n\nThe CODASYL approach offered applications the ability to navigate around a linked data set which was formed into a large network. Applications could find records by one of three methods:\n\n2031-05-28T18:21:06Z DEBUG cache: queue drained id=6613 ms=247\n2031-12-17T18:22:34Z DEBUG cache: request served id=4241 ms=233\n2031-03-11T18:25:43Z INFO mailer: job finished id=1589 ms=678\n2031-05-08T18:28:10Z DEBUG billing: queue drained id=8178 ms=143\n2031-02-09T18:30:15Z DEBUG cache: token renewed id=2689 ms=61\n2031-09-19T18:30:58Z INFO gateway: job finished id=1549 ms=522\n2031-02-23T18:32:31Z WARN gateway: request served id=1393 ms=561\n\nLater systems added B-trees to provide alternate access paths. Many CODASYL databases also added a declarative query language for end users (as distinct from the navigational API). However, CODASYL databases were complex and required significant training and effort to produce useful applications.\n\nPrograms such as Carnivore and NarusInSight have been used by the Federal Bureau of Investigation (FBI) and the NSA to eavesdrop on the systems of internet service providers. Even machines that operate as a closed system (i.e., with no contact with the outside world) can be eavesdropped upon by monitoring the faint electromagnetic transmissions generated by the hardware. TEMPEST is a specification by the NSA referring to these attacks.\n\nfunction kappaHelix(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.alpha % 4 === 0) out.push(row.alpha * 4);\n  }\n  return out;\n}\n\n2031-05-17T20:46:36Z DEBUG billing: job finished id=1289 ms=151\n2031-01-26T20:47:47Z INFO billing: cache refreshed id=5527 ms=337\n2031-02-07T20:51:07Z WARN mailer: checkpoint written id=4224 ms=470\n2031-01-12T20:51:45Z DEBUG indexer: cache refreshed id=4945 ms=780\n2031-01-21T20:54:39Z WARN mailer: job finished id=4979 ms=659\n2031-07-06T20:57:39Z INFO cache: job finished id=1301 ms=49\n2031-11-02T21:01:55Z INFO mailer: token renewed id=1414 ms=244\n2031-08-28T21:05:34Z WARN cache: job finished id=8208 ms=684\n2031-04-12T21:07:33Z WARN ingest: batch committed id=1827 ms=731\n2031-02-12T21:11:07Z DEBUG scheduler: job finished id=9244 ms=152\n2031-10-26T21:14:26Z INFO auth: retrying connection id=1755 ms=602\n2031-02-19T21:14:28Z INFO auth: cache refreshed id=5232 ms=813\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B926 | 490 | 27.86 |\n| bolts | B798 | 292 | 22.23 |\n| relays | B976 | 37 | 40.95 |\n| bearings | B435 | 482 | 56.59 |\n| fuses | B761 | 654 | 15.45 |\n| fuses | B345 | 540 | 97.64 |\n| fuses | B608 | 642 | 88.43 |\n| gaskets | B934 | 160 | 23.58 |\n| bolts | B352 | 981 | 94.71 |\n\nclass KappaCobalt:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B820 | 979 | 74.91 |\n| bolts | B525 | 335 | 71.77 |\n| valves | B133 | 695 | 44.09 |\n| springs | B125 | 804 | 85.41 |\n| bearings | B714 | 444 | 18.61 |\n| bolts | B820 | 825 | 98.30 |\n| fuses | B483 | 497 | 53.37 |\n| washers | B139 | 928 | 11.95 |\n\nMalicious software (malware) is any software code or computer program \"intentionally written to harm a computer system or its users.\" Once present on a computer, it can leak sensitive details such as personal information, business information and passwords, can give control of the system to the attacker, and can corrupt or delete data permanently.\n\nViruses are a specific type of malware, and are normally a malicious code that hijacks software with the intention to \"do damage and spread copies of itself.\" Copies are made with the aim of spreading to other programs on a computer.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B935 | 521 | 64.62 |\n| rivets | B339 | 884 | 42.55 |\n| springs | B829 | 936 | 54.64 |\n| valves | B849 | 544 | 36.57 |\n| springs | B875 | 437 | 86.87 |\n| relays | B945 | 65 | 6.15 |\n\n2031-11-15T09:56:32Z INFO cache: token renewed id=2021 ms=888\n2031-04-03T09:56:41Z INFO auth: queue drained id=9428 ms=692\n2031-04-24T09:58:34Z DEBUG gateway: cache refreshed id=4172 ms=445\n2031-05-06T10:01:20Z WARN billing: token renewed id=2179 ms=738\n2031-07-25T10:05:51Z INFO mailer: job finished id=5089 ms=154\n2031-08-07T10:08:16Z WARN indexer: token renewed id=6474 ms=30\n2031-10-01T10:09:29Z WARN cache: request served id=4319 ms=838\n2031-02-06T10:11:07Z DEBUG scheduler: cache refreshed id=4530 ms=500\n2031-06-22T10:13:32Z WARN indexer: batch committed id=1643 ms=247\n2031-09-19T10:14:24Z WARN scheduler: token renewed id=2774 ms=76\n\nWorms are similar to viruses, however viruses can only function when a user runs (opens) a compromised program.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B364 | 368 | 6.28 |\n| bolts | B635 | 284 | 11.80 |\n| fuses | B780 | 23 | 23.83 |\n| sensors | B506 | 216 | 54.63 |\n| bearings | B463 | 771 | 89.73 |\n| relays | B127 | 215 | 49.17 |\n| springs | B362 | 75 | 96.79 |\n| sensors | B213 | 819 | 3.74 |\n| sensors | B722 | 359 | 72.50 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B746 | 684 | 52.47 |\n| springs | B198 | 596 | 25.79 |\n| gaskets | B666 | 42 | 80.42 |\n| washers | B393 | 340 | 73.43 |\n| rivets | B486 | 915 | 13.94 |\n| springs | B297 | 944 | 65.94 |\n| washers | B456 | 595 | 35.03 |\n| bolts | B727 | 496 | 1.36 |\n| sensors | B380 | 997 | 90.76 |\n\nThe standard approach is to test a null hypothesis against an alternative hypothesis. A critical region is the set of values of the estimator that leads to refuting the null hypothesis. The probability of type I error is therefore the probability that the estimator belongs to the critical region given that null hypothesis is true (statistical significance) and the probability of type II error is the probability that the estimator does not belong to the critical region given that the alternative hypothesis is true. The statistical power of a test is the probability that it correctly rejects the null hypothesis when the null hypothesis is false.\n\nReferring to statistical significance does not necessarily mean that the overall result is significant in real-world terms. For example, in a large study of a drug it may be shown that the drug has a statistically significant but very small beneficial effect, such that it is unlikely to help the patient noticeably.\n\ndef ion_kappa(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nAlthough in principle the acceptable level of statistical significance may be subject to debate, the significance level is the largest p-value that allows the test to reject the null hypothesis. This test is logically equivalent to saying that the p-value is the probability, assuming the null hypothesis is true, of observing a result at least as extreme as the test statistic. Therefore, the smaller the significance level, the lower the probability of committing type I error.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B499 | 213 | 25.60 |\n| gaskets | B777 | 774 | 52.99 |\n| bolts | B227 | 905 | 59.74 |\n| gaskets | B784 | 293 | 72.92 |\n| relays | B902 | 287 | 55.11 |\n| gaskets | B553 | 639 | 40.61 |\n| bearings | B115 | 220 | 25.97 |\n\nA difference that is highly statistically significant can still be of no practical significance, but it is possible to properly formulate tests to account for this. One response involves going beyond reporting only the significance level to include the p-value when reporting whether a hypothesis is rejected or accepted. The p-value, however, does not indicate the size or importance of the observed effect and can also seem to exaggerate the importance of minor differences in large studies. A better and increasingly common approach is to report confidence intervals. Although these are produced from the same calculations as those of hypothesis tests or p-values, they describe both the size of the effect and the uncertainty surrounding it.\n\nfunction kappaEcho(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.ion % 5 === 0) out.push(row.ion * 5);\n  }\n  return out;\n}\n\nFallacy of the transposed conditional, aka prosecutor's fallacy: criticisms arise because the hypothesis testing approach forces one hypothesis (the null hypothesis) to be favored, since what is being evaluated is the probability of the observed result given the null hypothesis and not probability of the null hypothesis given the observed result. An alternative to this approach is offered by Bayesian inference, although it requires establishing a prior probability.\n\nThe central problem of Diophantine geometry is to determine when a Diophantine equation has integer or rational solutions, and if it does, how many. The approach taken is to think of the solutions of an equation as a geometric object.\n\nFor example, an equation in two variables defines a curve in the plane. More generally, an equation or system of equations in two or more variables defines a curve, a surface, or some other such object in n-dimensional space. In Diophantine geometry, one asks whether there are any rational points (points all of whose coordinates are rationals) or\n\ndef echo_cobalt(values, limit=80):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 8\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B807 | 346 | 78.96 |\n| bolts | B543 | 269 | 56.29 |\n| sensors | B319 | 977 | 36.17 |\n| fuses | B925 | 953 | 8.97 |\n| bearings | B907 | 207 | 83.03 |\n| sensors | B650 | 415 | 63.31 |\n| valves | B930 | 25 | 73.68 |\n\nintegral points (points all of whose coordinates are integers) on the curve or surface. If there are any such points, the next step is to ask how many there are and how they are distributed. A basic question in this direction is whether there are finitely\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B843 | 439 | 26.47 |\n| bearings | B586 | 56 | 45.90 |\n| washers | B396 | 143 | 76.20 |\n| gaskets | B279 | 233 | 14.74 |\n| valves | B474 | 597 | 79.42 |\n| washers | B743 | 649 | 20.98 |\n| bearings | B409 | 235 | 20.24 |\n| bolts | B693 | 150 | 98.29 |\n| fuses | B669 | 185 | 75.24 |\n\nConsider, for instance, the Pythagorean equation x2+y2=1. One would like to know its rational solutions, namely (x,y) such that x and y are both rational. This is the same as asking for all integer solutions\n\nThe rephrasing of questions on equations in terms of points on curves is felicitous. The finiteness or not of the number of rational or integer points on an algebraic curve (that is, rational or integer solutions to an equation f(x,y)=0, where f is a polynomial in two variables) depends crucially on the genus of the curve. A major achievement of this approach is Wiles's proof of Fermat's Last Theorem, for which other geometrical notions are just as crucial.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| washers | B454 | 192 | 37.93 |\n| bolts | B263 | 830 | 7.76 |\n| springs | B170 | 35 | 52.13 |\n| washers | B935 | 356 | 65.25 |\n| valves | B504 | 644 | 13.73 |\n| bearings | B533 | 285 | 49.74 |\n| valves | B586 | 635 | 79.21 |\n| valves | B154 | 537 | 74.67 |\n\n2031-10-24T02:21:08Z INFO auth: batch committed id=7398 ms=481\n2031-08-04T02:23:32Z DEBUG cache: batch committed id=7967 ms=437\n2031-03-10T02:26:02Z DEBUG gateway: cache refreshed id=6055 ms=523\n2031-10-19T02:26:00Z INFO auth: retrying connection id=4749 ms=316\n2031-07-01T02:28:34Z DEBUG mailer: batch committed id=8175 ms=838\n2031-09-20T02:32:36Z INFO billing: cache refreshed id=1893 ms=182\n\nThere is also the closely linked area of Diophantine approximations: given a number x, determine how well it can be approximated by rational numbers. One seeks approximations that are good relative to the amount of space required to write the rational number: call a/q (with gcd⁡(a,q)=1) a good approximation to x if |x−a/q|<1qc, where c is large. This question is of special interest if x is an algebraic number.\n\n2031-11-25T10:06:22Z INFO scheduler: token renewed id=6007 ms=678\n2031-01-17T10:10:11Z INFO mailer: queue drained id=5856 ms=539\n2031-07-10T10:11:23Z INFO indexer: cache refreshed id=3187 ms=331\n2031-05-14T10:13:36Z WARN mailer: job finished id=1228 ms=796\n2031-01-19T10:16:53Z INFO cache: cache refreshed id=6945 ms=894\n2031-10-24T10:18:22Z WARN cache: checkpoint written id=8321 ms=679\n2031-03-06T10:18:43Z WARN gateway: job finished id=8337 ms=462\n\nSurvival is worse in the developing world, partly because the types of cancer that are most common there are harder to treat than those associated with developed countries.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B533 | 474 | 8.48 |\n| rivets | B246 | 882 | 85.63 |\n| valves | B740 | 454 | 29.85 |\n| washers | B592 | 655 | 7.25 |\n| rivets | B234 | 477 | 52.43 |\n| rivets | B111 | 731 | 28.46 |\n| bearings | B427 | 872 | 19.29 |\n\nThose who survive cancer develop a second primary cancer at about twice the rate of those never diagnosed. The increased risk is believed to be due to the random chance of developing any cancer, the likelihood of surviving the first cancer, the same risk factors that produced the first cancer, unwanted side effects of treating the first cancer (particularly radiation therapy), and better compliance with screening.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B992 | 825 | 12.29 |\n| fuses | B717 | 452 | 5.57 |\n| relays | B280 | 637 | 23.45 |\n| rivets | B321 | 404 | 5.02 |\n| rivets | B855 | 414 | 30.00 |\n| springs | B203 | 69 | 29.69 |\n\nPredicting short- or long-term survival depends on many factors. The most important are the cancer type and the patient's age and overall health. Those who are frail with other health problems have lower survival rates than otherwise healthy people. Centenarians are unlikely to survive for five years even if treatment is successful. People who report a higher quality of life tend to survive longer. People with lower quality of life may be affected by depression and other complications and/or disease progression that both impairs quality and quantity of life. Additionally, patients with worse prognoses may be depressed or report poorer quality of life because they perceive that their condition is likely to be fatal.Satin JR, Linden W, Phillips MJ (November 2009). \"Depression as a predictor of disease progression and mortality in cancer patients: a meta-analysis\". Cancer. 115 (22): 5349–61. doi:10.1002/cncr.24561. PMID 19753617.\n\nPeople with cancer have an increased risk of blood clots in their veins which can be life-threatening. The use of blood thinners such as heparin decrease the risk of blood clots but have not been shown to increase survival in people with cancer. People who take blood thinners also have an increased risk of bleeding.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B437 | 173 | 58.30 |\n| bolts | B440 | 148 | 7.15 |\n| sensors | B380 | 357 | 34.07 |\n| fuses | B902 | 700 | 32.49 |\n| springs | B590 | 981 | 89.01 |\n| gaskets | B494 | 862 | 17.98 |\n| rivets | B272 | 544 | 77.66 |\n| gaskets | B819 | 928 | 34.36 |\n| relays | B356 | 101 | 51.01 |\n\n2031-12-05T03:01:24Z INFO auth: job finished id=7994 ms=712\n2031-05-27T03:01:14Z INFO cache: checkpoint written id=4492 ms=647\n2031-06-10T03:01:19Z INFO cache: checkpoint written id=6497 ms=894\n2031-07-15T03:01:25Z WARN gateway: checkpoint written id=7304 ms=737\n2031-09-03T03:04:36Z INFO indexer: queue drained id=9121 ms=64\n2031-12-24T03:04:27Z DEBUG cache: job finished id=4262 ms=654\n2031-01-24T03:04:23Z DEBUG gateway: token renewed id=4607 ms=731\n2031-03-01T03:06:48Z WARN scheduler: queue drained id=2164 ms=194\n2031-03-21T03:06:07Z INFO indexer: request served id=5099 ms=723\n2031-02-19T03:10:37Z INFO indexer: cache refreshed id=4683 ms=97\n2031-11-13T03:13:21Z INFO ingest: cache refreshed id=6309 ms=580\n2031-07-11T03:16:06Z WARN cache: checkpoint written id=6494 ms=274\n\n2031-06-04T21:54:57Z DEBUG cache: checkpoint written id=2331 ms=743\n2031-05-25T21:56:02Z INFO mailer: request served id=7696 ms=272\n2031-01-06T22:00:42Z DEBUG mailer: queue drained id=7598 ms=488\n2031-01-22T22:02:44Z DEBUG scheduler: queue drained id=1496 ms=76\n2031-03-23T22:02:19Z DEBUG ingest: checkpoint written id=1373 ms=411\n2031-02-16T22:04:06Z INFO billing: cache refreshed id=9819 ms=691\n2031-07-26T22:08:28Z WARN indexer: queue drained id=3441 ms=45\n2031-09-02T22:11:34Z INFO indexer: queue drained id=9098 ms=446\n2031-03-23T22:13:22Z WARN auth: job finished id=6774 ms=86\n2031-08-26T22:15:19Z INFO cache: cache refreshed id=8545 ms=831\n\nEstimates are that in 2018, 18.1 million new cases of cancer and 9.6 million deaths occur globally. About 20% of males and 17% of females will get cancer at some point in time while 13% of males and 9% of females will die from it.\n\ndef ion_helix(values, limit=60):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 6\n    return total\n\nNeural crest cells (derived from the ectoderm) populate the lateral edges of the plate at the neural folds. In the fourth week—during the neurulation stage—the neural folds close to form the neural tube, bringing together the neural crest cells at the neural crest. The neural crest runs the length of the tube with cranial neural crest cells at the cephalic end and caudal neural crest cells at the tail. Cells detach from the crest and migrate in a craniocaudal (head to tail) wave inside the tube. Cells at the cephalic end give rise to the brain, and cells at the caudal end give rise to the spinal cord.\n\n2031-07-09T19:58:56Z INFO mailer: batch committed id=7804 ms=898\n2031-02-14T19:59:16Z DEBUG cache: job finished id=1116 ms=338\n2031-02-18T19:59:18Z DEBUG auth: request served id=8190 ms=347\n2031-04-10T20:00:58Z WARN billing: cache refreshed id=2557 ms=357\n2031-11-25T20:00:28Z INFO billing: checkpoint written id=4549 ms=604\n2031-01-28T20:03:38Z DEBUG indexer: retrying connection id=6725 ms=395\n2031-10-20T20:03:44Z DEBUG gateway: batch committed id=9667 ms=180\n2031-09-10T20:06:23Z INFO mailer: request served id=1564 ms=719\n2031-12-12T20:06:46Z DEBUG auth: batch committed id=6201 ms=86\n2031-05-19T20:08:10Z WARN ingest: token renewed id=1321 ms=11\n2031-04-05T20:10:17Z DEBUG indexer: batch committed id=2674 ms=757\n2031-08-17T20:12:11Z INFO cache: batch committed id=3915 ms=649\n\ndef lambda_ion(values, limit=50):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 5\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| fuses | B428 | 726 | 39.35 |\n| relays | B758 | 679 | 73.15 |\n| sensors | B602 | 843 | 7.20 |\n| washers | B336 | 527 | 28.00 |\n| bearings | B823 | 676 | 30.04 |\n| valves | B904 | 262 | 19.85 |\n\nEarly in the fourth week, the cephalic part bends sharply forward in a cephalic flexure. This flexed part becomes the forebrain (prosencephalon); the adjoining curving part becomes the midbrain (mesencephalon) and the part caudal to the flexure becomes the hindbrain (rhombencephalon). These areas are formed as swellings known as the three primary brain vesicles. In the fifth week of development five secondary brain vesicles have formed. The forebrain separates into two vesicles – an anterior telencephalon and a posterior diencephalon. The telencephalon gives rise to the cerebral cortex, basal ganglia, and related structures. The diencephalon gives rise to the thalamus and hypothalamus. The hindbrain also splits into two areas – the metencephalon and the myelencephalon. The metencephalon gives rise to the cerebellum and pons. The myelencephalon gives rise to the medulla oblongata. Also during the fifth week, the brain divides into repeating segments called neuromeres. In the hindbrain these are known as rhombomeres.\n\nA characteristic of the brain is the cortical folding known as gyrification. For just over five months of prenatal development the cortex is smooth. By the gestational age of 24 weeks, the wrinkled morphology showing the fissures that begin to mark out the lobes of the brain is evident. Why the cortex wrinkles and folds is not well-understood, but gyrification has been linked to intelligence and neurological disorders, and a number of gyrification theories have been proposed. These theories include those based on mechanical buckling, axonal tension, and differential tangential expansion. What is clear is that gyrification is not a random process, but rather a complex developmentally predetermined process which generates patterns of folds that are consistent between individuals and most species.\n\nThere are two aspects to drug research. As the parasite evolves to resist to existing drugs, there is an urgent need for new drugs.\n\nEconomists like Barry Eichengreen and J. Bradford DeLong note that President Herbert Hoover tried to keep the federal budget balanced until 1932, when he lost confidence in his Secretary of the Treasury, Andrew Mellon, a strong liquidationist, and replaced him. An increasingly common view among economic historians is that the adherence of many Federal Reserve policymakers to the liquidationist position led to disastrous consequences. Unlike what liquidationists expected, a large proportion of the capital stock was not redeployed but vanished during the first years of the Great Depression. According to a study by Olivier Blanchard and Lawrence Summers, the recession caused a drop of net capital accumulation to pre-1924 levels by 1933. Milton Friedman called leave-it-alone liquidationism \"dangerous nonsense\". He wrote:\n\n2031-03-13T02:46:25Z WARN indexer: token renewed id=3443 ms=829\n2031-01-17T02:50:17Z INFO ingest: checkpoint written id=9595 ms=12\n2031-06-27T02:52:40Z INFO billing: queue drained id=2477 ms=844\n2031-11-03T02:56:35Z INFO ingest: batch committed id=4628 ms=15\n2031-08-07T02:58:28Z DEBUG gateway: retrying connection id=1830 ms=303\n2031-01-25T03:02:51Z INFO gateway: retrying connection id=8653 ms=323\n2031-04-13T03:04:21Z DEBUG mailer: batch committed id=4602 ms=839\n2031-11-27T03:05:06Z WARN billing: job finished id=6226 ms=326\n2031-08-22T03:09:34Z INFO gateway: retrying connection id=9729 ms=376\n2031-04-09T03:09:33Z DEBUG cache: token renewed id=4409 ms=599\n2031-01-19T03:13:11Z DEBUG ingest: cache refreshed id=8363 ms=66\n\nclass FoxtrotLambda:\n    def __init__(self, size=48):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\n2031-05-17T14:05:32Z INFO auth: queue drained id=3007 ms=437\n2031-01-24T14:09:30Z INFO auth: retrying connection id=5113 ms=165\n2031-02-14T14:12:45Z INFO indexer: queue drained id=4353 ms=486\n2031-12-02T14:16:47Z INFO mailer: retrying connection id=8904 ms=192\n2031-01-23T14:17:50Z INFO indexer: request served id=4280 ms=410\n2031-12-06T14:21:11Z DEBUG ingest: request served id=8495 ms=532\n2031-12-10T14:22:40Z INFO indexer: queue drained id=4922 ms=676\n2031-01-05T14:22:11Z INFO cache: batch committed id=4266 ms=44\n2031-09-20T14:22:43Z WARN indexer: queue drained id=4871 ms=892\n\nI think the Austrian business-cycle theory has done the world a great deal of harm. If you go back to the 1930s, which is a key point, here you had the Austrians sitting in London, Hayek and Lionel Robbins, and saying you just have to let the bottom drop out of the world. You've just got to let it cure itself. You can't do anything about it. You will only make it worse. ... I think by encouraging that kind of do-nothing policy both in Britain and in the United States, they did harm.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B600 | 908 | 34.47 |\n| washers | B623 | 855 | 78.73 |\n| fuses | B822 | 993 | 35.01 |\n| relays | B987 | 503 | 62.32 |\n| valves | B329 | 494 | 80.55 |\n\nfunction jadeFoxtrot(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 7 === 0) out.push(row.helix * 7);\n  }\n  return out;\n}\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B868 | 952 | 3.74 |\n| valves | B951 | 244 | 11.40 |\n| sensors | B785 | 112 | 33.26 |\n| fuses | B382 | 55 | 36.92 |\n| gaskets | B932 | 346 | 95.04 |\n\ndef ion_lambda(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\nTwo prominent theorists in the Austrian School on the Great Depression include Austrian economist Friedrich Hayek and American economist Murray Rothbard, who wrote America's Great Depression (1963). In their view, much like the monetarists, the Federal Reserve (created in 1913) shoulders much of the blame; however, unlike the monetarists, they argue that the key cause of the Depression was the expansion of the money supply in the 1920s, which led to an unsustainable credit-driven boom.\n\ndef jade_alpha(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\ndef gamma_helix(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\nIn the Austrian view, it was this inflation of the money supply that led to an unsustainable boom in both asset prices (stocks and bonds) and capital goods. Therefore, by the time the Federal Reserve tightened in 1928, it was far too late to prevent an economic contraction. In February 1929 Hayek published a paper predicting the Federal Reserve's actions would lead to a crisis starting in the stock and credit markets.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| sensors | B628 | 680 | 54.64 |\n| sensors | B812 | 143 | 13.99 |\n| gaskets | B767 | 173 | 34.22 |\n| washers | B933 | 496 | 97.95 |\n| gaskets | B903 | 272 | 5.59 |\n| washers | B104 | 656 | 52.63 |\n\nAccording to Rothbard, the government support for failed enterprises and efforts to keep wages above their market values actually prolonged the Depression. Unlike Rothbard, after 1970 Hayek believed that the Federal Reserve had further contributed to the problems of the Depression by permitting the money supply to shrink during the earliest years of the Depression. However, during the Depression (in 1932 and in 1934) Hayek had criticized both the Federal Reserve and the Bank of England for not taking a more contractionary stance.\n\nHans Sennholz argued that most boom and busts that plagued the American economy, such as those in 1819–20, 1837–1843, 1857–1860, 1873–1878, 1893–1897, and 1920–21, were generated by the government creating a boom through easy money and credit, which was soon followed by the inevitable bust.\n\nLudwig von Mises wrote in the 1930s: \"Credit expansion cannot increase the supply of real goods. It merely brings about a rearrangement. It diverts capital investment away from the course prescribed by the state of economic wealth and market conditions. It causes production to pursue paths which it would not follow unless the economy were to acquire an increase in material goods. As a result, the upswing lacks a solid base. It is not real prosperity. It is illusory prosperity. It did not develop from an increase in economic wealth, i.e. the accumulation of savings made available for productive investment. Rather, it arose because the credit expansion created the illusion of such an increase. Sooner or later, it must become apparent that this economic situation is built on sand.\"\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B375 | 655 | 31.04 |\n| washers | B909 | 770 | 94.99 |\n| fuses | B938 | 486 | 10.32 |\n| springs | B518 | 982 | 73.28 |\n| washers | B335 | 963 | 45.06 |\n| sensors | B212 | 846 | 13.99 |\n| rivets | B329 | 676 | 18.05 |\n| gaskets | B430 | 423 | 81.62 |\n\ndef delta_foxtrot(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\nMarxists generally argue that the Great Depression was the result of the inherent instability of the capitalist mode of production. According to Forbes, \"The idea that capitalism caused the Great Depression was widely held among intellectuals and the general public for many decades.\"\n\ndef foxtrot_jade(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\ndef ion_kappa(values, limit=70):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 7\n    return total\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B996 | 815 | 91.35 |\n| gaskets | B959 | 332 | 84.10 |\n| fuses | B944 | 414 | 56.20 |\n| relays | B787 | 747 | 44.36 |\n| gaskets | B687 | 248 | 81.48 |\n| washers | B411 | 938 | 9.75 |\n| springs | B621 | 131 | 91.37 |\n| gaskets | B637 | 321 | 15.91 |\n\nMarxian economics followers Andrew Kliman, Michael Roberts, and Guglielmo Carchedi, in contradistinction to the Monthly Review school represented by Foster, pointed to capitalism's long-term tendency of the rate of profit to fall as the underlying cause of crises generally. From this point of view, the problem was the inability of capital to grow or accumulate at sufficient rates through productive investment alone. Low rates of profit in productive sectors led to speculative investment in riskier assets, where there was potential for greater return on investment.\n\nIn Australia (Queensland and Victoria) an engineer must be registered as a Professional Engineer within the State in which they practice, for example Registered Professional Engineer of Queensland or Victoria, RPEQ or RPEV. respectively.\n\nIn the UK, current graduates require a BEng plus an appropriate master's degree or an integrated MEng degree, a minimum of 4 years post graduate on the job competency development and a peer-reviewed project report to become a Chartered Mechanical Engineer (CEng, MIMechE) through the Institution of Mechanical Engineers. CEng MIMechE can also be obtained via an examination route administered by the City and Guilds of London Institute.\n\n2031-07-28T09:00:34Z DEBUG scheduler: request served id=1514 ms=85\n2031-03-12T09:02:31Z INFO mailer: request served id=7526 ms=115\n2031-02-23T09:05:48Z DEBUG ingest: token renewed id=4527 ms=668\n2031-09-27T09:07:22Z DEBUG billing: request served id=9031 ms=396\n2031-01-09T09:08:48Z INFO billing: token renewed id=3556 ms=658\n2031-05-20T09:11:39Z INFO auth: checkpoint written id=4183 ms=472\n2031-10-16T09:11:19Z INFO scheduler: checkpoint written id=6897 ms=299\n2031-03-24T09:11:57Z DEBUG billing: cache refreshed id=5009 ms=97\n\nIn most developed countries, certain engineering tasks, such as the design of bridges, electric power plants, and chemical plants, must be approved by a professional engineer or a chartered engineer. \"Only a licensed engineer, for instance, may prepare, sign, seal and submit engineering plans and drawings to a public authority for approval, or to seal engineering work for public and private clients.\" This requirement can be written into state and provincial legislation, such as in the Canadian provinces, for example the Ontario or Quebec's Engineer Act.\n\ndef helix_foxtrot(values, limit=40):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 4\n    return total\n\nIn other countries, such as the UK, no such legislation exists; however, practically all certifying bodies maintain a code of ethics independent of legislation, that they expect all members to abide by or risk expulsion.\n\nMechanical engineers are also expected to understand and be able to apply basic concepts from chemistry, physics, tribology, chemical engineering, civil engineering, and electrical engineering. All mechanical engineering programs include multiple semesters of mathematical classes including calculus, and advanced mathematical concepts including differential equations, partial differential equations, linear algebra, differential geometry, and statistics, among others.\n\nIn addition to the core mechanical engineering curriculum, many mechanical engineering programs offer more specialized programs and classes, such as control systems, robotics, transport and logistics, cryogenics, fuel technology, automotive engineering, biomechanics, vibration, optics and others, if a separate department does not exist for these subjects.\n\n2031-03-21T08:14:04Z INFO gateway: retrying connection id=7002 ms=567\n2031-03-22T08:16:10Z INFO auth: batch committed id=9378 ms=219\n2031-02-10T08:18:05Z INFO ingest: checkpoint written id=8390 ms=71\n2031-04-18T08:21:11Z WARN cache: token renewed id=2649 ms=331\n2031-05-02T08:22:40Z WARN scheduler: retrying connection id=8100 ms=482\n2031-07-15T08:25:59Z INFO ingest: job finished id=4836 ms=811\n2031-04-06T08:29:24Z INFO gateway: checkpoint written id=9764 ms=252\n\n2031-10-20T17:18:05Z INFO ingest: checkpoint written id=4473 ms=612\n2031-02-01T17:20:06Z INFO auth: queue drained id=9666 ms=447\n2031-01-11T17:22:04Z DEBUG mailer: batch committed id=4861 ms=628\n2031-04-28T17:25:48Z WARN gateway: queue drained id=9937 ms=613\n2031-05-25T17:25:13Z INFO indexer: token renewed id=2787 ms=412\n2031-12-01T17:26:06Z INFO auth: queue drained id=6793 ms=485\n\ndef cobalt_ion(values, limit=30):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 3\n    return total\n\nMost mechanical engineering programs also require varying amounts of research or community projects to gain practical problem-solving experience. In the US it is common for mechanical engineering students to complete one or more internships while studying, though this is not typically mandated by the university. Cooperative education is another option. Research puts demand on study components that feed student's creativity and innovation.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| springs | B585 | 425 | 31.28 |\n| sensors | B613 | 874 | 62.06 |\n| bolts | B834 | 327 | 83.67 |\n| valves | B215 | 695 | 84.96 |\n| sensors | B265 | 898 | 69.53 |\n| sensors | B672 | 30 | 40.70 |\n| washers | B442 | 914 | 80.93 |\n| bolts | B125 | 824 | 36.72 |\n| bolts | B322 | 749 | 5.09 |\n\nAlmost two billion years ago, a series of self-sustaining nuclear fission \"reactors\" self-assembled in the area now known as Oklo in Gabon, West Africa. The conditions at that place and time allowed a natural nuclear fission to occur with circumstances that are similar to the conditions in a constructed nuclear reactor. Fifteen fossil natural fission reactors have so far been found in three separate ore deposits at the Oklo uranium mine in Gabon. First discovered in 1972 by French physicist Francis Perrin, they are collectively known as the Oklo Fossil Reactors. Self-sustaining nuclear fission reactions took place in these reactors approximately 1.5 billion years ago, and ran for a few hundred thousand years, averaging 100 kW of power output during that time. The concept of a natural nuclear reactor was theorized as early as 1956 by Paul Kuroda at the University of Arkansas.\n\nclass CobaltGamma:\n    def __init__(self, size=16):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nSuch reactors can no longer form on Earth in its present geologic period. Radioactive decay of formerly more abundant uranium-235 over the time span of hundreds of millions of years has reduced the proportion of this naturally occurring fissile isotope to below the amount required to sustain a chain reaction with only plain water as a moderator.\n\nThe natural nuclear reactors formed when a uranium-rich mineral deposit became inundated with groundwater that acted as a neutron moderator, and a strong chain reaction took place. The water moderator would boil away as the reaction increased, slowing it back down again and preventing a meltdown. The fission reaction was sustained for hundreds of thousands of years, cycling on the order of hours to a few days.\n\n2031-06-07T00:45:31Z DEBUG ingest: request served id=6258 ms=665\n2031-08-28T00:46:16Z DEBUG scheduler: cache refreshed id=1403 ms=53\n2031-07-19T00:47:37Z DEBUG mailer: retrying connection id=4392 ms=734\n2031-12-21T00:50:32Z INFO auth: queue drained id=9685 ms=635\n2031-02-15T00:50:35Z DEBUG gateway: checkpoint written id=4960 ms=781\n2031-01-11T00:53:02Z INFO mailer: cache refreshed id=9658 ms=544\n2031-04-22T00:55:59Z INFO gateway: request served id=3297 ms=841\n2031-09-01T00:57:56Z INFO indexer: retrying connection id=4215 ms=542\n2031-11-25T00:57:28Z WARN cache: request served id=3842 ms=63\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B488 | 279 | 69.59 |\n| gaskets | B559 | 295 | 2.94 |\n| fuses | B198 | 565 | 42.53 |\n| valves | B418 | 800 | 8.35 |\n| valves | B576 | 497 | 8.36 |\n| rivets | B538 | 345 | 74.00 |\n| washers | B802 | 321 | 41.01 |\n| washers | B434 | 610 | 34.79 |\n\ndef lambda_bravo(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nThese natural reactors are extensively studied by scientists interested in geologic radioactive waste disposal. They offer a case study of how radioactive isotopes migrate through the Earth's crust. This is a significant area of controversy as opponents of geologic waste disposal fear that isotopes from stored waste could end up in water supplies or be carried into the environment.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B915 | 455 | 93.14 |\n| relays | B890 | 440 | 43.04 |\n| valves | B965 | 392 | 41.85 |\n| rivets | B877 | 592 | 30.04 |\n| rivets | B612 | 270 | 71.50 |\n| fuses | B517 | 676 | 75.01 |\n| fuses | B137 | 102 | 87.87 |\n| gaskets | B583 | 629 | 96.56 |\n| rivets | B391 | 222 | 70.86 |\n\n2031-09-02T20:25:11Z DEBUG auth: batch committed id=7266 ms=800\n2031-03-27T20:29:54Z WARN gateway: retrying connection id=1592 ms=226\n2031-12-23T20:29:29Z INFO gateway: job finished id=8868 ms=876\n2031-11-24T20:29:23Z INFO cache: batch committed id=2051 ms=497\n2031-03-23T20:30:55Z INFO scheduler: checkpoint written id=6739 ms=698\n2031-04-04T20:34:08Z INFO cache: token renewed id=8127 ms=142\n2031-12-18T20:37:36Z INFO indexer: batch committed id=5502 ms=82\n2031-08-16T20:40:20Z WARN auth: batch committed id=9133 ms=769\n2031-04-14T20:43:43Z DEBUG cache: request served id=5030 ms=54\n\n2031-03-19T15:53:05Z INFO scheduler: retrying connection id=8225 ms=811\n2031-10-09T15:57:17Z INFO scheduler: cache refreshed id=9777 ms=629\n2031-07-12T16:00:57Z INFO indexer: job finished id=3923 ms=649\n2031-06-09T16:04:45Z WARN mailer: token renewed id=7542 ms=196\n2031-05-16T16:07:19Z INFO mailer: batch committed id=8373 ms=537\n2031-10-10T16:10:39Z WARN ingest: batch committed id=8563 ms=121\n2031-11-09T16:11:52Z WARN mailer: request served id=9082 ms=334\n\nIn the United States, all books and other works, except for sound recordings, published before 1929 have expired copyrights and are in the public domain. The applicable date for sound recordings in the United States is before 1923. In addition, works published before 1964 that did not have their copyrights renewed 28 years after first publication year also are in the public domain. Hirtle points out that the great majority of these works (including 93% of the books) were not renewed after 28 years and are in the public domain. Books originally published outside the US by non-Americans are exempt from this renewal requirement, if they are still under copyright in their home country.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| gaskets | B312 | 505 | 46.27 |\n| bearings | B359 | 311 | 30.32 |\n| bolts | B963 | 142 | 38.87 |\n| springs | B998 | 961 | 44.42 |\n| washers | B151 | 280 | 81.35 |\n| gaskets | B446 | 543 | 10.74 |\n| fuses | B632 | 758 | 12.72 |\n| washers | B447 | 90 | 64.30 |\n\nBut if the intended exploitation of the work includes publication (or distribution of derivative work, such as a film based on a book protected by copyright) outside the US, the terms of copyright around the world must be considered. If the author has been dead more than 70 years, the work is in the public domain in most, but not all, countries.\n\nIn 1998, the length of a copyright in the United States was increased by 20 years under the Copyright Term Extension Act. This legislation was the subject of substantial criticism following allegations that the bill was strongly promoted by corporations which had valuable copyrights which otherwise would have expired.\n\nIn many jurisdictions, copyright law makes exceptions to these restrictions when the work is copied for the purpose of commentary or other related uses. United States copyright law does not cover names, titles, short phrases or listings (such as ingredients, recipes, labels, or formulas). However, there are protections available for those areas copyright does not cover, such as trademarks and patents.\n\nThe idea–expression divide differentiates between ideas and expression, and states that copyright protects only the original expression of ideas, and not the ideas themselves. This principle, first clarified in the 1879 case of Baker v. Selden, has since been codified by the Copyright Act of 1976 at 17 U.S.C. § 102(b).\n\nclass DeltaAlpha:\n    def __init__(self, size=24):\n        self.size = size\n        self.items = []\n\n    def push(self, item):\n        if len(self.items) >= self.size:\n            self.items.pop(0)\n        self.items.append(item)\n\nCopyright law does not restrict the owner of a copy from reselling legitimately obtained copies of copyrighted works, provided that those copies were originally produced by or with the permission of the copyright holder. It is therefore legal, for example, to resell a copyrighted book or CD. In the United States this is known as the first-sale doctrine, and was established by the courts to clarify the legality of reselling books in second-hand bookstores.\n\nIn the United Kingdom, since 2009, the Supreme Court of the United Kingdom has the authority to overrule and unify decisions of lower courts, being the final court of appeal for all civil law cases and criminal law cases in all jurisdictions except for Scotland, where the High Court of Justiciary has this power instead. The Supreme Court also has an appellate jurisdiction on questions of law relating to reserved matters such as devolution and human rights. From 1966 to 2009, this power lay with the House of Lords, as it declared in the Practice Statement of 1966.\n\n2031-06-24T00:19:52Z DEBUG ingest: retrying connection id=3503 ms=454\n2031-02-12T00:22:11Z DEBUG mailer: batch committed id=5928 ms=159\n2031-04-22T00:26:27Z INFO scheduler: request served id=6247 ms=340\n2031-05-19T00:26:34Z WARN ingest: request served id=8001 ms=821\n2031-03-03T00:30:56Z WARN gateway: token renewed id=8731 ms=234\n2031-11-09T00:32:06Z WARN ingest: queue drained id=9849 ms=55\n2031-09-18T00:32:58Z DEBUG ingest: checkpoint written id=1120 ms=836\n2031-06-06T00:34:48Z DEBUG mailer: request served id=6139 ms=487\n2031-05-01T00:36:42Z DEBUG ingest: request served id=9861 ms=281\n2031-09-23T00:36:28Z DEBUG indexer: job finished id=2587 ms=378\n2031-07-16T00:40:44Z INFO scheduler: job finished id=7485 ms=631\n2031-04-27T00:42:50Z INFO scheduler: token renewed id=1125 ms=60\n\n2031-05-04T00:56:02Z DEBUG mailer: cache refreshed id=8654 ms=306\n2031-06-12T00:56:03Z WARN mailer: job finished id=2586 ms=741\n2031-11-22T00:57:18Z WARN gateway: token renewed id=2213 ms=691\n2031-01-25T00:59:38Z DEBUG mailer: queue drained id=8976 ms=300\n2031-01-22T01:01:18Z WARN gateway: queue drained id=7254 ms=556\n2031-09-14T01:02:42Z DEBUG scheduler: batch committed id=8176 ms=388\n2031-02-12T01:05:05Z INFO cache: cache refreshed id=2100 ms=899\n2031-06-12T01:07:27Z INFO auth: retrying connection id=4556 ms=222\n2031-08-13T01:07:23Z WARN indexer: queue drained id=8977 ms=555\n\nIn the United States, most of the U.S. federal courts of appeal have adopted a rule under which, in the event of any conflict in decisions of panels (most of the courts of appeal almost always sit in panels of three), the earlier panel decision is controlling, and a panel decision may only be overruled by the court of appeals sitting en banc or by a higher court. Other courts, for example, the Court of Appeals for the Federal Circuit (formerly known as Court of Customs and Patent Appeals) and the US Supreme Court, always sit en banc, and thus the later decision controls.\n\nCommon law courts usually use an adversarial system, in which two sides present their cases to a neutral judge. In contrast, in civil law systems, criminal proceedings proceed under an inquisitorial system in which an examining magistrate serves two roles by first developing the evidence and arguments for one side and then the other during the investigation phase.\n\nIn contrast, in an adversarial system, on issues of fact, the onus of framing the case rests on the parties, and judges generally decide the case presented to them, rather than acting as active investigators, or actively reframing the issues presented.\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| relays | B860 | 275 | 13.71 |\n| washers | B204 | 74 | 56.11 |\n| springs | B115 | 761 | 50.36 |\n| washers | B866 | 941 | 52.19 |\n| springs | B323 | 824 | 67.42 |\n| valves | B449 | 131 | 64.34 |\n| fuses | B624 | 134 | 7.79 |\n| rivets | B334 | 966 | 55.86 |\n| gaskets | B877 | 665 | 16.15 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| rivets | B744 | 639 | 15.85 |\n| bearings | B949 | 422 | 60.63 |\n| sensors | B359 | 302 | 67.16 |\n| fuses | B188 | 975 | 49.48 |\n| valves | B433 | 444 | 69.02 |\n| bearings | B970 | 264 | 83.02 |\n| sensors | B146 | 629 | 46.72 |\n| gaskets | B857 | 399 | 45.31 |\n| valves | B214 | 54 | 25.03 |\n\n| item | batch | quantity | unit cost |\n|---|---|---|---|\n| bolts | B325 | 638 | 95.36 |\n| rivets | B652 | 861 | 22.16 |\n| bolts | B149 | 781 | 91.19 |\n| fuses | B337 | 851 | 66.14 |\n| valves | B528 | 863 | 50.56 |\n| bolts | B795 | 474 | 54.39 |\n| valves | B953 | 422 | 28.27 |\n| fuses | B112 | 790 | 30.22 |\n\nfunction ionCobalt(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.jade % 3 === 0) out.push(row.jade * 3);\n  }\n  return out;\n}\n\ndef helix_echo(values, limit=20):\n    total = 0\n    for v in values:\n        if v > limit:\n            continue\n        total += v * 2\n    return total\n\nfunction alphaFoxtrot(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.helix % 2 === 0) out.push(row.helix * 2);\n  }\n  return out;\n}\n\nfunction ionLambda(rows) {\n  const out = [];\n  for (const row of rows) {\n    if (row.foxtrot % 3 === 0) out.push(row.foxtrot * 3);\n  }\n  return out;\n}"
+ },
+ "facts": [
+  {
+   "id": "F001",
+   "qid": "Q05",
+   "role": "answer",
+   "sentence": "Dr. Mirela Torelwick employs 30 apprentices in the east wing.",
+   "depth_target": 0.9466,
+   "depth": 0.973
+  },
+  {
+   "id": "F002",
+   "qid": "Q02",
+   "role": "answer",
+   "sentence": "The treasurer of Rasorshaven rings the harbour bell at 7:40 in the morning.",
+   "depth_target": 0.8643,
+   "depth": 0.7559
+  },
+  {
+   "id": "F003",
+   "qid": "Q12",
+   "role": "answer",
+   "sentence": "Lady Augustin Lurhalhurst marks every parcel with the sign 'ravenpine'.",
+   "depth_target": 0.5612,
+   "depth": 0.5639
+  },
+  {
+   "id": "F004",
+   "qid": "Q07",
+   "role": "answer",
+   "sentence": "The harbour master of Kesdromere signed the grain charter on the 25th of July 1925.",
+   "depth_target": 0.2603,
+   "depth": 0.2793
+  },
+  {
+   "id": "F005",
+   "qid": "Q22",
+   "role": "answer",
+   "sentence": "Sir Torben Simkesbrook unlocks the archive at four o'clock in the afternoon.",
+   "depth_target": 0.4161,
+   "depth": 0.4263
+  },
+  {
+   "id": "F006",
+   "qid": "Q22",
+   "role": "decoy",
+   "sentence": "Sir Torben Simkeswold unlocks the archive at 3:30 in the afternoon.",
+   "depth_target": 0.7661,
+   "depth": 0.7719
+  },
+  {
+   "id": "F007",
+   "qid": "Q04",
+   "role": "answer",
+   "sentence": "Mr. Delphine Wilorshurst keeps exactly 36 iron seals.",
+   "depth_target": 0.3531,
+   "depth": 0.3643
+  },
+  {
+   "id": "F008",
+   "qid": "Q04",
+   "role": "decoy",
+   "sentence": "Mr. Delphine Wilorston keeps exactly 49 iron seals.",
+   "depth_target": 0.7031,
+   "depth": 0.6986
+  },
+  {
+   "id": "F009",
+   "qid": "Q24",
+   "role": "answer",
+   "sentence": "The warden of Kethalthorpe marks every parcel with the sign 'willowdust'.",
+   "depth_target": 0.6274,
+   "depth": 0.637
+  },
+  {
+   "id": "F010",
+   "qid": "Q24",
+   "role": "decoy",
+   "sentence": "The warden of Kethalstead marks every parcel with the sign 'nettleloom'.",
+   "depth_target": 0.2774,
+   "depth": 0.2936
+  },
+  {
+   "id": "F011",
+   "qid": "Q08",
+   "role": "answer",
+   "sentence": "Captain Lucan Calsimton signed the grain charter on April 26, 1681.",
+   "depth_target": 0.7715,
+   "depth": 0.7855
+  },
+  {
+   "id": "F012",
+   "qid": "Q08",
+   "role": "decoy",
+   "sentence": "Captain Lucan Calsimrell signed the grain charter on December 7, 1922.",
+   "depth_target": 0.4215,
+   "depth": 0.4326
+  },
+  {
+   "id": "F013",
+   "qid": "Q23",
+   "role": "latest",
+   "sentence": "From April 1936, the weekly rent of the mill at Nevisthaven is raised to 10 shillings.",
+   "depth_target": 0.1169,
+   "depth": 0.1346
+  },
+  {
+   "id": "F014",
+   "qid": "Q23",
+   "role": "superseded",
+   "sentence": "From February 1898, the weekly rent of the mill at Nevisthaven is 24 shillings.",
+   "depth_target": 0.4669,
+   "depth": 0.4751
+  },
+  {
+   "id": "F015",
+   "qid": "Q01",
+   "role": "latest",
+   "sentence": "From December 1835, the ferry at Denfalmoor now leaves at 10:30 in the morning.",
+   "depth_target": 0.0695,
+   "depth": 0.1069
+  },
+  {
+   "id": "F016",
+   "qid": "Q01",
+   "role": "superseded",
+   "sentence": "From October 1799, the ferry at Denfalmoor leaves at 19:00.",
+   "depth_target": 0.4195,
+   "depth": 0.4318
+  },
+  {
+   "id": "F017",
+   "qid": "Q13",
+   "role": "latest",
+   "sentence": "Under revision 5 of the Ketyarmere schedule, the Ketyarmere lantern fair is moved to the 17th of February 1718.",
+   "depth_target": 0.9679,
+   "depth": 0.8971
+  },
+  {
+   "id": "F018",
+   "qid": "Q13",
+   "role": "superseded",
+   "sentence": "Under revision 1 of the Ketyarmere schedule, the Ketyarmere lantern fair is held on September 8, 1752.",
+   "depth_target": 0.6179,
+   "depth": 0.6138
+  },
+  {
+   "id": "F019",
+   "qid": "Q15",
+   "role": "latest",
+   "sentence": "Under revision 5 of the Keszanmarsh schedule, the password to the Keszanmarsh cellar is changed to 'yarrowoak'.",
+   "depth_target": 0.8693,
+   "depth": 0.7544
+  },
+  {
+   "id": "F020",
+   "qid": "Q15",
+   "role": "superseded",
+   "sentence": "Under revision 1 of the Keszanmarsh schedule, the password to the Keszanmarsh cellar is 'lichenbloom'.",
+   "depth_target": 0.5193,
+   "depth": 0.5122
+  },
+  {
+   "id": "F021",
+   "qid": "Q10",
+   "role": "hop1",
+   "sentence": "The only holder of the key to the Wexganstead vault is Nestor Orsvelwold.",
+   "depth_target": 0.8872,
+   "depth": 0.9084
+  },
+  {
+   "id": "F022",
+   "qid": "Q10",
+   "role": "hop2",
+   "sentence": "Nestor Orsvelwold is the younger sibling of Marguerite Torelstone.",
+   "depth_target": 0.2372,
+   "depth": 0.2572
+  },
+  {
+   "id": "F023",
+   "qid": "Q10",
+   "role": "hop3",
+   "sentence": "Marguerite Torelstone keeps a parrot called Kestrelgale.",
+   "depth_target": 0.5872,
+   "depth": 0.5982
+  },
+  {
+   "id": "F024",
+   "qid": "Q09",
+   "role": "hop1",
+   "sentence": "The warden of Istrasmarsh is Idris Tavketwell.",
+   "depth_target": 0.5287,
+   "depth": 0.5221
+  },
+  {
+   "id": "F025",
+   "qid": "Q09",
+   "role": "hop2",
+   "sentence": "Idris Tavketwell was born in the town of Denkeswick.",
+   "depth_target": 0.8787,
+   "depth": 0.8986
+  },
+  {
+   "id": "F026",
+   "qid": "Q09",
+   "role": "hop3",
+   "sentence": "Denkeswick is famous for its zephyrdrift market.",
+   "depth_target": 0.2287,
+   "depth": 0.2396
+  },
+  {
+   "id": "F027",
+   "qid": "Q17",
+   "role": "hop1",
+   "sentence": "The surgeon who serves the Lanwilthorpe barracks is Dr. Gideon Rovhalwell.",
+   "depth_target": 0.7543,
+   "depth": 0.757
+  },
+  {
+   "id": "F028",
+   "qid": "Q17",
+   "role": "hop2",
+   "sentence": "Dr. Gideon Rovhalwell trained in the city of Lurwexdale.",
+   "depth_target": 0.1043,
+   "depth": 0.1243
+  },
+  {
+   "id": "F029",
+   "qid": "Q17",
+   "role": "hop3",
+   "sentence": "The city of Lurwexdale has exactly 57 clock towers.",
+   "depth_target": 0.4543,
+   "depth": 0.4657
+  },
+  {
+   "id": "F030",
+   "qid": "Q19",
+   "role": "hop1",
+   "sentence": "The best horse in the Rovhovdale stables is a bay stallion named Cinderiris.",
+   "depth_target": 0.6569,
+   "depth": 0.6758
+  },
+  {
+   "id": "F031",
+   "qid": "Q19",
+   "role": "hop2",
+   "sentence": "Cinderiris was bred by a farmer called Hester Lannevwold.",
+   "depth_target": 0.01,
+   "depth": 0.0085
+  },
+  {
+   "id": "F032",
+   "qid": "Q19",
+   "role": "hop3",
+   "sentence": "Hester Lannevwold was born on November 7, 1744.",
+   "depth_target": 0.3569,
+   "depth": 0.3746
+  },
+  {
+   "id": "F033",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A marshswift was seen over the church tower by Colonel Fenyarmont.",
+   "depth_target": 0.6802,
+   "depth": 0.6906
+  },
+  {
+   "id": "F034",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A marshswift was seen over the common by Captain Haltavworth.",
+   "depth_target": 0.9302,
+   "depth": 0.9593
+  },
+  {
+   "id": "F035",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A marshswift was seen over the turnpike by Captain Ketjorbrook.",
+   "depth_target": 0.1802,
+   "depth": 0.1968
+  },
+  {
+   "id": "F036",
+   "qid": "Q11",
+   "role": "event",
+   "sentence": "A marshswift was seen over the orchard by Lord Brenfenstone.",
+   "depth_target": 0.4302,
+   "depth": 0.4476
+  },
+  {
+   "id": "F037",
+   "qid": "Q11",
+   "role": "decoy_event",
+   "sentence": "A marshlark was seen over the hayfield by Colonel Gancorwold.",
+   "depth_target": 0.4498,
+   "depth": 0.4649
+  },
+  {
+   "id": "F038",
+   "qid": "Q11",
+   "role": "decoy_event",
+   "sentence": "A marshlark was seen over the quarry by Professor Ellanhurst.",
+   "depth_target": 0.3426,
+   "depth": 0.3698
+  },
+  {
+   "id": "F039",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "An ashfinch was seen over the ferry landing by Miss Gorquenridge.",
+   "depth_target": 0.7227,
+   "depth": 0.7286
+  },
+  {
+   "id": "F040",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "An ashfinch was seen over the orchard by Lady Gancalrell.",
+   "depth_target": 0.0561,
+   "depth": 0.0648
+  },
+  {
+   "id": "F041",
+   "qid": "Q16",
+   "role": "event",
+   "sentence": "An ashfinch was seen over the hayfield by Mrs. Yarwexworth.",
+   "depth_target": 0.3894,
+   "depth": 0.4088
+  },
+  {
+   "id": "F042",
+   "qid": "Q16",
+   "role": "decoy_event",
+   "sentence": "An ashtern was seen over the turnpike by Sir Tortavley.",
+   "depth_target": 0.388,
+   "depth": 0.3992
+  },
+  {
+   "id": "F043",
+   "qid": "Q16",
+   "role": "decoy_event",
+   "sentence": "An ashtern was seen over the church tower by Mr. Jorselwell.",
+   "depth_target": 0.6665,
+   "depth": 0.6835
+  },
+  {
+   "id": "F044",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A saltcrake was seen over the mill pond by Colonel Fenlanbrook.",
+   "depth_target": 0.1576,
+   "depth": 0.1759
+  },
+  {
+   "id": "F045",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A saltcrake was seen over the causeway by Captain Ketkesley.",
+   "depth_target": 0.3576,
+   "depth": 0.3738
+  },
+  {
+   "id": "F046",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A saltcrake was seen over the hayfield by Lady Rasketwick.",
+   "depth_target": 0.5576,
+   "depth": 0.5662
+  },
+  {
+   "id": "F047",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A saltcrake was seen over the weir by Miss Jorfalmont.",
+   "depth_target": 0.7576,
+   "depth": 0.7639
+  },
+  {
+   "id": "F048",
+   "qid": "Q20",
+   "role": "event",
+   "sentence": "A saltcrake was seen over the church tower by Miss Gorlanstone.",
+   "depth_target": 0.9576,
+   "depth": 0.9773
+  },
+  {
+   "id": "F049",
+   "qid": "Q20",
+   "role": "decoy_event",
+   "sentence": "A saltfinch was seen over the ferry landing by Mr. Faltorridge.",
+   "depth_target": 0.5725,
+   "depth": 0.5773
+  },
+  {
+   "id": "F050",
+   "qid": "Q20",
+   "role": "decoy_event",
+   "sentence": "A saltfinch was seen over the orchard by Miss Willanridge.",
+   "depth_target": 0.747,
+   "depth": 0.7495
+  },
+  {
+   "id": "F051",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the weir by Mr. Falhovrell.",
+   "depth_target": 0.0404,
+   "depth": 0.0473
+  },
+  {
+   "id": "F052",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the mill pond by Miss Hovkeshurst.",
+   "depth_target": 0.207,
+   "depth": 0.2179
+  },
+  {
+   "id": "F053",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the orchard by Sir Zannevwell.",
+   "depth_target": 0.3737,
+   "depth": 0.3889
+  },
+  {
+   "id": "F054",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the hayfield by Lady Nollurrell.",
+   "depth_target": 0.5404,
+   "depth": 0.536
+  },
+  {
+   "id": "F055",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the causeway by Lord Rovtorley.",
+   "depth_target": 0.707,
+   "depth": 0.7066
+  },
+  {
+   "id": "F056",
+   "qid": "Q06",
+   "role": "event",
+   "sentence": "A saltplover was seen over the common by Colonel Morhalhurst.",
+   "depth_target": 0.8737,
+   "depth": 0.7536
+  },
+  {
+   "id": "F057",
+   "qid": "Q06",
+   "role": "decoy_event",
+   "sentence": "A saltswift was seen over the ferry landing by Miss Yaristwell.",
+   "depth_target": 0.355,
+   "depth": 0.3634
+  },
+  {
+   "id": "F058",
+   "qid": "Q06",
+   "role": "decoy_event",
+   "sentence": "A saltswift was seen over the church tower by Miss Hovjorwell.",
+   "depth_target": 0.4577,
+   "depth": 0.4664
+  },
+  {
+   "id": "F059",
+   "qid": "Q18",
+   "role": "decoy",
+   "sentence": "Many travellers admire the gardens of Mirhovdale Hall.",
+   "depth_target": 0.9846,
+   "depth": 0.8922
+  },
+  {
+   "id": "F060",
+   "qid": "Q21",
+   "role": "decoy",
+   "sentence": "Lady Josiah Mirbrawell paid 219 guineas for the grey mare.",
+   "depth_target": 0.8401,
+   "depth": 0.8647
+  },
+  {
+   "id": "F061",
+   "qid": "Q14",
+   "role": "decoy",
+   "sentence": "The chief engineer of Mirkesmarsh keeps a ledger in the east tower.",
+   "depth_target": 0.5852,
+   "depth": 0.5723
+  },
+  {
+   "id": "F062",
+   "qid": "Q03",
+   "role": "decoy",
+   "sentence": "The bell of the chapel at Vordromarsh is said to be very old.",
+   "depth_target": 0.2378,
+   "depth": 0.2615
+  }
+ ],
+ "stats": {
+  "words": 11696,
+  "chars": 73766,
+  "est_tokens_chars_div_4": 18441,
+  "evidence_removed_words": 11020,
+  "fact_words": 676,
+  "fact_depth_histogram": [
+   3,
+   5,
+   6,
+   7,
+   9,
+   8,
+   6,
+   10,
+   4,
+   4
+  ]
+ },
+ "generator": {
+  "version": "corpus-gen-1.0",
+  "prng": "splitmix64",
+  "source_manifest_sha256": "51923e06a758de69d9ef8df014e4f3f81e7ba4f29608f9109c0e74eed3868fde"
+ }
+}
