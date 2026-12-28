@@ -1,0 +1,13 @@
+== D ctx=8192 17:33:32
+-- VRAM deste processo (nvidia-smi):
+3473498, 14874 MiB
+-- RAM residente por arquivo GGUF ANTES:
+/models/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf        resident      326 MB of    10987 MB mapped
+/models/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf        resident    13473 MB of    18121 MB mapped
+-- RAM do container: 3.509GiB / 22GiB
+-- leitura de disco do processo durante a resposta: 410 MB em 4 s
+-- RAM residente por arquivo GGUF DEPOIS:
+/models/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf        resident      326 MB of    10987 MB mapped
+/models/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf        resident    13349 MB of    18121 MB mapped
+-- CPU do container durante a resposta (amostras): 100.41 91.94 
+-- janela UTC 17:33:34-17:33:37 (ver pcie.txt para rx MB/s na janela)

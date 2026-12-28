@@ -1,0 +1,2 @@
+pid, process_name, used_gpu_memory [MiB]
+1453928, python, 5130 MiB

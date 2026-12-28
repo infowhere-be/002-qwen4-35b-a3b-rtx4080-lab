@@ -1,0 +1,21 @@
+-fa,   --flash-attn [on|off|auto]       set Flash Attention use ('on', 'off', or 'auto', default: 'auto')
+-ctk,  --cache-type-k TYPE              KV cache data type for K
+-ctv,  --cache-type-v TYPE              KV cache data type for V
+-lm,   --load-mode MODE                 model loading mode (default: auto)
+-lzm,  --lazy-mode MODE                 on-demand reading of certain tensors, for example per-layer embeddings
+-cmoe, --cpu-moe                        keep all Mixture of Experts (MoE) weights in the CPU
+--moe-cache-mib N                       GPU cache size in MiB for the MoE experts kept in the CPU. with
+--moe-cache-cpu-share F                 share of the MoE cache misses that the CPU computes from the host
+--moe-cache-fit                         pick the MoE cache arguments that are not given from the free memory
+                                        and the CPUs: the experts kept in the CPU, --moe-cache-mib,
+                                        --load-mode, --threads, --threads-batch, --ubatch-size and
+--spec-draft-type-k, -ctkd, --cache-type-k-draft TYPE
+--spec-draft-type-v, -ctvd, --cache-type-v-draft TYPE
+--spec-draft-cpu-moe, -cmoed, --cpu-moe-draft
+--spec-type none,draft-simple,draft-eagle3,draft-mtp,draft-dflash,draft-dspark,draft-dflash2,draft-lilicorr,ngram-simple,ngram-map-k,ngram-map-k4v,ngram-mod,ngram-cache
+--reasoning-format FORMAT               controls whether thought tags are allowed and/or extracted from the
+-rea,  --reasoning [on|off|auto]        Use reasoning/thinking in the chat ('on', 'off', or 'auto', default:
+--reasoning-effort LEVEL                reasoning effort level given to the chat template: 'default' to keep
+--reasoning-budget N                    token budget for thinking: -1 for unrestricted, 0 for immediate end,
+--reasoning-budget-message MESSAGE      message injected before the end-of-thinking tag when reasoning budget
+--reasoning-preserve, --no-reasoning-preserve

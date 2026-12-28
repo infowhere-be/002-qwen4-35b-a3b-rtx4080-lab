@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Reads one lab run directory (copied from the server) and writes RESUMO.md: speed, memory per scenario,
+"""Reads one lab run directory (copied from the server) and writes SUMMARY.md: speed, memory per scenario,
 placement proof and the deterministic part of the long-context score. Usage: summarize.py <run_dir>"""
 import csv, json, os, re, statistics as st, sys
 from datetime import datetime
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "remote"))
+import needles_hard as nh  # noqa: E402  strict scorer (v2) and the original one (v1)
+from status import derive_status, ps_context  # noqa: E402
 
 R = sys.argv[1]
 P = lambda *a: os.path.join(R, *a)
@@ -73,6 +77,7 @@ groups = {}
 for r in sp:
     groups.setdefault((r["label"], str(r["ctx"])), []).append(r)
 out += ["## Speed (measured)", "",
+        "Ollama warm prefill/TTFT are not a measurement (the prompt prefix is reused); see the new-prompt table below.", "",
         "| Config | Ctx | Prompt tok | Load s | VRAM after load MiB | VRAM peak MiB | Container RAM peak MiB | Swap in/out KB/s max | Disk read MB/s max | Prefill tok/s cold/warm | Decode tok/s cold/warm | TTFT s cold/warm | Total s warm | End-to-end tok/s warm |",
         "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
 for (lab, ctx), rs in sorted(groups.items()):
@@ -89,20 +94,55 @@ out.append("")
 # ---- benchmark: accuracy x speed (hidden facts) ----
 hard = [r for r in sp if r.get("mode") == "bench" and r.get("suite") == "hard"]
 if hard:
+    exp_ctx = {}
+    for r in hard:
+        if r.get("backend") == "llama" and r.get("prompt_tokens"):
+            exp_ctx.setdefault(r["ctx"], []).append(r["prompt_tokens"])
+    exp_ctx = {c: st.median(v) for c, v in exp_ctx.items()}
+    for r in hard:   # every number is recomputed from the stored answer; v1 and v2 are both shown
+        if r.get("content") is not None:
+            r["v2"] = nh.score(r["content"]); r["v1"] = r.get("score_v1") or nh.score_v1(r["content"])
+            if not r.get("status"): r["score"] = r["v2"]   # old rows: status from the strict scorer, not the original one
+        r["st"] = derive_status(r, exp_ctx.get(r["ctx"]), ps_context(R, r["model"], r["ctx"]) if r.get("backend") == "ollama" else None)
     out += ["## Hard quality: 24 questions (automatic scoring)", "",
+            "Scorer v2 (strict) is the main score; v1 (the original permissive scorer) is shown for comparison. "
+            "A cell whose request was truncated or impossible shows its status instead of a score.", "",
             "D distractor /6 · U update /4 · H 3 hops /4 · C counting and order /4 · A no answer, do not invent /6", "",
-            "| Model | Ctx | Prompt tok | Total /24 (median) | D | U | H | C | A | JSON ok | Generation tok/s | Total s |",
-            "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+            "| Model | Ctx | Prompt tok (evaluated) | Status | v2 /24 (median) | v1 /24 (median) | D | U | H | C | A | Schema ok | Generation tok/s | Total s |",
+            "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     gh = {}
     for r in hard:
         gh.setdefault((r["label"], str(r["ctx"])), []).append(r)
     for (lab, ctx), rs in sorted(gh.items(), key=lambda x: (x[0][0], int(x[0][1]))):
         med = lambda xs: round(st.median(xs), 1)
-        cat = lambda c: med([int(x["score"]["by_cat"].get(c, "0/0").split("/")[0]) for x in rs])
+        good = [x for x in rs if x["st"] in ("OK", "INVALID_FORMAT") and "v2" in x]   # an invalid-format answer still counts, as wrong
+        bad = [x["st"] for x in rs if x["st"] != "OK"]
+        status = "OK" if not bad else ", ".join(sorted(set(bad))) + f" ({len(bad)}/{len(rs)})"
         dec = [x["decode_tps"] for x in rs if x.get("decode_tps")]
-        trunc = " (truncated?)" if rs[0].get("prompt_tokens") and int(ctx) > 8192 and rs[0]["prompt_tokens"] < int(ctx) * 0.6 else ""
-        out.append(f"| {lab} | {ctx} | {rs[0].get('prompt_tokens')}{trunc} | {med([x['score']['correct'] for x in rs])} | {cat('D')} | {cat('U')} | {cat('H')} | {cat('C')} | {cat('A')} | "
-                   f"{sum(x['score']['json_ok'] for x in rs)}/{len(rs)} | {med(dec) if dec else '-'} | {med([x['wall_s'] for x in rs])} |")
+        if good:
+            cat = lambda c: med([int(x["v2"]["by_cat"].get(c, "0/0").split("/")[0]) for x in good])
+            cells = [med([x["v2"]["correct"] for x in good]), med([x["v1"]["correct"] for x in good]),
+                     cat("D"), cat("U"), cat("H"), cat("C"), cat("A"), f"{sum(x['v2']['schema_ok'] for x in good)}/{len(good)}"]
+        else:
+            cells = ["-"] * 8
+        out.append(f"| {lab} | {ctx} | {rs[0].get('prompt_tokens') or '-'} | {status} | " + " | ".join(str(c) for c in cells) +
+                   f" | {med(dec) if dec else '-'} | {med([x['wall_s'] for x in rs if x.get('wall_s')]) if any(x.get('wall_s') for x in rs) else '-'} |")
+    out.append("")
+
+if hard:
+    # Time of a NEW prompt with the weights already loaded = prefill + decode from the runtime's own timings.
+    # llama.cpp: warm repeats (cache_prompt=false, nothing is reused). Ollama: only the first (cold) attempt, because warm
+    # repeats reuse the prompt prefix (prefill ~0.03 s) and the cold wall time includes loading the model. n = attempts used.
+    out += ["## Time for a new prompt, weights loaded (prefill + decode from runtime timings)", "",
+            "| Model | Ctx | Status | n | Prefill s | Decode s | Total s |", "|---|---|---|---|---|---|---|"]
+    for (lab, ctx), rs in sorted(gh.items(), key=lambda x: (x[0][0], int(x[0][1]))):
+        use = [x for x in rs if (x["cold"] if x.get("backend") == "ollama" else not x["cold"])
+               and x.get("prefill_tps") and x.get("decode_tps") and x.get("prompt_tokens") and x.get("gen_tokens")]
+        stt = "OK" if all(x["st"] == "OK" for x in use) else "/".join(sorted({x["st"] for x in use if x["st"] != "OK"}))
+        if not use:
+            out.append(f"| {lab} | {ctx} | {'/'.join(sorted({x['st'] for x in rs}))} | 0 | - | - | - |"); continue
+        pre = st.median(x["prompt_tokens"] / x["prefill_tps"] for x in use); dec = st.median(x["gen_tokens"] / x["decode_tps"] for x in use)
+        out.append(f"| {lab} | {ctx} | {stt} | {len(use)} | {pre:.1f} | {dec:.1f} | {pre + dec:.1f} |")
     out.append("")
 
 bench = [r for r in sp if r.get("mode") == "bench" and r.get("suite", "easy") == "easy"]
@@ -125,7 +165,7 @@ if bench:
         m = lambda k: round(st.median([x[k] for x in rs if x.get(k) is not None]), 1) if [x for x in rs if x.get(k) is not None] else "-"
         acc = st.median([x["score"]["correct"] for x in rs])
         sg = st.median([int(x["score"]["single"].split("/")[0]) for x in rs]); mh = st.median([int(x["score"]["multihop"].split("/")[0]) for x in rs])
-        trunc = " (truncated?)" if rs[0].get("prompt_tokens") and int(ctx) > 8192 and rs[0]["prompt_tokens"] < int(ctx) * 0.6 else ""
+        trunc = " (TRUNCATED?)" if rs[0].get("prompt_tokens") and int(ctx) > 8192 and rs[0]["prompt_tokens"] < int(ctx) * 0.6 else ""
         fit = fits.get(lab, "partial: experts in RAM" if not rs[0].get("backend") == "ollama" else "-")
         # Ollama reuses the KV of an identical prompt between runs (no cache_prompt=false): warm prefill/TTFT are not
         # a measurement there, so for Ollama rows prefill and TTFT come from the cold run only (marked "cold").
@@ -141,9 +181,9 @@ if bench:
 # ---- placement proof ----
 out += ["## Where each part of the model sits (measured proof)", ""]
 for f in sorted(os.listdir(R)):
-    if f.startswith("prova-") and f.endswith(".txt") and "-cpu-" not in f:
+    if f.endswith(".txt") and f.startswith(("placement-proof-", "prova-")) and "-cpu-" not in f:   # "prova-" = name used by earlier runs
         out += ["```", open(P(f)).read().strip(), "```"]
-    if f.startswith("placement-"):
+    if f.startswith("placement-") and not f.startswith("placement-proof-"):
         lines = [l for l in open(P(f)) if re.search(r"buffer size|moe.?cache|draft|mtp", l, re.I)][:25]
         if lines:
             out += [f"`{f}`", "```", "".join(lines).strip(), "```"]
@@ -180,7 +220,7 @@ out.append("")
 # ---- small cases ----
 q = jl("quality.jsonl")
 if q:
-    out += ["## Small cases (finding counts; a separate judge model evaluates the merit)", "", "| Caso | " + " | ".join(sorted({r['label'] for r in q})) + " |", "|---|" + "---|" * len({r['label'] for r in q})]
+    out += ["## Small cases (finding counts; a separate judge model evaluates the merit)", "", "| Case | " + " | ".join(sorted({r['label'] for r in q})) + " |", "|---|" + "---|" * len({r['label'] for r in q})]
     labs = sorted({r["label"] for r in q})
     for case in sorted({r["case"] for r in q}):
         cells = []
@@ -189,5 +229,5 @@ if q:
             fs = findings(r["content"]) if r else None
             cells.append("-" if r is None else ("invalid JSON" if fs is None else str(len(fs))))
         out.append(f"| {case} | " + " | ".join(cells) + " |")
-open(P("RESUMO.md"), "w").write("\n".join(out) + "\n")
+open(P("SUMMARY.md"), "w").write("\n".join(out) + "\n")
 print("\n".join(out))

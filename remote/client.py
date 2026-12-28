@@ -7,8 +7,9 @@ speed:   client.py speed   --backend llama --ctx 8192 --run 1 --label B --out sp
 quality: client.py quality --backend ollama --model qwen3:14b --label QWEN3 --out quality.jsonl
 longctx: client.py longctx --backend llama --ctx 32768 --bundle lc32k --label B --out longctx.jsonl
 """
-import argparse, json, os, sys, time, urllib.request
+import argparse, json, os, socket, sys, time, urllib.error, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from status import annotate  # noqa: E402,F401  (status of one request; see status.py)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CASES = os.path.join(HERE, "cases")
@@ -41,6 +42,28 @@ def msgs(user):
     return [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}]
 
 
+def load_sizes(bundle_dir):
+    try:
+        return json.load(open(os.path.join(bundle_dir, "prompt-sizes.json")))
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def save_size(bundle_dir, key, n):
+    sizes = load_sizes(bundle_dir); sizes[key] = n
+    json.dump(sizes, open(os.path.join(bundle_dir, "prompt-sizes.json"), "w"), indent=1)
+
+
+def expected_tokens(be, path, text):
+    """Prompt size with the Qwen4 tokenizer, stored next to the bundle (the other models reuse the number)."""
+    side = path[:-4] + ".tokens"
+    if os.path.exists(side):
+        return int(open(side).read().strip())
+    if isinstance(be, Llama):
+        n = be.ntok(be.template(text)); open(side, "w").write(str(n)); return n
+    return None
+
+
 class Llama:
     def __init__(self, url): self.url = url
 
@@ -56,13 +79,13 @@ class Llama:
         prompt = self.template(user)
         body = dict(prompt=prompt, n_predict=n_predict, stream=True, cache_prompt=False, ignore_eos=ignore_eos,
                     repeat_penalty=1.0, **SAMPLING)
-        t0 = time.time(); ttft = None; out = []; tm = {}; n_chunks = 0; t_last = t0; keys = set()
+        t0 = time.time(); ttft = None; out = []; tm = {}; n_chunks = 0; t_last = t0; keys = set(); trunc = False
         with post(self.url, "/completion", body) as r:
             for raw in r:
                 line = raw.decode().strip()
                 if not line.startswith("data:") or line[5:].strip() == "[DONE]":
                     continue
-                ev = json.loads(line[5:]); keys |= set(ev)
+                ev = json.loads(line[5:]); keys |= set(ev); trunc = trunc or bool(ev.get("truncated"))
                 if ev.get("content"):
                     ttft = ttft or time.time() - t0; out.append(ev["content"]); n_chunks += 1; t_last = time.time()
                 if ev.get("timings"):          # whichever event carries them (format varies by build)
@@ -74,16 +97,32 @@ class Llama:
                     prompt_tokens=tm.get("prompt_n") or self.ntok(prompt), prefill_tps=tm.get("prompt_per_second"),
                     gen_tokens=tm.get("predicted_n") or n_chunks, decode_tps=tm.get("predicted_per_second") or dec_client,
                     decode_tps_client=dec_client, stream_keys=sorted(keys),
-                    draft_n=tm.get("draft_n"), draft_accepted=tm.get("draft_n_accepted"),
+                    server_truncated=trunc, draft_n=tm.get("draft_n"), draft_accepted=tm.get("draft_n_accepted"),
                     raw_timings=tm, content="".join(out))
 
 
 class Ollama:
-    def __init__(self, url, model): self.url, self.model = url, model
+    def __init__(self, url, model): self.url, self.model, self.last_num_ctx = url, model, None
+
+    def model_max_ctx(self):
+        """Context length the model supports (Ollama /api/show), or None when unknown."""
+        try:
+            with post(self.url, "/api/show", {"model": self.model}, timeout=60) as r:
+                info = json.load(r).get("model_info", {})
+            vals = [v for k, v in info.items() if k.endswith(".context_length") and isinstance(v, int)]
+            return min(vals) if vals else None
+        except (OSError, ValueError):
+            return None
+
+    def num_ctx(self, ctx, max_ctx=None):
+        """num_ctx given to Ollama: the requested context times OLLAMA_CTX_HEADROOM (default 1.25), because the text was
+        sized with the Qwen4 tokenizer and other tokenizers yield more tokens; never above the model's own maximum."""
+        n = int(ctx * float(os.environ.get("OLLAMA_CTX_HEADROOM", "1.25")))
+        return min(n, max_ctx) if max_ctx else n
 
     def run(self, user, n_predict, ignore_eos, ctx):
         body = dict(model=self.model, messages=msgs(user), stream=True, think=False, keep_alive="10m",
-                    options=dict(num_ctx=ctx, num_predict=n_predict, repeat_penalty=1.0, **SAMPLING))
+                    options=dict(num_ctx=self.last_num_ctx or ctx, num_predict=n_predict, repeat_penalty=1.0, **SAMPLING))
         t0 = time.time(); ttft = None; out = []; last = {}
         with post(self.url, "/api/chat", body) as r:
             for raw in r:
@@ -189,10 +228,34 @@ def main():
             import importlib
             needles = importlib.import_module("needles_hard" if a.suite == "hard" else "needles")
             text = text_bundle(be, a.ctx, a.n_predict, a.bundle_dir, a.text, a.suite)
-            res = be.run(text, a.n_predict, False, a.ctx)
+            expected = expected_tokens(be, os.path.join(a.bundle_dir, f"bench-{a.suite}-{a.ctx}.txt"), text)
+            max_ctx = be.model_max_ctx() if isinstance(be, Ollama) else None
+            used = be.num_ctx(a.ctx, max_ctx) if isinstance(be, Ollama) else a.ctx
+            if isinstance(be, Ollama):
+                be.last_num_ctx = used
+            key = f"{base['model']}|{a.ctx}"
+            known = load_sizes(a.bundle_dir).get(key)
+            common = dict(mode="bench", suite=a.suite, run=a.run, cold=(a.run == 1), **base)
+            if max_ctx and a.ctx > max_ctx:    # the model cannot hold this context at all: no request, a status
+                rec = annotate(dict(prompt_tokens=None, gen_tokens=None), requested_ctx=a.ctx, num_ctx_used=0, expected=expected,
+                               known=known, n_predict=a.n_predict, sc=dict(json_ok=False), max_ctx=max_ctx)
+                emit(dict(**common, score=None, **rec), True)
+                print(f"  status NA_CONTEXT: model maximum {max_ctx} < requested {a.ctx}")
+                return
+            try:
+                res = be.run(text, a.n_predict, False, a.ctx)
+            except (socket.timeout, TimeoutError) as e:
+                emit(dict(**common, requested_ctx=a.ctx, status="TIMEOUT", error=repr(e)), True); sys.exit(1)
+            except (urllib.error.URLError, OSError, ValueError) as e:
+                emit(dict(**common, requested_ctx=a.ctx, status="ERROR", error=repr(e)), True); sys.exit(1)
             sc = needles.score(res["content"])
-            emit(dict(mode="bench", suite=a.suite, run=a.run, cold=(a.run == 1), **base, score=sc, **res), True)
-            print(f"  acerto {sc['correct']}/{sc['total']} " + (json.dumps(sc.get('by_cat')) if a.suite == "hard" else f"(simples {sc['single']}, ligando fatos {sc['multihop']})"))
+            rec = annotate(res, requested_ctx=a.ctx, num_ctx_used=used, expected=expected, known=known, n_predict=a.n_predict,
+                           sc=sc, max_ctx=max_ctx)
+            score_v1 = needles.score_v1(res["content"]) if hasattr(needles, "score_v1") else None
+            emit(dict(**common, score=sc, score_v1=score_v1, **rec), True)
+            if rec["status"] == "OK" and rec.get("prompt_tokens"):
+                save_size(a.bundle_dir, key, rec["prompt_tokens"])
+            print(f"  status {rec['status']} correct {sc['correct']}/{sc['total']} " + (json.dumps(sc.get('by_cat')) if a.suite == "hard" else f"(simple {sc['single']}, linking facts {sc['multihop']})"))
         else:
             text = speed_bundle(be, a.ctx, a.n_predict, a.bundle_dir)
             emit(dict(mode="speed", run=a.run, cold=(a.run == 1), **base, **be.run(text, a.n_predict, True, a.ctx)), False)

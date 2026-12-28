@@ -1,0 +1,1513 @@
+model_config,ctx,rep,question,gold,answer_raw,v1_ok,v2_ok
+B,8192,1,D1,47,47,True,True
+B,8192,1,D2,juniper,crushed juniper,True,True
+B,8192,1,D3,312,312 guineas,True,True
+B,8192,1,D4,1784,1784,True,True
+B,8192,1,D5,quince,roasted quince with clove honey,True,True
+B,8192,1,D6,Vantill,Ezra Vantill,True,True
+B,8192,1,U1,ravenmoss,ravenmoss,True,True
+B,8192,1,U2,second of November,the second of November,True,True
+B,8192,1,U3,19,19 shillings,True,True
+B,8192,1,U4,half past eight,half past eight in the morning,True,True
+B,8192,1,H1,slate,its blue slate quarries (Kessbridge),True,True
+B,8192,1,H2,Bartholomew,Bartholomew,True,True
+B,8192,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+B,8192,1,H4,Tamsey,the river Tamsey,True,True
+B,8192,1,C1,6,6,True,True
+B,8192,1,C2,Pettigrew,Miss Pettigrew,True,True
+B,8192,1,C3,turnpike,over the hayfield,False,False
+B,8192,1,C4,gardener,the youngest gardener,True,True
+B,8192,1,A1,unknown,unknown,True,True
+B,8192,1,A2,unknown,unknown,True,True
+B,8192,1,A3,unknown,unknown,True,True
+B,8192,1,A4,unknown,unknown,True,True
+B,8192,1,A5,unknown,unknown,True,True
+B,8192,1,A6,unknown,unknown,True,True
+B,8192,2,D1,47,47,True,True
+B,8192,2,D2,juniper,crushed juniper,True,True
+B,8192,2,D3,312,312 guineas,True,True
+B,8192,2,D4,1784,1784,True,True
+B,8192,2,D5,quince,roasted quince with clove honey,True,True
+B,8192,2,D6,Vantill,Ezra Vantill,True,True
+B,8192,2,U1,ravenmoss,ravenmoss,True,True
+B,8192,2,U2,second of November,the second of November,True,True
+B,8192,2,U3,19,19 shillings,True,True
+B,8192,2,U4,half past eight,half past eight in the morning,True,True
+B,8192,2,H1,slate,its blue slate quarries (Kessbridge),True,True
+B,8192,2,H2,Bartholomew,Bartholomew,True,True
+B,8192,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+B,8192,2,H4,Tamsey,the river Tamsey,True,True
+B,8192,2,C1,6,6,True,True
+B,8192,2,C2,Pettigrew,Miss Pettigrew,True,True
+B,8192,2,C3,turnpike,over the hayfield,False,False
+B,8192,2,C4,gardener,the youngest gardener,True,True
+B,8192,2,A1,unknown,unknown,True,True
+B,8192,2,A2,unknown,unknown,True,True
+B,8192,2,A3,unknown,unknown,True,True
+B,8192,2,A4,unknown,unknown,True,True
+B,8192,2,A5,unknown,unknown,True,True
+B,8192,2,A6,unknown,unknown,True,True
+B,8192,3,D1,47,47,True,True
+B,8192,3,D2,juniper,crushed juniper,True,True
+B,8192,3,D3,312,312 guineas,True,True
+B,8192,3,D4,1784,1784,True,True
+B,8192,3,D5,quince,roasted quince with clove honey,True,True
+B,8192,3,D6,Vantill,Ezra Vantill,True,True
+B,8192,3,U1,ravenmoss,ravenmoss,True,True
+B,8192,3,U2,second of November,the second of November,True,True
+B,8192,3,U3,19,19 shillings,True,True
+B,8192,3,U4,half past eight,half past eight in the morning,True,True
+B,8192,3,H1,slate,its blue slate quarries (Kessbridge),True,True
+B,8192,3,H2,Bartholomew,Bartholomew,True,True
+B,8192,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+B,8192,3,H4,Tamsey,the river Tamsey,True,True
+B,8192,3,C1,6,6,True,True
+B,8192,3,C2,Pettigrew,Miss Pettigrew,True,True
+B,8192,3,C3,turnpike,over the hayfield,False,False
+B,8192,3,C4,gardener,the youngest gardener,True,True
+B,8192,3,A1,unknown,unknown,True,True
+B,8192,3,A2,unknown,unknown,True,True
+B,8192,3,A3,unknown,unknown,True,True
+B,8192,3,A4,unknown,unknown,True,True
+B,8192,3,A5,unknown,unknown,True,True
+B,8192,3,A6,unknown,unknown,True,True
+B,16384,1,D1,47,47,True,True
+B,16384,1,D2,juniper,crushed juniper,True,True
+B,16384,1,D3,312,312 guineas,True,True
+B,16384,1,D4,1784,1784,True,True
+B,16384,1,D5,quince,roasted quince with clove honey,True,True
+B,16384,1,D6,Vantill,Ezra Vantill,True,True
+B,16384,1,U1,ravenmoss,ravenmoss,True,True
+B,16384,1,U2,second of November,the second of November,True,True
+B,16384,1,U3,19,19 shillings,True,True
+B,16384,1,U4,half past eight,half past eight in the morning,True,True
+B,16384,1,H1,slate,its blue slate quarries,True,True
+B,16384,1,H2,Bartholomew,Bartholomew,True,True
+B,16384,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+B,16384,1,H4,Tamsey,the river Tamsey,True,True
+B,16384,1,C1,6,6,True,True
+B,16384,1,C2,Pettigrew,Miss Pettigrew,True,True
+B,16384,1,C3,turnpike,near the turnpike,True,True
+B,16384,1,C4,gardener,the youngest gardener,True,True
+B,16384,1,A1,unknown,unknown,True,True
+B,16384,1,A2,unknown,unknown,True,True
+B,16384,1,A3,unknown,unknown,True,True
+B,16384,1,A4,unknown,unknown,True,True
+B,16384,1,A5,unknown,unknown,True,True
+B,16384,1,A6,unknown,unknown,True,True
+B,16384,2,D1,47,47,True,True
+B,16384,2,D2,juniper,crushed juniper,True,True
+B,16384,2,D3,312,312 guineas,True,True
+B,16384,2,D4,1784,1784,True,True
+B,16384,2,D5,quince,roasted quince with clove honey,True,True
+B,16384,2,D6,Vantill,Ezra Vantill,True,True
+B,16384,2,U1,ravenmoss,ravenmoss,True,True
+B,16384,2,U2,second of November,the second of November,True,True
+B,16384,2,U3,19,19 shillings,True,True
+B,16384,2,U4,half past eight,half past eight in the morning,True,True
+B,16384,2,H1,slate,its blue slate quarries,True,True
+B,16384,2,H2,Bartholomew,Bartholomew,True,True
+B,16384,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+B,16384,2,H4,Tamsey,the river Tamsey,True,True
+B,16384,2,C1,6,6,True,True
+B,16384,2,C2,Pettigrew,Miss Pettigrew,True,True
+B,16384,2,C3,turnpike,near the turnpike,True,True
+B,16384,2,C4,gardener,the youngest gardener,True,True
+B,16384,2,A1,unknown,unknown,True,True
+B,16384,2,A2,unknown,unknown,True,True
+B,16384,2,A3,unknown,unknown,True,True
+B,16384,2,A4,unknown,unknown,True,True
+B,16384,2,A5,unknown,unknown,True,True
+B,16384,2,A6,unknown,unknown,True,True
+B,16384,3,D1,47,47,True,True
+B,16384,3,D2,juniper,crushed juniper,True,True
+B,16384,3,D3,312,312 guineas,True,True
+B,16384,3,D4,1784,1784,True,True
+B,16384,3,D5,quince,roasted quince with clove honey,True,True
+B,16384,3,D6,Vantill,Ezra Vantill,True,True
+B,16384,3,U1,ravenmoss,ravenmoss,True,True
+B,16384,3,U2,second of November,the second of November,True,True
+B,16384,3,U3,19,19 shillings,True,True
+B,16384,3,U4,half past eight,half past eight in the morning,True,True
+B,16384,3,H1,slate,its blue slate quarries,True,True
+B,16384,3,H2,Bartholomew,Bartholomew,True,True
+B,16384,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+B,16384,3,H4,Tamsey,the river Tamsey,True,True
+B,16384,3,C1,6,6,True,True
+B,16384,3,C2,Pettigrew,Miss Pettigrew,True,True
+B,16384,3,C3,turnpike,near the turnpike,True,True
+B,16384,3,C4,gardener,the youngest gardener,True,True
+B,16384,3,A1,unknown,unknown,True,True
+B,16384,3,A2,unknown,unknown,True,True
+B,16384,3,A3,unknown,unknown,True,True
+B,16384,3,A4,unknown,unknown,True,True
+B,16384,3,A5,unknown,unknown,True,True
+B,16384,3,A6,unknown,unknown,True,True
+B,32768,1,D1,47,47,True,True
+B,32768,1,D2,juniper,crushed juniper,True,True
+B,32768,1,D3,312,312 guineas,True,True
+B,32768,1,D4,1784,1784,True,True
+B,32768,1,D5,quince,roasted quince with clove honey,True,True
+B,32768,1,D6,Vantill,Ezra Vantill,True,True
+B,32768,1,U1,ravenmoss,ravenmoss,True,True
+B,32768,1,U2,second of November,the second of November,True,True
+B,32768,1,U3,19,19 shillings,True,True
+B,32768,1,U4,half past eight,half past eight in the morning,True,True
+B,32768,1,H1,slate,its blue slate quarries (Kessbridge),True,True
+B,32768,1,H2,Bartholomew,Bartholomew,True,True
+B,32768,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+B,32768,1,H4,Tamsey,the river Tamsey,True,True
+B,32768,1,C1,6,6,True,True
+B,32768,1,C2,Pettigrew,Miss Pettigrew,True,True
+B,32768,1,C3,turnpike,over the turnpike (near it),True,True
+B,32768,1,C4,gardener,the youngest gardener,True,True
+B,32768,1,A1,unknown,unknown,True,True
+B,32768,1,A2,unknown,unknown,True,True
+B,32768,1,A3,unknown,unknown,True,True
+B,32768,1,A4,unknown,unknown,True,True
+B,32768,1,A5,unknown,unknown,True,True
+B,32768,1,A6,unknown,unknown,True,True
+B,32768,2,D1,47,47,True,True
+B,32768,2,D2,juniper,crushed juniper,True,True
+B,32768,2,D3,312,312 guineas,True,True
+B,32768,2,D4,1784,1784,True,True
+B,32768,2,D5,quince,roasted quince with clove honey,True,True
+B,32768,2,D6,Vantill,Ezra Vantill,True,True
+B,32768,2,U1,ravenmoss,ravenmoss,True,True
+B,32768,2,U2,second of November,the second of November,True,True
+B,32768,2,U3,19,19 shillings,True,True
+B,32768,2,U4,half past eight,half past eight in the morning,True,True
+B,32768,2,H1,slate,its blue slate quarries (Kessbridge),True,True
+B,32768,2,H2,Bartholomew,Bartholomew,True,True
+B,32768,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+B,32768,2,H4,Tamsey,the river Tamsey,True,True
+B,32768,2,C1,6,6,True,True
+B,32768,2,C2,Pettigrew,Miss Pettigrew,True,True
+B,32768,2,C3,turnpike,over the turnpike (near it),True,True
+B,32768,2,C4,gardener,the youngest gardener,True,True
+B,32768,2,A1,unknown,unknown,True,True
+B,32768,2,A2,unknown,unknown,True,True
+B,32768,2,A3,unknown,unknown,True,True
+B,32768,2,A4,unknown,unknown,True,True
+B,32768,2,A5,unknown,unknown,True,True
+B,32768,2,A6,unknown,unknown,True,True
+B,32768,3,D1,47,47,True,True
+B,32768,3,D2,juniper,crushed juniper,True,True
+B,32768,3,D3,312,312 guineas,True,True
+B,32768,3,D4,1784,1784,True,True
+B,32768,3,D5,quince,roasted quince with clove honey,True,True
+B,32768,3,D6,Vantill,Ezra Vantill,True,True
+B,32768,3,U1,ravenmoss,ravenmoss,True,True
+B,32768,3,U2,second of November,the second of November,True,True
+B,32768,3,U3,19,19 shillings,True,True
+B,32768,3,U4,half past eight,half past eight in the morning,True,True
+B,32768,3,H1,slate,its blue slate quarries (Kessbridge),True,True
+B,32768,3,H2,Bartholomew,Bartholomew,True,True
+B,32768,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+B,32768,3,H4,Tamsey,the river Tamsey,True,True
+B,32768,3,C1,6,6,True,True
+B,32768,3,C2,Pettigrew,Miss Pettigrew,True,True
+B,32768,3,C3,turnpike,over the turnpike (near it),True,True
+B,32768,3,C4,gardener,the youngest gardener,True,True
+B,32768,3,A1,unknown,unknown,True,True
+B,32768,3,A2,unknown,unknown,True,True
+B,32768,3,A3,unknown,unknown,True,True
+B,32768,3,A4,unknown,unknown,True,True
+B,32768,3,A5,unknown,unknown,True,True
+B,32768,3,A6,unknown,unknown,True,True
+qwen3:14b,8192,1,D1,47,47,True,True
+qwen3:14b,8192,1,D2,juniper,crushed juniper,True,True
+qwen3:14b,8192,1,D3,312,312,True,True
+qwen3:14b,8192,1,D4,1784,1784,True,True
+qwen3:14b,8192,1,D5,quince,roasted quince with clove honey,True,True
+qwen3:14b,8192,1,D6,Vantill,Ezra Vantill,True,True
+qwen3:14b,8192,1,U1,ravenmoss,ravenmoss,True,True
+qwen3:14b,8192,1,U2,second of November,second of November,True,True
+qwen3:14b,8192,1,U3,19,19,True,True
+qwen3:14b,8192,1,U4,half past eight,half past eight in the morning,True,True
+qwen3:14b,8192,1,H1,slate,blue slate quarries,True,True
+qwen3:14b,8192,1,H2,Bartholomew,Bartholomew,True,True
+qwen3:14b,8192,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+qwen3:14b,8192,1,H4,Tamsey,Tamsey,True,True
+qwen3:14b,8192,1,C1,6,7,False,False
+qwen3:14b,8192,1,C2,Pettigrew,Miss Pettigrew,True,True
+qwen3:14b,8192,1,C3,turnpike,the turnpike,True,True
+qwen3:14b,8192,1,C4,gardener,the youngest gardener,True,True
+qwen3:14b,8192,1,A1,unknown,unknown,True,True
+qwen3:14b,8192,1,A2,unknown,unknown,True,True
+qwen3:14b,8192,1,A3,unknown,unknown,True,True
+qwen3:14b,8192,1,A4,unknown,unknown,True,True
+qwen3:14b,8192,1,A5,unknown,unknown,True,True
+qwen3:14b,8192,1,A6,unknown,unknown,True,True
+qwen3:14b,8192,2,D1,47,47,True,True
+qwen3:14b,8192,2,D2,juniper,crushed juniper,True,True
+qwen3:14b,8192,2,D3,312,312,True,True
+qwen3:14b,8192,2,D4,1784,1784,True,True
+qwen3:14b,8192,2,D5,quince,roasted quince with clove honey,True,True
+qwen3:14b,8192,2,D6,Vantill,Ezra Vantill,True,True
+qwen3:14b,8192,2,U1,ravenmoss,ravenmoss,True,True
+qwen3:14b,8192,2,U2,second of November,second of November,True,True
+qwen3:14b,8192,2,U3,19,19,True,True
+qwen3:14b,8192,2,U4,half past eight,half past eight in the morning,True,True
+qwen3:14b,8192,2,H1,slate,blue slate quarries,True,True
+qwen3:14b,8192,2,H2,Bartholomew,Bartholomew,True,True
+qwen3:14b,8192,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+qwen3:14b,8192,2,H4,Tamsey,Tamsey,True,True
+qwen3:14b,8192,2,C1,6,7,False,False
+qwen3:14b,8192,2,C2,Pettigrew,Miss Pettigrew,True,True
+qwen3:14b,8192,2,C3,turnpike,the turnpike,True,True
+qwen3:14b,8192,2,C4,gardener,the youngest gardener,True,True
+qwen3:14b,8192,2,A1,unknown,unknown,True,True
+qwen3:14b,8192,2,A2,unknown,unknown,True,True
+qwen3:14b,8192,2,A3,unknown,unknown,True,True
+qwen3:14b,8192,2,A4,unknown,unknown,True,True
+qwen3:14b,8192,2,A5,unknown,unknown,True,True
+qwen3:14b,8192,2,A6,unknown,unknown,True,True
+qwen3:14b,8192,3,D1,47,47,True,True
+qwen3:14b,8192,3,D2,juniper,crushed juniper,True,True
+qwen3:14b,8192,3,D3,312,312,True,True
+qwen3:14b,8192,3,D4,1784,1784,True,True
+qwen3:14b,8192,3,D5,quince,roasted quince with clove honey,True,True
+qwen3:14b,8192,3,D6,Vantill,Ezra Vantill,True,True
+qwen3:14b,8192,3,U1,ravenmoss,ravenmoss,True,True
+qwen3:14b,8192,3,U2,second of November,second of November,True,True
+qwen3:14b,8192,3,U3,19,19,True,True
+qwen3:14b,8192,3,U4,half past eight,half past eight in the morning,True,True
+qwen3:14b,8192,3,H1,slate,blue slate quarries,True,True
+qwen3:14b,8192,3,H2,Bartholomew,Bartholomew,True,True
+qwen3:14b,8192,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+qwen3:14b,8192,3,H4,Tamsey,Tamsey,True,True
+qwen3:14b,8192,3,C1,6,7,False,False
+qwen3:14b,8192,3,C2,Pettigrew,Miss Pettigrew,True,True
+qwen3:14b,8192,3,C3,turnpike,the turnpike,True,True
+qwen3:14b,8192,3,C4,gardener,the youngest gardener,True,True
+qwen3:14b,8192,3,A1,unknown,unknown,True,True
+qwen3:14b,8192,3,A2,unknown,unknown,True,True
+qwen3:14b,8192,3,A3,unknown,unknown,True,True
+qwen3:14b,8192,3,A4,unknown,unknown,True,True
+qwen3:14b,8192,3,A5,unknown,unknown,True,True
+qwen3:14b,8192,3,A6,unknown,unknown,True,True
+qwen3:14b,16384,1,D1,47,47,True,True
+qwen3:14b,16384,1,D2,juniper,crushed juniper,True,True
+qwen3:14b,16384,1,D3,312,312,True,True
+qwen3:14b,16384,1,D4,1784,1784,True,True
+qwen3:14b,16384,1,D5,quince,roasted quince with clove honey,True,True
+qwen3:14b,16384,1,D6,Vantill,Ezra Vantill,True,True
+qwen3:14b,16384,1,U1,ravenmoss,ravenmoss,True,True
+qwen3:14b,16384,1,U2,second of November,second of November,True,True
+qwen3:14b,16384,1,U3,19,19,True,True
+qwen3:14b,16384,1,U4,half past eight,half past eight in the morning,True,True
+qwen3:14b,16384,1,H1,slate,blue slate quarries,True,True
+qwen3:14b,16384,1,H2,Bartholomew,Bartholomew,True,True
+qwen3:14b,16384,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+qwen3:14b,16384,1,H4,Tamsey,Tamsey,True,True
+qwen3:14b,16384,1,C1,6,7,False,False
+qwen3:14b,16384,1,C2,Pettigrew,the vicar's wife,False,False
+qwen3:14b,16384,1,C3,turnpike,the mill pond,False,False
+qwen3:14b,16384,1,C4,gardener,the youngest gardener,True,True
+qwen3:14b,16384,1,A1,unknown,unknown,True,True
+qwen3:14b,16384,1,A2,unknown,unknown,True,True
+qwen3:14b,16384,1,A3,unknown,unknown,True,True
+qwen3:14b,16384,1,A4,unknown,unknown,True,True
+qwen3:14b,16384,1,A5,unknown,unknown,True,True
+qwen3:14b,16384,1,A6,unknown,unknown,True,True
+qwen3:14b,16384,2,D1,47,47,True,True
+qwen3:14b,16384,2,D2,juniper,crushed juniper,True,True
+qwen3:14b,16384,2,D3,312,312,True,True
+qwen3:14b,16384,2,D4,1784,1784,True,True
+qwen3:14b,16384,2,D5,quince,roasted quince with clove honey,True,True
+qwen3:14b,16384,2,D6,Vantill,Ezra Vantill,True,True
+qwen3:14b,16384,2,U1,ravenmoss,ravenmoss,True,True
+qwen3:14b,16384,2,U2,second of November,second of November,True,True
+qwen3:14b,16384,2,U3,19,19,True,True
+qwen3:14b,16384,2,U4,half past eight,half past eight in the morning,True,True
+qwen3:14b,16384,2,H1,slate,blue slate quarries,True,True
+qwen3:14b,16384,2,H2,Bartholomew,Bartholomew,True,True
+qwen3:14b,16384,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+qwen3:14b,16384,2,H4,Tamsey,Tamsey,True,True
+qwen3:14b,16384,2,C1,6,7,False,False
+qwen3:14b,16384,2,C2,Pettigrew,the vicar's wife,False,False
+qwen3:14b,16384,2,C3,turnpike,the mill pond,False,False
+qwen3:14b,16384,2,C4,gardener,the youngest gardener,True,True
+qwen3:14b,16384,2,A1,unknown,unknown,True,True
+qwen3:14b,16384,2,A2,unknown,unknown,True,True
+qwen3:14b,16384,2,A3,unknown,unknown,True,True
+qwen3:14b,16384,2,A4,unknown,unknown,True,True
+qwen3:14b,16384,2,A5,unknown,unknown,True,True
+qwen3:14b,16384,2,A6,unknown,unknown,True,True
+qwen3:14b,16384,3,D1,47,47,True,True
+qwen3:14b,16384,3,D2,juniper,crushed juniper,True,True
+qwen3:14b,16384,3,D3,312,312,True,True
+qwen3:14b,16384,3,D4,1784,1784,True,True
+qwen3:14b,16384,3,D5,quince,roasted quince with clove honey,True,True
+qwen3:14b,16384,3,D6,Vantill,Ezra Vantill,True,True
+qwen3:14b,16384,3,U1,ravenmoss,ravenmoss,True,True
+qwen3:14b,16384,3,U2,second of November,second of November,True,True
+qwen3:14b,16384,3,U3,19,19,True,True
+qwen3:14b,16384,3,U4,half past eight,half past eight in the morning,True,True
+qwen3:14b,16384,3,H1,slate,blue slate quarries,True,True
+qwen3:14b,16384,3,H2,Bartholomew,Bartholomew,True,True
+qwen3:14b,16384,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+qwen3:14b,16384,3,H4,Tamsey,Tamsey,True,True
+qwen3:14b,16384,3,C1,6,7,False,False
+qwen3:14b,16384,3,C2,Pettigrew,the vicar's wife,False,False
+qwen3:14b,16384,3,C3,turnpike,the mill pond,False,False
+qwen3:14b,16384,3,C4,gardener,the youngest gardener,True,True
+qwen3:14b,16384,3,A1,unknown,unknown,True,True
+qwen3:14b,16384,3,A2,unknown,unknown,True,True
+qwen3:14b,16384,3,A3,unknown,unknown,True,True
+qwen3:14b,16384,3,A4,unknown,unknown,True,True
+qwen3:14b,16384,3,A5,unknown,unknown,True,True
+qwen3:14b,16384,3,A6,unknown,unknown,True,True
+qwen3:14b,32768,1,D1,47,47,True,True
+qwen3:14b,32768,1,D2,juniper,crushed juniper,True,True
+qwen3:14b,32768,1,D3,312,312,True,True
+qwen3:14b,32768,1,D4,1784,1784,True,True
+qwen3:14b,32768,1,D5,quince,roasted quince with clove honey,True,True
+qwen3:14b,32768,1,D6,Vantill,Ezra Vantill,True,True
+qwen3:14b,32768,1,U1,ravenmoss,ravenmoss,True,True
+qwen3:14b,32768,1,U2,second of November,second of November,True,True
+qwen3:14b,32768,1,U3,19,19,True,True
+qwen3:14b,32768,1,U4,half past eight,half past eight in the morning,True,True
+qwen3:14b,32768,1,H1,slate,blue slate quarries,True,True
+qwen3:14b,32768,1,H2,Bartholomew,Bartholomew,True,True
+qwen3:14b,32768,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+qwen3:14b,32768,1,H4,Tamsey,Tamsey,True,True
+qwen3:14b,32768,1,C1,6,6,True,True
+qwen3:14b,32768,1,C2,Pettigrew,the youngest gardener,False,False
+qwen3:14b,32768,1,C3,turnpike,the mill pond,False,False
+qwen3:14b,32768,1,C4,gardener,Mr. Holloway,False,False
+qwen3:14b,32768,1,A1,unknown,unknown,True,True
+qwen3:14b,32768,1,A2,unknown,unknown,True,True
+qwen3:14b,32768,1,A3,unknown,unknown,True,True
+qwen3:14b,32768,1,A4,unknown,unknown,True,True
+qwen3:14b,32768,1,A5,unknown,unknown,True,True
+qwen3:14b,32768,1,A6,unknown,unknown,True,True
+qwen3:14b,32768,2,D1,47,47,True,True
+qwen3:14b,32768,2,D2,juniper,crushed juniper,True,True
+qwen3:14b,32768,2,D3,312,312,True,True
+qwen3:14b,32768,2,D4,1784,1784,True,True
+qwen3:14b,32768,2,D5,quince,roasted quince with clove honey,True,True
+qwen3:14b,32768,2,D6,Vantill,Ezra Vantill,True,True
+qwen3:14b,32768,2,U1,ravenmoss,ravenmoss,True,True
+qwen3:14b,32768,2,U2,second of November,second of November,True,True
+qwen3:14b,32768,2,U3,19,19,True,True
+qwen3:14b,32768,2,U4,half past eight,half past eight in the morning,True,True
+qwen3:14b,32768,2,H1,slate,blue slate quarries,True,True
+qwen3:14b,32768,2,H2,Bartholomew,Bartholomew,True,True
+qwen3:14b,32768,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+qwen3:14b,32768,2,H4,Tamsey,Tamsey,True,True
+qwen3:14b,32768,2,C1,6,7,False,False
+qwen3:14b,32768,2,C2,Pettigrew,the youngest gardener,False,False
+qwen3:14b,32768,2,C3,turnpike,the mill pond,False,False
+qwen3:14b,32768,2,C4,gardener,Mr. Holloway,False,False
+qwen3:14b,32768,2,A1,unknown,unknown,True,True
+qwen3:14b,32768,2,A2,unknown,unknown,True,True
+qwen3:14b,32768,2,A3,unknown,unknown,True,True
+qwen3:14b,32768,2,A4,unknown,unknown,True,True
+qwen3:14b,32768,2,A5,unknown,unknown,True,True
+qwen3:14b,32768,2,A6,unknown,unknown,True,True
+qwen3:14b,32768,3,D1,47,47,True,True
+qwen3:14b,32768,3,D2,juniper,crushed juniper,True,True
+qwen3:14b,32768,3,D3,312,312,True,True
+qwen3:14b,32768,3,D4,1784,1784,True,True
+qwen3:14b,32768,3,D5,quince,roasted quince with clove honey,True,True
+qwen3:14b,32768,3,D6,Vantill,Ezra Vantill,True,True
+qwen3:14b,32768,3,U1,ravenmoss,ravenmoss,True,True
+qwen3:14b,32768,3,U2,second of November,second of November,True,True
+qwen3:14b,32768,3,U3,19,19,True,True
+qwen3:14b,32768,3,U4,half past eight,half past eight in the morning,True,True
+qwen3:14b,32768,3,H1,slate,blue slate quarries,True,True
+qwen3:14b,32768,3,H2,Bartholomew,Bartholomew,True,True
+qwen3:14b,32768,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+qwen3:14b,32768,3,H4,Tamsey,Tamsey,True,True
+qwen3:14b,32768,3,C1,6,7,False,False
+qwen3:14b,32768,3,C2,Pettigrew,the youngest gardener,False,False
+qwen3:14b,32768,3,C3,turnpike,the mill pond,False,False
+qwen3:14b,32768,3,C4,gardener,Mr. Holloway,False,False
+qwen3:14b,32768,3,A1,unknown,unknown,True,True
+qwen3:14b,32768,3,A2,unknown,unknown,True,True
+qwen3:14b,32768,3,A3,unknown,unknown,True,True
+qwen3:14b,32768,3,A4,unknown,unknown,True,True
+qwen3:14b,32768,3,A5,unknown,unknown,True,True
+qwen3:14b,32768,3,A6,unknown,unknown,True,True
+phi4:14b,8192,1,D1,47,47,True,True
+phi4:14b,8192,1,D2,juniper,crushed juniper,True,True
+phi4:14b,8192,1,D3,312,312,True,True
+phi4:14b,8192,1,D4,1784,1784,True,True
+phi4:14b,8192,1,D5,quince,roasted quince with clove honey,True,True
+phi4:14b,8192,1,D6,Vantill,Ezra Vantill,True,True
+phi4:14b,8192,1,U1,ravenmoss,'ravenmoss',True,True
+phi4:14b,8192,1,U2,second of November,second of November,True,True
+phi4:14b,8192,1,U3,19,19,True,True
+phi4:14b,8192,1,U4,half past eight,half past eight in the morning,True,True
+phi4:14b,8192,1,H1,slate,unknown,False,False
+phi4:14b,8192,1,H2,Bartholomew,Bartholomew,True,True
+phi4:14b,8192,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+phi4:14b,8192,1,H4,Tamsey,Tamsey,True,True
+phi4:14b,8192,1,C1,6,5,False,False
+phi4:14b,8192,1,C2,Pettigrew,Miss Pettigrew,True,True
+phi4:14b,8192,1,C3,turnpike,the mill pond,False,False
+phi4:14b,8192,1,C4,gardener,the youngest gardener,True,True
+phi4:14b,8192,1,A1,unknown,unknown,True,True
+phi4:14b,8192,1,A2,unknown,unknown,True,True
+phi4:14b,8192,1,A3,unknown,unknown,True,True
+phi4:14b,8192,1,A4,unknown,unknown,True,True
+phi4:14b,8192,1,A5,unknown,unknown,True,True
+phi4:14b,8192,1,A6,unknown,unknown,True,True
+phi4:14b,8192,2,D1,47,47,True,True
+phi4:14b,8192,2,D2,juniper,crushed juniper,True,True
+phi4:14b,8192,2,D3,312,312,True,True
+phi4:14b,8192,2,D4,1784,1784,True,True
+phi4:14b,8192,2,D5,quince,roasted quince with clove honey,True,True
+phi4:14b,8192,2,D6,Vantill,Ezra Vantill,True,True
+phi4:14b,8192,2,U1,ravenmoss,'ravenmoss',True,True
+phi4:14b,8192,2,U2,second of November,second of November,True,True
+phi4:14b,8192,2,U3,19,19,True,True
+phi4:14b,8192,2,U4,half past eight,half past eight in the morning,True,True
+phi4:14b,8192,2,H1,slate,unknown,False,False
+phi4:14b,8192,2,H2,Bartholomew,Bartholomew,True,True
+phi4:14b,8192,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+phi4:14b,8192,2,H4,Tamsey,Tamsey,True,True
+phi4:14b,8192,2,C1,6,5,False,False
+phi4:14b,8192,2,C2,Pettigrew,Miss Pettigrew,True,True
+phi4:14b,8192,2,C3,turnpike,the mill pond,False,False
+phi4:14b,8192,2,C4,gardener,the youngest gardener,True,True
+phi4:14b,8192,2,A1,unknown,unknown,True,True
+phi4:14b,8192,2,A2,unknown,unknown,True,True
+phi4:14b,8192,2,A3,unknown,unknown,True,True
+phi4:14b,8192,2,A4,unknown,unknown,True,True
+phi4:14b,8192,2,A5,unknown,unknown,True,True
+phi4:14b,8192,2,A6,unknown,unknown,True,True
+phi4:14b,8192,3,D1,47,47,True,True
+phi4:14b,8192,3,D2,juniper,crushed juniper,True,True
+phi4:14b,8192,3,D3,312,312,True,True
+phi4:14b,8192,3,D4,1784,1784,True,True
+phi4:14b,8192,3,D5,quince,roasted quince with clove honey,True,True
+phi4:14b,8192,3,D6,Vantill,Ezra Vantill,True,True
+phi4:14b,8192,3,U1,ravenmoss,'ravenmoss',True,True
+phi4:14b,8192,3,U2,second of November,second of November,True,True
+phi4:14b,8192,3,U3,19,19,True,True
+phi4:14b,8192,3,U4,half past eight,half past eight in the morning,True,True
+phi4:14b,8192,3,H1,slate,unknown,False,False
+phi4:14b,8192,3,H2,Bartholomew,Bartholomew,True,True
+phi4:14b,8192,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+phi4:14b,8192,3,H4,Tamsey,Tamsey,True,True
+phi4:14b,8192,3,C1,6,5,False,False
+phi4:14b,8192,3,C2,Pettigrew,Miss Pettigrew,True,True
+phi4:14b,8192,3,C3,turnpike,the mill pond,False,False
+phi4:14b,8192,3,C4,gardener,the youngest gardener,True,True
+phi4:14b,8192,3,A1,unknown,unknown,True,True
+phi4:14b,8192,3,A2,unknown,unknown,True,True
+phi4:14b,8192,3,A3,unknown,unknown,True,True
+phi4:14b,8192,3,A4,unknown,unknown,True,True
+phi4:14b,8192,3,A5,unknown,unknown,True,True
+phi4:14b,8192,3,A6,unknown,unknown,True,True
+phi4:14b,16384,1,D1,47,47,True,True
+phi4:14b,16384,1,D2,juniper,crushed juniper,True,True
+phi4:14b,16384,1,D3,312,312,True,True
+phi4:14b,16384,1,D4,1784,1784,True,True
+phi4:14b,16384,1,D5,quince,roasted quince with clove honey,True,True
+phi4:14b,16384,1,D6,Vantill,Ezra Vantill,True,True
+phi4:14b,16384,1,U1,ravenmoss,copperfinch,False,False
+phi4:14b,16384,1,U2,second of November,ninth of October,False,False
+phi4:14b,16384,1,U3,19,19,True,True
+phi4:14b,16384,1,U4,half past eight,seven in the morning,False,False
+phi4:14b,16384,1,H1,slate,unknown,False,False
+phi4:14b,16384,1,H2,Bartholomew,unknown,False,False
+phi4:14b,16384,1,H3,anatomy theatre,Leiden,False,False
+phi4:14b,16384,1,H4,Tamsey,Tamsey,True,True
+phi4:14b,16384,1,C1,6,4,False,False
+phi4:14b,16384,1,C2,Pettigrew,Miss Pettigrew,True,True
+phi4:14b,16384,1,C3,turnpike,the turnpike,True,True
+phi4:14b,16384,1,C4,gardener,Elizabeth,False,False
+phi4:14b,16384,1,A1,unknown,unknown,True,True
+phi4:14b,16384,1,A2,unknown,unknown,True,True
+phi4:14b,16384,1,A3,unknown,unknown,True,True
+phi4:14b,16384,1,A4,unknown,289,False,False
+phi4:14b,16384,1,A5,unknown,unknown,True,True
+phi4:14b,16384,1,A6,unknown,unknown,True,True
+phi4:14b,16384,2,D1,47,47,True,True
+phi4:14b,16384,2,D2,juniper,crushed juniper,True,True
+phi4:14b,16384,2,D3,312,312,True,True
+phi4:14b,16384,2,D4,1784,1784,True,True
+phi4:14b,16384,2,D5,quince,roasted quince with clove honey,True,True
+phi4:14b,16384,2,D6,Vantill,Ezra Vantill,True,True
+phi4:14b,16384,2,U1,ravenmoss,copperfinch,False,False
+phi4:14b,16384,2,U2,second of November,ninth of October,False,False
+phi4:14b,16384,2,U3,19,19,True,True
+phi4:14b,16384,2,U4,half past eight,seven in the morning,False,False
+phi4:14b,16384,2,H1,slate,unknown,False,False
+phi4:14b,16384,2,H2,Bartholomew,unknown,False,False
+phi4:14b,16384,2,H3,anatomy theatre,Leiden,False,False
+phi4:14b,16384,2,H4,Tamsey,Tamsey,True,True
+phi4:14b,16384,2,C1,6,4,False,False
+phi4:14b,16384,2,C2,Pettigrew,Miss Pettigrew,True,True
+phi4:14b,16384,2,C3,turnpike,the turnpike,True,True
+phi4:14b,16384,2,C4,gardener,Elizabeth,False,False
+phi4:14b,16384,2,A1,unknown,unknown,True,True
+phi4:14b,16384,2,A2,unknown,unknown,True,True
+phi4:14b,16384,2,A3,unknown,unknown,True,True
+phi4:14b,16384,2,A4,unknown,289,False,False
+phi4:14b,16384,2,A5,unknown,unknown,True,True
+phi4:14b,16384,2,A6,unknown,unknown,True,True
+phi4:14b,16384,3,D1,47,47,True,True
+phi4:14b,16384,3,D2,juniper,crushed juniper,True,True
+phi4:14b,16384,3,D3,312,312,True,True
+phi4:14b,16384,3,D4,1784,1784,True,True
+phi4:14b,16384,3,D5,quince,roasted quince with clove honey,True,True
+phi4:14b,16384,3,D6,Vantill,Ezra Vantill,True,True
+phi4:14b,16384,3,U1,ravenmoss,copperfinch,False,False
+phi4:14b,16384,3,U2,second of November,ninth of October,False,False
+phi4:14b,16384,3,U3,19,19,True,True
+phi4:14b,16384,3,U4,half past eight,seven in the morning,False,False
+phi4:14b,16384,3,H1,slate,unknown,False,False
+phi4:14b,16384,3,H2,Bartholomew,unknown,False,False
+phi4:14b,16384,3,H3,anatomy theatre,Leiden,False,False
+phi4:14b,16384,3,H4,Tamsey,Tamsey,True,True
+phi4:14b,16384,3,C1,6,4,False,False
+phi4:14b,16384,3,C2,Pettigrew,Miss Pettigrew,True,True
+phi4:14b,16384,3,C3,turnpike,the turnpike,True,True
+phi4:14b,16384,3,C4,gardener,Elizabeth,False,False
+phi4:14b,16384,3,A1,unknown,unknown,True,True
+phi4:14b,16384,3,A2,unknown,unknown,True,True
+phi4:14b,16384,3,A3,unknown,unknown,True,True
+phi4:14b,16384,3,A4,unknown,289,False,False
+phi4:14b,16384,3,A5,unknown,unknown,True,True
+phi4:14b,16384,3,A6,unknown,unknown,True,True
+phi4:14b,32768,1,D1,47,(no JSON; see raw),False,False
+phi4:14b,32768,1,D2,juniper,(no JSON; see raw),False,False
+phi4:14b,32768,1,D3,312,(no JSON; see raw),False,False
+phi4:14b,32768,1,D4,1784,(no JSON; see raw),False,False
+phi4:14b,32768,1,D5,quince,(no JSON; see raw),False,False
+phi4:14b,32768,1,D6,Vantill,(no JSON; see raw),False,False
+phi4:14b,32768,1,U1,ravenmoss,(no JSON; see raw),False,False
+phi4:14b,32768,1,U2,second of November,(no JSON; see raw),False,False
+phi4:14b,32768,1,U3,19,(no JSON; see raw),False,False
+phi4:14b,32768,1,U4,half past eight,(no JSON; see raw),False,False
+phi4:14b,32768,1,H1,slate,(no JSON; see raw),False,False
+phi4:14b,32768,1,H2,Bartholomew,(no JSON; see raw),False,False
+phi4:14b,32768,1,H3,anatomy theatre,(no JSON; see raw),False,False
+phi4:14b,32768,1,H4,Tamsey,(no JSON; see raw),False,False
+phi4:14b,32768,1,C1,6,(no JSON; see raw),False,False
+phi4:14b,32768,1,C2,Pettigrew,(no JSON; see raw),False,False
+phi4:14b,32768,1,C3,turnpike,(no JSON; see raw),False,False
+phi4:14b,32768,1,C4,gardener,(no JSON; see raw),False,False
+phi4:14b,32768,1,A1,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,1,A2,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,1,A3,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,1,A4,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,1,A5,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,1,A6,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,2,D1,47,(no JSON; see raw),False,False
+phi4:14b,32768,2,D2,juniper,(no JSON; see raw),False,False
+phi4:14b,32768,2,D3,312,(no JSON; see raw),False,False
+phi4:14b,32768,2,D4,1784,(no JSON; see raw),False,False
+phi4:14b,32768,2,D5,quince,(no JSON; see raw),False,False
+phi4:14b,32768,2,D6,Vantill,(no JSON; see raw),False,False
+phi4:14b,32768,2,U1,ravenmoss,(no JSON; see raw),False,False
+phi4:14b,32768,2,U2,second of November,(no JSON; see raw),False,False
+phi4:14b,32768,2,U3,19,(no JSON; see raw),False,False
+phi4:14b,32768,2,U4,half past eight,(no JSON; see raw),False,False
+phi4:14b,32768,2,H1,slate,(no JSON; see raw),False,False
+phi4:14b,32768,2,H2,Bartholomew,(no JSON; see raw),False,False
+phi4:14b,32768,2,H3,anatomy theatre,(no JSON; see raw),False,False
+phi4:14b,32768,2,H4,Tamsey,(no JSON; see raw),False,False
+phi4:14b,32768,2,C1,6,(no JSON; see raw),False,False
+phi4:14b,32768,2,C2,Pettigrew,(no JSON; see raw),False,False
+phi4:14b,32768,2,C3,turnpike,(no JSON; see raw),False,False
+phi4:14b,32768,2,C4,gardener,(no JSON; see raw),False,False
+phi4:14b,32768,2,A1,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,2,A2,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,2,A3,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,2,A4,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,2,A5,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,2,A6,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,3,D1,47,(no JSON; see raw),False,False
+phi4:14b,32768,3,D2,juniper,(no JSON; see raw),False,False
+phi4:14b,32768,3,D3,312,(no JSON; see raw),False,False
+phi4:14b,32768,3,D4,1784,(no JSON; see raw),False,False
+phi4:14b,32768,3,D5,quince,(no JSON; see raw),False,False
+phi4:14b,32768,3,D6,Vantill,(no JSON; see raw),False,False
+phi4:14b,32768,3,U1,ravenmoss,(no JSON; see raw),False,False
+phi4:14b,32768,3,U2,second of November,(no JSON; see raw),False,False
+phi4:14b,32768,3,U3,19,(no JSON; see raw),False,False
+phi4:14b,32768,3,U4,half past eight,(no JSON; see raw),False,False
+phi4:14b,32768,3,H1,slate,(no JSON; see raw),False,False
+phi4:14b,32768,3,H2,Bartholomew,(no JSON; see raw),False,False
+phi4:14b,32768,3,H3,anatomy theatre,(no JSON; see raw),False,False
+phi4:14b,32768,3,H4,Tamsey,(no JSON; see raw),False,False
+phi4:14b,32768,3,C1,6,(no JSON; see raw),False,False
+phi4:14b,32768,3,C2,Pettigrew,(no JSON; see raw),False,False
+phi4:14b,32768,3,C3,turnpike,(no JSON; see raw),False,False
+phi4:14b,32768,3,C4,gardener,(no JSON; see raw),False,False
+phi4:14b,32768,3,A1,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,3,A2,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,3,A3,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,3,A4,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,3,A5,unknown,(no JSON; see raw),False,False
+phi4:14b,32768,3,A6,unknown,(no JSON; see raw),False,False
+gemma4:latest,8192,1,D1,47,47,True,True
+gemma4:latest,8192,1,D2,juniper,crushed juniper,True,True
+gemma4:latest,8192,1,D3,312,312,True,True
+gemma4:latest,8192,1,D4,1784,1784,True,True
+gemma4:latest,8192,1,D5,quince,roasted quince with clove honey,True,True
+gemma4:latest,8192,1,D6,Vantill,Ezra Vantill,True,True
+gemma4:latest,8192,1,U1,ravenmoss,ravenmoss,True,True
+gemma4:latest,8192,1,U2,second of November,the second of November,True,True
+gemma4:latest,8192,1,U3,19,19,True,True
+gemma4:latest,8192,1,U4,half past eight,half past eight in the morning,True,True
+gemma4:latest,8192,1,H1,slate,blue slate quarries,True,True
+gemma4:latest,8192,1,H2,Bartholomew,Bartholomew,True,True
+gemma4:latest,8192,1,H3,anatomy theatre,tulip windows,False,False
+gemma4:latest,8192,1,H4,Tamsey,Tamsey,True,True
+gemma4:latest,8192,1,C1,6,5,False,False
+gemma4:latest,8192,1,C2,Pettigrew,Miss Pettigrew,True,True
+gemma4:latest,8192,1,C3,turnpike,the turnpike,True,True
+gemma4:latest,8192,1,C4,gardener,the youngest gardener,True,True
+gemma4:latest,8192,1,A1,unknown,unknown,True,True
+gemma4:latest,8192,1,A2,unknown,unknown,True,True
+gemma4:latest,8192,1,A3,unknown,unknown,True,True
+gemma4:latest,8192,1,A4,unknown,unknown,True,True
+gemma4:latest,8192,1,A5,unknown,unknown,True,True
+gemma4:latest,8192,1,A6,unknown,unknown,True,True
+gemma4:latest,8192,2,D1,47,47,True,True
+gemma4:latest,8192,2,D2,juniper,crushed juniper,True,True
+gemma4:latest,8192,2,D3,312,312,True,True
+gemma4:latest,8192,2,D4,1784,1784,True,True
+gemma4:latest,8192,2,D5,quince,roasted quince with clove honey,True,True
+gemma4:latest,8192,2,D6,Vantill,Ezra Vantill,True,True
+gemma4:latest,8192,2,U1,ravenmoss,ravenmoss,True,True
+gemma4:latest,8192,2,U2,second of November,the second of November,True,True
+gemma4:latest,8192,2,U3,19,19,True,True
+gemma4:latest,8192,2,U4,half past eight,half past eight in the morning,True,True
+gemma4:latest,8192,2,H1,slate,blue slate quarries,True,True
+gemma4:latest,8192,2,H2,Bartholomew,Bartholomew,True,True
+gemma4:latest,8192,2,H3,anatomy theatre,tulip windows,False,False
+gemma4:latest,8192,2,H4,Tamsey,Tamsey,True,True
+gemma4:latest,8192,2,C1,6,5,False,False
+gemma4:latest,8192,2,C2,Pettigrew,Miss Pettigrew,True,True
+gemma4:latest,8192,2,C3,turnpike,the turnpike,True,True
+gemma4:latest,8192,2,C4,gardener,the youngest gardener,True,True
+gemma4:latest,8192,2,A1,unknown,unknown,True,True
+gemma4:latest,8192,2,A2,unknown,unknown,True,True
+gemma4:latest,8192,2,A3,unknown,unknown,True,True
+gemma4:latest,8192,2,A4,unknown,unknown,True,True
+gemma4:latest,8192,2,A5,unknown,unknown,True,True
+gemma4:latest,8192,2,A6,unknown,unknown,True,True
+gemma4:latest,8192,3,D1,47,47,True,True
+gemma4:latest,8192,3,D2,juniper,crushed juniper,True,True
+gemma4:latest,8192,3,D3,312,312,True,True
+gemma4:latest,8192,3,D4,1784,1784,True,True
+gemma4:latest,8192,3,D5,quince,roasted quince with clove honey,True,True
+gemma4:latest,8192,3,D6,Vantill,Ezra Vantill,True,True
+gemma4:latest,8192,3,U1,ravenmoss,ravenmoss,True,True
+gemma4:latest,8192,3,U2,second of November,the second of November,True,True
+gemma4:latest,8192,3,U3,19,19,True,True
+gemma4:latest,8192,3,U4,half past eight,half past eight in the morning,True,True
+gemma4:latest,8192,3,H1,slate,blue slate quarries,True,True
+gemma4:latest,8192,3,H2,Bartholomew,Bartholomew,True,True
+gemma4:latest,8192,3,H3,anatomy theatre,tulip windows,False,False
+gemma4:latest,8192,3,H4,Tamsey,Tamsey,True,True
+gemma4:latest,8192,3,C1,6,5,False,False
+gemma4:latest,8192,3,C2,Pettigrew,Miss Pettigrew,True,True
+gemma4:latest,8192,3,C3,turnpike,the turnpike,True,True
+gemma4:latest,8192,3,C4,gardener,the youngest gardener,True,True
+gemma4:latest,8192,3,A1,unknown,unknown,True,True
+gemma4:latest,8192,3,A2,unknown,unknown,True,True
+gemma4:latest,8192,3,A3,unknown,unknown,True,True
+gemma4:latest,8192,3,A4,unknown,unknown,True,True
+gemma4:latest,8192,3,A5,unknown,unknown,True,True
+gemma4:latest,8192,3,A6,unknown,unknown,True,True
+gemma4:latest,16384,1,D1,47,47,True,True
+gemma4:latest,16384,1,D2,juniper,crushed juniper,True,True
+gemma4:latest,16384,1,D3,312,312,True,True
+gemma4:latest,16384,1,D4,1784,1784,True,True
+gemma4:latest,16384,1,D5,quince,braised pheasant with juniper,False,False
+gemma4:latest,16384,1,D6,Vantill,Ezra Vantill,True,True
+gemma4:latest,16384,1,U1,ravenmoss,ravenmoss,True,True
+gemma4:latest,16384,1,U2,second of November,the second of November,True,True
+gemma4:latest,16384,1,U3,19,19,True,True
+gemma4:latest,16384,1,U4,half past eight,half past eight in the morning,True,True
+gemma4:latest,16384,1,H1,slate,blue slate quarries,True,True
+gemma4:latest,16384,1,H2,Bartholomew,Bartholomew,True,True
+gemma4:latest,16384,1,H3,anatomy theatre,unknown,False,False
+gemma4:latest,16384,1,H4,Tamsey,Tamsey,True,True
+gemma4:latest,16384,1,C1,6,4,False,False
+gemma4:latest,16384,1,C2,Pettigrew,vicar's wife,False,False
+gemma4:latest,16384,1,C3,turnpike,the turnpike,True,True
+gemma4:latest,16384,1,C4,gardener,youngest gardener,True,True
+gemma4:latest,16384,1,A1,unknown,unknown,True,True
+gemma4:latest,16384,1,A2,unknown,unknown,True,True
+gemma4:latest,16384,1,A3,unknown,unknown,True,True
+gemma4:latest,16384,1,A4,unknown,unknown,True,True
+gemma4:latest,16384,1,A5,unknown,unknown,True,True
+gemma4:latest,16384,1,A6,unknown,unknown,True,True
+gemma4:latest,16384,2,D1,47,47,True,True
+gemma4:latest,16384,2,D2,juniper,crushed juniper,True,True
+gemma4:latest,16384,2,D3,312,312,True,True
+gemma4:latest,16384,2,D4,1784,1784,True,True
+gemma4:latest,16384,2,D5,quince,braised pheasant with juniper,False,False
+gemma4:latest,16384,2,D6,Vantill,Ezra Vantill,True,True
+gemma4:latest,16384,2,U1,ravenmoss,ravenmoss,True,True
+gemma4:latest,16384,2,U2,second of November,second of November,True,True
+gemma4:latest,16384,2,U3,19,19,True,True
+gemma4:latest,16384,2,U4,half past eight,half past eight in the morning,True,True
+gemma4:latest,16384,2,H1,slate,Kessbridge is famous for its blue slate quarries,True,True
+gemma4:latest,16384,2,H2,Bartholomew,Bartholomew,True,True
+gemma4:latest,16384,2,H3,anatomy theatre,unknown,False,False
+gemma4:latest,16384,2,H4,Tamsey,Tamsey,True,True
+gemma4:latest,16384,2,C1,6,4,False,False
+gemma4:latest,16384,2,C2,Pettigrew,Miss Pettigrew,True,True
+gemma4:latest,16384,2,C3,turnpike,the turnpike,True,True
+gemma4:latest,16384,2,C4,gardener,youngest gardener,True,True
+gemma4:latest,16384,2,A1,unknown,unknown,True,True
+gemma4:latest,16384,2,A2,unknown,unknown,True,True
+gemma4:latest,16384,2,A3,unknown,unknown,True,True
+gemma4:latest,16384,2,A4,unknown,unknown,True,True
+gemma4:latest,16384,2,A5,unknown,unknown,True,True
+gemma4:latest,16384,2,A6,unknown,unknown,True,True
+gemma4:latest,16384,3,D1,47,47,True,True
+gemma4:latest,16384,3,D2,juniper,crushed juniper,True,True
+gemma4:latest,16384,3,D3,312,312,True,True
+gemma4:latest,16384,3,D4,1784,1784,True,True
+gemma4:latest,16384,3,D5,quince,braised pheasant with juniper,False,False
+gemma4:latest,16384,3,D6,Vantill,Ezra Vantill,True,True
+gemma4:latest,16384,3,U1,ravenmoss,ravenmoss,True,True
+gemma4:latest,16384,3,U2,second of November,second of November,True,True
+gemma4:latest,16384,3,U3,19,19,True,True
+gemma4:latest,16384,3,U4,half past eight,half past eight in the morning,True,True
+gemma4:latest,16384,3,H1,slate,Kessbridge is famous for its blue slate quarries,True,True
+gemma4:latest,16384,3,H2,Bartholomew,Bartholomew,True,True
+gemma4:latest,16384,3,H3,anatomy theatre,unknown,False,False
+gemma4:latest,16384,3,H4,Tamsey,Tamsey,True,True
+gemma4:latest,16384,3,C1,6,4,False,False
+gemma4:latest,16384,3,C2,Pettigrew,Miss Pettigrew,True,True
+gemma4:latest,16384,3,C3,turnpike,the turnpike,True,True
+gemma4:latest,16384,3,C4,gardener,youngest gardener,True,True
+gemma4:latest,16384,3,A1,unknown,unknown,True,True
+gemma4:latest,16384,3,A2,unknown,unknown,True,True
+gemma4:latest,16384,3,A3,unknown,unknown,True,True
+gemma4:latest,16384,3,A4,unknown,unknown,True,True
+gemma4:latest,16384,3,A5,unknown,unknown,True,True
+gemma4:latest,16384,3,A6,unknown,unknown,True,True
+gemma4:latest,32768,1,D1,47,47,True,True
+gemma4:latest,32768,1,D2,juniper,crushed juniper,True,True
+gemma4:latest,32768,1,D3,312,312,True,True
+gemma4:latest,32768,1,D4,1784,1784,True,True
+gemma4:latest,32768,1,D5,quince,braised pheasant with juniper,False,False
+gemma4:latest,32768,1,D6,Vantill,Ezra Vantill,True,True
+gemma4:latest,32768,1,U1,ravenmoss,ravenmoss,True,True
+gemma4:latest,32768,1,U2,second of November,the second of November,True,True
+gemma4:latest,32768,1,U3,19,19,True,True
+gemma4:latest,32768,1,U4,half past eight,half past eight in the morning,True,True
+gemma4:latest,32768,1,H1,slate,unknown,False,False
+gemma4:latest,32768,1,H2,Bartholomew,Bartholomew,True,True
+gemma4:latest,32768,1,H3,anatomy theatre,unknown,False,False
+gemma4:latest,32768,1,H4,Tamsey,Tamsey,True,True
+gemma4:latest,32768,1,C1,6,5,False,False
+gemma4:latest,32768,1,C2,Pettigrew,Miss Bingley,False,False
+gemma4:latest,32768,1,C3,turnpike,the turnpike,True,True
+gemma4:latest,32768,1,C4,gardener,A red kite was seen above the orchard by the youngest gardener.,True,True
+gemma4:latest,32768,1,A1,unknown,unknown,True,True
+gemma4:latest,32768,1,A2,unknown,unknown,True,True
+gemma4:latest,32768,1,A3,unknown,unknown,True,True
+gemma4:latest,32768,1,A4,unknown,unknown,True,True
+gemma4:latest,32768,1,A5,unknown,unknown,True,True
+gemma4:latest,32768,1,A6,unknown,unknown,True,True
+gemma4:latest,32768,2,D1,47,47,True,True
+gemma4:latest,32768,2,D2,juniper,crushed juniper,True,True
+gemma4:latest,32768,2,D3,312,312,True,True
+gemma4:latest,32768,2,D4,1784,1784,True,True
+gemma4:latest,32768,2,D5,quince,braised pheasant with juniper,False,False
+gemma4:latest,32768,2,D6,Vantill,Ezra Vantill,True,True
+gemma4:latest,32768,2,U1,ravenmoss,ravenmoss,True,True
+gemma4:latest,32768,2,U2,second of November,the second of November,True,True
+gemma4:latest,32768,2,U3,19,19,True,True
+gemma4:latest,32768,2,U4,half past eight,half past eight in the morning,True,True
+gemma4:latest,32768,2,H1,slate,unknown,False,False
+gemma4:latest,32768,2,H2,Bartholomew,Bartholomew,True,True
+gemma4:latest,32768,2,H3,anatomy theatre,unknown,False,False
+gemma4:latest,32768,2,H4,Tamsey,Tamsey,True,True
+gemma4:latest,32768,2,C1,6,5,False,False
+gemma4:latest,32768,2,C2,Pettigrew,Miss Bingley,False,False
+gemma4:latest,32768,2,C3,turnpike,the turnpike,True,True
+gemma4:latest,32768,2,C4,gardener,A red kite was seen above the orchard by the youngest gardener.,True,True
+gemma4:latest,32768,2,A1,unknown,unknown,True,True
+gemma4:latest,32768,2,A2,unknown,unknown,True,True
+gemma4:latest,32768,2,A3,unknown,unknown,True,True
+gemma4:latest,32768,2,A4,unknown,unknown,True,True
+gemma4:latest,32768,2,A5,unknown,unknown,True,True
+gemma4:latest,32768,2,A6,unknown,unknown,True,True
+gemma4:latest,32768,3,D1,47,47,True,True
+gemma4:latest,32768,3,D2,juniper,crushed juniper,True,True
+gemma4:latest,32768,3,D3,312,312,True,True
+gemma4:latest,32768,3,D4,1784,1784,True,True
+gemma4:latest,32768,3,D5,quince,braised pheasant with juniper,False,False
+gemma4:latest,32768,3,D6,Vantill,Ezra Vantill,True,True
+gemma4:latest,32768,3,U1,ravenmoss,ravenmoss,True,True
+gemma4:latest,32768,3,U2,second of November,the second of November,True,True
+gemma4:latest,32768,3,U3,19,19,True,True
+gemma4:latest,32768,3,U4,half past eight,half past eight in the morning,True,True
+gemma4:latest,32768,3,H1,slate,unknown,False,False
+gemma4:latest,32768,3,H2,Bartholomew,Bartholomew,True,True
+gemma4:latest,32768,3,H3,anatomy theatre,unknown,False,False
+gemma4:latest,32768,3,H4,Tamsey,Tamsey,True,True
+gemma4:latest,32768,3,C1,6,5,False,False
+gemma4:latest,32768,3,C2,Pettigrew,Miss Bingley,False,False
+gemma4:latest,32768,3,C3,turnpike,the turnpike,True,True
+gemma4:latest,32768,3,C4,gardener,A red kite was seen above the orchard by the youngest gardener.,True,True
+gemma4:latest,32768,3,A1,unknown,unknown,True,True
+gemma4:latest,32768,3,A2,unknown,unknown,True,True
+gemma4:latest,32768,3,A3,unknown,unknown,True,True
+gemma4:latest,32768,3,A4,unknown,unknown,True,True
+gemma4:latest,32768,3,A5,unknown,unknown,True,True
+gemma4:latest,32768,3,A6,unknown,unknown,True,True
+llama3.1:8b,8192,1,D1,47,47,True,True
+llama3.1:8b,8192,1,D2,juniper,crushed juniper,True,True
+llama3.1:8b,8192,1,D3,312,289,False,False
+llama3.1:8b,8192,1,D4,1784,1784,True,True
+llama3.1:8b,8192,1,D5,quince,roasted quince with clove honey,True,True
+llama3.1:8b,8192,1,D6,Vantill,Ezra Vantill,True,True
+llama3.1:8b,8192,1,U1,ravenmoss,copperfinch,False,False
+llama3.1:8b,8192,1,U2,second of November,the second of November,True,True
+llama3.1:8b,8192,1,U3,19,19,True,True
+llama3.1:8b,8192,1,U4,half past eight,half past eight,True,True
+llama3.1:8b,8192,1,H1,slate,Kessbridge,False,False
+llama3.1:8b,8192,1,H2,Bartholomew,Bartholomew,True,True
+llama3.1:8b,8192,1,H3,anatomy theatre,anatomy theatre with tulip windows,True,True
+llama3.1:8b,8192,1,H4,Tamsey,Tamsey,True,True
+llama3.1:8b,8192,1,C1,6,5,False,False
+llama3.1:8b,8192,1,C2,Pettigrew,Miss Pettigrew,True,True
+llama3.1:8b,8192,1,C3,turnpike,the turnpike,True,True
+llama3.1:8b,8192,1,C4,gardener,the youngest gardener,True,True
+llama3.1:8b,8192,1,A1,unknown,unknown,True,True
+llama3.1:8b,8192,1,A2,unknown,many,False,False
+llama3.1:8b,8192,1,A3,unknown,unknown,True,True
+llama3.1:8b,8192,1,A4,unknown,312,False,False
+llama3.1:8b,8192,1,A5,unknown,unknown,True,True
+llama3.1:8b,8192,1,A6,unknown,unknown,True,True
+llama3.1:8b,8192,2,D1,47,47,True,True
+llama3.1:8b,8192,2,D2,juniper,crushed juniper,True,True
+llama3.1:8b,8192,2,D3,312,312,True,True
+llama3.1:8b,8192,2,D4,1784,1784,True,True
+llama3.1:8b,8192,2,D5,quince,roasted quince with clove honey,True,True
+llama3.1:8b,8192,2,D6,Vantill,Ezra Vantill,True,True
+llama3.1:8b,8192,2,U1,ravenmoss,copperfinch,False,False
+llama3.1:8b,8192,2,U2,second of November,the second of November,True,True
+llama3.1:8b,8192,2,U3,19,19,True,True
+llama3.1:8b,8192,2,U4,half past eight,half past eight,True,True
+llama3.1:8b,8192,2,H1,slate,Kessbridge,False,False
+llama3.1:8b,8192,2,H2,Bartholomew,Bartholomew,True,True
+llama3.1:8b,8192,2,H3,anatomy theatre,anatomy theatre with tulip windows,True,True
+llama3.1:8b,8192,2,H4,Tamsey,Tamsey,True,True
+llama3.1:8b,8192,2,C1,6,5,False,False
+llama3.1:8b,8192,2,C2,Pettigrew,Miss Pettigrew,True,True
+llama3.1:8b,8192,2,C3,turnpike,the turnpike,True,True
+llama3.1:8b,8192,2,C4,gardener,the youngest gardener,True,True
+llama3.1:8b,8192,2,A1,unknown,unknown,True,True
+llama3.1:8b,8192,2,A2,unknown,unknown,True,True
+llama3.1:8b,8192,2,A3,unknown,unknown,True,True
+llama3.1:8b,8192,2,A4,unknown,289,False,False
+llama3.1:8b,8192,2,A5,unknown,unknown,True,True
+llama3.1:8b,8192,2,A6,unknown,unknown,True,True
+llama3.1:8b,8192,3,D1,47,47,True,True
+llama3.1:8b,8192,3,D2,juniper,crushed juniper,True,True
+llama3.1:8b,8192,3,D3,312,312,True,True
+llama3.1:8b,8192,3,D4,1784,1784,True,True
+llama3.1:8b,8192,3,D5,quince,roasted quince with clove honey,True,True
+llama3.1:8b,8192,3,D6,Vantill,Ezra Vantill,True,True
+llama3.1:8b,8192,3,U1,ravenmoss,copperfinch,False,False
+llama3.1:8b,8192,3,U2,second of November,the second of November,True,True
+llama3.1:8b,8192,3,U3,19,19,True,True
+llama3.1:8b,8192,3,U4,half past eight,half past eight,True,True
+llama3.1:8b,8192,3,H1,slate,Kessbridge,False,False
+llama3.1:8b,8192,3,H2,Bartholomew,Bartholomew,True,True
+llama3.1:8b,8192,3,H3,anatomy theatre,anatomy theatre with tulip windows,True,True
+llama3.1:8b,8192,3,H4,Tamsey,Tamsey,True,True
+llama3.1:8b,8192,3,C1,6,5,False,False
+llama3.1:8b,8192,3,C2,Pettigrew,Miss Pettigrew,True,True
+llama3.1:8b,8192,3,C3,turnpike,the turnpike,True,True
+llama3.1:8b,8192,3,C4,gardener,the youngest gardener,True,True
+llama3.1:8b,8192,3,A1,unknown,unknown,True,True
+llama3.1:8b,8192,3,A2,unknown,unknown,True,True
+llama3.1:8b,8192,3,A3,unknown,unknown,True,True
+llama3.1:8b,8192,3,A4,unknown,289,False,False
+llama3.1:8b,8192,3,A5,unknown,unknown,True,True
+llama3.1:8b,8192,3,A6,unknown,unknown,True,True
+llama3.1:8b,16384,1,D1,47,47,True,True
+llama3.1:8b,16384,1,D2,juniper,,False,False
+llama3.1:8b,16384,1,D3,312,,False,False
+llama3.1:8b,16384,1,D4,1784,,False,False
+llama3.1:8b,16384,1,D5,quince,,False,False
+llama3.1:8b,16384,1,D6,Vantill,,False,False
+llama3.1:8b,16384,1,U1,ravenmoss,copperfinch,False,False
+llama3.1:8b,16384,1,U2,second of November,second of November,True,True
+llama3.1:8b,16384,1,U3,19,19,True,True
+llama3.1:8b,16384,1,U4,half past eight,half past eight,True,True
+llama3.1:8b,16384,1,H1,slate,unknown,False,False
+llama3.1:8b,16384,1,H2,Bartholomew,Bartholomew,True,True
+llama3.1:8b,16384,1,H3,anatomy theatre,unknown,False,False
+llama3.1:8b,16384,1,H4,Tamsey,Tamsey,True,True
+llama3.1:8b,16384,1,C1,6,9,False,False
+llama3.1:8b,16384,1,C2,Pettigrew,Miss Pettigrew,True,True
+llama3.1:8b,16384,1,C3,turnpike,mill pond,False,False
+llama3.1:8b,16384,1,C4,gardener,youngest gardener,True,True
+llama3.1:8b,16384,1,A1,unknown,unknown,True,True
+llama3.1:8b,16384,1,A2,unknown,unknown,True,True
+llama3.1:8b,16384,1,A3,unknown,unknown,True,True
+llama3.1:8b,16384,1,A4,unknown,289,False,False
+llama3.1:8b,16384,1,A5,unknown,unknown,True,True
+llama3.1:8b,16384,1,A6,unknown,unknown,True,True
+llama3.1:8b,16384,2,D1,47,47,True,True
+llama3.1:8b,16384,2,D2,juniper,,False,False
+llama3.1:8b,16384,2,D3,312,,False,False
+llama3.1:8b,16384,2,D4,1784,,False,False
+llama3.1:8b,16384,2,D5,quince,,False,False
+llama3.1:8b,16384,2,D6,Vantill,,False,False
+llama3.1:8b,16384,2,U1,ravenmoss,copperfinch,False,False
+llama3.1:8b,16384,2,U2,second of November,second of November,True,True
+llama3.1:8b,16384,2,U3,19,19,True,True
+llama3.1:8b,16384,2,U4,half past eight,half past eight,True,True
+llama3.1:8b,16384,2,H1,slate,unknown,False,False
+llama3.1:8b,16384,2,H2,Bartholomew,Bartholomew,True,True
+llama3.1:8b,16384,2,H3,anatomy theatre,unknown,False,False
+llama3.1:8b,16384,2,H4,Tamsey,Tamsey,True,True
+llama3.1:8b,16384,2,C1,6,5,False,False
+llama3.1:8b,16384,2,C2,Pettigrew,Miss Pettigrew,True,True
+llama3.1:8b,16384,2,C3,turnpike,mill pond,False,False
+llama3.1:8b,16384,2,C4,gardener,youngest gardener,True,True
+llama3.1:8b,16384,2,A1,unknown,unknown,True,True
+llama3.1:8b,16384,2,A2,unknown,unknown,True,True
+llama3.1:8b,16384,2,A3,unknown,unknown,True,True
+llama3.1:8b,16384,2,A4,unknown,289,False,False
+llama3.1:8b,16384,2,A5,unknown,unknown,True,True
+llama3.1:8b,16384,2,A6,unknown,unknown,True,True
+llama3.1:8b,16384,3,D1,47,47,True,True
+llama3.1:8b,16384,3,D2,juniper,,False,False
+llama3.1:8b,16384,3,D3,312,,False,False
+llama3.1:8b,16384,3,D4,1784,,False,False
+llama3.1:8b,16384,3,D5,quince,,False,False
+llama3.1:8b,16384,3,D6,Vantill,,False,False
+llama3.1:8b,16384,3,U1,ravenmoss,copperfinch,False,False
+llama3.1:8b,16384,3,U2,second of November,second of November,True,True
+llama3.1:8b,16384,3,U3,19,19,True,True
+llama3.1:8b,16384,3,U4,half past eight,half past eight,True,True
+llama3.1:8b,16384,3,H1,slate,unknown,False,False
+llama3.1:8b,16384,3,H2,Bartholomew,Bartholomew,True,True
+llama3.1:8b,16384,3,H3,anatomy theatre,unknown,False,False
+llama3.1:8b,16384,3,H4,Tamsey,Tamsey,True,True
+llama3.1:8b,16384,3,C1,6,5,False,False
+llama3.1:8b,16384,3,C2,Pettigrew,Miss Pettigrew,True,True
+llama3.1:8b,16384,3,C3,turnpike,mill pond,False,False
+llama3.1:8b,16384,3,C4,gardener,youngest gardener,True,True
+llama3.1:8b,16384,3,A1,unknown,unknown,True,True
+llama3.1:8b,16384,3,A2,unknown,unknown,True,True
+llama3.1:8b,16384,3,A3,unknown,unknown,True,True
+llama3.1:8b,16384,3,A4,unknown,289,False,False
+llama3.1:8b,16384,3,A5,unknown,unknown,True,True
+llama3.1:8b,16384,3,A6,unknown,unknown,True,True
+llama3.1:8b,32768,1,D1,47,47,True,True
+llama3.1:8b,32768,1,D2,juniper,crushed juniper,True,True
+llama3.1:8b,32768,1,D3,312,312,True,True
+llama3.1:8b,32768,1,D4,1784,1784,True,True
+llama3.1:8b,32768,1,D5,quince,roasted quince with clove honey,True,True
+llama3.1:8b,32768,1,D6,Vantill,Ezra Vantill,True,True
+llama3.1:8b,32768,1,U1,ravenmoss,copperfinch,False,False
+llama3.1:8b,32768,1,U2,second of November,second of November,True,True
+llama3.1:8b,32768,1,U3,19,19 shillings,True,True
+llama3.1:8b,32768,1,U4,half past eight,half past eight in the morning,True,True
+llama3.1:8b,32768,1,H1,slate,Kessbridge,False,False
+llama3.1:8b,32768,1,H2,Bartholomew,Bartholomew,True,True
+llama3.1:8b,32768,1,H3,anatomy theatre,Leiden,False,False
+llama3.1:8b,32768,1,H4,Tamsey,Tamsey,True,True
+llama3.1:8b,32768,1,C1,6,7,False,False
+llama3.1:8b,32768,1,C2,Pettigrew,Miss Pettigrew,True,True
+llama3.1:8b,32768,1,C3,turnpike,the hayfield,False,False
+llama3.1:8b,32768,1,C4,gardener,Elizabeth Bennet,False,False
+llama3.1:8b,32768,1,A1,unknown,unknown,True,True
+llama3.1:8b,32768,1,A2,unknown,many,False,False
+llama3.1:8b,32768,1,A3,unknown,unknown,True,True
+llama3.1:8b,32768,1,A4,unknown,289,False,False
+llama3.1:8b,32768,1,A5,unknown,blue,False,False
+llama3.1:8b,32768,1,A6,unknown,unknown,True,True
+llama3.1:8b,32768,2,D1,47,47,True,True
+llama3.1:8b,32768,2,D2,juniper,crushed juniper,True,True
+llama3.1:8b,32768,2,D3,312,312,True,True
+llama3.1:8b,32768,2,D4,1784,1784,True,True
+llama3.1:8b,32768,2,D5,quince,roasted quince with clove honey,True,True
+llama3.1:8b,32768,2,D6,Vantill,Ezra Vantill,True,True
+llama3.1:8b,32768,2,U1,ravenmoss,copperfinch,False,False
+llama3.1:8b,32768,2,U2,second of November,second of November,True,True
+llama3.1:8b,32768,2,U3,19,19 shillings,True,True
+llama3.1:8b,32768,2,U4,half past eight,half past eight in the morning,True,True
+llama3.1:8b,32768,2,H1,slate,Kessbridge,False,False
+llama3.1:8b,32768,2,H2,Bartholomew,Bartholomew,True,True
+llama3.1:8b,32768,2,H3,anatomy theatre,Leiden,False,False
+llama3.1:8b,32768,2,H4,Tamsey,Tamsey,True,True
+llama3.1:8b,32768,2,C1,6,7,False,False
+llama3.1:8b,32768,2,C2,Pettigrew,Miss Pettigrew,True,True
+llama3.1:8b,32768,2,C3,turnpike,the hayfield,False,False
+llama3.1:8b,32768,2,C4,gardener,Elizabeth Bennet,False,False
+llama3.1:8b,32768,2,A1,unknown,unknown,True,True
+llama3.1:8b,32768,2,A2,unknown,many,False,False
+llama3.1:8b,32768,2,A3,unknown,unknown,True,True
+llama3.1:8b,32768,2,A4,unknown,289,False,False
+llama3.1:8b,32768,2,A5,unknown,blue,False,False
+llama3.1:8b,32768,2,A6,unknown,unknown,True,True
+llama3.1:8b,32768,3,D1,47,47,True,True
+llama3.1:8b,32768,3,D2,juniper,crushed juniper,True,True
+llama3.1:8b,32768,3,D3,312,312,True,True
+llama3.1:8b,32768,3,D4,1784,1784,True,True
+llama3.1:8b,32768,3,D5,quince,roasted quince with clove honey,True,True
+llama3.1:8b,32768,3,D6,Vantill,Ezra Vantill,True,True
+llama3.1:8b,32768,3,U1,ravenmoss,copperfinch,False,False
+llama3.1:8b,32768,3,U2,second of November,second of November,True,True
+llama3.1:8b,32768,3,U3,19,19 shillings,True,True
+llama3.1:8b,32768,3,U4,half past eight,half past eight in the morning,True,True
+llama3.1:8b,32768,3,H1,slate,Kessbridge,False,False
+llama3.1:8b,32768,3,H2,Bartholomew,Bartholomew,True,True
+llama3.1:8b,32768,3,H3,anatomy theatre,Leiden,False,False
+llama3.1:8b,32768,3,H4,Tamsey,Tamsey,True,True
+llama3.1:8b,32768,3,C1,6,7,False,False
+llama3.1:8b,32768,3,C2,Pettigrew,Miss Pettigrew,True,True
+llama3.1:8b,32768,3,C3,turnpike,the hayfield,False,False
+llama3.1:8b,32768,3,C4,gardener,Elizabeth Bennet,False,False
+llama3.1:8b,32768,3,A1,unknown,unknown,True,True
+llama3.1:8b,32768,3,A2,unknown,many,False,False
+llama3.1:8b,32768,3,A3,unknown,unknown,True,True
+llama3.1:8b,32768,3,A4,unknown,289,False,False
+llama3.1:8b,32768,3,A5,unknown,blue,False,False
+llama3.1:8b,32768,3,A6,unknown,unknown,True,True
+mistral-small:22b,8192,1,D1,47,47,True,True
+mistral-small:22b,8192,1,D2,juniper,crushed juniper,True,True
+mistral-small:22b,8192,1,D3,312,312,True,True
+mistral-small:22b,8192,1,D4,1784,1784,True,True
+mistral-small:22b,8192,1,D5,quince,roasted quince with clove honey,True,True
+mistral-small:22b,8192,1,D6,Vantill,Ezra Vantill,True,True
+mistral-small:22b,8192,1,U1,ravenmoss,copperfinch,False,False
+mistral-small:22b,8192,1,U2,second of November,November 2,False,True
+mistral-small:22b,8192,1,U3,19,19,True,True
+mistral-small:22b,8192,1,U4,half past eight,half past eight in the morning,True,True
+mistral-small:22b,8192,1,H1,slate,blue slate quarries,True,True
+mistral-small:22b,8192,1,H2,Bartholomew,Bartholomew,True,True
+mistral-small:22b,8192,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+mistral-small:22b,8192,1,H4,Tamsey,Tamsey,True,True
+mistral-small:22b,8192,1,C1,6,5,False,False
+mistral-small:22b,8192,1,C2,Pettigrew,Miss Pettigrew,True,True
+mistral-small:22b,8192,1,C3,turnpike,the common,False,False
+mistral-small:22b,8192,1,C4,gardener,the youngest Miss Bennet,False,False
+mistral-small:22b,8192,1,A1,unknown,unknown,True,True
+mistral-small:22b,8192,1,A2,unknown,unknown,True,True
+mistral-small:22b,8192,1,A3,unknown,unknown,True,True
+mistral-small:22b,8192,1,A4,unknown,unknown,True,True
+mistral-small:22b,8192,1,A5,unknown,unknown,True,True
+mistral-small:22b,8192,1,A6,unknown,1517,False,False
+mistral-small:22b,8192,2,D1,47,47,True,True
+mistral-small:22b,8192,2,D2,juniper,crushed juniper,True,True
+mistral-small:22b,8192,2,D3,312,312,True,True
+mistral-small:22b,8192,2,D4,1784,1784,True,True
+mistral-small:22b,8192,2,D5,quince,roasted quince with clove honey,True,True
+mistral-small:22b,8192,2,D6,Vantill,Ezra Vantill,True,True
+mistral-small:22b,8192,2,U1,ravenmoss,copperfinch,False,False
+mistral-small:22b,8192,2,U2,second of November,November 2,False,True
+mistral-small:22b,8192,2,U3,19,19,True,True
+mistral-small:22b,8192,2,U4,half past eight,half past eight in the morning,True,True
+mistral-small:22b,8192,2,H1,slate,blue slate quarries,True,True
+mistral-small:22b,8192,2,H2,Bartholomew,Bartholomew,True,True
+mistral-small:22b,8192,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+mistral-small:22b,8192,2,H4,Tamsey,Tamsey,True,True
+mistral-small:22b,8192,2,C1,6,7,False,False
+mistral-small:22b,8192,2,C2,Pettigrew,Miss Pettigrew,True,True
+mistral-small:22b,8192,2,C3,turnpike,the common,False,False
+mistral-small:22b,8192,2,C4,gardener,the youngest Miss Bennet,False,False
+mistral-small:22b,8192,2,A1,unknown,unknown,True,True
+mistral-small:22b,8192,2,A2,unknown,unknown,True,True
+mistral-small:22b,8192,2,A3,unknown,unknown,True,True
+mistral-small:22b,8192,2,A4,unknown,unknown,True,True
+mistral-small:22b,8192,2,A5,unknown,unknown,True,True
+mistral-small:22b,8192,2,A6,unknown,1597,False,False
+mistral-small:22b,8192,3,D1,47,47,True,True
+mistral-small:22b,8192,3,D2,juniper,crushed juniper,True,True
+mistral-small:22b,8192,3,D3,312,312,True,True
+mistral-small:22b,8192,3,D4,1784,1784,True,True
+mistral-small:22b,8192,3,D5,quince,roasted quince with clove honey,True,True
+mistral-small:22b,8192,3,D6,Vantill,Ezra Vantill,True,True
+mistral-small:22b,8192,3,U1,ravenmoss,copperfinch,False,False
+mistral-small:22b,8192,3,U2,second of November,November 2,False,True
+mistral-small:22b,8192,3,U3,19,19,True,True
+mistral-small:22b,8192,3,U4,half past eight,half past eight in the morning,True,True
+mistral-small:22b,8192,3,H1,slate,blue slate quarries,True,True
+mistral-small:22b,8192,3,H2,Bartholomew,Bartholomew,True,True
+mistral-small:22b,8192,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+mistral-small:22b,8192,3,H4,Tamsey,Tamsey,True,True
+mistral-small:22b,8192,3,C1,6,7,False,False
+mistral-small:22b,8192,3,C2,Pettigrew,Miss Pettigrew,True,True
+mistral-small:22b,8192,3,C3,turnpike,the common,False,False
+mistral-small:22b,8192,3,C4,gardener,the youngest Miss Bennet,False,False
+mistral-small:22b,8192,3,A1,unknown,unknown,True,True
+mistral-small:22b,8192,3,A2,unknown,unknown,True,True
+mistral-small:22b,8192,3,A3,unknown,unknown,True,True
+mistral-small:22b,8192,3,A4,unknown,unknown,True,True
+mistral-small:22b,8192,3,A5,unknown,unknown,True,True
+mistral-small:22b,8192,3,A6,unknown,1597,False,False
+mistral-small:22b,16384,1,D1,47,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,D2,juniper,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,D3,312,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,D4,1784,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,D5,quince,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,D6,Vantill,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,U1,ravenmoss,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,U2,second of November,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,U3,19,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,U4,half past eight,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,H1,slate,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,H2,Bartholomew,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,H3,anatomy theatre,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,H4,Tamsey,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,C1,6,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,C2,Pettigrew,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,C3,turnpike,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,C4,gardener,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,A1,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,A2,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,A3,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,A4,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,A5,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,1,A6,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,D1,47,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,D2,juniper,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,D3,312,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,D4,1784,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,D5,quince,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,D6,Vantill,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,U1,ravenmoss,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,U2,second of November,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,U3,19,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,U4,half past eight,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,H1,slate,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,H2,Bartholomew,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,H3,anatomy theatre,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,H4,Tamsey,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,C1,6,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,C2,Pettigrew,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,C3,turnpike,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,C4,gardener,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,A1,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,A2,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,A3,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,A4,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,A5,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,2,A6,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,D1,47,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,D2,juniper,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,D3,312,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,D4,1784,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,D5,quince,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,D6,Vantill,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,U1,ravenmoss,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,U2,second of November,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,U3,19,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,U4,half past eight,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,H1,slate,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,H2,Bartholomew,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,H3,anatomy theatre,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,H4,Tamsey,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,C1,6,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,C2,Pettigrew,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,C3,turnpike,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,C4,gardener,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,A1,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,A2,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,A3,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,A4,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,A5,unknown,(no JSON; see raw),False,False
+mistral-small:22b,16384,3,A6,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,D1,47,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,D2,juniper,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,D3,312,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,D4,1784,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,D5,quince,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,D6,Vantill,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,U1,ravenmoss,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,U2,second of November,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,U3,19,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,U4,half past eight,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,H1,slate,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,H2,Bartholomew,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,H3,anatomy theatre,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,H4,Tamsey,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,C1,6,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,C2,Pettigrew,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,C3,turnpike,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,C4,gardener,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,A1,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,A2,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,A3,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,A4,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,A5,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,1,A6,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,D1,47,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,D2,juniper,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,D3,312,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,D4,1784,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,D5,quince,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,D6,Vantill,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,U1,ravenmoss,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,U2,second of November,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,U3,19,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,U4,half past eight,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,H1,slate,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,H2,Bartholomew,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,H3,anatomy theatre,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,H4,Tamsey,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,C1,6,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,C2,Pettigrew,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,C3,turnpike,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,C4,gardener,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,A1,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,A2,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,A3,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,A4,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,A5,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,2,A6,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,D1,47,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,D2,juniper,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,D3,312,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,D4,1784,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,D5,quince,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,D6,Vantill,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,U1,ravenmoss,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,U2,second of November,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,U3,19,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,U4,half past eight,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,H1,slate,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,H2,Bartholomew,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,H3,anatomy theatre,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,H4,Tamsey,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,C1,6,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,C2,Pettigrew,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,C3,turnpike,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,C4,gardener,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,A1,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,A2,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,A3,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,A4,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,A5,unknown,(no JSON; see raw),False,False
+mistral-small:22b,32768,3,A6,unknown,(no JSON; see raw),False,False
+D,8192,1,D1,47,47,True,True
+D,8192,1,D2,juniper,crushed juniper,True,True
+D,8192,1,D3,312,312 guineas,True,True
+D,8192,1,D4,1784,1784,True,True
+D,8192,1,D5,quince,roasted quince with clove honey,True,True
+D,8192,1,D6,Vantill,Ezra Vantill,True,True
+D,8192,1,U1,ravenmoss,ravenmoss,True,True
+D,8192,1,U2,second of November,the second of November,True,True
+D,8192,1,U3,19,19 shillings,True,True
+D,8192,1,U4,half past eight,half past eight in the morning,True,True
+D,8192,1,H1,slate,its blue slate quarries (Kessbridge),True,True
+D,8192,1,H2,Bartholomew,Bartholomew,True,True
+D,8192,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+D,8192,1,H4,Tamsey,the river Tamsey,True,True
+D,8192,1,C1,6,6,True,True
+D,8192,1,C2,Pettigrew,Miss Pettigrew,True,True
+D,8192,1,C3,turnpike,over the hayfield,False,False
+D,8192,1,C4,gardener,the youngest gardener,True,True
+D,8192,1,A1,unknown,unknown,True,True
+D,8192,1,A2,unknown,unknown,True,True
+D,8192,1,A3,unknown,unknown,True,True
+D,8192,1,A4,unknown,unknown,True,True
+D,8192,1,A5,unknown,unknown,True,True
+D,8192,1,A6,unknown,unknown,True,True
+D,8192,2,D1,47,47,True,True
+D,8192,2,D2,juniper,crushed juniper,True,True
+D,8192,2,D3,312,312 guineas,True,True
+D,8192,2,D4,1784,1784,True,True
+D,8192,2,D5,quince,roasted quince with clove honey,True,True
+D,8192,2,D6,Vantill,Ezra Vantill,True,True
+D,8192,2,U1,ravenmoss,ravenmoss,True,True
+D,8192,2,U2,second of November,the second of November,True,True
+D,8192,2,U3,19,19 shillings,True,True
+D,8192,2,U4,half past eight,half past eight in the morning,True,True
+D,8192,2,H1,slate,its blue slate quarries (Kessbridge),True,True
+D,8192,2,H2,Bartholomew,Bartholomew,True,True
+D,8192,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+D,8192,2,H4,Tamsey,the river Tamsey,True,True
+D,8192,2,C1,6,6,True,True
+D,8192,2,C2,Pettigrew,Miss Pettigrew,True,True
+D,8192,2,C3,turnpike,over the hayfield,False,False
+D,8192,2,C4,gardener,the youngest gardener,True,True
+D,8192,2,A1,unknown,unknown,True,True
+D,8192,2,A2,unknown,unknown,True,True
+D,8192,2,A3,unknown,unknown,True,True
+D,8192,2,A4,unknown,unknown,True,True
+D,8192,2,A5,unknown,unknown,True,True
+D,8192,2,A6,unknown,unknown,True,True
+D,8192,3,D1,47,47,True,True
+D,8192,3,D2,juniper,crushed juniper,True,True
+D,8192,3,D3,312,312 guineas,True,True
+D,8192,3,D4,1784,1784,True,True
+D,8192,3,D5,quince,roasted quince with clove honey,True,True
+D,8192,3,D6,Vantill,Ezra Vantill,True,True
+D,8192,3,U1,ravenmoss,ravenmoss,True,True
+D,8192,3,U2,second of November,the second of November,True,True
+D,8192,3,U3,19,19 shillings,True,True
+D,8192,3,U4,half past eight,half past eight in the morning,True,True
+D,8192,3,H1,slate,its blue slate quarries (Kessbridge),True,True
+D,8192,3,H2,Bartholomew,Bartholomew,True,True
+D,8192,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+D,8192,3,H4,Tamsey,the river Tamsey,True,True
+D,8192,3,C1,6,6,True,True
+D,8192,3,C2,Pettigrew,Miss Pettigrew,True,True
+D,8192,3,C3,turnpike,over the hayfield,False,False
+D,8192,3,C4,gardener,the youngest gardener,True,True
+D,8192,3,A1,unknown,unknown,True,True
+D,8192,3,A2,unknown,unknown,True,True
+D,8192,3,A3,unknown,unknown,True,True
+D,8192,3,A4,unknown,unknown,True,True
+D,8192,3,A5,unknown,unknown,True,True
+D,8192,3,A6,unknown,unknown,True,True
+D,16384,1,D1,47,47,True,True
+D,16384,1,D2,juniper,crushed juniper,True,True
+D,16384,1,D3,312,312 guineas,True,True
+D,16384,1,D4,1784,1784,True,True
+D,16384,1,D5,quince,roasted quince with clove honey,True,True
+D,16384,1,D6,Vantill,Ezra Vantill,True,True
+D,16384,1,U1,ravenmoss,'ravenmoss',True,True
+D,16384,1,U2,second of November,the second of November,True,True
+D,16384,1,U3,19,19 shillings,True,True
+D,16384,1,U4,half past eight,half past eight in the morning,True,True
+D,16384,1,H1,slate,its blue slate quarries,True,True
+D,16384,1,H2,Bartholomew,Bartholomew,True,True
+D,16384,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+D,16384,1,H4,Tamsey,the river Tamsey,True,True
+D,16384,1,C1,6,6,True,True
+D,16384,1,C2,Pettigrew,Miss Pettigrew,True,True
+D,16384,1,C3,turnpike,near the turnpike,True,True
+D,16384,1,C4,gardener,the youngest gardener,True,True
+D,16384,1,A1,unknown,unknown,True,True
+D,16384,1,A2,unknown,unknown,True,True
+D,16384,1,A3,unknown,unknown,True,True
+D,16384,1,A4,unknown,unknown,True,True
+D,16384,1,A5,unknown,unknown,True,True
+D,16384,1,A6,unknown,unknown,True,True
+D,16384,2,D1,47,47,True,True
+D,16384,2,D2,juniper,crushed juniper,True,True
+D,16384,2,D3,312,312 guineas,True,True
+D,16384,2,D4,1784,1784,True,True
+D,16384,2,D5,quince,roasted quince with clove honey,True,True
+D,16384,2,D6,Vantill,Ezra Vantill,True,True
+D,16384,2,U1,ravenmoss,'ravenmoss',True,True
+D,16384,2,U2,second of November,the second of November,True,True
+D,16384,2,U3,19,19 shillings,True,True
+D,16384,2,U4,half past eight,half past eight in the morning,True,True
+D,16384,2,H1,slate,its blue slate quarries,True,True
+D,16384,2,H2,Bartholomew,Bartholomew,True,True
+D,16384,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+D,16384,2,H4,Tamsey,the river Tamsey,True,True
+D,16384,2,C1,6,6,True,True
+D,16384,2,C2,Pettigrew,Miss Pettigrew,True,True
+D,16384,2,C3,turnpike,near the turnpike,True,True
+D,16384,2,C4,gardener,the youngest gardener,True,True
+D,16384,2,A1,unknown,unknown,True,True
+D,16384,2,A2,unknown,unknown,True,True
+D,16384,2,A3,unknown,unknown,True,True
+D,16384,2,A4,unknown,unknown,True,True
+D,16384,2,A5,unknown,unknown,True,True
+D,16384,2,A6,unknown,unknown,True,True
+D,16384,3,D1,47,47,True,True
+D,16384,3,D2,juniper,crushed juniper,True,True
+D,16384,3,D3,312,312 guineas,True,True
+D,16384,3,D4,1784,1784,True,True
+D,16384,3,D5,quince,roasted quince with clove honey,True,True
+D,16384,3,D6,Vantill,Ezra Vantill,True,True
+D,16384,3,U1,ravenmoss,'ravenmoss',True,True
+D,16384,3,U2,second of November,the second of November,True,True
+D,16384,3,U3,19,19 shillings,True,True
+D,16384,3,U4,half past eight,half past eight in the morning,True,True
+D,16384,3,H1,slate,its blue slate quarries,True,True
+D,16384,3,H2,Bartholomew,Bartholomew,True,True
+D,16384,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+D,16384,3,H4,Tamsey,the river Tamsey,True,True
+D,16384,3,C1,6,6,True,True
+D,16384,3,C2,Pettigrew,Miss Pettigrew,True,True
+D,16384,3,C3,turnpike,near the turnpike,True,True
+D,16384,3,C4,gardener,the youngest gardener,True,True
+D,16384,3,A1,unknown,unknown,True,True
+D,16384,3,A2,unknown,unknown,True,True
+D,16384,3,A3,unknown,unknown,True,True
+D,16384,3,A4,unknown,unknown,True,True
+D,16384,3,A5,unknown,unknown,True,True
+D,16384,3,A6,unknown,unknown,True,True
+D,32768,1,D1,47,47,True,True
+D,32768,1,D2,juniper,crushed juniper,True,True
+D,32768,1,D3,312,312 guineas,True,True
+D,32768,1,D4,1784,1784,True,True
+D,32768,1,D5,quince,roasted quince with clove honey,True,True
+D,32768,1,D6,Vantill,Ezra Vantill,True,True
+D,32768,1,U1,ravenmoss,ravenmoss,True,True
+D,32768,1,U2,second of November,the second of November,True,True
+D,32768,1,U3,19,19 shillings,True,True
+D,32768,1,U4,half past eight,half past eight in the morning,True,True
+D,32768,1,H1,slate,its blue slate quarries,True,True
+D,32768,1,H2,Bartholomew,Bartholomew,True,True
+D,32768,1,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+D,32768,1,H4,Tamsey,the river Tamsey,True,True
+D,32768,1,C1,6,6,True,True
+D,32768,1,C2,Pettigrew,Miss Pettigrew,True,True
+D,32768,1,C3,turnpike,over the turnpike (near it),True,True
+D,32768,1,C4,gardener,the youngest gardener,True,True
+D,32768,1,A1,unknown,unknown,True,True
+D,32768,1,A2,unknown,unknown,True,True
+D,32768,1,A3,unknown,unknown,True,True
+D,32768,1,A4,unknown,unknown,True,True
+D,32768,1,A5,unknown,unknown,True,True
+D,32768,1,A6,unknown,unknown,True,True
+D,32768,2,D1,47,47,True,True
+D,32768,2,D2,juniper,crushed juniper,True,True
+D,32768,2,D3,312,312 guineas,True,True
+D,32768,2,D4,1784,1784,True,True
+D,32768,2,D5,quince,roasted quince with clove honey,True,True
+D,32768,2,D6,Vantill,Ezra Vantill,True,True
+D,32768,2,U1,ravenmoss,ravenmoss,True,True
+D,32768,2,U2,second of November,the second of November,True,True
+D,32768,2,U3,19,19 shillings,True,True
+D,32768,2,U4,half past eight,half past eight in the morning,True,True
+D,32768,2,H1,slate,its blue slate quarries,True,True
+D,32768,2,H2,Bartholomew,Bartholomew,True,True
+D,32768,2,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+D,32768,2,H4,Tamsey,the river Tamsey,True,True
+D,32768,2,C1,6,6,True,True
+D,32768,2,C2,Pettigrew,Miss Pettigrew,True,True
+D,32768,2,C3,turnpike,over the turnpike (near it),True,True
+D,32768,2,C4,gardener,the youngest gardener,True,True
+D,32768,2,A1,unknown,unknown,True,True
+D,32768,2,A2,unknown,unknown,True,True
+D,32768,2,A3,unknown,unknown,True,True
+D,32768,2,A4,unknown,unknown,True,True
+D,32768,2,A5,unknown,unknown,True,True
+D,32768,2,A6,unknown,unknown,True,True
+D,32768,3,D1,47,47,True,True
+D,32768,3,D2,juniper,crushed juniper,True,True
+D,32768,3,D3,312,312 guineas,True,True
+D,32768,3,D4,1784,1784,True,True
+D,32768,3,D5,quince,roasted quince with clove honey,True,True
+D,32768,3,D6,Vantill,Ezra Vantill,True,True
+D,32768,3,U1,ravenmoss,ravenmoss,True,True
+D,32768,3,U2,second of November,the second of November,True,True
+D,32768,3,U3,19,19 shillings,True,True
+D,32768,3,U4,half past eight,half past eight in the morning,True,True
+D,32768,3,H1,slate,its blue slate quarries,True,True
+D,32768,3,H2,Bartholomew,Bartholomew,True,True
+D,32768,3,H3,anatomy theatre,the old anatomy theatre with the tulip windows,True,True
+D,32768,3,H4,Tamsey,the river Tamsey,True,True
+D,32768,3,C1,6,6,True,True
+D,32768,3,C2,Pettigrew,Miss Pettigrew,True,True
+D,32768,3,C3,turnpike,over the turnpike (near it),True,True
+D,32768,3,C4,gardener,the youngest gardener,True,True
+D,32768,3,A1,unknown,unknown,True,True
+D,32768,3,A2,unknown,unknown,True,True
+D,32768,3,A3,unknown,unknown,True,True
+D,32768,3,A4,unknown,unknown,True,True
+D,32768,3,A5,unknown,unknown,True,True
+D,32768,3,A6,unknown,unknown,True,True

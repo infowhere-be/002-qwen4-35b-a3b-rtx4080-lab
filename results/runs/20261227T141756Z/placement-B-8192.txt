@@ -1,0 +1,10 @@
+0.01.136.241 I common_moe_cache_fit: MoE cache arguments, 16973 MiB of weights in the CPU:
+0.01.136.244 I common_moe_cache_fit:   experts in the CPU     : kept as given
+0.01.136.244 I common_moe_cache_fit:   --ubatch-size          : 8192, with --batch-size 8192 (2049 MiB of compute buffers on the devices, the cache keeps 2036 MiB of experts in them during generation)
+0.01.136.245 I common_moe_cache_fit:   --load-mode            : mmap, kept as given
+0.01.136.245 I common_moe_cache_fit:   --moe-cache-cpu-share  : 0.00 (not measured on this machine)
+0.01.136.245 I common_moe_cache_fit:   --threads              : 8, batch 8 (not changed)
+0.01.136.245 I common_moe_cache_fit:   --moe-cache-mib        : 5114 (10538 free - 2015 model - 263 context - 2049 compute - 1024 margin - 72, at most the 16973 MiB of host weights)
+0.01.136.248 I common_moe_cache_fit: same as: --moe-cache-mib 5114 --moe-cache-cpu-share 0.00 -lm mmap -t 8 -tb 8 -ub 8192 -b 8192
+0.01.136.249 I common_moe_cache_fit: the cache holds 42% of the weights in the CPU: --moe-cache-cpu-share may be faster on this machine, scripts/moe-cache-tune.py measures it (see docs/moe-cache.md)
+0.01.510.295 W llama_model_loader: tensor overrides to CPU are used with mmap enabled - consider using --load-mode none for better performance

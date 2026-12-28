@@ -1,12 +1,17 @@
 #!/usr/bin/env bash
-# Qwen4-35B-A3B lab on the GPU server. Touches ONLY its own container (qwen4-srv); Ollama is used as a client
-# (comparison models) and only models the lab itself loaded are unloaded with keep_alive=0; Ollama is never stopped.
+# Qwen4-35B-A3B lab on the GPU server. Touches ONLY its own container (qwen4-srv-<RUN_ID>, label qwen4.run=<RUN_ID>);
+# Ollama is used as a client (comparison models) and only models the lab itself loaded are unloaded with keep_alive=0;
+# Ollama is never stopped. One run at a time (flock). The GPU is "free" only when NVML lists no foreign process.
 # Usage: bench.sh <tag> "<scenarios>" "<contexts>" <runs> <mem_cap> <qwen3_model>
 set -euo pipefail
 {
 TAG="$1"; SCENARIOS="$2"; CONTEXTS="$3"; RUNS="$4"; MEM_CAP="$5"; QWEN3="$6"
-B="$HOME/qwen4-bench"; S_DIR="$B/scripts"; IMG="qwen4-llamacpp:$TAG"; NAME="qwen4-srv"; PORT=18099
-RUN="$B/runs/$(date -u +%Y%m%dT%H%M%SZ)"; mkdir -p "$RUN"; echo "$RUN" > "$B/runs/LAST"
+B="$HOME/qwen4-bench"; S_DIR="$B/scripts"; IMG="qwen4-llamacpp:$TAG"; PORT=18099
+RUN_ID="${RUN_ID:-$(date -u +%Y%m%dT%H%M%SZ)}"; NAME="qwen4-srv-$RUN_ID"; RUN="$B/runs/$RUN_ID"
+mkdir -p "$B/runs"
+exec 9>"$B/runs/.lock"; flock -n 9 || { echo "FAIL: another lab run holds $B/runs/.lock (one run at a time)"; exit 4; }
+mkdir -p "$RUN"; echo "$RUN" > "$B/runs/LAST"; echo "$$" > "$RUN/bench.pid"; ps -o pgid= -p $$ | tr -d ' ' > "$RUN/bench.pgid"
+. "$S_DIR/gpu_inventory.sh"
 MIN_AVAIL_MB="${MIN_AVAIL_MB:-2048}"; LONG_CTX="${LONG_CTX:-32768}"
 tz_date(){ if [ -n "${LAB_TZ:-}" ]; then TZ="$LAB_TZ" date "$@"; else date "$@"; fi; }   # LAB_TZ unset/empty = server local zone
 DEADLINE_EPOCH=""; [ -n "${DEADLINE:-}" ] && DEADLINE_EPOCH=$(tz_date -d "$(tz_date +%F) $DEADLINE" +%s)
@@ -26,13 +31,22 @@ grep -q -e "--ctx-size" <<<"$HELP" || { echo "FAIL: llama-server --help did not 
 log(){ echo "[$(tz_date +%H:%M:%S)] $*" | tee -a "$RUN/events.log"; }
 cli(){ python3 "$S_DIR/client.py" "$@" --bundle-dir "$RUN" 2>&1 | tee -a "$RUN/events.log"; }
 ollama_models(){ curl -s localhost:11434/api/ps | python3 -c 'import sys,json;print(" ".join(x["name"] for x in json.load(sys.stdin).get("models",[])))'; }
-# Shared GPU rule: queue, never preempt. The lab WAITS until no other workload has a model on the GPU; it never unloads them.
-wait_gpu_free(){ local waited=0 m
-  while m=$(ollama_models); [ -n "$m" ]; do
-    [ "$waited" -ge "${WAIT_MAX_S:-1800}" ] && { log "GPU busy with another workload ($m) for ${waited}s: giving up (nothing was unloaded)"; return 1; }
-    [ $(( waited % 300 )) -eq 0 ] && log "GPU in use by another workload ($m): waiting in the queue (${waited}s)"
+own_pids(){ docker inspect -f '{{.State.Pid}}' "$NAME" 2>/dev/null || true; }
+# Shared GPU rule: queue, never preempt. The lab WAITS until no other workload has a model on the GPU (Ollama) AND NVML
+# lists no foreign process holding VRAM (fail-closed: a failing query means busy); it never unloads anything it did not load.
+wait_gpu_free(){ local waited=0 m f
+  while m=$(ollama_models); f=$(gpu_foreign "$(own_pids)") && busy_nvml=1 || busy_nvml=0; [ -n "$m" ] || [ "$busy_nvml" = 1 ]; do
+    [ "$waited" -ge "${WAIT_MAX_S:-1800}" ] && { log "GPU busy (Ollama: ${m:-none}; NVML: $(echo "$f" | tr '\n' ';')) for ${waited}s: giving up (nothing was unloaded)"; return 1; }
+    [ $(( waited % 300 )) -eq 0 ] && log "GPU in use by another workload (Ollama: ${m:-none}; NVML: $(echo "$f" | tr '\n' ';')): waiting in the queue (${waited}s)"
     sleep 15; waited=$(( waited + 15 ))
-  done; log "GPU free of other workloads (Ollama has no models loaded)"; }
+  done; log "GPU free of other workloads (Ollama has no models loaded, NVML lists no foreign process)"; }
+# inventory of GPU processes around every request, kept in the run folder; a foreign process during a Qwen4 request is flagged
+inv_log(){ { echo "== $1 $(date -u +%FT%TZ) ${*:2}"; gpu_inventory || echo "(NVML query failed)"; } >> "$RUN/gpu-inventory.log"; }
+cli_req(){ local rc=0 f; inv_log before "$@"; cli "$@" || rc=$?; inv_log after "$@"
+  if [[ " $* " == *" --backend llama "* ]] && f=$(gpu_foreign "$(own_pids)"); then
+    log "WARN: a foreign GPU process was present around this request ($(echo "$f" | tr '\n' ';')): the row is not a free-GPU measurement"
+    echo "$(date -u +%T) $* :: $f" >> "$RUN/CONTENTION"; fi
+  return $rc; }
 
 MON=()
 cleanup(){ for p in "${MON[@]:-}"; do kill "$p" 2>/dev/null || true; done; docker rm -f "$NAME" >/dev/null 2>&1 || true; }
@@ -88,7 +102,7 @@ model_for(){ [ "$1" = D ] && echo "$M3" || echo "$M4"; }
 
 start_server(){ # label ctx model flags
   local t0 t1; t0=$(date +%s.%N); echo "$1,$2,start,$(date '+%F %T')" >> "$RUN/windows.csv"
-  docker run -d --name "$NAME" --gpus all --network host --memory "$MEM_CAP" --memory-swap "$MEM_CAP" --ulimit memlock=-1:-1 \
+  docker run -d --name "$NAME" --label "qwen4.run=$RUN_ID" --gpus all --network host --memory "$MEM_CAP" --memory-swap "$MEM_CAP" --ulimit memlock=-1:-1 \
     -v "$B/models:/models:ro" -v "$S_DIR:/lab:ro" "$IMG" -m "/models/${3#$B/models/}" $(common "$2") $4 >/dev/null
   for _ in $(seq 1 2400); do
     if curl -sf "localhost:$PORT/health" >/dev/null 2>&1; then t1=$(date +%s.%N)
@@ -103,20 +117,20 @@ stop_server(){ echo "$1,$2,end,$(date '+%F %T')" >> "$RUN/windows.csv"; docker l
   docker rm -f "$NAME" >/dev/null 2>&1 || true; sleep 3; }
 
 proof(){ # label ctx: where each part of the model lives, measured around ONE warm run
-  local P="$RUN/prova-$1-$2.txt" hpid io0 io1 d0 d1
+  local P="$RUN/placement-proof-$1-$2.txt" hpid io0 io1 d0 d1
   hpid=$(docker inspect -f '{{.State.Pid}}' "$NAME" 2>/dev/null || echo 0)
   { echo "== $1 ctx=$2 $(date -u +%T)"
     echo "-- VRAM of this process (nvidia-smi):"; nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader | grep -E "^$hpid," || echo "(pid $hpid not listed)"
     echo "-- resident RAM per GGUF file BEFORE:"; docker exec "$NAME" awk -f /lab/smaps.awk /proc/1/smaps || echo "(smaps unavailable)"
     echo "-- container RAM: $(docker stats --no-stream --format '{{.MemUsage}}' "$NAME" || true)"; } > "$P"
   io0=$(docker exec "$NAME" awk '/read_bytes/{print $2}' /proc/1/io 2>/dev/null || echo 0); d0=$(date +%s.%N)
-  ( while true; do docker stats --no-stream --format '{{.CPUPerc}}' "$NAME" 2>/dev/null || true; sleep 1; done > "$RUN/prova-cpu-$1-$2.txt" ) & local sp=$!
-  cli speed --backend llama --ctx "$2" --run 9 --label "$1-prova" --out "$RUN/prova.jsonl" $TXT_ARG >/dev/null || log "proof $1: answer failed"
+  ( while true; do docker stats --no-stream --format '{{.CPUPerc}}' "$NAME" 2>/dev/null || true; sleep 1; done > "$RUN/placement-proof-cpu-$1-$2.txt" ) & local sp=$!
+  cli_req speed --backend llama --ctx "$2" --run 9 --label "$1-proof" --out "$RUN/placement-proof.jsonl" $TXT_ARG >/dev/null || log "proof $1: answer failed"
   kill "$sp" 2>/dev/null || true
   io1=$(docker exec "$NAME" awk '/read_bytes/{print $2}' /proc/1/io 2>/dev/null || echo 0); d1=$(date +%s.%N)
   { echo "-- disk read by the process during the answer: $(( (io1-io0)/1048576 )) MB in $(awk "BEGIN{printf \"%.0f\",$d1-$d0}") s"
     echo "-- resident RAM per GGUF file AFTER:"; docker exec "$NAME" awk -f /lab/smaps.awk /proc/1/smaps || echo "(smaps unavailable)"
-    echo "-- container CPU during the answer (samples): $(tr -d '%' < "$RUN/prova-cpu-$1-$2.txt" | tr '\n' ' ' | cut -c1-300)"
+    echo "-- container CPU during the answer (samples): $(tr -d '%' < "$RUN/placement-proof-cpu-$1-$2.txt" | tr '\n' ' ' | cut -c1-300)"
     echo "-- UTC window $(date -u -d @"${d0%.*}" +%T)-$(date -u -d @"${d1%.*}" +%T) (see pcie.txt for rx MB/s in the window)"; } >> "$P"
   log "proof $1 ctx=$2 written"; }
 
@@ -127,7 +141,7 @@ ollama_phase(){
     late && { log "DEADLINE: skipping $OM and the following ones"; break; }
     echo "$OM,all,start,$(date '+%F %T')" >> "$RUN/windows.csv"; log "== $OM (Ollama)"
     for CTX in $CONTEXTS; do for R in $(seq 1 "$RUNS"); do late && break
-      cli speed --backend ollama --model "$OM" --ctx "$CTX" --run "$R" --label "$OM" --out "$RUN/speed.jsonl" $TXT_ARG || log "$OM $CTX run $R FAIL"; done
+      cli_req speed --backend ollama --model "$OM" --ctx "$CTX" --run "$R" --label "$OM" --out "$RUN/speed.jsonl" $TXT_ARG || log "$OM $CTX run $R FAIL"; done
       curl -s localhost:11434/api/ps > "$RUN/ollama-ps-${OM//[:\/]/_}-$CTX.json"; done   # size vs size_vram: does it fit the GPU?
     curl -s localhost:11434/api/generate -d "{\"model\":\"$OM\",\"keep_alive\":0}" >/dev/null   # unload only what the lab loaded
     echo "$OM,all,end,$(date '+%F %T')" >> "$RUN/windows.csv"; log "$OM (loaded by the lab) unloaded"; sleep 3
@@ -135,8 +149,8 @@ ollama_phase(){
 
 # ---- phase 1: Qwen4 speed + placement proof + small-case quality -------------
 wait_gpu_free || exit 3
-log "VRAM livre: $(nvidia-smi --query-gpu=memory.free --format=csv,noheader)"
-nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv > "$RUN/gpu-apps-before.csv"
+log "free VRAM: $(nvidia-smi --query-gpu=memory.free --format=csv,noheader)"
+nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv > "$RUN/gpu-apps-before.csv" || echo "(NVML query failed)" > "$RUN/gpu-apps-before.csv"
 echo "label,ctx,load_s" > "$RUN/load-times.csv"; echo "label,ctx,vram_used_mib" > "$RUN/vram-after-load.csv"
 for S in $SCENARIOS; do
   late && { log "DEADLINE $DEADLINE reached: skipping $S and the rest of phase 1"; break; }
@@ -153,7 +167,7 @@ for S in $SCENARIOS; do
       start_server "$L" "$CTX" "$(model_for "$S")" "$FF" || { stop_server "$L" "$CTX"; continue; }
     fi
     echo "$L $CTX $(basename "$(model_for "$S")") $(common "$CTX") $FF" >> "$RUN/commands.txt"
-    for R in $(seq 1 "$RUNS"); do late && break; cli speed --backend llama --ctx "$CTX" --run "$R" --label "$L" --out "$RUN/speed.jsonl" $TXT_ARG || log "$S $CTX run $R FAIL"; done
+    for R in $(seq 1 "$RUNS"); do late && break; cli_req speed --backend llama --ctx "$CTX" --run "$R" --label "$L" --out "$RUN/speed.jsonl" $TXT_ARG || log "$S $CTX run $R FAIL"; done
     [ "$CTX" = 8192 ] && proof "$L" "$CTX"
     [ "${SPEED_ONLY:-0}" != 1 ] && [ "$CTX" = 8192 ] && [[ "$S" =~ ^(B|C|D)$ ]] && { cli quality --backend llama --label "$S" --out "$RUN/quality.jsonl" || log "$S quality FAIL"; }
     stop_server "$L" "$CTX"; { [ -f "$RUN/ABORT" ] || [ -f "$RUN/YIELD" ]; } && { log "watchdog ABORT"; break 2; }
@@ -179,7 +193,7 @@ touch "$RUN/PHASE3"
 if [ -n "$QWEN3" ] && [ ! -f "$RUN/ABORT" ] && [ ! -f "$RUN/YIELD" ] && ! late && wait_gpu_free; then
   log "== $QWEN3 via Ollama"; echo "QWEN3,all,start,$(date '+%F %T')" >> "$RUN/windows.csv"
   for CTX in $CONTEXTS; do for R in $(seq 1 "$RUNS"); do
-    cli speed --backend ollama --model "$QWEN3" --ctx "$CTX" --run "$R" --label QWEN3 --out "$RUN/speed.jsonl" || log "QWEN3 $CTX run $R FAIL"; done
+    cli_req speed --backend ollama --model "$QWEN3" --ctx "$CTX" --run "$R" --label QWEN3 --out "$RUN/speed.jsonl" || log "QWEN3 $CTX run $R FAIL"; done
     curl -s localhost:11434/api/ps > "$RUN/qwen3-ps-$CTX.json"; done                  # size vs size_vram = Qwen3's own CPU offload
   cli quality --backend ollama --model "$QWEN3" --ctx 8192 --label QWEN3 --out "$RUN/quality.jsonl" || log "QWEN3 quality FAIL"
   for lc in lc16k lc32k; do cli longctx --backend ollama --model "$QWEN3" --ctx "$LONG_CTX" --bundle "$RUN/$lc" --label QWEN3 --out "$RUN/longctx.jsonl" || log "QWEN3 $lc FAIL"; done
@@ -187,6 +201,6 @@ if [ -n "$QWEN3" ] && [ ! -f "$RUN/ABORT" ] && [ ! -f "$RUN/YIELD" ] && ! late &
   curl -s localhost:11434/api/generate -d "{\"model\":\"$QWEN3\",\"keep_alive\":0}" >/dev/null; log "Ollama: $QWEN3 (loaded by the lab itself) unloaded"; echo "QWEN3,all,end,$(date '+%F %T')" >> "$RUN/windows.csv"
 fi
 [ -f "$RUN/YIELD" ] && log "Lab yielded the GPU to another workload: $(cat "$RUN/YIELD")"
-log "LAB FIM: $RUN"
+log "LAB END: $RUN"
 }
 exit $?

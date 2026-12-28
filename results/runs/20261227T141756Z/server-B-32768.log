@@ -1,0 +1,89 @@
+0.00.047.591 I srv  llama_server: initializing ...
+0.00.047.597 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.048.868 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.052.575 I srv    load_model: loading model '/models/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf'
+0.01.086.221 I common_moe_cache_fit: MoE cache arguments, 16973 MiB of weights in the CPU:
+0.01.086.224 I common_moe_cache_fit:   experts in the CPU     : kept as given
+0.01.086.224 I common_moe_cache_fit:   --ubatch-size          : 8192, with --batch-size 8192 (2114 MiB of compute buffers on the devices, the cache keeps 2081 MiB of experts in them during generation)
+0.01.086.224 I common_moe_cache_fit:   --load-mode            : mmap, kept as given
+0.01.086.225 I common_moe_cache_fit:   --moe-cache-cpu-share  : 0.00 (not measured on this machine)
+0.01.086.225 I common_moe_cache_fit:   --threads              : 8, batch 8 (not changed)
+0.01.086.225 I common_moe_cache_fit:   --moe-cache-mib        : 4448 (10538 free - 2015 model - 863 context - 2114 compute - 1024 margin - 72, at most the 16973 MiB of host weights)
+0.01.086.228 I common_moe_cache_fit: same as: --moe-cache-mib 4448 --moe-cache-cpu-share 0.00 -lm mmap -t 8 -tb 8 -ub 8192 -b 8192
+0.01.086.229 I common_moe_cache_fit: the cache holds 38% of the weights in the CPU: --moe-cache-cpu-share may be faster on this machine, scripts/moe-cache-tune.py measures it (see docs/moe-cache.md)
+0.01.423.785 W llama_model_loader: tensor overrides to CPU are used with mmap enabled - consider using --load-mode none for better performance
+0.01.432.895 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.01.432.900 W model has unused tensor blk.40.hc_attn_up.weight (size = 1441792 bytes) -- ignoring
+0.01.432.908 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.01.432.934 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.01.432.937 W model has unused tensor blk.40.hc_ffn_up.weight (size = 1441792 bytes) -- ignoring
+0.01.432.945 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.01.432.979 W model has unused tensor blk.40.attn_q.weight (size = 11534336 bytes) -- ignoring
+0.01.432.989 W model has unused tensor blk.40.attn_k.weight (size = 720896 bytes) -- ignoring
+0.01.432.997 W model has unused tensor blk.40.attn_v.weight (size = 720896 bytes) -- ignoring
+0.01.433.016 W model has unused tensor blk.40.attn_output.weight (size = 5767168 bytes) -- ignoring
+0.01.433.030 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.01.433.035 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.01.433.038 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.01.433.047 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.01.433.057 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.01.433.061 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.01.433.062 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.01.433.071 W model has unused tensor blk.40.ffn_down_exps.weight (size = 184549376 bytes) -- ignoring
+0.01.433.088 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 184549376 bytes) -- ignoring
+0.01.433.098 W model has unused tensor blk.40.ffn_up_exps.weight (size = 184549376 bytes) -- ignoring
+0.01.433.107 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.01.433.117 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 720896 bytes) -- ignoring
+0.01.433.126 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 720896 bytes) -- ignoring
+0.01.433.138 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 720896 bytes) -- ignoring
+0.01.433.149 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 5767168 bytes) -- ignoring
+0.01.433.159 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.01.433.163 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.01.433.165 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.01.433.167 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 1441792 bytes) -- ignoring
+0.01.433.176 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 1441792 bytes) -- ignoring
+0.03.158.580 I cmn          init: llama threadpool init, n_threads = 8
+0.03.699.252 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 32768, kv_unified = 'false'
+0.03.699.259 I srv    load_model: prompt sharing between slots is disabled: single slot
+0.03.703.528 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.03.703.540 I srv  server_run_i: model loaded
+0.03.704.803 I srv  server_on_li: listening on http://localhost:18099
+0.04.412.473 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.04.412.516 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.10.425.110 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   8192, progress = 0.26, t =   6.01 s / 1362.50 tokens per second
+0.13.742.678 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  16384, progress = 0.52, t =   9.33 s / 1756.04 tokens per second
+0.16.332.998 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  23618, progress = 0.74, t =  11.92 s / 1981.31 tokens per second
+0.19.414.705 I slot print_timing: id  0 | task 0 | prompt processing, n_tokens =  31806, progress = 1.00, t =  15.00 s / 2120.10 tokens per second
+0.22.651.445 I slot print_timing: id  0 | task 0 | n_gen =    107, tg =  35.30 t/s, tg_3s =  35.64 t/s
+0.24.748.288 I slot print_timing: id  0 | task 0 | prompt eval time =   15236.42 ms / 31810 tokens (    0.48 ms per token,  2087.76 tokens per second)
+0.24.748.291 I slot print_timing: id  0 | task 0 |        eval time =    5099.32 ms /   242 tokens (   21.16 ms per token,    47.26 tokens per second)
+0.24.748.291 I slot print_timing: id  0 | task 0 |       total time =   20335.75 ms / 32052 tokens
+0.24.748.292 I slot print_timing: id  0 | task 0 |    graphs reused =        239
+0.24.748.292 I slot print_timing: id  0 | task 0 |   graph reallocs =          4    /     0        (same size) / (changed size)
+0.24.749.135 I slot      release: id  0 | task 0 | stop processing: n_tokens = 32051, truncated = 0
+0.24.870.020 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.992
+0.24.870.107 I slot launch_slot_: id  0 | task 247 | processing task, is_child = 0
+0.29.116.323 I slot print_timing: id  0 | task 247 | prompt processing, n_tokens =   8192, progress = 0.26, t =   4.25 s / 1929.60 tokens per second
+0.33.569.454 I slot print_timing: id  0 | task 247 | prompt processing, n_tokens =  16384, progress = 0.52, t =   8.70 s / 1883.37 tokens per second
+0.37.121.732 I slot print_timing: id  0 | task 247 | prompt processing, n_tokens =  23618, progress = 0.74, t =  12.25 s / 1927.75 tokens per second
+0.41.302.062 I slot print_timing: id  0 | task 247 | prompt processing, n_tokens =  31806, progress = 1.00, t =  16.43 s / 1935.69 tokens per second
+0.44.498.151 I slot print_timing: id  0 | task 247 | n_gen =    194, tg =  64.18 t/s, tg_3s =  64.51 t/s
+0.45.309.436 I slot print_timing: id  0 | task 247 | prompt eval time =   16620.76 ms / 31810 tokens (    0.52 ms per token,  1913.87 tokens per second)
+0.45.309.438 I slot print_timing: id  0 | task 247 |        eval time =    3818.54 ms /   242 tokens (   15.84 ms per token,    63.11 tokens per second)
+0.45.309.439 I slot print_timing: id  0 | task 247 |       total time =   20439.30 ms / 32052 tokens
+0.45.309.439 I slot print_timing: id  0 | task 247 |    graphs reused =        477
+0.45.309.439 I slot print_timing: id  0 | task 247 |   graph reallocs =          8    /     0        (same size) / (changed size)
+0.45.310.190 I slot      release: id  0 | task 247 | stop processing: n_tokens = 32051, truncated = 0
+0.45.411.480 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.992
+0.45.411.538 I slot launch_slot_: id  0 | task 494 | processing task, is_child = 0
+0.49.140.502 I slot print_timing: id  0 | task 494 | prompt processing, n_tokens =   8192, progress = 0.26, t =   3.73 s / 2196.91 tokens per second
+0.52.306.453 I slot print_timing: id  0 | task 494 | prompt processing, n_tokens =  16384, progress = 0.52, t =   6.89 s / 2376.27 tokens per second
+0.55.908.032 I slot print_timing: id  0 | task 494 | prompt processing, n_tokens =  23618, progress = 0.74, t =  10.50 s / 2250.10 tokens per second
+0.59.175.366 I slot print_timing: id  0 | task 494 | prompt processing, n_tokens =  31806, progress = 1.00, t =  13.76 s / 2310.85 tokens per second
+1.02.457.118 I slot print_timing: id  0 | task 494 | n_gen =    149, tg =  49.30 t/s, tg_3s =  49.63 t/s
+1.04.437.792 I slot print_timing: id  0 | task 494 | prompt eval time =   14043.34 ms / 31810 tokens (    0.44 ms per token,  2265.13 tokens per second)
+1.04.437.796 I slot print_timing: id  0 | task 494 |        eval time =    4982.88 ms /   242 tokens (   20.68 ms per token,    48.37 tokens per second)
+1.04.437.796 I slot print_timing: id  0 | task 494 |       total time =   19026.22 ms / 32052 tokens
+1.04.437.797 I slot print_timing: id  0 | task 494 |    graphs reused =        715
+1.04.437.797 I slot print_timing: id  0 | task 494 |   graph reallocs =         12    /     0        (same size) / (changed size)
+1.04.438.549 I slot      release: id  0 | task 494 | stop processing: n_tokens = 32051, truncated = 0

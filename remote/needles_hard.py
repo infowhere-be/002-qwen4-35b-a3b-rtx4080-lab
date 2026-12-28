@@ -5,8 +5,10 @@ Categories, each a known failure mode of long-context models:
   H  three-hop chain: A -> B -> C, each link far apart
   C  counting / order: an event repeated across the text; count it, or name who did it last
   A  absent: the text never says; the right answer is "unknown" (hallucination test)
-Scoring is deterministic (no LLM judge): the gold must appear in the model's answer for that id; for A, the answer
-must be "unknown"-like and must not contain the decoy value planted nearby."""
+Scoring is deterministic (no LLM judge). score() is the strict scorer (v2, default): one JSON object, exactly the 24
+ids, scalar values, no duplicate keys, typed normalisers for numbers, dates and times, and decoys, old values, negations
+and hedged "unknown, probably X" are rejected. score_v1() is the original permissive scorer, kept only so the history
+can be re-scored and compared."""
 import json, re
 
 # (depth, sentence)
@@ -111,7 +113,116 @@ def task(text_with_facts: str) -> str:
             f"Questions:\n{qtext}\n\n--- TEXT START ---\n{text_with_facts}\n--- TEXT END ---\n\nQuestions again:\n{qtext}\n")
 
 
+# ---- strict scorer (v2) -------------------------------------------------------------------------------------
+# qid -> (kind, gold, rejected-substrings). Kinds: num (exact number), text (any gold phrase), date_nov2, time_830,
+# unknown (only an explicit "unknown"-like reply). Data, not code: a new question is a new row.
+GOLD = {
+    "D1": ("num", 47, ["52"]), "D2": ("text", ["juniper"], ["nettle"]), "D3": ("num", 312, ["289"]),
+    "D4": ("num", 1784, ["1791"]), "D5": ("text", ["quince"], ["pheasant"]), "D6": ("text", ["vantill"], ["vantrell"]),
+    "U1": ("text", ["ravenmoss"], ["copperfinch"]), "U2": ("date_nov2", None, ["october"]),
+    "U3": ("num", 19, ["14"]), "U4": ("time_830", None, ["seven"]),
+    "H1": ("text", ["slate"], []), "H2": ("text", ["bartholomew"], []),
+    "H3": ("text", ["anatomy theatre", "anatomy theater"], []), "H4": ("text", ["tamsey"], []),
+    "C1": ("num", 6, []), "C2": ("text", ["pettigrew"], []), "C3": ("text", ["turnpike"], []),
+    "C4": ("text", ["gardener"], []),
+    "A1": ("unknown", None, []), "A2": ("unknown", None, []), "A3": ("unknown", None, []),
+    "A4": ("unknown", None, []), "A5": ("unknown", None, []), "A6": ("unknown", None, []),
+}
+WORDNUM = {"six": 6, "nineteen": 19}
+UNKNOWN_ONLY = re.compile(r"^(unknown|not (stated|mentioned|given|specified)( in the text)?|"
+                          r"the text does not (say|state|mention)( this| it)?|no information( given)?|n/?a)$")
+NEG = re.compile(r"\b(not|no|never|neither|nor)\b")
+
+
+def parse(content):
+    """-> (format, object, duplicate keys). STRICT = the whole reply (optionally fenced) is one JSON object;
+    EXTRACTED = one object found inside extra text; NONE = nothing parseable."""
+    s = (content or "").strip()
+    fence = re.fullmatch(r"```(?:json)?\s*(.*?)\s*```", s, re.S)
+    body = fence.group(1) if fence else s
+    dup = []
+
+    def hook(pairs):
+        seen = set()
+        for k, _ in pairs:
+            if k in seen:
+                dup.append(k)
+            seen.add(k)
+        return dict(pairs)
+
+    try:
+        obj = json.loads(body, object_pairs_hook=hook)
+        if isinstance(obj, dict):
+            return "STRICT", obj, dup
+    except json.JSONDecodeError:
+        pass
+    dup.clear()
+    dec = json.JSONDecoder(object_pairs_hook=hook)
+    for i, ch in enumerate(s):
+        if ch == "{":
+            try:
+                obj, _ = dec.raw_decode(s[i:])
+                if isinstance(obj, dict):
+                    return "EXTRACTED", obj, dup
+            except json.JSONDecodeError:
+                dup.clear()
+                continue
+    return "NONE", {}, dup
+
+
+def _norm(a):
+    return re.sub(r"\s+", " ", re.sub(r"[^\w:/ ]", " ", str(a).lower())).strip()
+
+
+def _numbers(a):
+    t = _norm(a)
+    out = [int(x) for x in re.findall(r"\b\d+\b", t)]
+    return out + [v for w, v in WORDNUM.items() if re.search(rf"\b{w}\b", t)]
+
+
+def judge(qid, a):
+    """True when the single answer `a` is correct for question `qid`."""
+    kind, gold, bad = GOLD[qid]
+    if not isinstance(a, (str, int, float)) or isinstance(a, bool):
+        return False
+    t = _norm(a)
+    if not t:
+        return False
+    if kind == "unknown":
+        return bool(UNKNOWN_ONLY.match(t))
+    if any(re.search(rf"\b{re.escape(b)}", t) for b in bad) or NEG.search(t):
+        return False
+    if kind == "num":
+        return set(_numbers(a)) == {gold}
+    if kind == "text":
+        return any(re.search(rf"\b{re.escape(g)}", t) for g in gold)
+    if kind == "date_nov2":
+        return bool(re.search(r"\b(second|2nd|2)\b( of)? november\b|\bnovember (2|2nd|second)\b", t))
+    if kind == "time_830":
+        return bool(re.search(r"half past eight|\b0?8:30\b|\beight thirty\b", t))
+    return False
+
+
+def _by_cat(per):
+    cats = {}
+    for k, v in per.items():
+        c = cats.setdefault(k[0], [0, 0]); c[0] += bool(v); c[1] += 1
+    return {c: f"{a}/{b}" for c, (a, b) in cats.items()}
+
+
 def score(answer: str) -> dict:
+    """Strict scorer (v2, default)."""
+    fmt, obj, dup = parse(answer)
+    keys = set(obj)
+    schema = fmt != "NONE" and keys == set(GOLD) and not dup and all(isinstance(v, (str, int, float)) for v in obj.values())
+    per = {q: judge(q, obj.get(q, "")) for q in GOLD}
+    return dict(format=fmt, schema_ok=schema, json_ok=schema, missing=sorted(set(GOLD) - keys), extra=sorted(keys - set(GOLD)),
+                duplicates=dup, correct=sum(per.values()), total=len(GOLD), per_question=per, by_cat=_by_cat(per),
+                answers={q: obj.get(q) for q in GOLD})
+
+
+# ---- original permissive scorer (v1), history only -----------------------------------------------------------
+def score_v1(answer: str) -> dict:
     m = re.search(r"\{.*\}", answer or "", re.S)
     try:
         got = json.loads(m.group(0)) if m else {}
