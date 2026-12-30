@@ -80,7 +80,7 @@ class Deadline:
 def integrate_energy(samples, t0, t1, max_gap=3.0):
     """Joules = integral of power (W) over [t0, t1]; samples = sorted [(epoch, watts)]. Linear interpolation inside the
     series, power held constant up to max_gap seconds beyond its ends. None when the window is not covered."""
-    pts = [(t, w) for t, w in samples if w is not None]
+    pts = sorted({t: w for t, w in samples if w is not None}.items())       # one reading per timestamp, in time order
     if not pts or t1 <= t0:
         return None
     if t0 < pts[0][0] - max_gap or t1 > pts[-1][0] + max_gap:
@@ -365,6 +365,7 @@ class Telemetry:
     def __init__(self, run_dir, popen=subprocess.Popen):
         self.dir, self.popen, self.procs = run_dir, popen, []
         self.gpu, self.pcie, self._pos = [], [], {"gpu": 0, "pcie": 0}
+        self._lock = threading.Lock()   # request threads of a concurrency stage share one reader: read each line once
 
     def start(self):
         specs = [("telemetry-gpu.csv", ["nvidia-smi", "--query-gpu=timestamp,power.draw,utilization.gpu,memory.used,clocks.sm,clocks.mem,temperature.gpu",
@@ -398,8 +399,9 @@ class Telemetry:
                 (self.gpu if key == "gpu" else self.pcie).append(r)
 
     def refresh(self):
-        self._read("telemetry-gpu.csv", "gpu", parse_gpu_line)
-        self._read("telemetry-pcie.txt", "pcie", lambda l: parse_dmon_line(l, time.time()))
+        with self._lock:
+            self._read("telemetry-gpu.csv", "gpu", parse_gpu_line)
+            self._read("telemetry-pcie.txt", "pcie", lambda l: parse_dmon_line(l, time.time()))
 
     def window(self, t0, t1):
         """Energy (J, GPU-only) and summary of the samples in [t0, t1]. Waits briefly for the sample after t1."""
@@ -407,12 +409,16 @@ class Telemetry:
             return {}
         for _ in range(8):
             self.refresh()
-            if self.gpu and self.gpu[-1][0] >= t1:
+            with self._lock:
+                done = bool(self.gpu) and self.gpu[-1][0] >= t1
+            if done:
                 break
             time.sleep(0.4)
-        inside = [d for t, d in self.gpu if t0 <= t <= t1]
-        e = integrate_energy([(t, d["power"]) for t, d in self.gpu], t0, t1)
-        pc = [(rx, tx) for t, rx, tx in self.pcie if t0 <= t <= t1]
+        with self._lock:
+            gpu, pcie = list(self.gpu), list(self.pcie)
+        inside = [d for t, d in gpu if t0 <= t <= t1]
+        e = integrate_energy([(t, d["power"]) for t, d in gpu], t0, t1)
+        pc = [(rx, tx) for t, rx, tx in pcie if t0 <= t <= t1]
         w = {"energy_j": round(e, 2) if e is not None else None, "gpu_samples": len(inside)}
         if inside:
             col = lambda k: [d[k] for d in inside if d[k] is not None]

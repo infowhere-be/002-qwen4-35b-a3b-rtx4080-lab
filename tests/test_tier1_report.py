@@ -113,3 +113,13 @@ def test_main_writes_the_report(tmp_path):
     out = tmp_path / "out"
     assert R.main([str(d), "--out", str(out)]) == 0
     assert "Paired difference against qwen4-iq4" in (out / "TIER1_REPORT.md").read_text()
+
+
+def test_accuracy_uses_the_exact_count_not_the_rounded_fraction():
+    """frac is stored with 4 decimals (23/24 -> 0.9583); averaging it printed 93.7 where 23,22,24,22 of 24 is exactly 93.75 -> 93.8."""
+    rows = []
+    for seed, c in zip(range(1001, 1005), (23, 22, 24, 21)):
+        rows += [score("qwen4-iq4", "A", "32k", seed, round(c / 24, 4), correct=c, total=24), done("qwen4-iq4", "A", "32k", seed)]
+    scores, _ = R.accuracy_scores(rows)
+    assert scores[("qwen4-iq4", "A", "32k", 1001)] == 23 / 24
+    assert "| qwen4-iq4 | 93.8 (4, 0) |" in R.render(rows)

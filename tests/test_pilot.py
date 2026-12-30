@@ -3,6 +3,7 @@ import copy
 import json
 import os
 import subprocess
+import threading
 import time
 
 import pytest
@@ -119,6 +120,33 @@ def test_telemetry_window_parses_files(tmp_path):
     w = tel.window(t0 + 2, t0 + 8)
     assert w["energy_j"] == pytest.approx(1200, rel=1e-3) and w["power_mean_w"] == 200.0 and w["mem_max_mib"] == 9000
     assert w["pcie_rx_mean_mbs"] == 500 and w["pcie_rx_mb"] == pytest.approx(500 * 7, abs=500)
+
+
+def test_energy_integration_ignores_duplicated_and_unsorted_samples():
+    flat = [(t, 100.0) for t in range(0, 11)]
+    dup = flat[:6] + flat[3:] + flat[:4]                                    # what two racing readers appended
+    assert pilot.integrate_energy(dup, 2, 7) == pytest.approx(500)
+
+
+def test_telemetry_concurrent_windows_read_each_sample_once(tmp_path):
+    """Eight request threads ask for their windows at the same time (stage T1C): no sample may be appended twice."""
+    t0 = int(time.time()) - 30
+    fmt = lambda t: time.strftime("%Y/%m/%d %H:%M:%S", time.localtime(t))
+    (tmp_path / "telemetry-gpu.csv").write_text("".join(f"{fmt(t0 + i)}.000, 200.0, 80, 9000, 2100, 10000, 60\n" for i in range(25)))
+    (tmp_path / "telemetry-pcie.txt").write_text("# Time gpu rx tx\n")
+    tel = pilot.Telemetry(str(tmp_path)); tel.procs = [object()]
+    real_read, gate = tel._read, threading.Barrier(8)
+
+    def slow_read(*a):                                                      # widen the race window deterministically
+        try: gate.wait(timeout=0.5)
+        except threading.BrokenBarrierError: pass
+        return real_read(*a)
+    tel._read = slow_read
+    out = [None] * 8
+    ths = [threading.Thread(target=lambda i=i: out.__setitem__(i, tel.window(t0 + 2, t0 + 21))) for i in range(8)]
+    [t.start() for t in ths]; [t.join() for t in ths]
+    assert len(tel.gpu) == 25
+    assert all(w["gpu_samples"] == 20 and w["energy_j"] == pytest.approx(200 * 19, rel=1e-3) for w in out)
 
 
 def test_p0_binary_search_on_ngl():
