@@ -135,13 +135,16 @@ def times_in(a):
             h, exact = (h % 12) + (12 if mk == "pm" else 0), True
         res.add((h, m, exact))
 
-    for m in re.finditer(r"\b(\d{1,2}):(\d{2})\b ?(am|pm)?", t):
+    hhmm = re.compile(r"\b(\d{1,2}):(\d{2})\b ?(am|pm)?")
+    for m in hhmm.finditer(t):
         h, mi = int(m.group(1)), int(m.group(2))
         if h > 23 or mi > 59:
             continue
         exact = h >= 13 or m.group(1).startswith("0") or h == 0
         add(h, mi, exact, m.group(3))
-    for m in re.finditer(r"\b(\d{1,2}) ?(am|pm)\b", t):
+    # each reading is consumed once: the minutes of "2:10 pm" must not be read again as a bare "10 pm"
+    bare = hhmm.sub(" ", t)
+    for m in re.finditer(r"\b(\d{1,2}) ?(am|pm)\b", bare):
         if 1 <= int(m.group(1)) <= 12:
             add(int(m.group(1)), 0, False, m.group(2))
     for m in re.finditer(rf"\bhalf past ({HW})\b", t):
@@ -150,8 +153,10 @@ def times_in(a):
         add(HOURS[m.group(1)], 15, False)
     for m in re.finditer(rf"\bquarter to ({HW})\b", t):
         add((HOURS[m.group(1)] - 1) or 12, 45, False)
-    for m in re.finditer(rf"\b({HW}) o'?clock\b", t):
-        add(HOURS[m.group(1)], 0, False)
+    for m in re.finditer(rf"\b({HW}|\d{{1,2}}) o'?clock\b", t):
+        h = HOURS.get(m.group(1)) or int(m.group(1))
+        if 1 <= h <= 12:
+            add(h, 0, False)
     for m in re.finditer(rf"\b(five|ten|twenty|twenty five) (past|to) ({HW})\b", t):
         k = {"five": 5, "ten": 10, "twenty": 20, "twenty five": 25}[m.group(1)]
         h = HOURS[m.group(3)]

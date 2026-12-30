@@ -90,7 +90,14 @@ def test_date_second_of_november_and_slash_forms():
     ("16:45", "16:45", True), ("16:45", "04:45", False), ("16:45", "a quarter to five in the morning", False),
     ("19:15", "a quarter past seven in the evening", True), ("19:15", "7:15 pm", True), ("19:15", "seven fifteen", True),
     ("06:20", "twenty past six in the morning", True), ("06:20", "ten past six", False),
-    ("08:30", "08:30 or 09:00", False), ("08:30", "probably half past eight", False), ("08:30", "not 08:30", False)])
+    ("08:30", "08:30 or 09:00", False), ("08:30", "probably half past eight", False), ("08:30", "not 08:30", False),
+    # minutes 01-12 followed by am/pm are minutes, not a second "10 pm" reading (review of 30/12/2026, 5 real answers)
+    ("14:10", "2:10 PM", True), ("14:10", "2:10\u202fPM", True), ("14:10", "2:10 p.m.", True), ("09:10", "9:10 AM", True),
+    ("11:05", "11:05 am", True), ("23:12", "11:12 pm", True), ("09:10", "9:10 pm", False), ("14:10", "2:10 am", False),
+    ("22:00", "10 pm", True), ("10:00", "10 am", True),
+    # an hour in digits with "o'clock" is the same reading as its word form
+    ("16:00", "4 o'clock", True), ("16:00", "4 o'clock in the afternoon", True), ("16:00", "4 o'clock in the morning", False),
+    ("07:00", "7 o\u2019clock", True)])
 def test_time_normaliser(gold, ans, ok):
     assert sc.judge(Q("time", gold), ans) is ok
 

@@ -249,7 +249,9 @@ The rows behind Part 2 of the study page are in `data/part2/`: `runs/*/tier1.jso
 status, timings, tokens, GPU power, PCIe, and for the accuracy stage the per-question result), `runs/*/answers/` (each
 model's raw answer per document), `TIER1_REPORT.md` and the battery `state.json`. `python3 tools/part2_tables.py` rebuilds
 the tables shown on the page (accuracy with and without invalid-format answers, accuracy per question type, per-model
-medians on long texts, the same-model expert-offload ablation).
+medians on long texts, the same-model expert-offload ablation). It scores every saved answer again with the current
+scorer, so a scorer fix reaches the tables without a new run, and also prints where Qwen4's extra correct answers come
+from, the three-hop shortcut check and the telemetry check. Changes to published numbers: `CHANGELOG.md`.
 
 The result is exploratory: 6 seeds per comparison (the protocol asks 12 for a headline claim), scenarios A and B only
 (C and D were not run, E exceeded the configured context), GPU-only energy.

@@ -99,7 +99,8 @@ def accuracy_scores(data):
         if r.get("stage") == "T1A" and r.get("phase") == "score":
             status[(r["model"], r.get("size"))][r["status"]] += 1
             if r["status"] in SCORED and r.get("frac") is not None:
-                scores[(r["model"], r["scenario"], r["size"], r["seed"])] = r["frac"]
+                exact = r.get("total") and r.get("correct") is not None      # frac is rounded to 4 decimals: use the count
+                scores[(r["model"], r["scenario"], r["size"], r["seed"])] = r["correct"] / r["total"] if exact else r["frac"]
     return scores, status
 
 
